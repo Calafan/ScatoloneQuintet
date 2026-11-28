@@ -1518,6 +1518,7 @@
       "scryfallId": "23b82ee9-2ac6-4b81-8c64-dd4f47c2d8cb",
       "effects": [
         "Removal",
+        "CardAdvantage",
         "Buff"
       ]
     },
@@ -6688,7 +6689,9 @@
       "name": "Beast Hunt",
       "rating": 0,
       "scryfallId": "db385ec5-a33a-45df-a1db-e99dd3f62f6d",
-      "effects": []
+      "effects": [
+        "CardAdvantage"
+      ]
     },
     "a465f8a9-d5aa-4dfa-b674-7aa1798cb0bd": {
       "name": "Beast Mode",
@@ -13680,7 +13683,9 @@
       "name": "Chromescale Drake",
       "rating": 0,
       "scryfallId": "d22aa7ef-da34-49c1-9aac-67d129ffa6fe",
-      "effects": []
+      "effects": [
+        "CardAdvantage"
+      ]
     },
     "58d8ff36-4a4d-40e0-b812-3d23b2c7606a": {
       "name": "Chromium, the Mutable",
@@ -17438,9 +17443,7 @@
       "name": "Curse of Chaos",
       "rating": 0,
       "scryfallId": "fd95b9aa-1abb-4a10-a622-51a2bb578d17",
-      "effects": [
-        "CardAdvantage"
-      ]
+      "effects": []
     },
     "7194cf15-69fc-46f0-987a-2cea8b498f50": {
       "name": "Curse of Death's Hold",
@@ -25721,7 +25724,9 @@
       "name": "Enshrined Memories",
       "rating": 0,
       "scryfallId": "aeefab6e-582a-42bb-bb27-d6aadd1d35c5",
-      "effects": []
+      "effects": [
+        "CardAdvantage"
+      ]
     },
     "e513c05c-14c0-4d2e-a5b3-e4f29cb4c1a2": {
       "name": "Enshrouding Mist",
@@ -31538,6 +31543,7 @@
       "rating": 0,
       "scryfallId": "a96d0c67-e9f4-46d9-bd74-13a8606fdfe3",
       "effects": [
+        "CardAdvantage",
         "Tutor",
         "Cheat"
       ]
@@ -38832,7 +38838,9 @@
       "name": "Hieroglyphic Illumination",
       "rating": 0,
       "scryfallId": "c60a0e75-53bb-43e4-890f-0e1972a7e0b9",
-      "effects": []
+      "effects": [
+        "CardAdvantage"
+      ]
     },
     "207c7f93-3abf-44c5-ace6-3f86359c9745": {
       "name": "Hieromancer's Cage",
@@ -47026,7 +47034,9 @@
       "name": "Lair Delve",
       "rating": 0,
       "scryfallId": "604948d8-6224-45ca-9ebb-d716644bbfd0",
-      "effects": []
+      "effects": [
+        "CardAdvantage"
+      ]
     },
     "dac0dc4c-acf3-40de-b6b5-963ff4176d3a": {
       "name": "Lairwatch Giant",
@@ -52720,7 +52730,9 @@
       "name": "Metalspinner's Puzzleknot",
       "rating": 0,
       "scryfallId": "9b1639c3-f22d-4246-9252-219a4b2b2999",
-      "effects": []
+      "effects": [
+        "CardAdvantage"
+      ]
     },
     "64ffe529-ba53-48ec-8af1-b046fbd1f0cc": {
       "name": "Metalwork Colossus",
@@ -70440,7 +70452,9 @@
       "name": "Sages of the Anima",
       "rating": 0,
       "scryfallId": "f98a21af-cd1a-4438-a4c2-0c92ad92efef",
-      "effects": []
+      "effects": [
+        "CardAdvantage"
+      ]
     },
     "cf8a8482-e243-4155-bc21-a1e474c6f1e7": {
       "name": "Sagu Archer",
@@ -92296,7 +92310,9 @@
       "name": "Vigean Intuition",
       "rating": 0,
       "scryfallId": "be493737-0457-447b-802b-043d7a77f389",
-      "effects": []
+      "effects": [
+        "CardAdvantage"
+      ]
     },
     "87a4caa4-cb08-4a0c-b57a-d6d8474b1f5e": {
       "name": "Vigil for the Lost",
