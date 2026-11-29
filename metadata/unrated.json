@@ -2793,7 +2793,6 @@
       "scryfallId": "708006ba-d494-4093-b108-8249b110831e",
       "effects": [
         "Removal",
-        "Burn",
         "Tutor"
       ]
     },
@@ -5941,7 +5940,9 @@
       "name": "Banewasp Affliction",
       "rating": 0,
       "scryfallId": "fef85030-d591-407d-8045-c595326dd6fa",
-      "effects": []
+      "effects": [
+        "Burn"
+      ]
     },
     "d46c397c-e772-4a29-bbd2-1d7b47a461e8": {
       "name": "Banewhip Punisher",
@@ -8294,7 +8295,9 @@
       "name": "Blood Reckoning",
       "rating": 0,
       "scryfallId": "24577bb2-61b0-4675-84e6-5d675b28fc0e",
-      "effects": []
+      "effects": [
+        "Burn"
+      ]
     },
     "69757aaf-182e-41a0-a5b4-4404e4c81c45": {
       "name": "Blood Rites",
@@ -11901,7 +11904,9 @@
       "name": "Carnage Gladiator",
       "rating": 0,
       "scryfallId": "20bde6c1-917c-4860-a8d0-a9d7c461f8d2",
-      "effects": []
+      "effects": [
+        "Burn"
+      ]
     },
     "8c411f4e-a091-447c-9450-d895b10b4985": {
       "name": "Carnage Tyrant",
@@ -12596,8 +12601,7 @@
       "rating": 0,
       "scryfallId": "c67784b3-eb55-452e-b965-f63220b88896",
       "effects": [
-        "Removal",
-        "Burn"
+        "Removal"
       ]
     },
     "296de325-cc1a-4cfa-a72d-80a2a5e18d10": {
@@ -27018,8 +27022,7 @@
       "rating": 0,
       "scryfallId": "eb4b6ed8-782e-4473-abc9-d50bf2275c6a",
       "effects": [
-        "Removal",
-        "Burn"
+        "Removal"
       ]
     },
     "c7ca25f3-7a22-477b-8546-4c2597d5d1ff": {
@@ -30542,7 +30545,8 @@
       "scryfallId": "f0fa0ad8-854a-4b4e-9f87-e1dfaa11253c",
       "effects": [
         "Wipe",
-        "Discard"
+        "Discard",
+        "Burn"
       ]
     },
     "ab4e9284-7904-413e-97b0-69793be79cc5": {
@@ -38807,8 +38811,7 @@
       "rating": 0,
       "scryfallId": "b33e6056-00c9-4731-b364-b0214398848d",
       "effects": [
-        "Removal",
-        "Burn"
+        "Removal"
       ]
     },
     "e9022d1c-2f5c-4a1f-a44e-0e4f9651e729": {
@@ -47291,8 +47294,7 @@
       "rating": 0,
       "scryfallId": "53f29821-902e-41bc-97a2-6fc7a710cbdb",
       "effects": [
-        "Removal",
-        "Burn"
+        "Removal"
       ]
     },
     "3362dec2-b157-4a00-8abf-0d7b5a14c6f8": {
@@ -51023,7 +51025,8 @@
       "rating": 0,
       "scryfallId": "413bec4e-e2ce-46f1-b038-6e359cd78b53",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "Burn"
       ]
     },
     "7a67cb39-6b53-4f2b-a52c-3861119eba12": {
@@ -62839,7 +62842,8 @@
       "rating": 0,
       "scryfallId": "9c99c17b-ad3a-4859-97e8-469718b81cd9",
       "effects": [
-        "Discard"
+        "Discard",
+        "Burn"
       ]
     },
     "99678cc9-59c8-4358-b847-8c38ffb4a050": {
@@ -65573,7 +65577,8 @@
       "rating": 0,
       "scryfallId": "c007b10b-2701-4bac-8b95-8fc7dcfb9e21",
       "effects": [
-        "Removal"
+        "Removal",
+        "Burn"
       ]
     },
     "63dd611e-1c36-4e5d-ba45-87c7f629cd54": {
@@ -74835,7 +74840,9 @@
       "name": "Shriveling Rot",
       "rating": 0,
       "scryfallId": "25c255d5-9246-4a93-8750-0da8871fb12d",
-      "effects": []
+      "effects": [
+        "Burn"
+      ]
     },
     "f21bd7b6-a03f-402e-a2b1-899ccbd9f0cf": {
       "name": "Shrouded Lore",
@@ -75875,8 +75882,7 @@
       "rating": 0,
       "scryfallId": "22051427-9b2a-4571-8c9f-ee84d8d0e4d1",
       "effects": [
-        "Removal",
-        "Burn"
+        "Removal"
       ]
     },
     "b55d8cd6-037d-4d7c-90ec-51249d34b02e": {
@@ -77782,8 +77788,7 @@
       "rating": 0,
       "scryfallId": "e2a129e2-bed5-4ee7-b223-851452f72682",
       "effects": [
-        "Removal",
-        "Burn"
+        "Removal"
       ]
     },
     "60b6bd93-3eb3-4b81-bc4d-1e3351ee2e64": {
@@ -79589,7 +79594,6 @@
       "rating": 0,
       "scryfallId": "ca8a160c-5e89-4347-8e88-3541b6d221e0",
       "effects": [
-        "Burn",
         "LandDestruction"
       ]
     },
