@@ -288,7 +288,8 @@
       "effects": [
         "CardAdvantage",
         "Filter"
-      ]
+      ],
+      "reviewedAt": "2026-11-29T11:30:23.2092477+00:00"
     },
     "17d41bbf-6a84-48c4-baac-e45f8ed86b78": {
       "name": "Altar of the Pantheon",
@@ -633,6 +634,13 @@
         "Pacify"
       ],
       "reviewedAt": "2026-10-09T08:53:08.5963698+00:00"
+    },
+    "48848570-00c4-4a89-a84c-e3df47a8b0d2": {
+      "name": "Assimilation Assessor",
+      "rating": 2,
+      "scryfallId": "0d1f1428-a912-4c42-a0bc-4e4cb5bdd1b1",
+      "effects": [],
+      "reviewedAt": "2026-11-29T11:06:34.0541564+00:00"
     },
     "196962f0-6aff-4198-9e0c-eaf42aeaf147": {
       "name": "Astor, Bearer of Blades",
@@ -1136,6 +1144,16 @@
       "effects": [],
       "reviewedAt": "2026-10-23T06:19:53.6230765+00:00"
     },
+    "87bcc935-e7e7-4e98-a23c-01c5a9b7cfcd": {
+      "name": "Blastoneuron",
+      "rating": 2,
+      "scryfallId": "c1855a4c-c7d1-407c-b134-4c43968cbdd3",
+      "effects": [
+        "Reanimate",
+        "Burn"
+      ],
+      "reviewedAt": "2026-11-29T11:06:10.3574526+00:00"
+    },
     "47b6d2ae-d3d7-41eb-9172-2076eb8d028d": {
       "name": "Bleeding Woods",
       "rating": 2,
@@ -1231,7 +1249,8 @@
         "CardAdvantage",
         "ManaFixing",
         "Mill"
-      ]
+      ],
+      "reviewedAt": "2026-11-29T11:29:04.0258241+00:00"
     },
     "e971249a-64a3-4a9b-9a0c-e9d858ca8a55": {
       "name": "Bloodthirster",
@@ -1777,6 +1796,13 @@
         "Steal"
       ]
     },
+    "d3576617-7867-4c3d-aa31-d6742483465b": {
+      "name": "Chandra's Emberling",
+      "rating": 2,
+      "scryfallId": "3a64c5f4-9cfc-4d19-bd99-13d619b1aa9d",
+      "effects": [],
+      "reviewedAt": "2026-11-29T10:37:35.428867+00:00"
+    },
     "c0cc881c-b63b-44dd-8157-67680c65fc3d": {
       "name": "Chandra's Triumph",
       "rating": 2,
@@ -2174,6 +2200,16 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-10T17:59:52.4170483+00:00"
+    },
+    "a5c9b167-5824-4fc8-ba7a-ffa64363c029": {
+      "name": "Contract Hero",
+      "rating": 2,
+      "scryfallId": "784af2b7-9f2d-450f-af93-b344fae39e8a",
+      "effects": [
+        "Sacrifice",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-11-29T11:17:17.3998888+00:00"
     },
     "51c511c0-783a-456d-a7e2-959f6e8ddfc8": {
       "name": "Coram, the Undertaker",
@@ -2854,6 +2890,17 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-09-11T22:12:15.6918185+00:00"
+    },
+    "df54b79d-f31d-4582-86c0-1d34ec77be0f": {
+      "name": "Does Machines",
+      "rating": 2,
+      "scryfallId": "989da63a-2cbd-41a9-9bbb-99f4ad1c6a25",
+      "effects": [
+        "Tokens",
+        "Buff",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-11-29T10:43:33.9714584+00:00"
     },
     "e633412b-e36b-4ec5-b0d0-7cb24c7503f4": {
       "name": "Dollmaker's Shop // Porcelain Gallery",
@@ -3555,7 +3602,8 @@
       "scryfallId": "da54bbfd-48d8-4b1f-9336-e45be7e0b0e5",
       "effects": [
         "Removal"
-      ]
+      ],
+      "reviewedAt": "2026-11-29T11:29:23.9385141+00:00"
     },
     "f3f01fe8-0a2c-4afa-94d2-268d27c0d252": {
       "name": "Extinction",
@@ -4220,6 +4268,16 @@
       ],
       "reviewedAt": "2026-09-05T10:34:54.5694787+00:00"
     },
+    "c91c7d6b-a502-4b66-9509-3c1eda00e763": {
+      "name": "Fíli the Pathfinder",
+      "rating": 2,
+      "scryfallId": "b02142f3-5e55-40dc-a02c-9113fb7d763c",
+      "effects": [
+        "Tokens",
+        "Buff"
+      ],
+      "reviewedAt": "2026-11-29T11:13:13.9995689+00:00"
+    },
     "42d7ec93-0943-43e2-9b65-b7edc3349410": {
       "name": "Gadrak, the Crown-Scourge",
       "rating": 2,
@@ -4779,6 +4837,15 @@
       ],
       "reviewedAt": "2026-10-09T12:13:00.1124545+00:00"
     },
+    "393ff8c5-4da0-4290-b498-222cc0244026": {
+      "name": "H.E.R.B.I.E. Scout Unit",
+      "rating": 2,
+      "scryfallId": "3496d0d4-3fab-4ea4-8986-afe5a7155ec6",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-29T11:22:56.7444599+00:00"
+    },
     "37783ce6-af58-4ef6-8ab4-587079970307": {
       "name": "Hagra Mauling // Hagra Broodpit",
       "rating": 2,
@@ -5107,6 +5174,13 @@
       "effects": [],
       "reviewedAt": "2026-10-29T18:54:54.0358049+00:00"
     },
+    "c92f20c4-838d-43a1-8a71-dae205789d94": {
+      "name": "Hulkling, Young Avenger",
+      "rating": 2,
+      "scryfallId": "6358d9ec-7542-4364-8bba-ca29fe470338",
+      "effects": [],
+      "reviewedAt": "2026-11-29T11:26:17.8640986+00:00"
+    },
     "d2d41f12-18d8-473b-9308-3f02d7d791f0": {
       "name": "Humble",
       "rating": 2,
@@ -5321,6 +5395,15 @@
       ],
       "reviewedAt": "2026-11-11T20:37:14.6699382+00:00"
     },
+    "d751580b-bb72-4d1d-be27-d0410f883b2a": {
+      "name": "Inspired Skypainter // Maestro's Gift",
+      "rating": 2,
+      "scryfallId": "7fddd17b-8282-408e-a319-7f0bb437c52e",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-11-29T10:36:49.101758+00:00"
+    },
     "1773c4e8-dc08-482a-9f26-30ef96c5b200": {
       "name": "Inspiring Refrain",
       "rating": 2,
@@ -5500,6 +5583,15 @@
       "rating": 2,
       "scryfallId": "f3bce4f8-3a3f-4ec2-9b37-10bb12713afc",
       "effects": []
+    },
+    "3e715032-0d21-441b-b2d4-c91084728718": {
+      "name": "Iron Lad, Diverging Destiny",
+      "rating": 2,
+      "scryfallId": "355e7197-2f20-43b6-9305-73c4e1fd4a3c",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-29T10:41:31.9151765+00:00"
     },
     "cef72b9b-91b1-47ff-ab6e-91d3c548e98b": {
       "name": "Ironscale Hydra",
@@ -5775,6 +5867,16 @@
       "scryfallId": "85a89077-b384-4fca-9d26-7297962c1541",
       "effects": [],
       "reviewedAt": "2026-10-11T19:16:15.3736043+00:00"
+    },
+    "e53fb128-bf90-4af6-b998-ef9c250001cb": {
+      "name": "Karai's Technique",
+      "rating": 2,
+      "scryfallId": "037fe188-3355-4724-b2eb-e2448fc55607",
+      "effects": [
+        "Removal",
+        "Buff"
+      ],
+      "reviewedAt": "2026-11-29T11:25:34.0572488+00:00"
     },
     "8c31fec9-e4b3-4761-990e-7be38eb05604": {
       "name": "Karmic Guide",
@@ -6848,6 +6950,15 @@
         "Steal"
       ]
     },
+    "670cf656-5c72-4d28-b5e6-dc77781dc001": {
+      "name": "Minion Missile",
+      "rating": 2,
+      "scryfallId": "cc8567c6-f409-44d4-a19c-480c6e4abe56",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-11-29T10:41:57.2936402+00:00"
+    },
     "cea73a4b-e10a-4517-a92b-24a08321009f": {
       "name": "Miraculous Recovery",
       "rating": 2,
@@ -7225,6 +7336,13 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-06T14:59:14.9601188+00:00"
+    },
+    "ee86cce6-c7c1-40a6-896b-cde9b86bb532": {
+      "name": "Nasty Little Rabbit",
+      "rating": 2,
+      "scryfallId": "96bc7d25-2828-478a-8fe5-a1f4ede8c9c0",
+      "effects": [],
+      "reviewedAt": "2026-11-29T11:24:39.9372859+00:00"
     },
     "8c1fe337-375a-4add-93b6-0ac39ed72b4f": {
       "name": "Natural Order",
@@ -8538,6 +8656,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-10-16T14:13:36.2747804+00:00"
+    },
+    "689c41e9-800a-4998-bb04-74bf90141035": {
+      "name": "Relic Retriever",
+      "rating": 2,
+      "scryfallId": "a016463d-a0aa-44a5-97ca-17ff70c4eb95",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-11-29T10:33:20.3560929+00:00"
     },
     "dd6601c6-810d-4883-89d2-5d31419fb1cc": {
       "name": "Relm's Sketching",
@@ -10250,6 +10377,16 @@
       ],
       "reviewedAt": "2026-10-20T20:03:59.5582975+00:00"
     },
+    "52124954-b0b6-492c-8d03-fe54c220facc": {
+      "name": "Stress Dream",
+      "rating": 2,
+      "scryfallId": "1ec40a1b-51e7-4a35-966c-ab2a10f21a80",
+      "effects": [
+        "Removal",
+        "Filter"
+      ],
+      "reviewedAt": "2026-11-29T10:52:35.8298+00:00"
+    },
     "0cc6d683-366f-4ae4-be60-20ad9621fdaf": {
       "name": "Stroke of Genius",
       "rating": 2,
@@ -10913,6 +11050,15 @@
       ],
       "reviewedAt": "2026-10-23T07:41:56.5069113+00:00"
     },
+    "57d02dc8-e22e-4874-9f02-490a2528a28f": {
+      "name": "The Mighty Thor, Jane Foster",
+      "rating": 2,
+      "scryfallId": "082cc8cc-bbea-4ca7-a0e8-da1f865d6626",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-29T10:53:21.8710592+00:00"
+    },
     "8af798a9-2198-4f39-aa6d-5420a0f1203c": {
       "name": "The Nipton Lottery",
       "rating": 2,
@@ -11212,6 +11358,16 @@
         "Discard"
       ],
       "reviewedAt": "2026-11-28T12:37:48.6015615+00:00"
+    },
+    "f0163420-2f91-493c-bad4-2cd33e9856bf": {
+      "name": "Tome Blast",
+      "rating": 2,
+      "scryfallId": "72a3b17d-1e00-48e9-8402-c81bacd595a7",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-11-29T10:37:38.5484655+00:00"
     },
     "2ef0961a-0543-4371-8c2a-333881b735e5": {
       "name": "Tomik, Wielder of Law",
@@ -12467,7 +12623,8 @@
       "scryfallId": "56b0f66b-dca9-4a01-9394-20a513c2b225",
       "effects": [
         "Filter"
-      ]
+      ],
+      "reviewedAt": "2026-11-29T11:29:31.8809195+00:00"
     },
     "acdcbb49-9d71-4c36-8ccb-650fb11c3a58": {
       "name": "Yuffie, Materia Hunter",
