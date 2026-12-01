@@ -2448,7 +2448,7 @@
     },
     "0596920f-9946-42f4-a03b-24aab67f9f1b": {
       "name": "Blaze",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "f175c959-3b5d-46a3-9194-fad2359bbff9",
       "effects": [
         "Removal",
@@ -3512,6 +3512,14 @@
       ],
       "reviewedAt": "2026-11-12T07:35:54.231934+00:00"
     },
+    "b3b58231-d532-423b-91d0-78d9c0f66f0f": {
+      "name": "Burning Fields",
+      "rating": 3,
+      "scryfallId": "dee12f01-581e-4a3c-a8b5-41bef2516781",
+      "effects": [
+        "Burn"
+      ]
+    },
     "90865918-2f9a-4ab6-a881-e86f61a527cc": {
       "name": "Burnout",
       "rating": 3,
@@ -3790,7 +3798,7 @@
     },
     "a32795a2-a965-4a85-9944-fd9eed464e65": {
       "name": "Carbonize",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "6f565fa1-a1a0-4dd0-b7f4-df65a807d156",
       "effects": [
         "Removal",
@@ -4184,6 +4192,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-08T11:09:07.0320424+00:00"
+    },
+    "c0cc881c-b63b-44dd-8157-67680c65fc3d": {
+      "name": "Chandra's Triumph",
+      "rating": 3,
+      "scryfallId": "70f43c17-7022-4052-86b8-90b74382b7bf",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-11-28T12:48:40.7705379+00:00"
     },
     "7b2a600b-d6c8-45ff-a7fc-06105d27111f": {
       "name": "Chandra, Awakened Inferno",
@@ -4951,6 +4968,16 @@
         "Tokens"
       ],
       "reviewedAt": "2026-09-23T21:43:16.5212883+00:00"
+    },
+    "62879f3d-ed6d-4004-8196-f3fd7f614695": {
+      "name": "Cone of Flame",
+      "rating": 3,
+      "scryfallId": "5713f17a-9a57-41f8-b492-ced876e1a37f",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-09-08T11:59:05.8832542+00:00"
     },
     "d599a38c-7719-443e-bb59-55bd43a8fee6": {
       "name": "Confiscate",
@@ -7669,6 +7696,16 @@
       ],
       "reviewedAt": "2026-09-10T15:27:55.2528365+00:00"
     },
+    "4a59d86e-405d-4c70-b2a5-c64f5cecfd9e": {
+      "name": "Electrodominance",
+      "rating": 3,
+      "scryfallId": "5c63877b-cdab-4ce4-a1c0-c088eb62a57a",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-11-11T19:52:51.285918+00:00"
+    },
     "6fc26faa-94a8-433f-8863-126c2d2e73b0": {
       "name": "Electrostatic Bolt",
       "rating": 3,
@@ -8395,6 +8432,17 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-10-11T19:34:52.2687954+00:00"
+    },
+    "4bb75182-6dd4-42f7-9541-d484d0b57897": {
+      "name": "Excavation Explosion",
+      "rating": 3,
+      "scryfallId": "a169612e-f5de-4653-bc31-9ede8c5bdc75",
+      "effects": [
+        "Removal",
+        "Ramp",
+        "Burn"
+      ],
+      "reviewedAt": "2026-10-23T07:42:08.8980435+00:00"
     },
     "bcd3e6a1-7b76-408d-9236-3791c3e1064a": {
       "name": "Excavation Technique",
@@ -9234,6 +9282,15 @@
       ],
       "reviewedAt": "2026-11-13T13:46:27.9045292+00:00"
     },
+    "d44f3724-17b7-48f0-885d-75292669f971": {
+      "name": "Fiery Annihilation",
+      "rating": 3,
+      "scryfallId": "54fe00aa-d284-48f9-b5a2-1bd4c5fa8e58",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-12T09:28:54.0361117+00:00"
+    },
     "026f4a4b-eedd-44e1-9d37-ca4fb8d6db98": {
       "name": "Fiery Islet",
       "rating": 4,
@@ -9245,7 +9302,7 @@
     },
     "f07bd49d-8e71-4d56-be2a-638514011318": {
       "name": "Fiery Temper",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "918e46b7-cbca-4acf-8e83-94b5fcadcc49",
       "effects": [
         "Removal",
@@ -9501,6 +9558,16 @@
         "LandDestruction"
       ],
       "reviewedAt": "2026-09-04T15:00:54.9733599+00:00"
+    },
+    "37e44e1c-481d-4f5d-b76b-036f40e9124e": {
+      "name": "Flame Burst",
+      "rating": 3,
+      "scryfallId": "64bbd438-7df2-4d7b-88ad-4531ebaf3931",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-11-25T09:55:28.678293+00:00"
     },
     "ca8950ce-43d9-47bd-85f3-58c1fad42420": {
       "name": "Flame Channeler // Embodiment of Flame",
@@ -10610,7 +10677,7 @@
     },
     "c15ae9d8-b423-4628-ad88-3f44515e0c77": {
       "name": "Ghitu Fire",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "78827acd-a526-411b-bd22-ab9b538c75dd",
       "effects": [
         "Removal",
@@ -11680,6 +11747,16 @@
       "effects": [],
       "reviewedAt": "2026-10-09T10:58:23.1929754+00:00"
     },
+    "65ad90f5-4dae-494b-83fb-8052e77e0b12": {
+      "name": "Guerrilla Tactics",
+      "rating": 3,
+      "scryfallId": "51811f2a-7002-4ba7-98d8-5b09d887975c",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-09-08T08:24:31.4401427+00:00"
+    },
     "b304ac72-7f40-40de-b8d6-6392909b6029": {
       "name": "Guide of Souls",
       "rating": 4,
@@ -11827,6 +11904,16 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-10-06T14:38:53.4385079+00:00"
+    },
+    "3089bdd7-87e6-4d0e-ad98-c32e6f861c30": {
+      "name": "Hammer of Bogardan",
+      "rating": 3,
+      "scryfallId": "f7285f52-5df0-4f90-9cf7-a57295d90fd4",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
     "97e260c9-3e78-402b-8d97-af4b515b278b": {
       "name": "Hammers of Moradin",
@@ -12636,6 +12723,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-11-11T20:44:21.7103725+00:00"
+    },
+    "2f541bf9-1e5b-4d16-8558-a5cfce7e93ad": {
+      "name": "Hurloon Battle Hymn",
+      "rating": 3,
+      "scryfallId": "ff252e80-c155-467b-8df3-9bddc5cc45c3",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-10-27T15:11:10.2847027+00:00"
     },
     "9c021685-4017-49c7-9f58-2ae0243361a0": {
       "name": "Hurricane",
@@ -13771,7 +13867,7 @@
     },
     "c629feae-084c-452f-9c09-4b9716331498": {
       "name": "Kaervek's Torch",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "0a1624ab-e50e-48a3-acf7-457069914616",
       "effects": [
         "Removal",
@@ -14165,6 +14261,16 @@
         "RemovePermanent"
       ],
       "reviewedAt": "2026-09-10T15:45:49.2598606+00:00"
+    },
+    "9397a23b-770a-43fc-8bc2-2c3abb0683c5": {
+      "name": "Kindle",
+      "rating": 3,
+      "scryfallId": "930745eb-b038-4b55-97f3-bf8d99b54d32",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-09-08T12:44:41.9265629+00:00"
     },
     "3ee451e7-2b2f-4ce7-af96-540bba555c60": {
       "name": "King of the Oathbreakers",
@@ -14849,7 +14955,7 @@
     },
     "4669926b-93f9-4d80-aee3-492fbf8e0a0a": {
       "name": "Light Up the Night",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "7de68154-3b82-4a94-98a6-cfc49d359e4e",
       "effects": [
         "Removal",
@@ -14924,6 +15030,15 @@
       "scryfallId": "43c6db4e-cc37-4473-b0f5-48d8a0b82f33",
       "effects": [],
       "reviewedAt": "2026-10-20T19:28:26.7908236+00:00"
+    },
+    "dc55e69e-e1b8-4129-902c-c71bcb952418": {
+      "name": "Lightning Surge",
+      "rating": 3,
+      "scryfallId": "0452d78d-eafc-4ccb-a478-d1f46bcefffe",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "585eb5bc-5a3d-44d8-b593-1ff0d67f96a7": {
       "name": "Lightning, Army of One",
@@ -16639,7 +16754,7 @@
     },
     "40a41774-fe50-438d-85e4-7f2beb29fb82": {
       "name": "Moonrager's Slash",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "eb4f266b-c41c-4047-ae6f-b2226c7459e8",
       "effects": [
         "Removal",
@@ -22637,6 +22752,17 @@
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
+    "6a56e2ef-75dd-47d5-b61c-11faaba8cd9a": {
+      "name": "Seismic Wave",
+      "rating": 3,
+      "scryfallId": "e55b8ffb-c2e4-4676-9051-ff6c686cad0b",
+      "effects": [
+        "Removal",
+        "Wipe",
+        "Burn"
+      ],
+      "reviewedAt": "2026-11-03T10:58:06.5499322+00:00"
+    },
     "d0458ffe-9a61-443f-8e80-3d2dde224a4d": {
       "name": "Seize Opportunity",
       "rating": 3,
@@ -23700,7 +23826,7 @@
     },
     "1e94e647-9150-4b22-aa9f-d195f64fb20a": {
       "name": "Slaying Fire",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "83b5b110-c430-4ffe-9fc1-8e6987f52d1e",
       "effects": [
         "Removal",
@@ -23946,6 +24072,15 @@
         "Burn"
       ],
       "reviewedAt": "2026-10-23T09:00:04.1688053+00:00"
+    },
+    "ece3e379-c586-48bd-8742-472b5deccc35": {
+      "name": "Solar Blast",
+      "rating": 3,
+      "scryfallId": "b36fc40c-6a68-4192-91d9-2031c7d32e05",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "cb377c27-39a6-42b4-8c89-80a9a2350e81": {
       "name": "Solar Transformer",
@@ -27731,6 +27866,16 @@
       "effects": [],
       "reviewedAt": "2026-10-20T09:39:37.642964+00:00"
     },
+    "f0163420-2f91-493c-bad4-2cd33e9856bf": {
+      "name": "Tome Blast",
+      "rating": 3,
+      "scryfallId": "72a3b17d-1e00-48e9-8402-c81bacd595a7",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-11-29T10:37:38.5484655+00:00"
+    },
     "9895a33f-9bbd-4440-8c1a-0d401431b77f": {
       "name": "Tomik, Distinguished Advokist",
       "rating": 3,
@@ -28967,7 +29112,7 @@
     },
     "363f8c66-fe0c-44b9-987d-1d160e3f9c54": {
       "name": "Urza's Rage",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "61a25a35-3ae4-471e-adcd-d8baf2f77b68",
       "effects": [
         "Removal",

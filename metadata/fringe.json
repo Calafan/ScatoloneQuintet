@@ -8284,6 +8284,14 @@
       "effects": [],
       "reviewedAt": "2026-11-06T15:44:26.1043218+00:00"
     },
+    "72d793e8-1d19-4ca1-894c-8851a2ebecde": {
+      "name": "Bathe in Dragonfire",
+      "rating": 1,
+      "scryfallId": "b8cc6931-2005-4d0a-a42a-ce8bc279372e",
+      "effects": [
+        "Removal"
+      ]
+    },
     "879011c6-550e-4e33-a664-fffb655321d9": {
       "name": "Baton of Morale",
       "rating": 1,
@@ -33105,16 +33113,6 @@
         "Buff"
       ]
     },
-    "30d79f61-f9d9-441a-b600-83721af8553b": {
-      "name": "Explosive Singularity",
-      "rating": 1,
-      "scryfallId": "e6cdd822-44a1-4d58-9de4-69fc56eae255",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-10-11T19:48:48.5809731+00:00"
-    },
     "ac27ccb8-81e2-42e2-a340-0b0ce9609688": {
       "name": "Explosive Welcome",
       "rating": 1,
@@ -35291,15 +35289,6 @@
         "Tutor"
       ]
     },
-    "d44f3724-17b7-48f0-885d-75292669f971": {
-      "name": "Fiery Annihilation",
-      "rating": 1,
-      "scryfallId": "54fe00aa-d284-48f9-b5a2-1bd4c5fa8e58",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-09-12T09:28:54.0361117+00:00"
-    },
     "921e7f6b-bf49-46f1-9fdd-b0e5fde5a5a1": {
       "name": "Fiery Encore",
       "rating": 1,
@@ -36548,6 +36537,17 @@
       "scryfallId": "1447ebce-7e48-4b21-a39c-740920538bdd",
       "effects": [],
       "reviewedAt": "2026-09-10T11:04:57.0100157+00:00"
+    },
+    "990583ef-5bf4-4e14-a8f1-61d32c6a75df": {
+      "name": "Flick a Coin",
+      "rating": 1,
+      "scryfallId": "673a67b2-fbb0-4be4-9edd-93946a583f23",
+      "effects": [
+        "Removal",
+        "Burn",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-09T09:55:12.9398889+00:00"
     },
     "19ea326f-45ff-4bc0-a957-7d3f22dd8c6f": {
       "name": "Flicker",
@@ -46318,15 +46318,6 @@
         "Burn"
       ]
     },
-    "329f6434-8f1b-4a10-8feb-2a9dc5f2712b": {
-      "name": "Heated Argument",
-      "rating": 1,
-      "scryfallId": "0038d212-3d95-4f98-8c2e-7b2404d0ced7",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-11-28T13:33:33.4059153+00:00"
-    },
     "fafdba94-51cd-413c-82f3-eb294825c6ca": {
       "name": "Heaven's Gate",
       "rating": 1,
@@ -48867,15 +48858,6 @@
       ],
       "reviewedAt": "2026-10-10T19:36:47.0262201+00:00"
     },
-    "2f541bf9-1e5b-4d16-8558-a5cfce7e93ad": {
-      "name": "Hurloon Battle Hymn",
-      "rating": 1,
-      "scryfallId": "ff252e80-c155-467b-8df3-9bddc5cc45c3",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-10-27T15:11:10.2847027+00:00"
-    },
     "8f1dae40-b307-446e-bbd2-86aa35813871": {
       "name": "Hurloon Minotaur",
       "rating": 1,
@@ -50009,15 +49991,6 @@
       "scryfallId": "cca42b74-9b42-482b-b12a-79cafdcd087e",
       "effects": [],
       "reviewedAt": "2026-09-04T23:21:54.8799407+00:00"
-    },
-    "fa7c8092-94da-4147-aa90-0a951d2a8be8": {
-      "name": "Impossible Inferno",
-      "rating": 1,
-      "scryfallId": "a35248f9-9a4e-4758-a4c1-0e0c83e3fd75",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-09-23T13:04:21.6139335+00:00"
     },
     "f434e266-d9d6-4058-96ff-a1bd4029d8dc": {
       "name": "Imposter Mech",
@@ -58751,15 +58724,6 @@
       ],
       "reviewedAt": "2026-11-14T19:44:45.8054893+00:00"
     },
-    "932177b8-70f8-4908-a48f-fe03204daddc": {
-      "name": "Light of Judgment",
-      "rating": 1,
-      "scryfallId": "98bb716d-ca66-445f-9cb3-0fc656c8ebff",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-09-11T10:20:34.6871694+00:00"
-    },
     "64c54c9f-0550-41e2-a44a-5892a199f670": {
       "name": "Light of Promise",
       "rating": 1,
@@ -61287,15 +61251,6 @@
       ],
       "reviewedAt": "2026-10-08T22:35:31.8883144+00:00"
     },
-    "2da7f1b7-316b-4e8e-9fa3-5880b258d601": {
-      "name": "Magmatic Sinkhole",
-      "rating": 1,
-      "scryfallId": "94db1674-d72b-4c1f-b436-490e5363bee7",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-10-20T19:53:27.5699346+00:00"
-    },
     "85d025d9-158d-4bf1-b3b2-361f3fe59663": {
       "name": "Magmatic Sprinter",
       "rating": 1,
@@ -61336,15 +61291,6 @@
       "scryfallId": "9f3c7309-4efb-49ce-a9cc-a8f7b04c1a15",
       "effects": [],
       "reviewedAt": "2026-09-08T12:41:57.5276887+00:00"
-    },
-    "82bdf9cb-61fe-4eaf-8762-c32002403d96": {
-      "name": "Magnificent End",
-      "rating": 1,
-      "scryfallId": "430c8916-1167-400b-9cad-d301f59d5e5d",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-11-28T14:37:56.6913006+00:00"
     },
     "421c661a-24d9-4797-b538-2a4243825628": {
       "name": "Magnify",
@@ -65487,6 +65433,15 @@
       "effects": [
         "Ramp"
       ]
+    },
+    "e99c088e-1326-4844-b932-fb51802656f5": {
+      "name": "Misthios's Fury",
+      "rating": 1,
+      "scryfallId": "e34a45ab-793e-4198-8327-e13287e0b74c",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-12T10:33:59.0981466+00:00"
     },
     "7fe9d30f-c778-4769-a3ae-3cb48cd23e07": {
       "name": "Mistmoon Griffin",
@@ -72458,16 +72413,6 @@
         "CardAdvantage"
       ]
     },
-    "20d94561-7526-4305-8d2d-7daf62729ff4": {
-      "name": "Overwhelming Victory",
-      "rating": 1,
-      "scryfallId": "498b0bff-28f2-458f-844b-13814cfa8b14",
-      "effects": [
-        "Removal",
-        "Buff"
-      ],
-      "reviewedAt": "2026-09-11T14:58:06.8091326+00:00"
-    },
     "4cb63198-29b5-4607-bd4a-f449807fb764": {
       "name": "Overzealous Muscle",
       "rating": 1,
@@ -75380,6 +75325,16 @@
       "scryfallId": "7ebf742a-3995-4b22-9dc7-b05f57889683",
       "effects": [],
       "reviewedAt": "2026-09-11T13:31:19.6839853+00:00"
+    },
+    "2094fb68-3859-401f-97f2-c8bae64a4822": {
+      "name": "Playful Shove",
+      "rating": 1,
+      "scryfallId": "07956edf-34c1-4218-9784-ddbca13e380c",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-09-23T14:50:53.4156289+00:00"
     },
     "5ff1d6d8-8cea-4a25-90d9-b575f4c99bc8": {
       "name": "Plaza of Harmony",
@@ -83245,6 +83200,15 @@
       ],
       "reviewedAt": "2026-11-28T12:29:01.8921609+00:00"
     },
+    "da052082-b440-4abb-9c69-05d4d13e5fd2": {
+      "name": "Road Rage",
+      "rating": 1,
+      "scryfallId": "fca022de-0c7b-48ea-b3b5-af28987a5070",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-11T21:52:31.5939592+00:00"
+    },
     "0007c283-5b7a-4c00-9ca1-b455c8dff8c3": {
       "name": "Road of Return",
       "rating": 1,
@@ -88200,15 +88164,6 @@
       ],
       "reviewedAt": "2026-10-09T10:55:54.5676587+00:00"
     },
-    "26c17025-1123-46d9-a8bd-edbad01c4b6e": {
-      "name": "Searing Barrage",
-      "rating": 1,
-      "scryfallId": "d2f11135-e9ce-4e4c-bea7-72a46d326e40",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-11-11T19:32:50.3553145+00:00"
-    },
     "d9cb5ae8-5594-46c4-9b77-4f9c6402bcd2": {
       "name": "Searing Flesh",
       "rating": 1,
@@ -90091,16 +90046,6 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-10-09T14:25:44.3934897+00:00"
-    },
-    "d8b3bcf2-1be1-46ed-9531-ca4ce98e3b3c": {
-      "name": "Shatter the Source",
-      "rating": 1,
-      "scryfallId": "032720a1-410b-4638-9294-35fd8e27375f",
-      "effects": [
-        "Removal",
-        "Disenchant"
-      ],
-      "reviewedAt": "2026-10-09T13:56:23.6289429+00:00"
     },
     "77bef290-7229-420a-a5c6-8c1b6fea63df": {
       "name": "Shattered Crypt",
@@ -110839,15 +110784,6 @@
         "Buff"
       ],
       "reviewedAt": "2026-11-15T20:41:56.7119596+00:00"
-    },
-    "9eaca93d-6c3d-4489-8652-b575a4cd931f": {
-      "name": "Unleash Shell",
-      "rating": 1,
-      "scryfallId": "1be13abf-b717-4122-ab2b-7e597a251d52",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-10-22T13:28:25.1149395+00:00"
     },
     "795e0ffb-fcd9-4cb9-ad18-8a0217229bfe": {
       "name": "Unlikely Aid",

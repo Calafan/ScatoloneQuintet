@@ -868,14 +868,6 @@
       ],
       "reviewedAt": "2026-09-23T21:46:07.7236028+00:00"
     },
-    "72d793e8-1d19-4ca1-894c-8851a2ebecde": {
-      "name": "Bathe in Dragonfire",
-      "rating": 2,
-      "scryfallId": "b8cc6931-2005-4d0a-a42a-ce8bc279372e",
-      "effects": [
-        "Removal"
-      ]
-    },
     "5a7b89a6-d42d-4fd4-8754-d9c3e3df2118": {
       "name": "Battle of Frost and Fire",
       "rating": 2,
@@ -1518,14 +1510,6 @@
       ],
       "reviewedAt": "2026-11-05T11:37:57.5728282+00:00"
     },
-    "b3b58231-d532-423b-91d0-78d9c0f66f0f": {
-      "name": "Burning Fields",
-      "rating": 2,
-      "scryfallId": "dee12f01-581e-4a3c-a8b5-41bef2516781",
-      "effects": [
-        "Burn"
-      ]
-    },
     "51a0d1c2-ff29-4ac9-84a2-ad4f566fee8d": {
       "name": "Burning Hands",
       "rating": 2,
@@ -1780,15 +1764,6 @@
       "scryfallId": "3a64c5f4-9cfc-4d19-bd99-13d619b1aa9d",
       "effects": [],
       "reviewedAt": "2026-11-29T10:37:35.428867+00:00"
-    },
-    "c0cc881c-b63b-44dd-8157-67680c65fc3d": {
-      "name": "Chandra's Triumph",
-      "rating": 2,
-      "scryfallId": "70f43c17-7022-4052-86b8-90b74382b7bf",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-11-28T12:48:40.7705379+00:00"
     },
     "818f908c-9af6-4edc-bb0e-193bc830e2e4": {
       "name": "Chandra, Flameshaper",
@@ -2115,16 +2090,6 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-10-06T21:06:35.1970638+00:00"
-    },
-    "62879f3d-ed6d-4004-8196-f3fd7f614695": {
-      "name": "Cone of Flame",
-      "rating": 2,
-      "scryfallId": "5713f17a-9a57-41f8-b492-ced876e1a37f",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-08T11:59:05.8832542+00:00"
     },
     "8e7681ba-6412-4165-b374-5636feec216d": {
       "name": "Conformer Shuriken",
@@ -3172,16 +3137,6 @@
       ],
       "reviewedAt": "2026-09-10T16:00:07.9469424+00:00"
     },
-    "4a59d86e-405d-4c70-b2a5-c64f5cecfd9e": {
-      "name": "Electrodominance",
-      "rating": 2,
-      "scryfallId": "5c63877b-cdab-4ce4-a1c0-c088eb62a57a",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-11-11T19:52:51.285918+00:00"
-    },
     "6d588e25-7b4d-43c0-b45b-1b0ffb277a78": {
       "name": "Elementalist's Palette",
       "rating": 2,
@@ -3466,17 +3421,6 @@
       "effects": [],
       "reviewedAt": "2026-09-11T21:59:01.8576487+00:00"
     },
-    "4bb75182-6dd4-42f7-9541-d484d0b57897": {
-      "name": "Excavation Explosion",
-      "rating": 2,
-      "scryfallId": "a169612e-f5de-4653-bc31-9ede8c5bdc75",
-      "effects": [
-        "Removal",
-        "Ramp",
-        "Burn"
-      ],
-      "reviewedAt": "2026-10-23T07:42:08.8980435+00:00"
-    },
     "fbe61f74-1b3c-4e12-8758-7029872c9ff1": {
       "name": "Exhume",
       "rating": 2,
@@ -3502,6 +3446,16 @@
         "Wipe"
       ],
       "reviewedAt": "2026-09-11T21:50:29.0405398+00:00"
+    },
+    "30d79f61-f9d9-441a-b600-83721af8553b": {
+      "name": "Explosive Singularity",
+      "rating": 2,
+      "scryfallId": "e6cdd822-44a1-4d58-9de4-69fc56eae255",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-10-11T19:48:48.5809731+00:00"
     },
     "4b1fee86-360d-41d8-9238-eff216376732": {
       "name": "Expunge",
@@ -3868,16 +3822,6 @@
       "effects": [],
       "reviewedAt": "2026-10-22T09:15:21.9275634+00:00"
     },
-    "37e44e1c-481d-4f5d-b76b-036f40e9124e": {
-      "name": "Flame Burst",
-      "rating": 2,
-      "scryfallId": "64bbd438-7df2-4d7b-88ad-4531ebaf3931",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-11-25T09:55:28.678293+00:00"
-    },
     "f3d935cd-d582-464a-a13b-bb84a53da4a1": {
       "name": "Flameskull",
       "rating": 2,
@@ -3900,17 +3844,6 @@
       "scryfallId": "1c808629-ee2b-4f3e-a316-7182fbc38d34",
       "effects": [],
       "reviewedAt": "2026-11-10T08:56:33.5628261+00:00"
-    },
-    "990583ef-5bf4-4e14-a8f1-61d32c6a75df": {
-      "name": "Flick a Coin",
-      "rating": 2,
-      "scryfallId": "673a67b2-fbb0-4be4-9edd-93946a583f23",
-      "effects": [
-        "Removal",
-        "Burn",
-        "ManaFixing"
-      ],
-      "reviewedAt": "2026-10-09T09:55:12.9398889+00:00"
     },
     "24227761-b50e-4b9e-93a2-e82d053b3e3d": {
       "name": "Fling",
@@ -4680,16 +4613,6 @@
       ],
       "reviewedAt": "2026-10-23T07:27:40.1375943+00:00"
     },
-    "65ad90f5-4dae-494b-83fb-8052e77e0b12": {
-      "name": "Guerrilla Tactics",
-      "rating": 2,
-      "scryfallId": "51811f2a-7002-4ba7-98d8-5b09d887975c",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-08T08:24:31.4401427+00:00"
-    },
     "77572e70-4b8b-46ae-8c8d-f71b7dd456e0": {
       "name": "Gwaihir, Greatest of the Eagles",
       "rating": 2,
@@ -4765,16 +4688,6 @@
       ],
       "reviewedAt": "2026-11-06T15:44:43.4648837+00:00"
     },
-    "3089bdd7-87e6-4d0e-ad98-c32e6f861c30": {
-      "name": "Hammer of Bogardan",
-      "rating": 2,
-      "scryfallId": "f7285f52-5df0-4f90-9cf7-a57295d90fd4",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
-    },
     "6ff4ff67-ad08-447f-a112-1a071c1474a4": {
       "name": "Hanged Executioner",
       "rating": 2,
@@ -4828,6 +4741,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-25T08:35:16.9320754+00:00"
+    },
+    "329f6434-8f1b-4a10-8feb-2a9dc5f2712b": {
+      "name": "Heated Argument",
+      "rating": 2,
+      "scryfallId": "0038d212-3d95-4f98-8c2e-7b2404d0ced7",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-11-28T13:33:33.4059153+00:00"
     },
     "215024ba-811e-4011-bbc8-8dd14a34f973": {
       "name": "Heidegger, Shinra Executive",
@@ -5173,6 +5095,15 @@
         "Mill"
       ],
       "reviewedAt": "2026-11-13T14:01:58.9251239+00:00"
+    },
+    "fa7c8092-94da-4147-aa90-0a951d2a8be8": {
+      "name": "Impossible Inferno",
+      "rating": 2,
+      "scryfallId": "a35248f9-9a4e-4758-a4c1-0e0c83e3fd75",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-23T13:04:21.6139335+00:00"
     },
     "c8689a83-cefa-4ef3-8ec1-58b4c64e332b": {
       "name": "In the Darkness Bind Them",
@@ -5903,16 +5834,6 @@
       ],
       "reviewedAt": "2026-10-23T09:53:02.4510509+00:00"
     },
-    "9397a23b-770a-43fc-8bc2-2c3abb0683c5": {
-      "name": "Kindle",
-      "rating": 2,
-      "scryfallId": "930745eb-b038-4b55-97f3-bf8d99b54d32",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-08T12:44:41.9265629+00:00"
-    },
     "980cd7d5-a511-49ab-bc52-08b71c65db76": {
       "name": "Kindlespark Duo",
       "rating": 2,
@@ -6215,14 +6136,14 @@
       "effects": [],
       "reviewedAt": "2026-11-13T13:52:31.4797057+00:00"
     },
-    "dc55e69e-e1b8-4129-902c-c71bcb952418": {
-      "name": "Lightning Surge",
+    "932177b8-70f8-4908-a48f-fe03204daddc": {
+      "name": "Light of Judgment",
       "rating": 2,
-      "scryfallId": "0452d78d-eafc-4ccb-a478-d1f46bcefffe",
+      "scryfallId": "98bb716d-ca66-445f-9cb3-0fc656c8ebff",
       "effects": [
-        "Removal",
-        "Burn"
-      ]
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-11T10:20:34.6871694+00:00"
     },
     "7b600c0e-5ad2-48a2-a147-346ca78c8629": {
       "name": "Liliana's Standard Bearer",
@@ -6494,6 +6415,24 @@
       "scryfallId": "86a3866e-68a8-402c-baf0-1908e98e3995",
       "effects": [],
       "reviewedAt": "2026-11-28T14:23:54.8059878+00:00"
+    },
+    "2da7f1b7-316b-4e8e-9fa3-5880b258d601": {
+      "name": "Magmatic Sinkhole",
+      "rating": 2,
+      "scryfallId": "94db1674-d72b-4c1f-b436-490e5363bee7",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-10-20T19:53:27.5699346+00:00"
+    },
+    "82bdf9cb-61fe-4eaf-8762-c32002403d96": {
+      "name": "Magnificent End",
+      "rating": 2,
+      "scryfallId": "430c8916-1167-400b-9cad-d301f59d5e5d",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-11-28T14:37:56.6913006+00:00"
     },
     "86c9b01e-18a2-4616-8e04-5343f97d2efe": {
       "name": "Magnus the Red",
@@ -6922,15 +6861,6 @@
         "Bounce"
       ],
       "reviewedAt": "2026-10-09T09:11:28.9011366+00:00"
-    },
-    "e99c088e-1326-4844-b932-fb51802656f5": {
-      "name": "Misthios's Fury",
-      "rating": 2,
-      "scryfallId": "e34a45ab-793e-4198-8327-e13287e0b74c",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-09-12T10:33:59.0981466+00:00"
     },
     "5d11ada1-6459-4a91-bd10-66673dc1ad3c": {
       "name": "Mistmeadow Vanisher",
@@ -7723,6 +7653,16 @@
         "Steal"
       ]
     },
+    "20d94561-7526-4305-8d2d-7daf62729ff4": {
+      "name": "Overwhelming Victory",
+      "rating": 2,
+      "scryfallId": "498b0bff-28f2-458f-844b-13814cfa8b14",
+      "effects": [
+        "Removal",
+        "Buff"
+      ],
+      "reviewedAt": "2026-09-11T14:58:06.8091326+00:00"
+    },
     "b01649b8-b0b5-4cf6-aea7-291f3407859e": {
       "name": "Oviya, Automech Artisan",
       "rating": 2,
@@ -8017,16 +7957,6 @@
         "Burn"
       ],
       "reviewedAt": "2026-10-27T15:12:05.0233808+00:00"
-    },
-    "2094fb68-3859-401f-97f2-c8bae64a4822": {
-      "name": "Playful Shove",
-      "rating": 2,
-      "scryfallId": "07956edf-34c1-4218-9784-ddbca13e380c",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-23T14:50:53.4156289+00:00"
     },
     "ff52f955-98de-4f12-9ec7-f1d73e3edae9": {
       "name": "Pollen Remedy",
@@ -8747,15 +8677,6 @@
       ],
       "reviewedAt": "2026-11-10T08:48:07.6448925+00:00"
     },
-    "da052082-b440-4abb-9c69-05d4d13e5fd2": {
-      "name": "Road Rage",
-      "rating": 2,
-      "scryfallId": "fca022de-0c7b-48ea-b3b5-af28987a5070",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-09-11T21:52:31.5939592+00:00"
-    },
     "3640c29b-1534-4952-b297-619ade948431": {
       "name": "Roaming Throne",
       "rating": 2,
@@ -9153,6 +9074,15 @@
       ],
       "reviewedAt": "2026-11-11T20:51:35.1747005+00:00"
     },
+    "26c17025-1123-46d9-a8bd-edbad01c4b6e": {
+      "name": "Searing Barrage",
+      "rating": 2,
+      "scryfallId": "d2f11135-e9ce-4e4c-bea7-72a46d326e40",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-11-11T19:32:50.3553145+00:00"
+    },
     "b196045d-ece1-46ac-a647-b65f04225c10": {
       "name": "Searing Wind",
       "rating": 2,
@@ -9186,17 +9116,6 @@
       "rating": 2,
       "scryfallId": "35b13321-e429-4497-aef2-93a9df421d38",
       "effects": []
-    },
-    "6a56e2ef-75dd-47d5-b61c-11faaba8cd9a": {
-      "name": "Seismic Wave",
-      "rating": 2,
-      "scryfallId": "e55b8ffb-c2e4-4676-9051-ff6c686cad0b",
-      "effects": [
-        "Removal",
-        "Wipe",
-        "Burn"
-      ],
-      "reviewedAt": "2026-11-03T10:58:06.5499322+00:00"
     },
     "7ac608bc-dc2a-43c9-9b3b-1b985c121d60": {
       "name": "Seized from Slumber",
@@ -9386,6 +9305,16 @@
         "Wipe"
       ],
       "reviewedAt": "2026-11-15T20:37:06.5699687+00:00"
+    },
+    "d8b3bcf2-1be1-46ed-9531-ca4ce98e3b3c": {
+      "name": "Shatter the Source",
+      "rating": 2,
+      "scryfallId": "032720a1-410b-4638-9294-35fd8e27375f",
+      "effects": [
+        "Removal",
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-10-09T13:56:23.6289429+00:00"
     },
     "78301998-fd9b-4cd5-afad-dbcb43cac2a7": {
       "name": "Shatterskull Smashing // Shatterskull, the Hammer Pass",
@@ -9744,15 +9673,6 @@
         "Ramp"
       ],
       "reviewedAt": "2026-09-11T21:57:17.4321786+00:00"
-    },
-    "ece3e379-c586-48bd-8742-472b5deccc35": {
-      "name": "Solar Blast",
-      "rating": 2,
-      "scryfallId": "b36fc40c-6a68-4192-91d9-2031c7d32e05",
-      "effects": [
-        "Removal",
-        "Burn"
-      ]
     },
     "d8c582bc-47de-47ec-8bf9-b2c848e27ab8": {
       "name": "Sonar Strike",
@@ -11163,16 +11083,6 @@
       "effects": [],
       "reviewedAt": "2026-10-22T18:15:45.8586121+00:00"
     },
-    "f0163420-2f91-493c-bad4-2cd33e9856bf": {
-      "name": "Tome Blast",
-      "rating": 2,
-      "scryfallId": "72a3b17d-1e00-48e9-8402-c81bacd595a7",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-11-29T10:37:38.5484655+00:00"
-    },
     "2ef0961a-0543-4371-8c2a-333881b735e5": {
       "name": "Tomik, Wielder of Law",
       "rating": 2,
@@ -11512,6 +11422,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-10-16T09:55:03.8630525+00:00"
+    },
+    "9eaca93d-6c3d-4489-8652-b575a4cd931f": {
+      "name": "Unleash Shell",
+      "rating": 2,
+      "scryfallId": "1be13abf-b717-4122-ab2b-7e597a251d52",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-10-22T13:28:25.1149395+00:00"
     },
     "d305d2dd-578c-4964-a7c2-26490bb2ef2e": {
       "name": "Unleash the Inferno",
