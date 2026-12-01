@@ -237,6 +237,15 @@
         "Bounce"
       ]
     },
+    "4c13e2b5-961a-4031-84b1-15bd19b94286": {
+      "name": "Afterlife",
+      "rating": 3,
+      "scryfallId": "4644694d-52e6-4d00-8cad-748899eeea84",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-08T09:37:24.3505466+00:00"
+    },
     "151c867f-cc77-42de-9ae5-5fd2233ccdab": {
       "name": "Afterlife from the Loam",
       "rating": 5,
@@ -775,7 +784,7 @@
     },
     "402c3afe-7041-41a3-8fcd-64a060c12d4a": {
       "name": "Anoint with Affliction",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "f7dc55a8-290f-4666-90ce-aa632e87c5e7",
       "effects": [
         "Removal"
@@ -2489,6 +2498,16 @@
       ],
       "reviewedAt": "2026-10-16T14:54:25.0222747+00:00"
     },
+    "ae24b863-974c-4efa-ab41-23cfa1906c54": {
+      "name": "Blight Grenade",
+      "rating": 3,
+      "scryfallId": "88cdcf69-e04d-46ab-9cce-76f1fac5bc40",
+      "effects": [
+        "Removal",
+        "Wipe"
+      ],
+      "reviewedAt": "2026-10-22T13:27:42.316708+00:00"
+    },
     "e580a229-e800-4746-9d37-c32fcef8de28": {
       "name": "Blightstep Pathway // Searstep Pathway",
       "rating": 5,
@@ -3856,6 +3875,14 @@
         "Buff"
       ],
       "reviewedAt": "2026-10-08T11:08:29.7319268+00:00"
+    },
+    "cdaab6b0-1a2d-4809-8e6b-56013acd8f78": {
+      "name": "Cast Down",
+      "rating": 5,
+      "scryfallId": "116ce944-6871-4f51-a889-d9c4a5d7cff2",
+      "effects": [
+        "Removal"
+      ]
     },
     "b24ed296-e17d-4e36-8a86-a370868b0136": {
       "name": "Cast into the Fire",
@@ -5641,7 +5668,7 @@
     },
     "1b30210d-10e9-4703-8967-032063bb4f26": {
       "name": "Cut Down",
-      "rating": 4,
+      "rating": 5,
       "scryfallId": "753db072-5d6a-4f37-8f7d-255572ecd3bd",
       "effects": [
         "Removal"
@@ -5807,6 +5834,15 @@
       "effects": [],
       "reviewedAt": "2026-11-27T15:32:05.2017236+00:00"
     },
+    "0df450be-9bd2-45be-ae59-fa8d19f6a391": {
+      "name": "Dark Banishing",
+      "rating": 4,
+      "scryfallId": "f7dc2716-ed62-4797-ad2b-227eca5408d0",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-05T08:13:00.9047573+00:00"
+    },
     "40760bfa-a423-487c-ba29-043b2d00c736": {
       "name": "Dark Fortress",
       "rating": 4,
@@ -5967,6 +6003,16 @@
         "Wipe"
       ],
       "reviewedAt": "2026-09-23T21:44:05.8828919+00:00"
+    },
+    "4b74d2d9-d75b-496e-bbb4-2b95b3d3ba55": {
+      "name": "Deadly Derision",
+      "rating": 3,
+      "scryfallId": "1ec1a02f-128c-44aa-b708-6fcda34b40c0",
+      "effects": [
+        "Removal",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-06T21:14:05.8559714+00:00"
     },
     "457af74a-02b3-4659-846d-63e482667f34": {
       "name": "Deadly Dispute",
@@ -6863,6 +6909,14 @@
       ],
       "reviewedAt": "2026-11-28T12:58:03.3725574+00:00"
     },
+    "59e7f2ae-4535-4191-98be-3e65b6b2befa": {
+      "name": "Doom Blade",
+      "rating": 5,
+      "scryfallId": "6e19acff-f3dd-417a-a9ab-ea3e36c1ba61",
+      "effects": [
+        "Removal"
+      ]
+    },
     "70c92f25-32d6-4cda-b961-cf2680bd59ab": {
       "name": "Doomed Artisan",
       "rating": 4,
@@ -7418,9 +7472,18 @@
       ],
       "reviewedAt": "2026-10-20T19:40:54.760119+00:00"
     },
+    "b783246a-e00b-4cdf-9111-fe0afb896a8e": {
+      "name": "Easy Prey",
+      "rating": 4,
+      "scryfallId": "312fb6e4-1eb1-4fbb-b7a4-125829a6e96a",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-11-15T20:40:22.3860271+00:00"
+    },
     "bf5f348e-d748-48e2-b483-740109e71176": {
       "name": "Eat to Extinction",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "a0fae55a-6edd-42ea-b909-ccc39a64a0ed",
       "effects": [
         "Removal"
@@ -7662,7 +7725,7 @@
     },
     "cf307f81-488c-4df5-8b08-ba46e3e7f3d9": {
       "name": "Eliminate",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "f8eb4087-3a4c-4de8-8e29-f4cd71acb180",
       "effects": [
         "Removal"
@@ -9044,6 +9107,15 @@
       ],
       "reviewedAt": "2026-10-26T21:32:35.0557815+00:00"
     },
+    "21153db6-552a-4956-a53a-a9dfb6968629": {
+      "name": "Feed the Cauldron",
+      "rating": 3,
+      "scryfallId": "0cfd18a5-e06a-4cb5-b78e-de18ec641321",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-10-09T09:58:59.1725695+00:00"
+    },
     "c338eedb-9b70-4b77-b5d6-8ea74b7bea3e": {
       "name": "Feed the Cycle",
       "rating": 4,
@@ -10203,7 +10275,7 @@
     },
     "04dcda3b-3401-4523-8b97-b700a14feb36": {
       "name": "Gallant Strike",
-      "rating": 4,
+      "rating": 5,
       "scryfallId": "9bdb58b7-e1ef-496b-b8dd-d1fabf3d2e7a",
       "effects": [
         "Removal"
@@ -10572,6 +10644,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-15T20:39:46.3242096+00:00"
+    },
+    "73b6694a-47d4-417a-af9b-470da14b5b0e": {
+      "name": "Ghostly Visit",
+      "rating": 3,
+      "scryfallId": "06f6938a-229a-4521-b5d5-7999ce5fb372",
+      "effects": [
+        "Removal"
+      ]
     },
     "39e20898-cf01-48dc-8972-7ac500c3fa79": {
       "name": "Ghoulish Procession",
@@ -10981,6 +11061,14 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-25T07:49:55.7111108+00:00"
+    },
+    "2f092562-9e17-43cd-aeb8-d0567f99363e": {
+      "name": "Go for the Throat",
+      "rating": 5,
+      "scryfallId": "1c665cfc-7e9a-444b-96b5-e8e4ef57a98a",
+      "effects": [
+        "Removal"
+      ]
     },
     "060e7187-0c7d-4022-9a1f-36a6f75314ca": {
       "name": "Goatnap",
@@ -11601,6 +11689,15 @@
       ],
       "reviewedAt": "2026-09-23T13:09:55.8158326+00:00"
     },
+    "b433cf1f-a7f3-4b68-8bfb-e4196f6e3a12": {
+      "name": "Guiding Bolt",
+      "rating": 4,
+      "scryfallId": "cd552f81-1947-47e0-beee-f04e73551055",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-10-11T19:12:09.3014406+00:00"
+    },
     "72e2aa4f-b4b4-42ab-adc0-d0ac09cd5f92": {
       "name": "Guildsworn Prowler",
       "rating": 3,
@@ -11739,6 +11836,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-10-22T13:27:08.7641471+00:00"
+    },
+    "dc45b2e3-272b-479b-8e3b-36eead606a3a": {
+      "name": "Hand of Death",
+      "rating": 3,
+      "scryfallId": "27f136b8-52be-49b9-919b-2b9785254350",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-08T10:37:28.7306631+00:00"
     },
     "d827575f-e364-4a20-887e-3091e5501a4f": {
       "name": "Harbin, Vanguard Aviator",
@@ -11943,7 +12049,7 @@
     },
     "3641d572-8335-4804-88ad-edf4dc67a8e4": {
       "name": "Heartless Act",
-      "rating": 4,
+      "rating": 5,
       "scryfallId": "e4e6794a-feeb-4fc8-a2ee-38c75c18aaae",
       "effects": [
         "Removal"
@@ -12524,7 +12630,7 @@
     },
     "4254c048-7207-4ca0-bd20-ebb418d9ed1a": {
       "name": "Hurl Through Hell",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "47a3321c-28ed-4cd7-84d8-c8cecc09348b",
       "effects": [
         "Removal"
@@ -12904,7 +13010,7 @@
     },
     "94f0a572-e91c-4b56-a5d1-6cbbeabd210d": {
       "name": "Infernal Grasp",
-      "rating": 4,
+      "rating": 5,
       "scryfallId": "17824929-f131-4b8d-addb-66c25323155e",
       "effects": [
         "Removal"
@@ -14465,6 +14571,14 @@
         "Filter"
       ],
       "reviewedAt": "2026-10-09T14:34:49.7023238+00:00"
+    },
+    "e6fb4f0d-ce49-4913-a2ef-88365e4916cf": {
+      "name": "Last Breath",
+      "rating": 3,
+      "scryfallId": "3b540da2-f8c6-48d6-af6d-db78958f0a17",
+      "effects": [
+        "Removal"
+      ]
     },
     "bd7c5a8b-cf62-41e1-a664-b16e3e5d142b": {
       "name": "Laughing Jasper Flint",
@@ -18430,6 +18544,14 @@
       ],
       "reviewedAt": "2026-10-06T18:36:34.3548024+00:00"
     },
+    "d683d985-9888-4d21-8b5f-69e69ce4a03b": {
+      "name": "Path to Exile",
+      "rating": 5,
+      "scryfallId": "29b7a8b1-b98e-483a-87a4-73bd831c03d4",
+      "effects": [
+        "Removal"
+      ]
+    },
     "ac94860b-70b8-4624-9758-4bb024a56f60": {
       "name": "Path to Redemption",
       "rating": 3,
@@ -19210,7 +19332,7 @@
     },
     "ea935885-acbc-450d-a3ad-f80c09e12ce7": {
       "name": "Power Word Kill",
-      "rating": 4,
+      "rating": 5,
       "scryfallId": "395b6ce4-143f-4eed-b565-98aa3d6208ef",
       "effects": [
         "Removal"
@@ -19859,7 +19981,7 @@
     },
     "85fd04e9-b39c-4ce0-97a1-58f9670a298f": {
       "name": "Radiant's Judgment",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "28d2718e-c6fc-4961-b094-11f25f1177ff",
       "effects": [
         "Removal"
@@ -20738,7 +20860,7 @@
     },
     "ba58f508-8036-496c-8a2f-c1e410165e93": {
       "name": "Repel Calamity",
-      "rating": 4,
+      "rating": 5,
       "scryfallId": "d068192a-6270-4981-819d-4945fa4a2b83",
       "effects": [
         "Removal"
@@ -20765,7 +20887,7 @@
     },
     "fae90808-bafa-44d8-972a-17ded87576ee": {
       "name": "Reprisal",
-      "rating": 4,
+      "rating": 5,
       "scryfallId": "179f50be-6658-42f4-b9b9-c97c7d3f239a",
       "effects": [
         "Removal"
@@ -23723,7 +23845,7 @@
     },
     "acdf9fb0-96eb-4520-bd4b-b6480c7c9b29": {
       "name": "Smother",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "9a8321af-d667-44e7-8c03-3957286604b9",
       "effects": [
         "Removal"
@@ -23950,6 +24072,15 @@
         "Bounce"
       ],
       "reviewedAt": "2026-10-22T18:13:37.0262286+00:00"
+    },
+    "80d233cc-7748-41a2-bfd6-2189d0136900": {
+      "name": "Soul Rend",
+      "rating": 3,
+      "scryfallId": "7fa084e1-05c2-4691-b9fe-3e3c717e5c9d",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-08T09:50:10.6077132+00:00"
     },
     "1ef73b3b-ab4a-494b-b969-dcde995cee34": {
       "name": "Soul Sear",
@@ -25258,6 +25389,15 @@
       ],
       "reviewedAt": "2026-10-06T14:47:22.5610261+00:00"
     },
+    "2a33d0ea-9b19-4fde-8e7a-2a9d17f716ea": {
+      "name": "Sungold Barrage",
+      "rating": 4,
+      "scryfallId": "ee507688-9890-47c4-bb04-43c51eb48e22",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-11-12T07:40:39.8725479+00:00"
+    },
     "410f5067-3380-4afb-9881-4b3bf0268493": {
       "name": "Sungold Sentinel",
       "rating": 4,
@@ -25473,7 +25613,7 @@
     },
     "98641070-93bd-4088-90cb-956c2b21979e": {
       "name": "Suspended Sentence",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "38c98aa0-bfa1-42f4-b035-a48dac86f0ce",
       "effects": [
         "Removal"
@@ -26274,7 +26414,7 @@
     },
     "6257c2fd-005f-41e3-8a72-af76df1eb134": {
       "name": "Terminate",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "190ca502-672d-4cc0-b6e0-b9de517058d0",
       "effects": [
         "Removal"
@@ -28307,6 +28447,14 @@
       ],
       "reviewedAt": "2026-09-11T21:16:44.0436558+00:00"
     },
+    "d740453b-d8f8-48d0-8c50-72a7cdb791b5": {
+      "name": "Ultimate Price",
+      "rating": 5,
+      "scryfallId": "d2b4912a-83a2-4870-8fac-81fa79da2830",
+      "effects": [
+        "Removal"
+      ]
+    },
     "90379825-1894-4b79-bf72-445175e97ffb": {
       "name": "Ulvenwald Oddity // Ulvenwald Behemoth",
       "rating": 4,
@@ -29122,7 +29270,7 @@
     },
     "50a16634-ebf7-477f-ad6f-23332599f838": {
       "name": "Vendetta",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "67ced38e-0f33-4bda-8e18-09f6ac03a3d7",
       "effects": [
         "Removal"
