@@ -3680,15 +3680,6 @@
       ],
       "reviewedAt": "2026-10-20T18:25:51.9474892+00:00"
     },
-    "df9cdc11-cb92-46ce-a83d-eb26e3cd004a": {
-      "name": "Another Chance",
-      "rating": 1,
-      "scryfallId": "20d9eb9f-2fcc-49f0-99c1-bad748239466",
-      "effects": [
-        "Regrowth"
-      ],
-      "reviewedAt": "2026-10-06T14:55:54.3682828+00:00"
-    },
     "8095ca78-db19-4724-a6ff-eacc85fa2274": {
       "name": "Another Round",
       "rating": 1,
@@ -12042,15 +12033,6 @@
       "rating": 1,
       "scryfallId": "8656bdd4-0c45-43f9-b2dc-d11a355ff747",
       "effects": []
-    },
-    "ca597a0d-b510-4b25-9a83-4d4e613546f5": {
-      "name": "Bound in Gold",
-      "rating": 1,
-      "scryfallId": "074d526a-1eef-4045-bd38-f6d68c4bc4b9",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-11-12T13:53:21.8548279+00:00"
     },
     "1189b5d5-ca8f-4b4e-a5f1-91122a485cf3": {
       "name": "Boundary Lands Ranger",
@@ -57518,15 +57500,6 @@
       ],
       "reviewedAt": "2026-09-08T08:25:00.2304095+00:00"
     },
-    "31bf199b-dfb1-428e-96a5-eb25104e2b43": {
-      "name": "Late to Dinner",
-      "rating": 1,
-      "scryfallId": "6633cab9-23f9-474e-96f1-ca7c0c67691c",
-      "effects": [
-        "Reanimate"
-      ],
-      "reviewedAt": "2026-11-12T15:08:53.7688813+00:00"
-    },
     "d3c56fc4-3611-41b1-952e-4c5311b1510b": {
       "name": "Lathiel, the Bounteous Dawn",
       "rating": 1,
@@ -72622,6 +72595,15 @@
       ],
       "reviewedAt": "2026-11-28T13:29:00.510701+00:00"
     },
+    "433fcba3-06b8-4f1a-a709-300838251439": {
+      "name": "Pain // Suffering",
+      "rating": 1,
+      "scryfallId": "81be27d6-e16f-4158-b2b6-66a0f3315327",
+      "effects": [
+        "Discard",
+        "LandDestruction"
+      ]
+    },
     "435df16b-3dd4-446e-a643-f9478aaa47c0": {
       "name": "Pain Distributor",
       "rating": 1,
@@ -75112,15 +75094,6 @@
       "effects": [
         "Removal"
       ]
-    },
-    "a9471b33-b5b0-408a-9900-6964e5fe42da": {
-      "name": "Plan the Heist",
-      "rating": 1,
-      "scryfallId": "1e8c3a0e-d61c-457f-ac85-577d0bb94b96",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-29T09:26:24.6918377+00:00"
     },
     "9ae30bd5-b638-4647-b59d-ffe08e77c182": {
       "name": "Planar Ally",
@@ -82090,15 +82063,6 @@
       "effects": [
         "Regrowth"
       ]
-    },
-    "67afcfef-3f0c-4823-b690-01732f28a005": {
-      "name": "Revive the Shire",
-      "rating": 1,
-      "scryfallId": "46b7f493-1b57-4b07-8510-30703282f879",
-      "effects": [
-        "Regrowth"
-      ],
-      "reviewedAt": "2026-10-06T14:36:24.2704805+00:00"
     },
     "ad470afc-d1a5-4e64-8192-fb6308ed9bfe": {
       "name": "Reviving Dose",
@@ -93425,15 +93389,6 @@
         "Removal"
       ]
     },
-    "37994591-3494-4314-a7da-49c112b0866f": {
-      "name": "Smite the Deathless",
-      "rating": 1,
-      "scryfallId": "8b716fcc-c4cc-4987-be82-2897a9888d23",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-10-06T21:09:27.1257109+00:00"
-    },
     "19d19e32-af13-4bb3-925f-8ed54cce2fcb": {
       "name": "Smiting Helix",
       "rating": 1,
@@ -95901,15 +95856,6 @@
       "scryfallId": "58f70b8a-62ec-4ae6-97d2-3c6ae86a3602",
       "effects": [],
       "reviewedAt": "2026-10-29T18:55:02.606797+00:00"
-    },
-    "c1b6795a-1ac6-4edb-bcee-4db1f1fbe8ea": {
-      "name": "Spin Out",
-      "rating": 1,
-      "scryfallId": "be722ac5-e8c4-4180-aed0-7c28895afc0d",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-09-11T21:52:42.0810423+00:00"
     },
     "70b5eca0-c61b-4066-ae5f-90948912c04e": {
       "name": "Spinal Graft",
@@ -110869,15 +110815,6 @@
       ],
       "reviewedAt": "2026-11-13T11:36:45.0581633+00:00"
     },
-    "05d1e797-bda2-4411-a546-919493768650": {
-      "name": "Unnatural Restoration",
-      "rating": 1,
-      "scryfallId": "4d4e6a91-59cc-4f7f-af25-16acabdafb1a",
-      "effects": [
-        "Regrowth"
-      ],
-      "reviewedAt": "2026-10-08T10:26:50.9787891+00:00"
-    },
     "0be10525-09dc-4970-b495-2db7d4d3c3e7": {
       "name": "Unnatural Selection",
       "rating": 1,
@@ -115763,15 +115700,6 @@
         "Protection"
       ],
       "reviewedAt": "2026-09-10T16:07:26.1506745+00:00"
-    },
-    "3d28886c-46bf-4d2e-a257-cb9016cc3573": {
-      "name": "Waterbending Lesson",
-      "rating": 1,
-      "scryfallId": "4f81e3b5-a0a9-4764-8c2d-b499ce1740b4",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-29T09:20:35.5246181+00:00"
     },
     "882d032b-db36-401a-8075-a9fabc90c53d": {
       "name": "Waterbending Scroll",

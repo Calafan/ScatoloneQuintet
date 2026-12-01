@@ -390,15 +390,6 @@
       ],
       "reviewedAt": "2026-10-09T09:54:47.8463563+00:00"
     },
-    "a75087aa-41bd-4e0f-a118-61b5209356f5": {
-      "name": "Annihilating Glare",
-      "rating": 2,
-      "scryfallId": "be5d0b95-ec12-4e8e-99a0-7aca457f9107",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-10-06T21:09:24.1438028+00:00"
-    },
     "d08e9784-75f7-4164-ac48-d06160f8c56b": {
       "name": "Annul",
       "rating": 2,
@@ -1390,6 +1381,15 @@
       "effects": [
         "Ramp"
       ]
+    },
+    "ca597a0d-b510-4b25-9a83-4d4e613546f5": {
+      "name": "Bound in Gold",
+      "rating": 2,
+      "scryfallId": "074d526a-1eef-4045-bd38-f6d68c4bc4b9",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-11-12T13:53:21.8548279+00:00"
     },
     "257f7c29-8857-429e-a421-9262982804e0": {
       "name": "Bounding Wolf",
@@ -3677,15 +3677,6 @@
       ],
       "reviewedAt": "2026-10-06T18:47:32.7078337+00:00"
     },
-    "fe4bbe82-1d6b-4f3d-8cc0-f6df22d9e9fb": {
-      "name": "Failed Fording",
-      "rating": 2,
-      "scryfallId": "62bbe11b-e959-4080-98ac-09bd57519c00",
-      "effects": [
-        "Bounce"
-      ],
-      "reviewedAt": "2026-09-29T09:33:02.9769196+00:00"
-    },
     "31b990e3-9bad-4b0a-a9d5-f5b9ed2ad0b0": {
       "name": "Fain, the Broker",
       "rating": 2,
@@ -4038,15 +4029,6 @@
         "Counter"
       ],
       "reviewedAt": "2026-11-05T14:53:34.1062079+00:00"
-    },
-    "6522070b-7002-44fd-8deb-832fe67ef9a9": {
-      "name": "Flock Impostor",
-      "rating": 2,
-      "scryfallId": "d32d0336-5140-41f9-bc67-f3d743b9231d",
-      "effects": [
-        "Protection"
-      ],
-      "reviewedAt": "2026-11-28T13:48:46.1428665+00:00"
     },
     "e8eb2abb-daf9-43e0-b909-d96b679f71c2": {
       "name": "Flood",
@@ -6267,6 +6249,15 @@
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
+    "31bf199b-dfb1-428e-96a5-eb25104e2b43": {
+      "name": "Late to Dinner",
+      "rating": 2,
+      "scryfallId": "6633cab9-23f9-474e-96f1-ca7c0c67691c",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-11-12T15:08:53.7688813+00:00"
+    },
     "5d4ed768-0a37-4604-8121-43920ed9fb4a": {
       "name": "Launch Mishap",
       "rating": 2,
@@ -7901,15 +7892,6 @@
       ],
       "reviewedAt": "2026-11-13T08:19:33.4863481+00:00"
     },
-    "433fcba3-06b8-4f1a-a709-300838251439": {
-      "name": "Pain // Suffering",
-      "rating": 2,
-      "scryfallId": "81be27d6-e16f-4158-b2b6-66a0f3315327",
-      "effects": [
-        "Discard",
-        "LandDestruction"
-      ]
-    },
     "ac830812-2f33-4f9e-ba3a-ea665989011c": {
       "name": "Paladin Danse, Steel Maverick",
       "rating": 2,
@@ -8055,15 +8037,6 @@
       "effects": [
         "Steal"
       ]
-    },
-    "ebec110e-aff3-48aa-abf6-309dd2ffb478": {
-      "name": "Petrify",
-      "rating": 2,
-      "scryfallId": "bbc5f28f-6361-455f-ac82-260a70e59316",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-09T09:13:48.6253943+00:00"
     },
     "e43e06fb-52b7-4f38-8fac-f31973b043f7": {
       "name": "Phantom Nishoba",
@@ -9297,15 +9270,6 @@
       ],
       "reviewedAt": "2026-10-11T19:36:28.1882354+00:00"
     },
-    "9f762b9f-7525-4ff8-bc1d-fbab66fd4013": {
-      "name": "Scrollshift",
-      "rating": 2,
-      "scryfallId": "6fc278d1-2ea4-4fbc-95cd-a9cd48c3c630",
-      "effects": [
-        "Protection"
-      ],
-      "reviewedAt": "2026-10-06T13:58:09.466377+00:00"
-    },
     "aa854d50-444c-49d9-bfb1-5476b33c1c0b": {
       "name": "Scute Swarm",
       "rating": 2,
@@ -10134,6 +10098,15 @@
       "scryfallId": "1183262e-1f02-46b3-8cfa-fe30e0016c11",
       "effects": [],
       "reviewedAt": "2026-09-25T07:44:11.1314302+00:00"
+    },
+    "c1b6795a-1ac6-4edb-bcee-4db1f1fbe8ea": {
+      "name": "Spin Out",
+      "rating": 2,
+      "scryfallId": "be722ac5-e8c4-4180-aed0-7c28895afc0d",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-11T21:52:42.0810423+00:00"
     },
     "4cf3fb65-9107-428a-8853-029ec97112b5": {
       "name": "Spinal Embrace",
@@ -12237,6 +12210,15 @@
       ],
       "reviewedAt": "2026-09-12T16:30:31.6254506+00:00"
     },
+    "3d28886c-46bf-4d2e-a257-cb9016cc3573": {
+      "name": "Waterbending Lesson",
+      "rating": 2,
+      "scryfallId": "4f81e3b5-a0a9-4764-8c2d-b499ce1740b4",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-29T09:20:35.5246181+00:00"
+    },
     "b53a8cde-494c-43d0-8d08-7bdfe2e84064": {
       "name": "Waterfront Bouncer",
       "rating": 2,
@@ -12310,15 +12292,6 @@
       ],
       "reviewedAt": "2026-09-11T21:53:21.1531645+00:00"
     },
-    "926d52a5-4db1-46ce-9567-17c28bf56ae7": {
-      "name": "Weftstalker Ardent",
-      "rating": 2,
-      "scryfallId": "cddb48cc-8eb1-47ce-90f0-7aad1e93e2c4",
-      "effects": [
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-11T22:01:07.7373454+00:00"
-    },
     "e87dd341-416c-4e93-8eb4-1519ecd2674c": {
       "name": "Wei Assassins",
       "rating": 2,
@@ -12388,15 +12361,6 @@
         "RemovePermanent"
       ],
       "reviewedAt": "2026-10-23T11:48:56.9891245+00:00"
-    },
-    "dd1a4219-437b-494f-ae0e-1d3181ffcd63": {
-      "name": "Wild Unraveling",
-      "rating": 2,
-      "scryfallId": "01522fec-9136-4fa6-91a3-370a8bb08b42",
-      "effects": [
-        "Counter"
-      ],
-      "reviewedAt": "2026-11-28T14:33:58.1570918+00:00"
     },
     "4297ab35-9f16-4d9e-af77-010469ec4f59": {
       "name": "Wild Wasteland",
