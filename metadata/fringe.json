@@ -5746,16 +5746,6 @@
       ],
       "reviewedAt": "2026-09-08T10:27:48.5234741+00:00"
     },
-    "fcdeb83f-531c-4087-9254-7f19eb065f00": {
-      "name": "Assault // Battery",
-      "rating": 1,
-      "scryfallId": "0ec6a889-c941-4898-a2f6-4d3863faf535",
-      "effects": [
-        "Tokens",
-        "Removal",
-        "Burn"
-      ]
-    },
     "802b9333-c256-410a-a635-a22bfeda679f": {
       "name": "Assault Griffin",
       "rating": 1,
@@ -6501,14 +6491,6 @@
       "scryfallId": "da24ef56-8d54-4146-97e9-4abded807545",
       "effects": []
     },
-    "48bda7dd-d023-41e8-8c28-e0cfda0d07ca": {
-      "name": "Aven Cloudchaser",
-      "rating": 1,
-      "scryfallId": "08afe190-368e-4259-9959-00beaccee7ba",
-      "effects": [
-        "Disenchant"
-      ]
-    },
     "a01746f3-8e6f-47ce-a95b-e44556d1f73e": {
       "name": "Aven Courier",
       "rating": 1,
@@ -7112,16 +7094,6 @@
       ],
       "reviewedAt": "2026-09-04T14:23:32.9536073+00:00"
     },
-    "fcf9057a-4975-4a7d-85f5-3fdc80942fcd": {
-      "name": "Backdraft Hellkite",
-      "rating": 1,
-      "scryfallId": "2af9027d-c1d2-49b6-b303-04e37d38e010",
-      "effects": [
-        "CardAdvantage",
-        "Regrowth"
-      ],
-      "reviewedAt": "2026-11-28T12:32:10.5125396+00:00"
-    },
     "e04fa58e-be7a-4c9c-98d0-48241742a41b": {
       "name": "Backfire",
       "rating": 1,
@@ -7571,15 +7543,6 @@
       "rating": 1,
       "scryfallId": "15fcad03-4567-4f96-976e-01a07d8ab050",
       "effects": []
-    },
-    "8089c3eb-99a8-40ca-882a-c1d4e30075ee": {
-      "name": "Bane's Contingency",
-      "rating": 1,
-      "scryfallId": "19f81099-f657-4f7d-84ad-f472ae87d9c5",
-      "effects": [
-        "Counter"
-      ],
-      "reviewedAt": "2026-10-10T19:04:18.7470301+00:00"
     },
     "daa47749-7a20-4e64-b476-a44eaeb4d844": {
       "name": "Bane's Invoker",
@@ -9552,15 +9515,6 @@
         "Filter"
       ],
       "reviewedAt": "2026-11-28T14:56:45.1622394+00:00"
-    },
-    "4c054431-3667-4e28-9d68-03b43447c35b": {
-      "name": "Bilbo's Deadly Slice",
-      "rating": 1,
-      "scryfallId": "17892c93-b9b2-4720-933b-998ed0200492",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-11-28T15:03:58.4660363+00:00"
     },
     "a7cc0f6b-6b17-4e76-b2a6-6a6ee2519b61": {
       "name": "Bilbo's Ring",
@@ -12957,13 +12911,6 @@
       "effects": [
         "Discard"
       ]
-    },
-    "05852d99-8f30-4318-913c-d0b1eaf8c222": {
-      "name": "Bristlepack Sentry",
-      "rating": 1,
-      "scryfallId": "6aea6702-16a8-4073-9c83-fbea20a5fd32",
-      "effects": [],
-      "reviewedAt": "2026-09-12T09:53:39.6564098+00:00"
     },
     "21aaecc7-b9ec-4068-8e47-4dffaa12f102": {
       "name": "Broadcast Rambler",
@@ -17355,15 +17302,6 @@
       ],
       "reviewedAt": "2026-09-10T15:07:28.0659749+00:00"
     },
-    "158aaeab-1646-4160-9615-bc8747620a03": {
-      "name": "Choking Miasma",
-      "rating": 1,
-      "scryfallId": "ba537452-3dab-4ecd-b65f-9e311a130d31",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-10-22T08:41:27.9007042+00:00"
-    },
     "a60348fa-b182-4667-9e38-15bdf3511f82": {
       "name": "Choking Tethers",
       "rating": 1,
@@ -18935,6 +18873,15 @@
         "Steal"
       ],
       "reviewedAt": "2026-09-25T09:22:20.7719538+00:00"
+    },
+    "68413337-ddb9-46f8-8c8e-f3d2d672c652": {
+      "name": "Coercion",
+      "rating": 1,
+      "scryfallId": "f3b07d33-f5f5-45cc-b2ac-360eaf2d4146",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-09-08T09:59:35.3483002+00:00"
     },
     "00d1596a-c3e2-4109-86da-388934a0c652": {
       "name": "Coeurl",
@@ -23623,15 +23570,6 @@
       ],
       "reviewedAt": "2026-10-16T09:53:32.2491563+00:00"
     },
-    "4354eb0a-28c5-4f3f-8e78-fd7eec230c7b": {
-      "name": "Dead Revels",
-      "rating": 1,
-      "scryfallId": "f5b2c21a-419d-4896-82e3-1b5cb32b158e",
-      "effects": [
-        "Regrowth"
-      ],
-      "reviewedAt": "2026-10-29T18:49:11.3334382+00:00"
-    },
     "e1ee79de-e4c3-48f9-87a7-18f72e2f6116": {
       "name": "Dead-Iron Sledge",
       "rating": 1,
@@ -24064,14 +24002,6 @@
         "Tokens"
       ],
       "reviewedAt": "2026-10-06T14:43:22.5905454+00:00"
-    },
-    "ae1b44df-1d8c-453a-9efb-6d1c93e52418": {
-      "name": "Deception",
-      "rating": 1,
-      "scryfallId": "bdb63768-2d8a-4a74-a312-b981dd462cdc",
-      "effects": [
-        "Discard"
-      ]
     },
     "96d7b761-b0b2-4ba3-98bd-3a9191ba544e": {
       "name": "Deceptive Frostkite",
@@ -29115,16 +29045,6 @@
       ],
       "reviewedAt": "2026-10-27T15:50:55.9832933+00:00"
     },
-    "5f9ef763-22aa-4d43-b084-ef02465b489c": {
-      "name": "Dynamite Diver",
-      "rating": 1,
-      "scryfallId": "5a4f96f6-dd91-4357-ae19-1c35db2c2bcb",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-10T14:05:41.2917111+00:00"
-    },
     "7408b9c5-7266-4627-be4e-b691cf5c622c": {
       "name": "Déjà Vu",
       "rating": 1,
@@ -29445,15 +29365,6 @@
         "Removal"
       ],
       "reviewedAt": "2026-11-15T20:40:22.3860271+00:00"
-    },
-    "d437ecc2-2fd3-4ad3-b23e-217f55e58dae": {
-      "name": "Eaten Alive",
-      "rating": 1,
-      "scryfallId": "e7975a3c-570a-4bff-a60d-d274f758b93f",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-11-05T11:00:41.1208324+00:00"
     },
     "3c414ace-fd04-4fac-9379-24f5910f20e4": {
       "name": "Eater of the Dead",
@@ -30050,15 +29961,6 @@
       "scryfallId": "b8834c18-0e4e-4785-9d15-b33345e3789b",
       "effects": [],
       "reviewedAt": "2026-09-04T14:28:15.9649274+00:00"
-    },
-    "c92af0f4-e5f1-4731-a781-b2ca360867a7": {
-      "name": "Electric Revelation",
-      "rating": 1,
-      "scryfallId": "20ff3289-00fb-4e91-b34f-6255e9de8e9e",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-11-10T18:07:15.2516922+00:00"
     },
     "a4374baa-a846-4b34-afbf-6bb7feb4648c": {
       "name": "Electric Seaweed",
@@ -33094,15 +32996,6 @@
         "Buff"
       ],
       "reviewedAt": "2026-11-29T11:23:17.0392564+00:00"
-    },
-    "2ee08dcd-5558-45be-b619-8a550f3865ad": {
-      "name": "Experimental Augury",
-      "rating": 1,
-      "scryfallId": "e508ae5d-ffb5-4480-be90-a4394954b559",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-10-09T09:55:46.8843578+00:00"
     },
     "87f82d15-5b6b-400f-8a15-d45a2a735f7d": {
       "name": "Experimental Confectioner",
@@ -41668,15 +41561,6 @@
       "effects": [],
       "reviewedAt": "2026-11-13T11:28:21.6360199+00:00"
     },
-    "858265c2-6415-4938-a6ec-734d53046100": {
-      "name": "Glorious Gale",
-      "rating": 1,
-      "scryfallId": "6e1057de-5710-415c-9a51-1d8bd86021a3",
-      "effects": [
-        "Counter"
-      ],
-      "reviewedAt": "2026-10-08T10:23:32.9051037+00:00"
-    },
     "3853ef6a-6771-4708-8ed5-d667f646de5a": {
       "name": "Glory",
       "rating": 1,
@@ -46174,16 +46058,6 @@
       "effects": [],
       "reviewedAt": "2026-09-25T07:38:35.4694131+00:00"
     },
-    "8333c82f-aae6-470f-a9db-63ab24f9bb46": {
-      "name": "Headsplitter",
-      "rating": 1,
-      "scryfallId": "59fcbf2a-46d5-4371-b4eb-a8dbebe18dcc",
-      "effects": [
-        "Tokens",
-        "Buff"
-      ],
-      "reviewedAt": "2026-09-25T08:35:16.9320754+00:00"
-    },
     "cbf767d4-9be4-417a-bbf7-0c72ede727b4": {
       "name": "Headstone",
       "rating": 1,
@@ -49134,15 +49008,6 @@
       "effects": [],
       "reviewedAt": "2026-09-04T15:08:10.1573289+00:00"
     },
-    "e1e82283-01ec-447f-b0d4-5bd4619ab3d8": {
-      "name": "Hyperion's Atomic Vision",
-      "rating": 1,
-      "scryfallId": "13940d64-16f6-473b-9b6c-80a187c3d4fa",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-11-28T14:51:42.1111513+00:00"
-    },
     "277757c6-4c4c-4a4c-84f6-4a64fe3b3bfe": {
       "name": "Hypnotic Cloud",
       "rating": 1,
@@ -50655,14 +50520,6 @@
       "scryfallId": "ca760378-fa30-47ac-b3e0-7dc2e72b3422",
       "effects": [],
       "reviewedAt": "2026-11-13T11:31:02.03308+00:00"
-    },
-    "d6850616-7db5-4141-9ab0-ae8d1f08114f": {
-      "name": "Infest",
-      "rating": 1,
-      "scryfallId": "b7890ba2-aa42-4c8d-bbc1-94fb1d4150fc",
-      "effects": [
-        "Wipe"
-      ]
     },
     "bf69dc2a-9aec-4181-bbe9-70875055ec03": {
       "name": "Infestation Expert // Infested Werewolf",
@@ -57719,15 +57576,6 @@
         "Burn"
       ]
     },
-    "4f65e6a9-0d90-44b9-9b76-00814db2dbd8": {
-      "name": "Laughing Mad",
-      "rating": 1,
-      "scryfallId": "cd5b9daf-6325-4eb4-a069-4a8cc7807884",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-09-11T19:53:49.0366097+00:00"
-    },
     "9e3b373f-05f5-44df-9568-bd1f8039aa54": {
       "name": "Launch",
       "rating": 1,
@@ -58405,17 +58253,6 @@
         "Wipe"
       ],
       "reviewedAt": "2026-10-23T11:44:53.2842569+00:00"
-    },
-    "dd893746-e8bd-49fa-a1ce-755d5bd4f513": {
-      "name": "Let's Play a Game",
-      "rating": 1,
-      "scryfallId": "645911b4-7728-4380-9097-e4139b986423",
-      "effects": [
-        "Wipe",
-        "Discard",
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-23T14:54:39.6576645+00:00"
     },
     "61dfb656-1cdd-4ab3-b533-93718cc66b15": {
       "name": "Lethal Exploit",
@@ -59935,15 +59772,6 @@
       "scryfallId": "7c267719-cd03-4003-b281-e732d5e42a1e",
       "effects": [],
       "reviewedAt": "2026-09-12T16:37:07.2836047+00:00"
-    },
-    "f1993767-1d07-49c8-b8dc-04ec9840a999": {
-      "name": "Long River's Pull",
-      "rating": 1,
-      "scryfallId": "1c81d0fa-81a1-4f9b-a5fd-5a648fd01dea",
-      "effects": [
-        "Counter"
-      ],
-      "reviewedAt": "2026-09-25T08:32:53.9003571+00:00"
     },
     "358297cd-4a9f-48e2-aaa5-131b0849f8dc": {
       "name": "Long-Range Sensor",
@@ -61852,15 +61680,6 @@
       "effects": [
         "Pacify"
       ]
-    },
-    "5beb8d6e-d3c1-46a5-8516-d6bf66413cff": {
-      "name": "Malicious Eclipse",
-      "rating": 1,
-      "scryfallId": "2796fffa-8cbf-4ec9-91a8-7b6f39fd50ec",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-10-06T18:21:14.8244689+00:00"
     },
     "b3235d21-ce52-4a99-a2fe-99b0fe7cc8bc": {
       "name": "Malignant Growth",
@@ -65014,15 +64833,6 @@
       ],
       "reviewedAt": "2026-09-04T14:54:44.7852354+00:00"
     },
-    "e103f422-85c0-43f8-8a2f-8b7863e503fa": {
-      "name": "Mirage Mesa",
-      "rating": 1,
-      "scryfallId": "c3d2e816-c06d-4c5d-98fe-c350d8cfab27",
-      "effects": [
-        "ManaFixing"
-      ],
-      "reviewedAt": "2026-09-25T08:27:31.3760176+00:00"
-    },
     "2b0c08fb-7c46-484a-a446-b26a94db7172": {
       "name": "Mirage Mockery",
       "rating": 1,
@@ -66180,15 +65990,6 @@
         "Burn"
       ],
       "reviewedAt": "2026-11-15T21:10:17.1952529+00:00"
-    },
-    "90fdfba8-f29e-44f9-91d2-7bf3c458a9c1": {
-      "name": "Molten Gatekeeper",
-      "rating": 1,
-      "scryfallId": "9f5ba065-2806-4e99-a330-168cfe76250f",
-      "effects": [
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-12T10:31:14.3515172+00:00"
     },
     "cd5bc95d-4915-4c5a-9b57-2730adf69797": {
       "name": "Molten Hydra",
@@ -67580,15 +67381,6 @@
       "scryfallId": "aa9c6f65-93a1-4913-87e7-a17ebfcc7780",
       "effects": [],
       "reviewedAt": "2026-09-08T10:39:38.5730978+00:00"
-    },
-    "adf59918-a021-4b4e-b672-d82be960726e": {
-      "name": "Myconid Spore Tender",
-      "rating": 1,
-      "scryfallId": "70408d70-1e4b-41f0-80b1-0d37b3a3918c",
-      "effects": [
-        "Disenchant"
-      ],
-      "reviewedAt": "2026-10-22T14:41:19.0383697+00:00"
     },
     "34da0b06-565f-4964-b8bc-dd106278e086": {
       "name": "Myojin of Cryptic Dreams",
@@ -75629,15 +75421,6 @@
         "Removal"
       ]
     },
-    "3ab13412-1eaf-40c0-905d-8a3ca0c51be5": {
-      "name": "Plundering Pirate",
-      "rating": 1,
-      "scryfallId": "5bb2552f-8370-4931-83e1-93706d51413a",
-      "effects": [
-        "ManaFixing"
-      ],
-      "reviewedAt": "2026-10-09T08:30:14.0239959+00:00"
-    },
     "dfd260f2-90e6-464b-91e2-a66bb3877918": {
       "name": "Plundering Predator",
       "rating": 1,
@@ -80938,15 +80721,6 @@
       "effects": [],
       "reviewedAt": "2026-11-11T19:23:15.6433112+00:00"
     },
-    "e055bc6d-d395-4f85-8e15-3bce65b7fcca": {
-      "name": "Redcap Thief",
-      "rating": 1,
-      "scryfallId": "cda6bdeb-a0d6-46ca-ba8c-317ee0096416",
-      "effects": [
-        "ManaFixing"
-      ],
-      "reviewedAt": "2026-10-06T14:14:37.5329805+00:00"
-    },
     "c2032f88-a000-4ed2-a7e5-61d29723d45e": {
       "name": "Redeem",
       "rating": 1,
@@ -81710,15 +81484,6 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-11-10T17:44:28.8060542+00:00"
-    },
-    "445dfef5-358e-49b1-880c-b30fc45f0a9a": {
-      "name": "Reprobation",
-      "rating": 1,
-      "scryfallId": "b1349c3d-39ad-40ba-897e-59e5b76de853",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-20T19:59:15.4529934+00:00"
     },
     "27177cb0-1670-488e-82be-4610da5a7de3": {
       "name": "Reprocess",
@@ -86381,15 +86146,6 @@
       ],
       "reviewedAt": "2026-09-11T13:32:29.4827921+00:00"
     },
-    "f2b376d2-a2f4-4d23-a1fb-eb7b6ebd0b7a": {
-      "name": "Sandman's Quicksand",
-      "rating": 1,
-      "scryfallId": "b7795e17-6717-464c-9ae3-20da52ba005a",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-09-11T21:23:44.0934395+00:00"
-    },
     "c8f69b48-a3b2-4324-852d-11fad19d6432": {
       "name": "Sands of Time",
       "rating": 1,
@@ -87682,15 +87438,6 @@
       "effects": [
         "Burn"
       ]
-    },
-    "e13113ba-1923-493c-a48d-ca320b7adbde": {
-      "name": "Scorching Shot",
-      "rating": 1,
-      "scryfallId": "f93d8357-83bd-4157-a389-68e4aa4985c8",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-10-26T21:27:18.0870674+00:00"
     },
     "9342fbb8-ab35-4895-946d-951ba6a2b067": {
       "name": "Scorching Spear",
@@ -90882,15 +90629,6 @@
       ],
       "reviewedAt": "2026-10-08T10:30:17.9140701+00:00"
     },
-    "619173f4-0403-49cd-9659-2fedd5028a90": {
-      "name": "Shire Terrace",
-      "rating": 1,
-      "scryfallId": "25932483-58cd-4ae5-82bf-ab455177d117",
-      "effects": [
-        "ManaFixing"
-      ],
-      "reviewedAt": "2026-09-29T14:54:20.199578+00:00"
-    },
     "e41162bf-1a4f-4e69-870a-faf9836c56d5": {
       "name": "Shiv's Embrace",
       "rating": 1,
@@ -91021,15 +90759,6 @@
       "scryfallId": "ab95fe13-c09b-4eed-aeae-fb1c5b6eb476",
       "effects": [],
       "reviewedAt": "2026-11-13T11:24:41.9312912+00:00"
-    },
-    "fbb7735f-ec91-4ed4-b735-d94a76e68a80": {
-      "name": "Shocking Sharpshooter",
-      "rating": 1,
-      "scryfallId": "4a10342d-ca04-4d1e-bca9-79f531951a16",
-      "effects": [
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-10T14:30:21.6264267+00:00"
     },
     "c9d8c983-2845-42e6-b6b8-bf7cf2729b23": {
       "name": "Shore Up",
@@ -95300,15 +95029,6 @@
       ],
       "reviewedAt": "2026-11-27T15:32:56.7620854+00:00"
     },
-    "25756e33-25e5-4976-8cce-a39fa2c4b007": {
-      "name": "Spark Harvest",
-      "rating": 1,
-      "scryfallId": "2013a138-f8e2-4a67-91e8-759288d985a7",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-11-11T19:25:01.1235467+00:00"
-    },
     "f427a1ed-d7ca-40e5-a759-a1096bad166d": {
       "name": "Spark Mage",
       "rating": 1,
@@ -97898,15 +97618,6 @@
         "Buff"
       ],
       "reviewedAt": "2026-11-11T19:41:16.5393844+00:00"
-    },
-    "92f4bdfd-1c84-4541-bc46-2a65c39de717": {
-      "name": "Steam Blast",
-      "rating": 1,
-      "scryfallId": "144a1b4e-d960-4c3a-810b-11a0c78635ad",
-      "effects": [
-        "Wipe",
-        "Burn"
-      ]
     },
     "b6ea0c70-022a-43e4-aa40-3dc6a8b3b21e": {
       "name": "Steam Catapult",
@@ -110157,16 +109868,6 @@
       "effects": [],
       "reviewedAt": "2026-09-29T14:55:24.7565991+00:00"
     },
-    "4247b667-a0a8-4995-97c7-622d20132f7d": {
-      "name": "Tyvar's Stand",
-      "rating": 1,
-      "scryfallId": "c7b362a5-382a-4016-b4f2-aa7b683354c4",
-      "effects": [
-        "Buff",
-        "Protection"
-      ],
-      "reviewedAt": "2026-10-09T08:46:57.0401792+00:00"
-    },
     "848c2b8f-8086-4047-8ad0-24b701dc4d0d": {
       "name": "Tyvar, Jubilant Brawler",
       "rating": 1,
@@ -110536,14 +110237,6 @@
       ],
       "reviewedAt": "2026-11-28T12:51:14.4900737+00:00"
     },
-    "97acd3aa-ae4a-4e9d-a5b9-36eaba158735": {
-      "name": "Unburden",
-      "rating": 1,
-      "scryfallId": "bd5fc0e0-4ee5-40eb-a9f0-9b1fff2adefc",
-      "effects": [
-        "Discard"
-      ]
-    },
     "75da657e-0e36-4f2a-9b81-b7eba7d8e050": {
       "name": "Unburied Earthcarver",
       "rating": 1,
@@ -110761,15 +110454,6 @@
       "effects": [],
       "reviewedAt": "2026-09-08T07:24:49.0167678+00:00"
     },
-    "511fa8a3-0a65-47fc-9f3b-57eaef2698cd": {
-      "name": "Undergrowth Leopard",
-      "rating": 1,
-      "scryfallId": "67ab8f9a-b17c-452f-b4ef-a3f91909e3de",
-      "effects": [
-        "Disenchant"
-      ],
-      "reviewedAt": "2026-09-11T10:20:17.0969186+00:00"
-    },
     "3fbe46fa-88da-439a-994e-c8f1791332a8": {
       "name": "Undergrowth Recon",
       "rating": 1,
@@ -110913,14 +110597,6 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-11T19:40:30.3077805+00:00"
-    },
-    "6e5d4bbd-4999-4acd-8775-25e02d901035": {
-      "name": "Unexplored Territory",
-      "rating": 1,
-      "scryfallId": "ca1e60f1-11a9-4bb8-9f6e-5b652b49c517",
-      "effects": [
-        "ManaFixing"
-      ]
     },
     "800cfd70-6a97-40eb-8dc0-40b762e4db76": {
       "name": "Unfinished Business",
@@ -114563,15 +114239,6 @@
       "scryfallId": "efa2bccb-0e01-4629-b9a8-5c0ea26239b3",
       "effects": [],
       "reviewedAt": "2026-11-15T20:40:26.9689481+00:00"
-    },
-    "bd785a7e-df65-48e6-843b-7831f3c1e5d3": {
-      "name": "Voracious Varmint",
-      "rating": 1,
-      "scryfallId": "99b74fa3-c1d7-4780-977d-f2d6663a529a",
-      "effects": [
-        "Disenchant"
-      ],
-      "reviewedAt": "2026-09-23T14:31:19.2205582+00:00"
     },
     "8d36d80e-9934-4b56-bf3c-2b18a6da3d2d": {
       "name": "Voracious Vermin",
