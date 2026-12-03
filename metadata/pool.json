@@ -2063,7 +2063,7 @@
     },
     "7e079dd3-3397-491f-a6c5-7be5ade687d3": {
       "name": "Become the Pilot",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "15927163-f203-4d45-b78f-70eafb941bfd",
       "effects": [
         "Steal"
@@ -2190,6 +2190,15 @@
       "scryfallId": "bca1d8ba-69a5-4246-bfb8-150d72206c18",
       "effects": [],
       "reviewedAt": "2026-11-28T14:26:22.6807925+00:00"
+    },
+    "1ebdc091-16d5-4803-821a-ac8c4696b5bc": {
+      "name": "Binding Grasp",
+      "rating": 3,
+      "scryfallId": "6b086186-5fbf-4ba7-af0d-ee3ad61d27bb",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-09-05T08:11:54.9662972+00:00"
     },
     "86dc3a41-4fb9-4b1f-8279-2b5edbc7e170": {
       "name": "Binding Negotiation",
@@ -5107,7 +5116,7 @@
     },
     "cd0d7141-46d2-4aa3-bc77-6b3b4513803e": {
       "name": "Control Magic",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "7b52f459-c703-4a0b-9114-ff69eec61287",
       "effects": [
         "Steal"
@@ -11624,6 +11633,15 @@
         "Bounce"
       ]
     },
+    "1f139012-fa71-4f5f-8c57-6847bff95678": {
+      "name": "Grishnákh, Brash Instigator",
+      "rating": 3,
+      "scryfallId": "6385e769-f805-499d-9f47-494533362152",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-10-06T14:40:23.0305112+00:00"
+    },
     "34bcc217-dd91-45a0-90d7-a94d02f1f317": {
       "name": "Growth Spiral",
       "rating": 3,
@@ -14349,6 +14367,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-10-09T14:34:43.3183992+00:00"
+    },
+    "a1bd1e83-40ac-449f-838c-ef308f275a5d": {
+      "name": "Kitnap",
+      "rating": 3,
+      "scryfallId": "085be5d1-fd85-46d1-ad39-a8aa75a06a96",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-09-12T09:56:51.7694932+00:00"
     },
     "e8473969-195f-41ee-a84d-463cc8c0ef02": {
       "name": "Klothys, God of Destiny",
@@ -18820,6 +18847,14 @@
       ],
       "reviewedAt": "2026-09-23T12:52:47.3563711+00:00"
     },
+    "a503d302-6b12-4d82-9ba6-73efbcb1b1a2": {
+      "name": "Persuasion",
+      "rating": 3,
+      "scryfallId": "7db5d930-23b4-4726-8f5c-3c690b36f4a4",
+      "effects": [
+        "Steal"
+      ]
+    },
     "1b704798-0c69-4c18-ac7e-42933ce90028": {
       "name": "Pest Infestation",
       "rating": 4,
@@ -19486,6 +19521,16 @@
       "scryfallId": "d1af91a5-8681-4a05-910d-96f7a819bfaa",
       "effects": [],
       "reviewedAt": "2026-09-11T13:31:26.719903+00:00"
+    },
+    "f25b97f9-8ca2-40f7-9d55-47fa8bb2054e": {
+      "name": "Price of Loyalty",
+      "rating": 3,
+      "scryfallId": "47634528-cc34-406a-8572-812a41d6a86a",
+      "effects": [
+        "Buff",
+        "Steal"
+      ],
+      "reviewedAt": "2026-11-05T14:47:10.3970999+00:00"
     },
     "a89b0fd5-84b2-487c-8b03-e78d97276fd3": {
       "name": "Priest of Ancient Lore",
@@ -20478,7 +20523,7 @@
     },
     "adf41d29-403d-4936-9689-3148d103e700": {
       "name": "Ray of Command",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "638abe5f-2a8a-42ca-bcdf-a52a3df66946",
       "effects": [
         "Steal"
@@ -22886,6 +22931,15 @@
       "scryfallId": "08a587f5-5910-405e-8982-c889dbbc7f98",
       "effects": [],
       "reviewedAt": "2026-09-29T09:26:25.5329891+00:00"
+    },
+    "3466e0be-3e59-4f5e-812e-3250c8bf19aa": {
+      "name": "Shackles of Treachery",
+      "rating": 3,
+      "scryfallId": "db743c6e-1385-468e-921a-7a525b88a1b6",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-11-13T11:58:22.5644631+00:00"
     },
     "7ecc506e-bed0-4ae2-9d2f-5143ef63f62c": {
       "name": "Shadow Kin",
@@ -28160,7 +28214,7 @@
     },
     "8ed57194-7508-4aef-9373-64f7e80612d8": {
       "name": "Treachery",
-      "rating": 4,
+      "rating": 5,
       "scryfallId": "613694aa-b169-400d-8063-2b83d8303611",
       "effects": [
         "Steal"
@@ -29431,7 +29485,7 @@
     },
     "1afb9ce6-658e-40e4-a4a2-9a68182a1e73": {
       "name": "Vengeful Possession",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "d6918d50-a4c3-40d8-9480-343f14773a69",
       "effects": [
         "Filter",
@@ -31221,16 +31275,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-11-03T15:33:44.3418079+00:00"
-    },
-    "f267fb54-1881-464c-81af-9e03c3f3b41d": {
-      "name": "Zidane, Tantalus Thief",
-      "rating": 3,
-      "scryfallId": "e42c7d9d-8685-415b-8c5d-6ab2165863b9",
-      "effects": [
-        "Steal",
-        "ManaFixing"
-      ],
-      "reviewedAt": "2026-10-06T07:14:03.3922125+00:00"
     },
     "2dba8d8d-891e-482e-8014-879f701d0619": {
       "name": "Zilortha, Strength Incarnate",
