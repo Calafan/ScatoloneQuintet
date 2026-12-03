@@ -140,14 +140,15 @@
       ],
       "reviewedAt": "2026-10-06T07:23:24.7152066+00:00"
     },
-    "c469133e-174d-476b-b135-bbf15e415e72": {
-      "name": "Aggressive Negotiations",
+    "a47ff11e-dbcf-45b1-a13d-fff677ea42c9": {
+      "name": "Aggressive Sabotage",
       "rating": 2,
-      "scryfallId": "993ade84-031f-4a3e-bd68-55f61b559248",
+      "scryfallId": "ac809fca-664a-4e7d-a39f-2bc1dea0fbd8",
       "effects": [
-        "Discard"
+        "Discard",
+        "Burn"
       ],
-      "reviewedAt": "2026-09-25T07:42:29.53583+00:00"
+      "reviewedAt": "2026-10-16T14:59:39.8360933+00:00"
     },
     "22d0a848-2126-48f0-9050-38daaf93b1d0": {
       "name": "Agna Qel'a",
@@ -181,6 +182,15 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-11-11T19:01:47.4583363+00:00"
+    },
+    "b191ae0c-7d54-459f-abe3-aab5d792e514": {
+      "name": "Aim for the Head",
+      "rating": 2,
+      "scryfallId": "1174e8e1-2e8e-4070-9871-7d5d93e0dd56",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-13T11:23:56.6913985+00:00"
     },
     "01ed9139-293d-4477-a145-3c6fe59266c7": {
       "name": "Airship Engine Room",
@@ -1229,6 +1239,14 @@
       ],
       "reviewedAt": "2026-09-29T15:15:34.0172653+00:00"
     },
+    "8574f57a-768d-42a0-ac8c-cc0a1de181e0": {
+      "name": "Bog Down",
+      "rating": 2,
+      "scryfallId": "8752a605-38f8-4d75-b122-063a788dff6e",
+      "effects": [
+        "Discard"
+      ]
+    },
     "6caabc45-4644-4941-a2f3-f04ee7b50a89": {
       "name": "Boiling Rock Prison",
       "rating": 2,
@@ -1705,6 +1723,15 @@
         "Cheat"
       ]
     },
+    "1ea71ea2-65ca-4907-b857-dbd1ba8efacd": {
+      "name": "Cerebral Confiscation",
+      "rating": 2,
+      "scryfallId": "3c3c3d15-b775-44a2-91ea-4abcc3cf2dba",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-09-23T14:27:47.0045195+00:00"
+    },
     "0b1a27bd-bb98-44f8-8357-666fabfeabf0": {
       "name": "Chain of Acid",
       "rating": 2,
@@ -2133,6 +2160,15 @@
       "effects": [],
       "reviewedAt": "2026-11-05T09:35:41.35448+00:00"
     },
+    "6f52008f-3365-4cf9-9cae-8e761d657902": {
+      "name": "Covetous Urge",
+      "rating": 2,
+      "scryfallId": "f3b4871d-4d74-411b-88e0-9a9d386cafe1",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-28T12:59:58.6194939+00:00"
+    },
     "412197f2-0e95-47fb-83db-ae8301c90ff0": {
       "name": "Crack Open",
       "rating": 2,
@@ -2461,6 +2497,14 @@
       ],
       "reviewedAt": "2026-09-11T21:50:04.7038405+00:00"
     },
+    "ae1b44df-1d8c-453a-9efb-6d1c93e52418": {
+      "name": "Deception",
+      "rating": 2,
+      "scryfallId": "bdb63768-2d8a-4a74-a312-b981dd462cdc",
+      "effects": [
+        "Discard"
+      ]
+    },
     "561af57d-d43d-4d98-9ef6-18a0843f22ae": {
       "name": "Defend the Rider",
       "rating": 2,
@@ -2532,6 +2576,16 @@
         "Tokens"
       ],
       "reviewedAt": "2026-11-10T18:19:38.973857+00:00"
+    },
+    "0bbab99f-2ff6-4d48-b7c1-1ab0500c9422": {
+      "name": "Demogorgon's Clutches",
+      "rating": 2,
+      "scryfallId": "581e7ac6-65e5-4a16-ab0b-0988c3a3cfea",
+      "effects": [
+        "Discard",
+        "Burn"
+      ],
+      "reviewedAt": "2026-11-13T13:37:46.9355159+00:00"
     },
     "93953926-a644-49bb-9b5a-4c8f19114c7e": {
       "name": "Demolition Field",
@@ -3090,16 +3144,6 @@
       ],
       "reviewedAt": "2026-10-06T18:31:25.7041529+00:00"
     },
-    "ff768016-67f8-409e-8359-9ed05bcb46d2": {
-      "name": "Elspeth's Nightmare",
-      "rating": 2,
-      "scryfallId": "37ccd974-d2bc-4fcf-94a7-0a868a04cb98",
-      "effects": [
-        "Removal",
-        "Discard"
-      ],
-      "reviewedAt": "2026-11-28T14:15:14.408261+00:00"
-    },
     "faf296b0-59e5-4ec9-9912-e5e21c0ce9f5": {
       "name": "Elspeth, Sun's Nemesis",
       "rating": 2,
@@ -3417,6 +3461,14 @@
         "Wipe"
       ],
       "reviewedAt": "2026-09-08T13:09:22.8698402+00:00"
+    },
+    "8841fdb9-0565-4ef5-814c-293c14242741": {
+      "name": "Extortion",
+      "rating": 2,
+      "scryfallId": "a66742db-4750-49ce-ad05-b825af7222c4",
+      "effects": [
+        "Discard"
+      ]
     },
     "0b1557e8-3dd6-4276-8b8e-505e7ea944ec": {
       "name": "Eye of Ojer Taq // Apex Observatory",
@@ -4233,6 +4285,15 @@
       "effects": [
         "Buff"
       ]
+    },
+    "60186579-285b-4034-a782-431f79df5b07": {
+      "name": "Go Blank",
+      "rating": 2,
+      "scryfallId": "846e8657-7435-44c6-a997-b8b156d0cd2c",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-12T08:41:13.296688+00:00"
     },
     "4a10c945-ad8b-47b6-8cbd-7b4e2612a9b0": {
       "name": "Goblin Game",
@@ -5533,6 +5594,15 @@
       ],
       "reviewedAt": "2026-09-04T15:13:38.7101346+00:00"
     },
+    "23b7fd18-3129-448f-881f-947ba988f98d": {
+      "name": "Kaito's Pursuit",
+      "rating": 2,
+      "scryfallId": "dd73fa5a-be0f-49a4-a921-afefbc8fa9c5",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-10-16T14:13:17.7950929+00:00"
+    },
     "8b21146d-3e92-46e7-b5d9-8240fba5088e": {
       "name": "Kamahl, Fist of Krosa",
       "rating": 2,
@@ -6610,6 +6680,15 @@
       "effects": [],
       "reviewedAt": "2026-10-23T07:27:21.920163+00:00"
     },
+    "0a88d1b1-ac3c-41da-b3f5-b689af0e45d7": {
+      "name": "Mind Drain",
+      "rating": 2,
+      "scryfallId": "0683d586-a54b-425a-a24d-2efb2342f150",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-14T20:17:29.6934904+00:00"
+    },
     "bba30360-c54a-4906-8b2e-84bb1209c43d": {
       "name": "Mind Harness",
       "rating": 2,
@@ -6618,6 +6697,34 @@
         "Steal"
       ],
       "reviewedAt": "2026-09-08T09:50:55.7371324+00:00"
+    },
+    "1d8e0d40-ab2c-46e2-80c2-69dfdd47aefc": {
+      "name": "Mind Rake",
+      "rating": 2,
+      "scryfallId": "682ccb0a-5e73-462e-a035-87d4dac59779",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-10-20T19:54:18.1556318+00:00"
+    },
+    "5d32dbf3-c157-4543-8813-da88f463de0e": {
+      "name": "Mind Roots",
+      "rating": 2,
+      "scryfallId": "9d5fdbda-ebbe-45d6-a668-5ddee057a063",
+      "effects": [
+        "Ramp",
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-28T14:28:51.585187+00:00"
+    },
+    "ad44cf74-b717-48fb-9fa2-77512024d76a": {
+      "name": "Mind Rot",
+      "rating": 2,
+      "scryfallId": "b91d355d-8409-4f0b-87ce-7590a8b9ebc0",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-09-08T12:27:46.841609+00:00"
     },
     "63fd2a57-7a47-4e07-947c-f4e9da7ee538": {
       "name": "Mind's Eye",
@@ -7156,6 +7263,16 @@
       ],
       "reviewedAt": "2026-09-12T09:37:10.2044061+00:00"
     },
+    "8cbbb1f4-4654-4865-a14c-0c94cd5d8b19": {
+      "name": "No Way Out",
+      "rating": 2,
+      "scryfallId": "d9ef6a68-60a4-4a20-8b57-8b7a7c5ed0c6",
+      "effects": [
+        "Tokens",
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-11T20:53:44.0655825+00:00"
+    },
     "0639bd82-084f-47d5-b158-05dfc29efa40": {
       "name": "No Witnesses",
       "rating": 2,
@@ -7539,6 +7656,16 @@
       ],
       "reviewedAt": "2026-10-23T11:56:45.2943101+00:00"
     },
+    "aba5c046-2f8c-4749-b347-9a7d8cb1c865": {
+      "name": "Ozai's Cruelty",
+      "rating": 2,
+      "scryfallId": "22cad680-d46a-4589-a633-b6ee9a78d61e",
+      "effects": [
+        "Discard",
+        "Burn"
+      ],
+      "reviewedAt": "2026-09-11T13:30:44.0282787+00:00"
+    },
     "7472af8e-2e93-43b2-bc32-a3741f6d7502": {
       "name": "Ozai, the Phoenix King",
       "rating": 2,
@@ -7685,6 +7812,14 @@
         "Bounce"
       ],
       "reviewedAt": "2026-11-10T18:19:26.4689554+00:00"
+    },
+    "676c4cfa-f929-43aa-95cc-df81a596c2a2": {
+      "name": "Persecute",
+      "rating": 2,
+      "scryfallId": "4f8e2be6-124d-412e-be34-aa4495a83e02",
+      "effects": [
+        "Discard"
+      ]
     },
     "a503d302-6b12-4d82-9ba6-73efbcb1b1a2": {
       "name": "Persuasion",
@@ -7959,6 +8094,15 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-10-10T19:45:11.0643577+00:00"
+    },
+    "3df4eb80-e8dd-4a9e-bd8a-b4b23fb9de6c": {
+      "name": "Psychic Whorl",
+      "rating": 2,
+      "scryfallId": "df900308-8432-4a0a-be21-17482026012b",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-09-29T09:26:44.7725471+00:00"
     },
     "de5b995c-9691-4555-9070-66bcbc29f955": {
       "name": "Public Thoroughfare",
@@ -9249,6 +9393,16 @@
         "Removal",
         "Burn"
       ]
+    },
+    "5dd31fcd-72db-4daf-b127-ceb27bf25a94": {
+      "name": "Shredder's Revenge",
+      "rating": 2,
+      "scryfallId": "72fadf47-2e0b-4b24-b1bc-7c86780716b6",
+      "effects": [
+        "Discard",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-28T14:48:50.0065666+00:00"
     },
     "6e060984-2015-4dc4-b53d-ab6bf2abdacc": {
       "name": "Sift",
@@ -10898,6 +11052,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-10-16T09:56:49.5754641+00:00"
+    },
+    "738d2be9-c40b-4a9b-95ed-18d659080918": {
+      "name": "Tourach's Canticle",
+      "rating": 2,
+      "scryfallId": "4d97fd7d-c29f-4db0-b909-2f6aa9c39d65",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-12T07:14:43.121599+00:00"
     },
     "6358ee1c-3577-4196-bae4-29a3c160a66a": {
       "name": "Toxic Abomination",
