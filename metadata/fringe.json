@@ -432,6 +432,15 @@
       ],
       "reviewedAt": "2026-09-08T10:47:21.0048345+00:00"
     },
+    "465cda20-c8f3-4a7c-a250-875877bce21d": {
+      "name": "Abyssal Gorestalker",
+      "rating": 1,
+      "scryfallId": "a559f77f-1f10-475b-9361-7f297d50f254",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-10-06T13:59:33.146049+00:00"
+    },
     "6b60422a-765b-4168-a37b-68109103385a": {
       "name": "Abyssal Horror",
       "rating": 1,
@@ -10901,6 +10910,16 @@
       ],
       "reviewedAt": "2026-11-29T11:28:43.6484051+00:00"
     },
+    "0b7fabe8-bc44-47b1-93bb-b895a1bd0aa9": {
+      "name": "Bloodline Culling",
+      "rating": 1,
+      "scryfallId": "fac827f7-a587-4adf-8408-2d9ccd9c1343",
+      "effects": [
+        "Removal",
+        "Wipe"
+      ],
+      "reviewedAt": "2026-11-05T11:38:55.4229821+00:00"
+    },
     "51d6d164-6e5f-4be3-8f09-433e0b8d4c6b": {
       "name": "Bloodline Pretender",
       "rating": 1,
@@ -19891,6 +19910,17 @@
       ],
       "reviewedAt": "2026-09-08T09:29:56.2195136+00:00"
     },
+    "24cd8f54-c1d4-4040-93bf-a7b9b719ac30": {
+      "name": "Consuming Tide",
+      "rating": 1,
+      "scryfallId": "5865f0f1-28a6-49ac-b61e-135845075d1f",
+      "effects": [
+        "Wipe",
+        "Bounce",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-13T13:46:22.2690442+00:00"
+    },
     "4bbfa49e-4460-439e-8f31-2e54316fbb5f": {
       "name": "Consumptive Goo",
       "rating": 1,
@@ -28372,6 +28402,16 @@
       "effects": [],
       "reviewedAt": "2026-10-10T19:12:10.8373247+00:00"
     },
+    "980a9957-6b52-45c6-b847-f84974d5a653": {
+      "name": "Dry Spell",
+      "rating": 1,
+      "scryfallId": "547c10ea-8ace-4496-8b99-61863c0cec1b",
+      "effects": [
+        "Wipe",
+        "Burn"
+      ],
+      "reviewedAt": "2026-09-05T08:11:01.9604961+00:00"
+    },
     "7a8fcf6f-3bda-485c-b960-62a37112f0eb": {
       "name": "Dual Nature",
       "rating": 1,
@@ -36626,6 +36666,17 @@
       ],
       "reviewedAt": "2026-09-08T07:13:14.9668914+00:00"
     },
+    "3d92f2e6-27df-4329-b552-cf905f7616ba": {
+      "name": "Flood of Tears",
+      "rating": 1,
+      "scryfallId": "c3621820-4ab5-42bf-8a02-d5c066db4653",
+      "effects": [
+        "Wipe",
+        "Bounce",
+        "Cheat"
+      ],
+      "reviewedAt": "2026-10-20T19:23:08.9100911+00:00"
+    },
     "e16e2199-d821-49fd-94a0-30ecebd8bd4c": {
       "name": "Flood the Engine",
       "rating": 1,
@@ -44425,6 +44476,16 @@
       ],
       "reviewedAt": "2026-11-11T19:36:42.3569082+00:00"
     },
+    "c24e34e7-0ac6-451a-b73b-31c7f96d123f": {
+      "name": "Gruesome Realization",
+      "rating": 1,
+      "scryfallId": "21cd0ece-a267-42ab-b95a-6e7931bd837a",
+      "effects": [
+        "Wipe",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-23T10:11:35.7105964+00:00"
+    },
     "1b2993fa-b212-4eaa-b3e8-f79c2f2e4cbe": {
       "name": "Gruesome Scourger",
       "rating": 1,
@@ -44484,6 +44545,14 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-10T15:55:55.8973077+00:00"
+    },
+    "a1b87d5d-9493-4001-8c7e-553f40de61ea": {
+      "name": "Guan Yu's 1,000-Li March",
+      "rating": 1,
+      "scryfallId": "8fa7526a-7a4e-4b3d-b96e-91f2bbf1c7bd",
+      "effects": [
+        "Wipe"
+      ]
     },
     "f7ee3935-4510-485a-a863-ac38dffa1908": {
       "name": "Guan Yu, Sainted Warrior",
@@ -51501,16 +51570,6 @@
         "Pacify"
       ],
       "reviewedAt": "2026-10-08T22:33:38.81732+00:00"
-    },
-    "2d125ef5-074c-44eb-a1d0-c308d48bfbc2": {
-      "name": "Invasion of Karsus // Refraction Elemental",
-      "rating": 1,
-      "scryfallId": "776b8951-cf15-47ff-b36f-f47706eddb6f",
-      "effects": [
-        "Wipe",
-        "Burn"
-      ],
-      "reviewedAt": "2026-10-06T14:09:18.0952637+00:00"
     },
     "fee0aa18-5103-4814-94e3-87ad3eaf5a6f": {
       "name": "Invasion of Kylem // Valor's Reach Tag Team",
@@ -62757,6 +62816,14 @@
       "rating": 1,
       "scryfallId": "20c3f515-de7d-41eb-8ba0-532f4c13ac39",
       "effects": []
+    },
+    "ce1866e9-28de-4bcc-9999-11958e6c13a6": {
+      "name": "Massacre",
+      "rating": 1,
+      "scryfallId": "f05f5d93-50d1-4aa6-af05-383a6808345b",
+      "effects": [
+        "Wipe"
+      ]
     },
     "4f0ec90b-e5a0-49bd-8fa0-9be6ba259a62": {
       "name": "Massive Might",
@@ -80331,15 +80398,6 @@
       ],
       "reviewedAt": "2026-10-22T18:18:30.8671802+00:00"
     },
-    "75137acb-dc8e-439b-8d84-c5cf682ff6bc": {
-      "name": "Reckless Blaze",
-      "rating": 1,
-      "scryfallId": "82c686f9-b403-4ab2-af5d-cf586e18ecf5",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-09-11T10:04:21.4722412+00:00"
-    },
     "45bee121-0beb-4901-9473-20e4704ba6dc": {
       "name": "Reckless Charge",
       "rating": 1,
@@ -82416,6 +82474,14 @@
       "scryfallId": "9f7bd958-20c7-4394-8beb-06b32db90d32",
       "effects": [
         "Buff"
+      ]
+    },
+    "f0ff2c1c-702d-406b-a426-4282117afe8e": {
+      "name": "Righteous Fury",
+      "rating": 1,
+      "scryfallId": "c408f43e-9092-440d-a15f-bef4ad58bcc6",
+      "effects": [
+        "Wipe"
       ]
     },
     "97409c60-537e-4eeb-9d63-be0fde7e8284": {
@@ -96737,6 +96803,15 @@
       ],
       "reviewedAt": "2026-09-11T10:52:05.8135001+00:00"
     },
+    "50bf5af6-50d7-4dea-936e-508e24db0a03": {
+      "name": "Squallmonger",
+      "rating": 1,
+      "scryfallId": "c845e1b8-6a39-456c-aa67-d180ae63e200",
+      "effects": [
+        "Wipe",
+        "Burn"
+      ]
+    },
     "620d0572-6d22-43e2-83a9-000e605c8a2b": {
       "name": "Squandered Resources",
       "rating": 1,
@@ -106308,15 +106383,6 @@
       "effects": [],
       "reviewedAt": "2026-10-10T19:30:33.1288438+00:00"
     },
-    "43de944b-e630-45f0-bce4-c66803e8b5c1": {
-      "name": "Thunderwave",
-      "rating": 1,
-      "scryfallId": "e9531098-63ea-4568-81e9-80e00a5f8995",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-10-22T14:42:45.6886741+00:00"
-    },
     "3b36df26-6a41-4714-95a8-fd02e2fc845f": {
       "name": "Thunderwolf Cavalry",
       "rating": 1,
@@ -115425,6 +115491,15 @@
       ],
       "reviewedAt": "2026-09-11T19:43:13.1629054+00:00"
     },
+    "bae92332-1a0b-476b-8719-190e8d8cc03a": {
+      "name": "Warmonger",
+      "rating": 1,
+      "scryfallId": "5577ac30-ee84-4d3c-b407-82578779dc90",
+      "effects": [
+        "Wipe",
+        "Burn"
+      ]
+    },
     "cccc9664-0e3d-44c4-959c-abeaba25bbab": {
       "name": "Warmth",
       "rating": 1,
@@ -117093,15 +117168,6 @@
       "scryfallId": "90a788e7-f3c8-41cc-9f1a-2e9f58aabc0e",
       "effects": [
         "Ramp"
-      ]
-    },
-    "0da68ca2-07fd-4359-95a9-fb2f815e6ed0": {
-      "name": "Wildfire",
-      "rating": 1,
-      "scryfallId": "b69cfcb0-db68-4494-a3e1-7c2ca279fcf5",
-      "effects": [
-        "Wipe",
-        "LandDestruction"
       ]
     },
     "76ff6653-f9b9-4bfe-92a9-52bda275b340": {
@@ -119763,15 +119829,6 @@
         "Burn"
       ],
       "reviewedAt": "2026-11-13T22:46:59.3717554+00:00"
-    },
-    "8f52fc65-a914-421a-9426-21eb520d55d5": {
-      "name": "Zenos yae Galvus // Shinryu, Transcendent Rival",
-      "rating": 1,
-      "scryfallId": "b65ffce4-bb58-418a-9bad-81533a5f2ba2",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-09-11T20:03:35.1411474+00:00"
     },
     "88aa710c-26ed-490d-9a4b-4a2b48df1733": {
       "name": "Zephid",

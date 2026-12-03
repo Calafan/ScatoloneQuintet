@@ -44,15 +44,6 @@
       ],
       "reviewedAt": "2026-09-25T10:35:58.1457268+00:00"
     },
-    "465cda20-c8f3-4a7c-a250-875877bce21d": {
-      "name": "Abyssal Gorestalker",
-      "rating": 2,
-      "scryfallId": "a559f77f-1f10-475b-9361-7f297d50f254",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-10-06T13:59:33.146049+00:00"
-    },
     "46535f8e-1bcd-4588-ac6c-a4bc89c379c8": {
       "name": "Abzan Banner",
       "rating": 2,
@@ -1203,16 +1194,6 @@
       "effects": [],
       "reviewedAt": "2026-09-04T14:54:51.273674+00:00"
     },
-    "0b7fabe8-bc44-47b1-93bb-b895a1bd0aa9": {
-      "name": "Bloodline Culling",
-      "rating": 2,
-      "scryfallId": "fac827f7-a587-4adf-8408-2d9ccd9c1343",
-      "effects": [
-        "Removal",
-        "Wipe"
-      ],
-      "reviewedAt": "2026-11-05T11:38:55.4229821+00:00"
-    },
     "c52fc8a1-43c6-41f8-b010-03be7c89ef1d": {
       "name": "Bloodsoaked Insight // Sanguine Morass",
       "rating": 2,
@@ -2116,17 +2097,6 @@
       "scryfallId": "97a8a5fe-0391-489b-9556-0a1bf7e1900d",
       "effects": []
     },
-    "24cd8f54-c1d4-4040-93bf-a7b9b719ac30": {
-      "name": "Consuming Tide",
-      "rating": 2,
-      "scryfallId": "5865f0f1-28a6-49ac-b61e-135845075d1f",
-      "effects": [
-        "Wipe",
-        "Bounce",
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-11-13T13:46:22.2690442+00:00"
-    },
     "a352cc67-eae8-4fa5-abba-507821c4cf47": {
       "name": "Contact Other Plane",
       "rating": 2,
@@ -2208,15 +2178,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-12T10:44:36.1879065+00:00"
-    },
-    "e7a7ba65-ad14-41d5-889b-9bbeae9ab3f7": {
-      "name": "Crippling Fear",
-      "rating": 2,
-      "scryfallId": "7d9bd181-b99f-477e-bcfb-9b78cbf51224",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-11-05T13:36:29.0123212+00:00"
     },
     "d5862292-9ef9-4bf2-b468-45bfe0d70f7a": {
       "name": "Crisis of Conscience",
@@ -2499,15 +2460,6 @@
         "Burn"
       ],
       "reviewedAt": "2026-09-11T21:50:04.7038405+00:00"
-    },
-    "932668fa-d6e3-41c0-ad0c-8e0a00e68d11": {
-      "name": "Decree of Pain",
-      "rating": 2,
-      "scryfallId": "e1958a07-fc75-41cd-ac45-d92d49587754",
-      "effects": [
-        "Wipe",
-        "CardAdvantage"
-      ]
     },
     "920684d0-aef3-4408-a66b-a0c9394c58f4": {
       "name": "Decree of Silence",
@@ -2966,16 +2918,6 @@
       "scryfallId": "288b056a-ea80-4fdc-990d-0ee1e9a7bf64",
       "effects": [],
       "reviewedAt": "2026-11-27T12:07:16.8218336+00:00"
-    },
-    "980a9957-6b52-45c6-b847-f84974d5a653": {
-      "name": "Dry Spell",
-      "rating": 2,
-      "scryfallId": "547c10ea-8ace-4496-8b99-61863c0cec1b",
-      "effects": [
-        "Wipe",
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-05T08:11:01.9604961+00:00"
     },
     "bdbde5d0-f5e4-44da-b27c-b4ad6f374cc9": {
       "name": "Dryad of the Ilysian Grove",
@@ -3438,15 +3380,6 @@
       ],
       "reviewedAt": "2026-09-04T14:57:12.80964+00:00"
     },
-    "c844cc98-b8b9-447d-92ee-64f4a4906e7c": {
-      "name": "Explosive Getaway",
-      "rating": 2,
-      "scryfallId": "a876edac-b8c8-4994-94f5-548e0fe70fe4",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-09-11T21:50:29.0405398+00:00"
-    },
     "30d79f61-f9d9-441a-b600-83721af8553b": {
       "name": "Explosive Singularity",
       "rating": 2,
@@ -3714,6 +3647,16 @@
       "effects": [],
       "reviewedAt": "2026-11-13T14:46:40.1815449+00:00"
     },
+    "f014b1a1-20ef-475c-bf83-f1a82e68ab97": {
+      "name": "Fiery Fall",
+      "rating": 2,
+      "scryfallId": "687bb467-b447-4901-8a65-cd91fd3aa15d",
+      "effects": [
+        "Removal",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-02T20:14:32.5861202+00:00"
+    },
     "63a85361-56bc-4209-aea8-b49319bc7b92": {
       "name": "Final Flourish",
       "rating": 2,
@@ -3872,17 +3815,6 @@
         "Pacify"
       ],
       "reviewedAt": "2026-09-04T14:50:48.0269712+00:00"
-    },
-    "3d92f2e6-27df-4329-b552-cf905f7616ba": {
-      "name": "Flood of Tears",
-      "rating": 2,
-      "scryfallId": "c3621820-4ab5-42bf-8a02-d5c066db4653",
-      "effects": [
-        "Wipe",
-        "Bounce",
-        "Cheat"
-      ],
-      "reviewedAt": "2026-10-20T19:23:08.9100911+00:00"
     },
     "b56bb8cb-457e-4b85-9bf9-5e891e79f1dd": {
       "name": "Foggy Bottom Swamp",
@@ -4569,30 +4501,12 @@
         "Removal"
       ]
     },
-    "c24e34e7-0ac6-451a-b73b-31c7f96d123f": {
-      "name": "Gruesome Realization",
-      "rating": 2,
-      "scryfallId": "21cd0ece-a267-42ab-b95a-6e7931bd837a",
-      "effects": [
-        "Wipe",
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-10-23T10:11:35.7105964+00:00"
-    },
     "80911151-1e72-4d10-b00a-9fcff2dd131a": {
       "name": "Gruul Cluestone",
       "rating": 2,
       "scryfallId": "bc47d1fe-8ab2-42f6-bcab-4bc2084ceba7",
       "effects": [
         "Ramp"
-      ]
-    },
-    "a1b87d5d-9493-4001-8c7e-553f40de61ea": {
-      "name": "Guan Yu's 1,000-Li March",
-      "rating": 2,
-      "scryfallId": "8fa7526a-7a4e-4b3d-b96e-91f2bbf1c7bd",
-      "effects": [
-        "Wipe"
       ]
     },
     "4f9e07ae-6341-4b46-9f77-f17ab659d266": {
@@ -6577,14 +6491,6 @@
       ],
       "reviewedAt": "2026-11-13T11:38:16.1219096+00:00"
     },
-    "ce1866e9-28de-4bcc-9999-11958e6c13a6": {
-      "name": "Massacre",
-      "rating": 2,
-      "scryfallId": "f05f5d93-50d1-4aa6-af05-383a6808345b",
-      "effects": [
-        "Wipe"
-      ]
-    },
     "63e6cb7d-cc27-4200-85fc-ff6472318c1a": {
       "name": "Massacre Girl",
       "rating": 2,
@@ -6633,19 +6539,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-11T21:55:00.0166453+00:00"
-    },
-    "09a688c1-21f6-4c7d-a6bd-aedc0d76a671": {
-      "name": "Megaton's Fate",
-      "rating": 2,
-      "scryfallId": "e8492127-888d-4da0-b49f-fba6a356b0a9",
-      "effects": [
-        "Wipe",
-        "Ramp",
-        "Disenchant",
-        "ManaFixing",
-        "Mill"
-      ],
-      "reviewedAt": "2026-09-23T12:35:37.2562787+00:00"
     },
     "86e0e718-82b5-4c99-9837-1b4d8729a27e": {
       "name": "Melded Moxite",
@@ -7836,6 +7729,16 @@
         "Steal"
       ]
     },
+    "dafe63ef-f3d6-45e7-877a-573da92ba85e": {
+      "name": "Pestilence",
+      "rating": 2,
+      "scryfallId": "d42a6350-b16b-4e10-a273-e6cbb55dcb7a",
+      "effects": [
+        "Wipe",
+        "Burn"
+      ],
+      "reviewedAt": "2026-09-04T14:10:34.8307781+00:00"
+    },
     "e43e06fb-52b7-4f38-8fac-f31973b043f7": {
       "name": "Phantom Nishoba",
       "rating": 2,
@@ -7927,16 +7830,6 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-23T09:32:44.1012169+00:00"
-    },
-    "1d45f248-5b83-4377-a3ba-4eae48e63ca1": {
-      "name": "Planetary Annihilation",
-      "rating": 2,
-      "scryfallId": "8695796f-b6ed-46db-b1b8-07ed0cc5a5e5",
-      "effects": [
-        "Wipe",
-        "LandDestruction"
-      ],
-      "reviewedAt": "2026-09-11T22:01:41.2829268+00:00"
     },
     "b3ff8da4-f2cc-41c3-8950-9cc531854b78": {
       "name": "Plasmancer",
@@ -8625,14 +8518,6 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-09-11T22:13:27.2992509+00:00"
-    },
-    "f0ff2c1c-702d-406b-a426-4282117afe8e": {
-      "name": "Righteous Fury",
-      "rating": 2,
-      "scryfallId": "c408f43e-9092-440d-a15f-bef4ad58bcc6",
-      "effects": [
-        "Wipe"
-      ]
     },
     "891d2690-7144-4f87-b6ef-96f2469780a9": {
       "name": "Righteous Valkyrie",
@@ -9942,15 +9827,6 @@
         "ManaFixing"
       ]
     },
-    "50bf5af6-50d7-4dea-936e-508e24db0a03": {
-      "name": "Squallmonger",
-      "rating": 2,
-      "scryfallId": "c845e1b8-6a39-456c-aa67-d180ae63e200",
-      "effects": [
-        "Wipe",
-        "Burn"
-      ]
-    },
     "0ef760f4-bbec-4735-8d60-fc24d973452a": {
       "name": "Squee, Goblin Nabob",
       "rating": 2,
@@ -10183,15 +10059,6 @@
       "scryfallId": "bb04dad2-4561-4cef-9cee-80d6f1a44bee",
       "effects": [],
       "reviewedAt": "2026-10-23T11:45:23.3722259+00:00"
-    },
-    "80c7b1b4-4e37-4aef-9432-d629d71b7045": {
-      "name": "Suffocating Fumes",
-      "rating": 2,
-      "scryfallId": "66b562e4-35df-4aee-848d-ceb4204bbe58",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-11-27T12:02:40.7755872+00:00"
     },
     "93b139a5-2678-46a5-b8eb-45344ee3290a": {
       "name": "Sultai Banner",
@@ -10533,15 +10400,6 @@
       ],
       "reviewedAt": "2026-10-23T11:56:02.2816495+00:00"
     },
-    "a0f25ffa-0e53-4e38-8001-d595fd2c2045": {
-      "name": "Temporal Firestorm",
-      "rating": 2,
-      "scryfallId": "9d690340-75f1-4733-bde5-2d60fd02f060",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-10-22T12:22:54.0922258+00:00"
-    },
     "6b6ac99a-7548-4cad-9fe5-ea611618ab9e": {
       "name": "Temporal Manipulation",
       "rating": 2,
@@ -10579,15 +10437,6 @@
         "Ramp"
       ],
       "reviewedAt": "2026-11-10T18:06:55.6045604+00:00"
-    },
-    "4f63d306-cc14-405c-8424-d8990c670c74": {
-      "name": "Territorial Aetherkite",
-      "rating": 2,
-      "scryfallId": "c1e2f2af-dbba-4e4c-9c60-ac4d245e1431",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-09-11T21:53:46.2882952+00:00"
     },
     "a14d89b6-23eb-4337-8dee-93c39b0efbf1": {
       "name": "Territory Forge",
@@ -11838,16 +11687,6 @@
       ],
       "reviewedAt": "2026-10-06T14:43:30.7030759+00:00"
     },
-    "fc0abdf3-3a88-4cb2-ba79-35fcaebbf7d2": {
-      "name": "Wail of War",
-      "rating": 2,
-      "scryfallId": "7e9430dd-f583-400d-808a-64e2b5fa54f1",
-      "effects": [
-        "Wipe",
-        "Regrowth"
-      ],
-      "reviewedAt": "2026-09-11T22:16:05.0361034+00:00"
-    },
     "fbd37284-35ff-4409-b6d5-f813c06c4931": {
       "name": "Wakka, Devoted Guardian",
       "rating": 2,
@@ -11871,15 +11710,6 @@
       "scryfallId": "aa5341b9-06e4-4360-a75d-f405d468276e",
       "effects": [],
       "reviewedAt": "2026-10-29T18:59:20.4928217+00:00"
-    },
-    "bae92332-1a0b-476b-8719-190e8d8cc03a": {
-      "name": "Warmonger",
-      "rating": 2,
-      "scryfallId": "5577ac30-ee84-4d3c-b407-82578779dc90",
-      "effects": [
-        "Wipe",
-        "Burn"
-      ]
     },
     "f07e6ba7-42e8-4b4d-9831-00a856059060": {
       "name": "Warship Scout",
@@ -12182,16 +12012,6 @@
         "Burn"
       ],
       "reviewedAt": "2026-11-12T07:44:39.38414+00:00"
-    },
-    "ce65c6ed-e5d4-48d8-b569-4e2774b2912c": {
-      "name": "Withering Wisps",
-      "rating": 2,
-      "scryfallId": "ad1e6ae5-c972-42c0-ae78-f203873aeeb1",
-      "effects": [
-        "Wipe",
-        "Burn"
-      ],
-      "reviewedAt": "2026-10-16T09:48:44.8787951+00:00"
     },
     "6eb5193b-5ef0-4261-acdc-958e161c8118": {
       "name": "Wizened Mentor",

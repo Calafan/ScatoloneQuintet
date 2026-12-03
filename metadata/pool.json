@@ -1886,7 +1886,7 @@
     },
     "9167998d-5cac-47d7-99f2-f38122f7b8e7": {
       "name": "Barter in Blood",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "beccbb2c-ca1d-4b72-9eca-a64a313fd830",
       "effects": [
         "Wipe"
@@ -2425,7 +2425,7 @@
     },
     "6cf50e21-0f60-4e9a-b910-ebe1bad2a29e": {
       "name": "Blasphemous Edict",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "11040ecd-3153-4029-b42b-1441bc51ec34",
       "effects": [
         "Wipe"
@@ -3504,7 +3504,7 @@
     },
     "0ec54683-a65c-461d-862e-585b6499d6a5": {
       "name": "Burn Down the House",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "20ded7af-8086-465e-a980-3099217d324c",
       "effects": [
         "Tokens",
@@ -5481,6 +5481,15 @@
       ],
       "reviewedAt": "2026-10-20T18:33:36.8126558+00:00"
     },
+    "e7a7ba65-ad14-41d5-889b-9bbeae9ab3f7": {
+      "name": "Crippling Fear",
+      "rating": 3,
+      "scryfallId": "7d9bd181-b99f-477e-bcfb-9b78cbf51224",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-11-05T13:36:29.0123212+00:00"
+    },
     "9c39bc53-52d3-4610-920e-5607a625b01f": {
       "name": "Crooked Custodian",
       "rating": 3,
@@ -6005,7 +6014,7 @@
     },
     "4d877c28-5276-4ea6-91c6-eeed890ca545": {
       "name": "Dead of Winter",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "f480df6d-e227-4ccb-ad6d-a4ad48a360ad",
       "effects": [
         "Wipe"
@@ -6188,6 +6197,15 @@
       "scryfallId": "5e8a7e5c-f252-4de8-94d7-e7327210bf26",
       "effects": [
         "Tokens"
+      ]
+    },
+    "932668fa-d6e3-41c0-ad0c-8e0a00e68d11": {
+      "name": "Decree of Pain",
+      "rating": 3,
+      "scryfallId": "e1958a07-fc75-41cd-ac45-d92d49587754",
+      "effects": [
+        "Wipe",
+        "CardAdvantage"
       ]
     },
     "eeae4161-9f35-45df-8b3c-c55e37f49cd1": {
@@ -8536,7 +8554,7 @@
     },
     "744b7e93-c893-4770-a3bb-6a45b7f8e4f7": {
       "name": "Expel the Interlopers",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "1094eef0-6c57-4bfa-a584-f708b87354fb",
       "effects": [
         "Wipe"
@@ -8587,6 +8605,15 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-09-12T10:36:02.9686868+00:00"
+    },
+    "c844cc98-b8b9-447d-92ee-64f4a4906e7c": {
+      "name": "Explosive Getaway",
+      "rating": 3,
+      "scryfallId": "a876edac-b8c8-4994-94f5-548e0fe70fe4",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-09-11T21:50:29.0405398+00:00"
     },
     "a6081d17-599b-4fd2-bd68-55eca939213a": {
       "name": "Explosive Shot",
@@ -8643,7 +8670,7 @@
     },
     "8d90ffb5-63da-48d5-a5a2-7b61062556f6": {
       "name": "Exterminatus",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "196703b0-78bf-4f85-ae81-7335fe486982",
       "effects": [
         "Wipe"
@@ -13379,6 +13406,16 @@
       ],
       "reviewedAt": "2026-09-29T14:28:06.2595196+00:00"
     },
+    "2d125ef5-074c-44eb-a1d0-c308d48bfbc2": {
+      "name": "Invasion of Karsus // Refraction Elemental",
+      "rating": 3,
+      "scryfallId": "776b8951-cf15-47ff-b36f-f47706eddb6f",
+      "effects": [
+        "Wipe",
+        "Burn"
+      ],
+      "reviewedAt": "2026-10-06T14:09:18.0952637+00:00"
+    },
     "69e12b1f-0fd9-43a9-b3db-fe08290442c6": {
       "name": "Invert Polarity",
       "rating": 3,
@@ -14061,7 +14098,7 @@
     },
     "bc8de6c7-c69d-4add-8f25-825d945874f9": {
       "name": "Kaya's Wrath",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "5ed140c1-752b-4539-88f2-1fa354049b17",
       "effects": [
         "Wipe"
@@ -16037,6 +16074,19 @@
         "Pacify"
       ],
       "reviewedAt": "2026-09-04T14:08:30.1259873+00:00"
+    },
+    "09a688c1-21f6-4c7d-a6bd-aedc0d76a671": {
+      "name": "Megaton's Fate",
+      "rating": 3,
+      "scryfallId": "e8492127-888d-4da0-b49f-fba6a356b0a9",
+      "effects": [
+        "Wipe",
+        "Ramp",
+        "Disenchant",
+        "ManaFixing",
+        "Mill"
+      ],
+      "reviewedAt": "2026-09-23T12:35:37.2562787+00:00"
     },
     "6bb8c22c-8b01-45f8-8c9e-f683e6b4f022": {
       "name": "Melira, the Living Cure",
@@ -18866,16 +18916,6 @@
       ],
       "reviewedAt": "2026-11-05T11:35:07.1724396+00:00"
     },
-    "dafe63ef-f3d6-45e7-877a-573da92ba85e": {
-      "name": "Pestilence",
-      "rating": 3,
-      "scryfallId": "d42a6350-b16b-4e10-a273-e6cbb55dcb7a",
-      "effects": [
-        "Wipe",
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-04T14:10:34.8307781+00:00"
-    },
     "b24d1540-ed8b-4df3-abfe-1b8492a58388": {
       "name": "Pestilent Haze",
       "rating": 3,
@@ -19228,6 +19268,16 @@
         "Filter"
       ],
       "reviewedAt": "2026-11-03T15:20:32.5090219+00:00"
+    },
+    "1d45f248-5b83-4377-a3ba-4eae48e63ca1": {
+      "name": "Planetary Annihilation",
+      "rating": 3,
+      "scryfallId": "8695796f-b6ed-46db-b1b8-07ed0cc5a5e5",
+      "effects": [
+        "Wipe",
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-09-11T22:01:41.2829268+00:00"
     },
     "9e769a65-7aa5-484d-9493-badb485b5964": {
       "name": "Plargg and Nassari",
@@ -20578,7 +20628,7 @@
     },
     "a1d17244-9c92-4094-9843-d7ee31c85ea4": {
       "name": "Realm-Cloaked Giant // Cast Off",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "9e5c8cf1-1d7c-49e5-bfad-7e13c418118f",
       "effects": [
         "Wipe"
@@ -20641,6 +20691,15 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-10-20T19:32:00.5359361+00:00"
+    },
+    "75137acb-dc8e-439b-8d84-c5cf682ff6bc": {
+      "name": "Reckless Blaze",
+      "rating": 3,
+      "scryfallId": "82c686f9-b403-4ab2-af5d-cf586e18ecf5",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-09-11T10:04:21.4722412+00:00"
     },
     "584cf0fd-112a-4ca6-9c0e-1f3228a7d325": {
       "name": "Reckless Impulse",
@@ -21645,7 +21704,7 @@
     },
     "46b96552-830e-4732-9560-9872aeec858b": {
       "name": "Rolling Earthquake",
-      "rating": 4,
+      "rating": 5,
       "scryfallId": "3c1bf210-ecdb-4b49-8504-51360c269e66",
       "effects": [
         "Wipe",
@@ -24353,7 +24412,7 @@
     },
     "8f7479e6-b2bd-46b1-96ad-34deb43565c1": {
       "name": "Spectacular Pileup",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "a24a6309-0e69-45f0-a9ff-44d4997e7e4d",
       "effects": [
         "Wipe"
@@ -25264,6 +25323,15 @@
         "Removal",
         "Counter"
       ]
+    },
+    "80c7b1b4-4e37-4aef-9432-d629d71b7045": {
+      "name": "Suffocating Fumes",
+      "rating": 3,
+      "scryfallId": "66b562e4-35df-4aee-848d-ceb4204bbe58",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-11-27T12:02:40.7755872+00:00"
     },
     "70ea1a9d-ec52-4c11-8c4d-0d957e5491ad": {
       "name": "Suki, Courageous Rescuer",
@@ -26476,6 +26544,15 @@
         "ManaFixing"
       ]
     },
+    "a0f25ffa-0e53-4e38-8001-d595fd2c2045": {
+      "name": "Temporal Firestorm",
+      "rating": 3,
+      "scryfallId": "9d690340-75f1-4733-bde5-2d60fd02f060",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-10-22T12:22:54.0922258+00:00"
+    },
     "5e8a2416-e311-41ac-a3cd-be1c2441d542": {
       "name": "Temporal Intervention",
       "rating": 3,
@@ -26521,7 +26598,7 @@
     },
     "692260bb-e01c-4550-832a-9611856a6ff0": {
       "name": "Tergrid's Shadow",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "417f71d2-d7da-4279-8847-d27c67e9ea9d",
       "effects": [
         "Wipe"
@@ -26578,6 +26655,15 @@
       "scryfallId": "b44255cf-5264-4ead-9de0-20cc0f7cac6f",
       "effects": [],
       "reviewedAt": "2026-09-11T10:36:45.0604415+00:00"
+    },
+    "4f63d306-cc14-405c-8424-d8990c670c74": {
+      "name": "Territorial Aetherkite",
+      "rating": 3,
+      "scryfallId": "c1e2f2af-dbba-4e4c-9c60-ac4d245e1431",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-09-11T21:53:46.2882952+00:00"
     },
     "a075a37b-beb6-409d-b5b6-d291921cdef0": {
       "name": "Territory Culler",
@@ -26792,7 +26878,7 @@
     },
     "4945f03b-ff99-4923-b62d-3cdb60275ef1": {
       "name": "The Elder Dragon War",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "0c52c7d4-a350-4518-8c9a-72cf7b14603d",
       "effects": [
         "Tokens",
@@ -27619,6 +27705,15 @@
       ],
       "reviewedAt": "2026-09-25T11:03:41.8991048+00:00"
     },
+    "43de944b-e630-45f0-bce4-c66803e8b5c1": {
+      "name": "Thunderwave",
+      "rating": 3,
+      "scryfallId": "e9531098-63ea-4568-81e9-80e00a5f8995",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-10-22T14:42:45.6886741+00:00"
+    },
     "615a149a-2869-4b18-bbbe-9ec1825049d7": {
       "name": "Thwart",
       "rating": 4,
@@ -28022,7 +28117,7 @@
     },
     "c71b2325-bde6-4364-a93b-8477ffeb25d8": {
       "name": "Toxrill, the Corrosive",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "84e64f38-b1f3-47cd-8cfb-a4861369aca3",
       "effects": [
         "Tokens",
@@ -29948,6 +30043,16 @@
       ],
       "reviewedAt": "2026-09-29T14:52:50.5819498+00:00"
     },
+    "fc0abdf3-3a88-4cb2-ba79-35fcaebbf7d2": {
+      "name": "Wail of War",
+      "rating": 3,
+      "scryfallId": "7e9430dd-f583-400d-808a-64e2b5fa54f1",
+      "effects": [
+        "Wipe",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-09-11T22:16:05.0361034+00:00"
+    },
     "562f7f99-ee67-4a14-b5e2-1a4ae710726d": {
       "name": "Wake of Destruction",
       "rating": 5,
@@ -30292,7 +30397,7 @@
     },
     "bd0df0a8-c2ec-4d1f-9ada-cc91f7a20e1a": {
       "name": "What Must Be Done",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "fe034544-e13f-45fc-ae43-83d0f399ed33",
       "effects": [
         "Wipe",
@@ -30406,6 +30511,15 @@
       "scryfallId": "55f76830-369e-4224-9ded-7d1ce04c87e4",
       "effects": [],
       "reviewedAt": "2026-11-11T19:23:03.5950999+00:00"
+    },
+    "0da68ca2-07fd-4359-95a9-fb2f815e6ed0": {
+      "name": "Wildfire",
+      "rating": 3,
+      "scryfallId": "b69cfcb0-db68-4494-a3e1-7c2ca279fcf5",
+      "effects": [
+        "Wipe",
+        "LandDestruction"
+      ]
     },
     "d22196b5-b111-45ce-ae51-a06ca02533b6": {
       "name": "Wildfire Awakener",
@@ -30649,6 +30763,16 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-09-23T12:25:54.7190097+00:00"
+    },
+    "ce65c6ed-e5d4-48d8-b569-4e2774b2912c": {
+      "name": "Withering Wisps",
+      "rating": 3,
+      "scryfallId": "ad1e6ae5-c972-42c0-ae78-f203873aeeb1",
+      "effects": [
+        "Wipe",
+        "Burn"
+      ],
+      "reviewedAt": "2026-10-16T09:48:44.8787951+00:00"
     },
     "a5f5e71e-83a7-468d-829a-6392b764c76e": {
       "name": "Witness Protection",
@@ -31107,6 +31231,15 @@
         "Mill"
       ],
       "reviewedAt": "2026-11-03T15:43:18.4056464+00:00"
+    },
+    "8f52fc65-a914-421a-9426-21eb520d55d5": {
+      "name": "Zenos yae Galvus // Shinryu, Transcendent Rival",
+      "rating": 3,
+      "scryfallId": "b65ffce4-bb58-418a-9bad-81533a5f2ba2",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-09-11T20:03:35.1411474+00:00"
     },
     "dcddd143-a7d9-4a38-a2da-dd6bd2e48205": {
       "name": "Zephyr Sentinel",
