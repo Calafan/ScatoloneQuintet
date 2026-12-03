@@ -4522,17 +4522,6 @@
       ],
       "reviewedAt": "2026-09-25T10:08:05.4474365+00:00"
     },
-    "85cbb035-25df-43bb-ae06-ab098f448b02": {
-      "name": "Archmage's Charm",
-      "rating": 1,
-      "scryfallId": "57b852b6-4388-4a41-a5c0-bba37a5c1451",
-      "effects": [
-        "Counter",
-        "CardAdvantage",
-        "Steal"
-      ],
-      "reviewedAt": "2026-10-20T19:42:16.2161758+00:00"
-    },
     "0e3ac581-3d78-4879-9afb-3db69c5c47a5": {
       "name": "Archon of Absolution",
       "rating": 1,
@@ -24118,6 +24107,14 @@
         "Buff"
       ]
     },
+    "920684d0-aef3-4408-a66b-a0c9394c58f4": {
+      "name": "Decree of Silence",
+      "rating": 1,
+      "scryfallId": "f2fc46e2-5e19-4999-a4cd-1e84697066c1",
+      "effects": [
+        "Counter"
+      ]
+    },
     "d4e0749a-e179-4c19-8536-bf8f1a198549": {
       "name": "Dedicated Commons",
       "rating": 1,
@@ -35329,6 +35326,15 @@
         "Tutor"
       ]
     },
+    "d09c9cba-fdd2-479b-ad5d-d05181c3e3f9": {
+      "name": "Fierce Guardianship",
+      "rating": 1,
+      "scryfallId": "4c5ffa83-c88d-4f5d-851e-a642b229d596",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-11-15T20:27:22.3532012+00:00"
+    },
     "921e7f6b-bf49-46f1-9fdd-b0e5fde5a5a1": {
       "name": "Fiery Encore",
       "rating": 1,
@@ -36367,6 +36373,15 @@
         "Cheat"
       ],
       "reviewedAt": "2026-09-08T07:25:52.7655508+00:00"
+    },
+    "75b2dd64-a2f5-4032-a19f-5b485dc44b16": {
+      "name": "Flash Counter",
+      "rating": 1,
+      "scryfallId": "3c3cd450-f1cd-416b-9271-37d95815c089",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-09-04T15:14:23.1821907+00:00"
     },
     "9f66855d-3ae8-4163-a5f1-aa23a9cd06a5": {
       "name": "Flash of Defiance",
@@ -57621,6 +57636,16 @@
       "rating": 1,
       "scryfallId": "58f78667-b3ab-44af-89df-9e9332dc5485",
       "effects": []
+    },
+    "5d4ed768-0a37-4604-8121-43920ed9fb4a": {
+      "name": "Launch Mishap",
+      "rating": 1,
+      "scryfallId": "abc561d3-9e52-41fd-8311-60cc9dfffdd1",
+      "effects": [
+        "Tokens",
+        "Counter"
+      ],
+      "reviewedAt": "2026-10-10T19:14:36.5399022+00:00"
     },
     "f2f8847d-17a8-4c26-8a7a-1bb6c02f2b39": {
       "name": "Laurine, the Diversion",
@@ -87227,6 +87252,15 @@
       "effects": [],
       "reviewedAt": "2026-09-04T14:17:13.2242573+00:00"
     },
+    "b515dfc6-1a1e-46d6-a7a3-0e3af8279f49": {
+      "name": "Scatter Ray",
+      "rating": 1,
+      "scryfallId": "1c2852c9-d566-4824-836a-2f4c7a5148a1",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-10-16T15:01:33.2714568+00:00"
+    },
     "ed3652da-0127-4c9e-9913-f20becdd0ba9": {
       "name": "Scattershot",
       "rating": 1,
@@ -95362,6 +95396,15 @@
       ],
       "reviewedAt": "2026-10-23T11:42:44.0041492+00:00"
     },
+    "cb5ed146-5079-46ef-a3e0-e584fa4467f6": {
+      "name": "Spectral Interference",
+      "rating": 1,
+      "scryfallId": "860cb8af-a5f6-47e7-a34b-7b9f11ddc8c6",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-09-11T21:52:35.0652493+00:00"
+    },
     "b5187725-9a39-433c-ae09-eccd6111574c": {
       "name": "Spectral Lynx",
       "rating": 1,
@@ -95476,16 +95519,6 @@
       "scryfallId": "91551f85-4630-43a0-af72-8332d2ff0752",
       "effects": [],
       "reviewedAt": "2026-11-28T12:29:42.9532452+00:00"
-    },
-    "7db31623-5dea-4165-8593-fbac568bf5b4": {
-      "name": "Spellgyre",
-      "rating": 1,
-      "scryfallId": "f6f6620a-1d40-429d-9a0c-aaeb62adaa71",
-      "effects": [
-        "Counter",
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-29T09:31:37.8470538+00:00"
     },
     "91e09399-3f09-4323-8533-51536ecb7869": {
       "name": "Spellkeeper Weird",
@@ -113982,6 +114015,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-09-10T15:56:05.0743535+00:00"
+    },
+    "980939db-d867-4c16-a288-52f6528f2376": {
+      "name": "Voidmage Apprentice",
+      "rating": 1,
+      "scryfallId": "55924a25-e749-48f6-8ef1-1fa8376f96b1",
+      "effects": [
+        "Counter"
+      ]
     },
     "bb4ebe30-2501-48aa-879a-2402a9eb1be7": {
       "name": "Voidpouncer",

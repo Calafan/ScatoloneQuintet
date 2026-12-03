@@ -1016,6 +1016,17 @@
       ],
       "reviewedAt": "2026-10-10T19:42:01.1553573+00:00"
     },
+    "85cbb035-25df-43bb-ae06-ab098f448b02": {
+      "name": "Archmage's Charm",
+      "rating": 3,
+      "scryfallId": "57b852b6-4388-4a41-a5c0-bba37a5c1451",
+      "effects": [
+        "Counter",
+        "CardAdvantage",
+        "Steal"
+      ],
+      "reviewedAt": "2026-10-20T19:42:16.2161758+00:00"
+    },
     "aa1a6646-c1e6-4bff-9092-43ee3e137914": {
       "name": "Archon of Cruelty",
       "rating": 5,
@@ -6872,7 +6883,7 @@
     },
     "4d739edc-4e02-4b35-a2a0-e9685c6e2889": {
       "name": "Diversion Unit",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "e04d4fa6-1fa3-4bfd-a462-47c23ccf9124",
       "effects": [
         "Counter"
@@ -9119,7 +9130,7 @@
     },
     "628ae0e4-5d54-48a1-a24c-b9c1d862df9d": {
       "name": "Fear of Impostors",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "bdee441e-14ab-42d1-b447-5a6488fd713a",
       "effects": [
         "Counter"
@@ -9724,15 +9735,6 @@
       ],
       "reviewedAt": "2026-09-12T10:02:23.9310594+00:00"
     },
-    "75b2dd64-a2f5-4032-a19f-5b485dc44b16": {
-      "name": "Flash Counter",
-      "rating": 3,
-      "scryfallId": "3c3cd450-f1cd-416b-9271-37d95815c089",
-      "effects": [
-        "Counter"
-      ],
-      "reviewedAt": "2026-09-04T15:14:23.1821907+00:00"
-    },
     "c2b5d847-f52a-43e3-a5d2-d53cae3d8936": {
       "name": "Flash Flood",
       "rating": 4,
@@ -9889,7 +9891,7 @@
     },
     "6e26a525-2584-490d-b106-621c1a30e1fd": {
       "name": "Forbid",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "29df5ef7-d679-4543-bdb7-3984155c87e0",
       "effects": [
         "Counter"
@@ -9897,7 +9899,7 @@
     },
     "896ea218-3019-47e4-b0a0-2487335872bb": {
       "name": "Force Spike",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "70e64028-ae96-4950-aa6c-9d347409fad3",
       "effects": [
         "Counter"
@@ -14159,7 +14161,7 @@
     },
     "5602c14d-cc22-47d7-a1b0-6491749f00dd": {
       "name": "Keep Safe",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "febfa682-76ae-4979-a40c-c1eae1121f3c",
       "effects": [
         "Counter"
@@ -16114,7 +16116,7 @@
     },
     "bbfb3e4a-b389-4391-8141-13b68c0ef2e0": {
       "name": "Memory Lapse",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "3d2cc591-3a81-468a-91a4-3c3aac83a21a",
       "effects": [
         "Counter"
@@ -17075,6 +17077,14 @@
       "scryfallId": "f7b877e2-60eb-46cd-acd7-8555b9e7e993",
       "effects": [],
       "reviewedAt": "2026-11-06T16:08:45.2783914+00:00"
+    },
+    "161b6d06-e6a7-488e-9f9c-d266c1402a3a": {
+      "name": "Mystic Snake",
+      "rating": 3,
+      "scryfallId": "f098a28c-5f9b-4a2c-b109-c342365eb948",
+      "effects": [
+        "Counter"
+      ]
     },
     "48390b8d-db41-48a5-9bac-316660ab7252": {
       "name": "Mystical Dispute",
@@ -19488,7 +19498,7 @@
     },
     "39412e6d-2837-4729-abf9-e64a5ba87e40": {
       "name": "Power Sink",
-      "rating": 5,
+      "rating": 3,
       "scryfallId": "1b342dd3-09b9-4108-bf12-a65d4cef4eb9",
       "effects": [
         "Counter"
@@ -24476,6 +24486,24 @@
       ],
       "reviewedAt": "2026-10-09T14:05:37.4436768+00:00"
     },
+    "7db31623-5dea-4165-8593-fbac568bf5b4": {
+      "name": "Spellgyre",
+      "rating": 3,
+      "scryfallId": "f6f6620a-1d40-429d-9a0c-aaeb62adaa71",
+      "effects": [
+        "Counter",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-29T09:31:37.8470538+00:00"
+    },
+    "7687b2a7-816d-4416-979b-675e35e235fc": {
+      "name": "Spelljack",
+      "rating": 3,
+      "scryfallId": "3eda8c7b-ce35-482a-bece-52a30cc78a9a",
+      "effects": [
+        "Counter"
+      ]
+    },
     "7c709413-dacf-48af-8ac9-8f61b2699bf1": {
       "name": "Sphere of the Suns",
       "rating": 4,
@@ -24600,7 +24628,7 @@
     },
     "c4485bf9-e7ff-48b5-a983-02900939ee9d": {
       "name": "Spider-Sense",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "4499a25b-f4a5-4f2c-9ebd-bc68c7840b39",
       "effects": [
         "Counter"
@@ -27716,7 +27744,7 @@
     },
     "615a149a-2869-4b18-bbbe-9ec1825049d7": {
       "name": "Thwart",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "c12a0717-e9ea-4be3-a29f-179671ed4489",
       "effects": [
         "Counter"
@@ -28519,7 +28547,7 @@
     },
     "55b0518e-9c87-4f0e-81c2-9c984f760be1": {
       "name": "Twist Reality",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "644714dd-7a0b-4d4b-9a61-8f6e505b1d22",
       "effects": [
         "Tokens",
@@ -30204,6 +30232,15 @@
       "scryfallId": "25ed97f2-b47e-49b7-9b1a-694c4bbeca3b",
       "effects": [],
       "reviewedAt": "2026-09-29T09:26:08.8912233+00:00"
+    },
+    "a4630da0-fe9b-4ead-9621-eac4b7825c35": {
+      "name": "Wash Away",
+      "rating": 3,
+      "scryfallId": "43411ade-be80-4535-8baa-7055e78496df",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-11-05T15:03:21.5899748+00:00"
     },
     "54748cb1-d92a-4212-ad76-417ee79b5ef1": {
       "name": "Wash Out",
