@@ -3094,6 +3094,15 @@
       ],
       "reviewedAt": "2026-09-29T08:57:12.8713309+00:00"
     },
+    "dbfa2743-34ff-40e3-81f7-740fc08cd18a": {
+      "name": "Ancestral Reminiscence",
+      "rating": 1,
+      "scryfallId": "625690d3-7131-45de-adea-9c927241e661",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-09T10:38:21.563654+00:00"
+    },
     "380ea3b6-8eb4-466a-8680-ce5cfed9b8c4": {
       "name": "Ancestral Tribute",
       "rating": 1,
@@ -4222,15 +4231,6 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-10T18:31:17.541634+00:00"
-    },
-    "fe1556cc-32d0-4e51-bb15-f3fce669a5e1": {
-      "name": "Arcane Epiphany",
-      "rating": 1,
-      "scryfallId": "06431793-5dfe-4cbf-990b-4bcc960d1f31",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-12T10:32:18.328288+00:00"
     },
     "40eee955-bec6-455a-addf-68cdb84c76b9": {
       "name": "Arcane Flight",
@@ -11737,15 +11737,6 @@
         "Buff"
       ],
       "reviewedAt": "2026-10-29T18:39:53.8793174+00:00"
-    },
-    "1720d38a-c3c1-4294-85c1-a91fc7179d6f": {
-      "name": "Boon of the Wish-Giver",
-      "rating": 1,
-      "scryfallId": "0e790851-f0f7-4f1a-80e6-94be649499b6",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-11-27T11:36:35.5834962+00:00"
     },
     "cec10abd-2a2d-4d89-9ecc-ea50c2ac1538": {
       "name": "Boosted Sloop",
@@ -19919,6 +19910,15 @@
         "Removal"
       ]
     },
+    "a352cc67-eae8-4fa5-abba-507821c4cf47": {
+      "name": "Contact Other Plane",
+      "rating": 1,
+      "scryfallId": "a6fefb38-c6f2-43c4-a6b9-ac82f8827bc2",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-10T17:59:52.4170483+00:00"
+    },
     "433e86ce-df04-4182-bb63-ad2607d67dbd": {
       "name": "Contagion",
       "rating": 1,
@@ -24121,6 +24121,15 @@
       "rating": 1,
       "scryfallId": "d1f95b64-858b-4344-84a2-3afa5c7b9ee9",
       "effects": []
+    },
+    "eeae4161-9f35-45df-8b3c-c55e37f49cd1": {
+      "name": "Deduce",
+      "rating": 1,
+      "scryfallId": "7cbb17af-e17e-438a-ad72-0c942e6706b6",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-23T12:54:41.7491955+00:00"
     },
     "6b071146-2f83-4fda-a55a-46fcb74e6f28": {
       "name": "Deekah, Fractal Theorist",
@@ -34638,6 +34647,16 @@
       "effects": [],
       "reviewedAt": "2026-11-29T11:04:21.3269067+00:00"
     },
+    "405a2cf9-62a0-460c-bf2a-ce4c351b61ce": {
+      "name": "Feed the Infection",
+      "rating": 1,
+      "scryfallId": "9f013a1a-d4b9-4380-9802-c299ee6c4492",
+      "effects": [
+        "CardAdvantage",
+        "Burn"
+      ],
+      "reviewedAt": "2026-10-06T15:00:11.7603126+00:00"
+    },
     "ad404b46-dee7-41bb-969d-35b4cbaadece": {
       "name": "Feed the Serpent",
       "rating": 1,
@@ -35554,15 +35573,6 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-11-11T19:36:05.8266402+00:00"
-    },
-    "755bd5d8-67f1-4f24-a4e8-d98edf2f2e03": {
-      "name": "Finale of Revelation",
-      "rating": 1,
-      "scryfallId": "6630c34a-1a97-4e31-9d2c-1150b0aa903e",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-11-28T13:22:23.1740814+00:00"
     },
     "76c2e0b4-d4fa-4e98-b363-0a76eb481304": {
       "name": "Finch Formation",
@@ -42783,6 +42793,15 @@
       "effects": [],
       "reviewedAt": "2026-11-10T17:52:32.7257023+00:00"
     },
+    "af27761d-88df-4d4f-a366-d55ed62d1d33": {
+      "name": "Goggles of Night",
+      "rating": 1,
+      "scryfallId": "deb2aa14-4b8d-4f33-856d-296bc59a0ade",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-03T15:39:26.2985264+00:00"
+    },
     "61586052-7d69-489c-84c4-0359228d131b": {
       "name": "Gogo, Master of Mimicry",
       "rating": 1,
@@ -47464,6 +47483,16 @@
         "Burn"
       ]
     },
+    "df020a47-1784-479b-9882-be77b7f30950": {
+      "name": "Highway Robbery",
+      "rating": 1,
+      "scryfallId": "31a88429-9204-4a23-a7a8-babbd6bab79f",
+      "effects": [
+        "CardAdvantage",
+        "Filter"
+      ],
+      "reviewedAt": "2026-09-23T13:17:25.5212909+00:00"
+    },
     "342199e0-15b6-4824-83da-25caef2592b3": {
       "name": "Hill Giant",
       "rating": 1,
@@ -48528,6 +48557,15 @@
       "scryfallId": "eb8434fd-5ee5-4be9-a28d-9e04b1b94327",
       "effects": [],
       "reviewedAt": "2026-10-20T19:25:44.5354695+00:00"
+    },
+    "d26b27db-a567-4631-b4b6-7294222fbdd1": {
+      "name": "Howling Mine",
+      "rating": 1,
+      "scryfallId": "51f8f6e1-a451-4262-90d3-5107caf54175",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-04T14:13:47.2879824+00:00"
     },
     "a814d4c7-2ec0-4278-8704-23b39dcead4e": {
       "name": "Howling Moon",
@@ -51079,17 +51117,6 @@
       "scryfallId": "9143fc7c-f4eb-4f06-97b9-f912237a055f",
       "effects": [],
       "reviewedAt": "2026-09-25T10:42:27.7408271+00:00"
-    },
-    "3088b09b-1dce-4fc9-99de-2ca9c752eb12": {
-      "name": "Inspired Tinkering",
-      "rating": 1,
-      "scryfallId": "c1e6b1d3-1ac2-4f20-997e-25c93f1f7897",
-      "effects": [
-        "Ramp",
-        "CardAdvantage",
-        "ManaFixing"
-      ],
-      "reviewedAt": "2026-10-10T19:46:35.0230098+00:00"
     },
     "88443470-f696-4f9b-b34d-50be8f1d4bc2": {
       "name": "Inspiring Bard",
@@ -54125,30 +54152,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
-    },
-    "ba48e067-f4d9-45b2-ade1-71cf8cda418c": {
-      "name": "Kaito Shizuki",
-      "rating": 1,
-      "scryfallId": "2d35a710-3008-4e27-8afd-6e83329f9917",
-      "effects": [
-        "Tokens",
-        "CardAdvantage",
-        "Filter",
-        "Tutor",
-        "Cheat"
-      ],
-      "reviewedAt": "2026-10-10T19:29:01.9614118+00:00"
-    },
-    "17fd42f6-f388-4ffc-8fec-ca9ada2506ee": {
-      "name": "Kaito, Dancing Shadow",
-      "rating": 1,
-      "scryfallId": "0d97f59a-07b8-47ef-aa88-d94f8c3feae4",
-      "effects": [
-        "Tokens",
-        "CardAdvantage",
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-06T14:15:55.547395+00:00"
     },
     "4fca09ac-8134-43d9-a84b-686db5e2bf69": {
       "name": "Kalain, Reclusive Painter",
@@ -67658,15 +67661,6 @@
       ],
       "reviewedAt": "2026-11-13T11:27:40.2590204+00:00"
     },
-    "8a52f3c0-2552-4425-b2e3-5496eb2232a7": {
-      "name": "Mystic Remora",
-      "rating": 1,
-      "scryfallId": "58e93dff-b774-4765-b7bd-d3957e42ff4a",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-05T12:04:47.3360811+00:00"
-    },
     "3f453aca-e14f-4460-9334-f0c3f4256a0e": {
       "name": "Mystic Repeal",
       "rating": 1,
@@ -71467,16 +71461,6 @@
         "Buff"
       ],
       "reviewedAt": "2026-11-06T16:07:14.3199114+00:00"
-    },
-    "22f259b3-9de1-44a1-a89d-f2f1b1249d4d": {
-      "name": "Opera Love Song",
-      "rating": 1,
-      "scryfallId": "0343916d-1b65-4e95-aef1-e72dbcebf0c4",
-      "effects": [
-        "CardAdvantage",
-        "Buff"
-      ],
-      "reviewedAt": "2026-09-10T14:17:42.5138778+00:00"
     },
     "953bdefa-4639-4524-af5c-5055d1289f40": {
       "name": "Ophidian",
@@ -91353,6 +91337,14 @@
       ],
       "reviewedAt": "2026-09-12T10:39:41.9003996+00:00"
     },
+    "6e060984-2015-4dc4-b53d-ab6bf2abdacc": {
+      "name": "Sift",
+      "rating": 1,
+      "scryfallId": "bf5b23da-9ba8-4b43-a5c9-51e1fc253913",
+      "effects": [
+        "CardAdvantage"
+      ]
+    },
     "574230c7-b949-4c90-b107-c26458a6e469": {
       "name": "Sigarda's Imprisonment",
       "rating": 1,
@@ -103791,6 +103783,17 @@
       ],
       "reviewedAt": "2026-09-11T21:29:20.772893+00:00"
     },
+    "91df4cf5-d7ec-4fcd-87ed-e075ef6ceba9": {
+      "name": "The Deck of Many Things",
+      "rating": 1,
+      "scryfallId": "feddbdc6-0757-43cb-bb41-dc83c6cf42ea",
+      "effects": [
+        "CardAdvantage",
+        "Reanimate",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-11-13T14:13:51.095972+00:00"
+    },
     "ef2aa67a-9531-495c-85c7-7f745bc19ce1": {
       "name": "The Destined Black Mage",
       "rating": 1,
@@ -104347,15 +104350,6 @@
         "Tokens"
       ],
       "reviewedAt": "2026-10-16T14:12:09.6359046+00:00"
-    },
-    "13b4aeac-4530-4e09-a547-548b4884bb2f": {
-      "name": "The Lunar Whale",
-      "rating": 1,
-      "scryfallId": "ae875471-346c-4a76-b26f-b7205dad5b80",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-10T14:05:45.0587876+00:00"
     },
     "60f3857d-2dcd-427e-aa0f-e2028bbc5acc": {
       "name": "The Madcap Jester",
@@ -105389,15 +105383,6 @@
         "Pacify"
       ],
       "reviewedAt": "2026-09-08T07:13:36.2251728+00:00"
-    },
-    "939e6f71-185e-41f2-9d54-72cce06f1dce": {
-      "name": "Thirst for Knowledge",
-      "rating": 1,
-      "scryfallId": "0ff1f608-203e-4413-8753-37fc49731c87",
-      "effects": [
-        "CardAdvantage",
-        "Filter"
-      ]
     },
     "70e58068-90d2-4720-a11c-5d243046b4a3": {
       "name": "Thirst for Meaning",
@@ -115855,6 +115840,15 @@
         "Protection"
       ],
       "reviewedAt": "2026-09-10T16:07:26.1506745+00:00"
+    },
+    "3d28886c-46bf-4d2e-a257-cb9016cc3573": {
+      "name": "Waterbending Lesson",
+      "rating": 1,
+      "scryfallId": "4f81e3b5-a0a9-4764-8c2d-b499ce1740b4",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-29T09:20:35.5246181+00:00"
     },
     "882d032b-db36-401a-8075-a9fabc90c53d": {
       "name": "Waterbending Scroll",

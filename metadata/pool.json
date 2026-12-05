@@ -965,6 +965,15 @@
       ],
       "reviewedAt": "2026-09-08T06:50:46.0136435+00:00"
     },
+    "fe1556cc-32d0-4e51-bb15-f3fce669a5e1": {
+      "name": "Arcane Epiphany",
+      "rating": 3,
+      "scryfallId": "06431793-5dfe-4cbf-990b-4bcc960d1f31",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-12T10:32:18.328288+00:00"
+    },
     "7d7cf15c-06b9-4062-a1eb-32614c458a3b": {
       "name": "Arcane Sanctum",
       "rating": 3,
@@ -2089,7 +2098,7 @@
     },
     "d7d2f701-77df-4169-bf98-0d51d6886e9b": {
       "name": "Behold the Multiverse",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "27855a38-a682-4f97-ad22-ac625e86faec",
       "effects": [
         "CardAdvantage"
@@ -2927,6 +2936,15 @@
       ],
       "reviewedAt": "2026-10-22T14:40:24.6553651+00:00"
     },
+    "1720d38a-c3c1-4294-85c1-a91fc7179d6f": {
+      "name": "Boon of the Wish-Giver",
+      "rating": 3,
+      "scryfallId": "0e790851-f0f7-4f1a-80e6-94be649499b6",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-27T11:36:35.5834962+00:00"
+    },
     "8652d88f-edca-4235-b942-6e7467608de8": {
       "name": "Boon-Bringer Valkyrie",
       "rating": 3,
@@ -3083,7 +3101,7 @@
     },
     "9908e597-9470-4c13-8387-39431b380138": {
       "name": "Braingeyser",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "62b19a12-6914-430e-81ce-dcfca47884df",
       "effects": [
         "CardAdvantage"
@@ -6202,15 +6220,6 @@
         "CardAdvantage"
       ]
     },
-    "eeae4161-9f35-45df-8b3c-c55e37f49cd1": {
-      "name": "Deduce",
-      "rating": 3,
-      "scryfallId": "7cbb17af-e17e-438a-ad72-0c942e6706b6",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-23T12:54:41.7491955+00:00"
-    },
     "f0bd4a29-ac13-4d4f-8479-e0e80f8d846f": {
       "name": "Deem Inferior",
       "rating": 3,
@@ -7003,7 +7012,7 @@
     },
     "d82c77a1-2b81-415d-9f18-47e059c15e01": {
       "name": "Doors of Durin",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "8ebd8813-4aaf-48bf-9243-3ec4099b8372",
       "effects": [
         "CardAdvantage"
@@ -8943,7 +8952,7 @@
     },
     "7f5bebfd-faf3-485f-b906-aa96d621d499": {
       "name": "Family's Favor",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "afb85bc6-7799-48c6-98c0-04dd7ced4058",
       "effects": [
         "CardAdvantage"
@@ -9396,6 +9405,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-10-29T18:53:27.0715742+00:00"
+    },
+    "755bd5d8-67f1-4f24-a4e8-d98edf2f2e03": {
+      "name": "Finale of Revelation",
+      "rating": 3,
+      "scryfallId": "6630c34a-1a97-4e31-9d2c-1150b0aa903e",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-28T13:22:23.1740814+00:00"
     },
     "5bf88cac-5997-4254-8349-2473de854c50": {
       "name": "Firbolg Flutist",
@@ -12619,15 +12637,6 @@
       ],
       "reviewedAt": "2026-09-23T21:25:20.1573603+00:00"
     },
-    "d26b27db-a567-4631-b4b6-7294222fbdd1": {
-      "name": "Howling Mine",
-      "rating": 4,
-      "scryfallId": "51f8f6e1-a451-4262-90d3-5107caf54175",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-04T14:13:47.2879824+00:00"
-    },
     "2e6ed3e6-d2b8-4b75-b7e1-0773da4987a1": {
       "name": "Huatli, Poet of Unity // Roar of the Fifth People",
       "rating": 3,
@@ -13276,6 +13285,17 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-09-11T19:44:52.234123+00:00"
+    },
+    "3088b09b-1dce-4fc9-99de-2ca9c752eb12": {
+      "name": "Inspired Tinkering",
+      "rating": 3,
+      "scryfallId": "c1e6b1d3-1ac2-4f20-997e-25c93f1f7897",
+      "effects": [
+        "Ramp",
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-10T19:46:35.0230098+00:00"
     },
     "76ca315a-4979-4fda-8d3f-b7f4e5d3a622": {
       "name": "Inspired Ultimatum",
@@ -13929,6 +13949,19 @@
       ],
       "reviewedAt": "2026-10-16T14:16:34.2765091+00:00"
     },
+    "ba48e067-f4d9-45b2-ade1-71cf8cda418c": {
+      "name": "Kaito Shizuki",
+      "rating": 3,
+      "scryfallId": "2d35a710-3008-4e27-8afd-6e83329f9917",
+      "effects": [
+        "Tokens",
+        "CardAdvantage",
+        "Filter",
+        "Tutor",
+        "Cheat"
+      ],
+      "reviewedAt": "2026-10-10T19:29:01.9614118+00:00"
+    },
     "fa43077b-5d8b-4fb1-8dda-2a9185e6715e": {
       "name": "Kaito, Bane of Nightmares",
       "rating": 4,
@@ -13948,6 +13981,17 @@
         "Filter"
       ],
       "reviewedAt": "2026-09-12T16:26:09.2183844+00:00"
+    },
+    "17fd42f6-f388-4ffc-8fec-ca9ada2506ee": {
+      "name": "Kaito, Dancing Shadow",
+      "rating": 3,
+      "scryfallId": "0d97f59a-07b8-47ef-aa88-d94f8c3feae4",
+      "effects": [
+        "Tokens",
+        "CardAdvantage",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-10-06T14:15:55.547395+00:00"
     },
     "d85f5edb-60a8-4abd-82b0-f9a58f3d4185": {
       "name": "Kalakscion, Hunger Tyrant",
@@ -14297,6 +14341,17 @@
         "Burn"
       ],
       "reviewedAt": "2026-09-08T12:44:41.9265629+00:00"
+    },
+    "35c416c6-f522-4b4c-93db-75c4e01843d1": {
+      "name": "King Narfi's Betrayal",
+      "rating": 3,
+      "scryfallId": "c30ff1fa-6639-492a-b257-934e5818c98f",
+      "effects": [
+        "CardAdvantage",
+        "Mill",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-11-13T14:03:10.4399706+00:00"
     },
     "3ee451e7-2b2f-4ce7-af96-540bba555c60": {
       "name": "King of the Oathbreakers",
@@ -17037,6 +17092,15 @@
       "effects": [],
       "reviewedAt": "2026-11-06T16:08:45.2783914+00:00"
     },
+    "8a52f3c0-2552-4425-b2e3-5496eb2232a7": {
+      "name": "Mystic Remora",
+      "rating": 3,
+      "scryfallId": "58e93dff-b774-4765-b7bd-d3957e42ff4a",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-05T12:04:47.3360811+00:00"
+    },
     "161b6d06-e6a7-488e-9f9c-d266c1402a3a": {
       "name": "Mystic Snake",
       "rating": 3,
@@ -17915,6 +17979,16 @@
       ],
       "reviewedAt": "2026-11-11T19:57:51.3969636+00:00"
     },
+    "4372b729-dc3d-4469-8fc5-811cc787d653": {
+      "name": "Oko, the Ringleader",
+      "rating": 3,
+      "scryfallId": "396df8d6-e85d-4486-8116-68841b7e1e2e",
+      "effects": [
+        "Tokens",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-12T10:02:51.3223981+00:00"
+    },
     "cce84cf1-5574-43b0-9d75-72e6451403a7": {
       "name": "Old Man of the Sea",
       "rating": 3,
@@ -18084,6 +18158,16 @@
         "Ramp"
       ],
       "reviewedAt": "2026-10-06T18:46:32.7626374+00:00"
+    },
+    "22f259b3-9de1-44a1-a89d-f2f1b1249d4d": {
+      "name": "Opera Love Song",
+      "rating": 3,
+      "scryfallId": "0343916d-1b65-4e95-aef1-e72dbcebf0c4",
+      "effects": [
+        "CardAdvantage",
+        "Buff"
+      ],
+      "reviewedAt": "2026-09-10T14:17:42.5138778+00:00"
     },
     "46f46bdd-52b8-436f-9a39-f5360a84b2cd": {
       "name": "Opportunistic Dragon",
@@ -19781,7 +19865,7 @@
     },
     "4b51edb1-37cc-4993-a8a5-2eb5f79fa191": {
       "name": "Protection Racket",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "7723cf0b-de49-44f6-a52e-6e339a080457",
       "effects": [
         "CardAdvantage"
@@ -20023,6 +20107,19 @@
       "effects": [],
       "reviewedAt": "2026-09-23T14:31:11.5184436+00:00"
     },
+    "91babc5f-ebeb-4894-8c35-b0f60249cb80": {
+      "name": "Quintorius Kand",
+      "rating": 3,
+      "scryfallId": "4382fa49-9e34-45b3-8495-4916dcd995ec",
+      "effects": [
+        "Tokens",
+        "Ramp",
+        "CardAdvantage",
+        "Burn",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-10-09T09:59:35.1250405+00:00"
+    },
     "c3d38129-b955-4fb5-8486-095f918935b9": {
       "name": "Quintorius, Loremaster",
       "rating": 3,
@@ -20144,15 +20241,6 @@
       "scryfallId": "9ec1f76f-f21d-4f06-8c02-be6745183348",
       "effects": [],
       "reviewedAt": "2026-09-23T15:07:29.1960348+00:00"
-    },
-    "7d5dfa6b-f685-4925-b93a-ae5815a3c0a7": {
-      "name": "Rain of Revelation",
-      "rating": 3,
-      "scryfallId": "42230b38-c81a-4d76-ad17-1166f5f62312",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-10-20T19:57:57.1644936+00:00"
     },
     "72cecab3-519e-4a23-9623-b423a5c5a251": {
       "name": "Rain of Tears",
@@ -23456,6 +23544,15 @@
         "Ramp"
       ]
     },
+    "2b0b4fc1-9ad6-4259-a0a2-9a14484c246e": {
+      "name": "Silver Scrutiny",
+      "rating": 3,
+      "scryfallId": "8b650ab6-9c22-424f-99e5-8ef5235a18a3",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-23T11:48:52.7185961+00:00"
+    },
     "b1a0ae56-77aa-43ad-9aa8-dc1ab779e9d9": {
       "name": "Silverback Elder",
       "rating": 3,
@@ -24796,7 +24893,7 @@
     },
     "fea4cb32-0329-4199-9abe-bff0cc45882a": {
       "name": "Standstill",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "3ede3f6f-e642-4fe4-aa37-0f01cdf4d149",
       "effects": [
         "CardAdvantage"
@@ -25172,6 +25269,14 @@
         "Counter"
       ],
       "reviewedAt": "2026-09-23T14:47:59.7804132+00:00"
+    },
+    "0cc6d683-366f-4ae4-be60-20ad9621fdaf": {
+      "name": "Stroke of Genius",
+      "rating": 3,
+      "scryfallId": "5e977755-8ea4-4a8b-90c4-dd175321e05d",
+      "effects": [
+        "CardAdvantage"
+      ]
     },
     "9a107e48-3d50-4941-95b1-10f2b29a4245": {
       "name": "Stroke of Midnight",
@@ -27060,6 +27165,15 @@
       ],
       "reviewedAt": "2026-10-26T21:20:42.101889+00:00"
     },
+    "13b4aeac-4530-4e09-a547-548b4884bb2f": {
+      "name": "The Lunar Whale",
+      "rating": 3,
+      "scryfallId": "ae875471-346c-4a76-b26f-b7205dad5b80",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-10T14:05:45.0587876+00:00"
+    },
     "127de52b-df75-4342-95a0-20d84c5bf916": {
       "name": "The Meathook Massacre",
       "rating": 4,
@@ -27196,7 +27310,7 @@
     },
     "283054ed-5fbd-4202-bc02-294079aaff03": {
       "name": "The Ruinous Powers",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "b8656aab-e22d-4f97-a8e6-a69f1dbffd09",
       "effects": [
         "CardAdvantage",
@@ -28870,7 +28984,7 @@
     },
     "63765157-e2ba-4cec-9501-8a405259de5b": {
       "name": "Unfathomable Truths",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "f95b8eb1-4dbb-4bb9-aa31-b7a12e3b4618",
       "effects": [
         "Tokens",
@@ -30094,7 +30208,7 @@
     },
     "8f1123dd-19b7-402b-8ecd-ab62494c9fd5": {
       "name": "Wand of Wonder",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "df67ec01-9d4c-4ae1-9c8a-f94d649c81bc",
       "effects": [
         "CardAdvantage"
