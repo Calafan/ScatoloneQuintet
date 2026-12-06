@@ -612,15 +612,6 @@
       ],
       "reviewedAt": "2026-09-04T13:17:06.7912702+00:00"
     },
-    "7d79fb4e-2ca0-404a-9663-1f5abce6e733": {
-      "name": "Ancient Brass Dragon",
-      "rating": 3,
-      "scryfallId": "6430c61b-407d-471d-9012-07f1ddef28aa",
-      "effects": [
-        "Reanimate"
-      ],
-      "reviewedAt": "2026-10-23T09:49:57.8476968+00:00"
-    },
     "8ce74097-97b1-493d-9585-bd1336f95927": {
       "name": "Ancient Bronze Dragon",
       "rating": 3,
@@ -5481,7 +5472,7 @@
     },
     "0bdddaf9-579a-4588-b5b3-faa189d4bdcc": {
       "name": "Creeping Bloodsucker",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "e5e3a9e1-fafe-4859-a550-7ae09804aced",
       "effects": [
         "Burn"
@@ -5522,13 +5513,6 @@
         "Wipe"
       ],
       "reviewedAt": "2026-11-05T13:36:29.0123212+00:00"
-    },
-    "9c39bc53-52d3-4610-920e-5607a625b01f": {
-      "name": "Crooked Custodian",
-      "rating": 3,
-      "scryfallId": "723d6f60-3e8a-4c58-8b3c-9ba59a01c867",
-      "effects": [],
-      "reviewedAt": "2026-10-23T11:53:23.8717143+00:00"
     },
     "997bdec5-f67b-4822-a3ba-c636e2685e8a": {
       "name": "Cruel Somnophage // Can't Wake Up",
@@ -7451,6 +7435,17 @@
       ],
       "reviewedAt": "2026-12-06T20:57:46.6670299+00:00"
     },
+    "74de3356-9779-40f9-9881-fe795a1d5bbd": {
+      "name": "Dusk Mangler",
+      "rating": 3,
+      "scryfallId": "b86825b2-5b03-4311-b7d9-f8131b17249d",
+      "effects": [
+        "Removal",
+        "Discard",
+        "Burn"
+      ],
+      "reviewedAt": "2026-10-16T14:59:47.0345392+00:00"
+    },
     "494f8c29-7626-43ed-b0b8-fb9afd4cd5d3": {
       "name": "Dust Animus",
       "rating": 3,
@@ -7674,6 +7669,15 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-11-14T20:19:00.2300446+00:00"
+    },
+    "8fa7bd8f-f712-4dd1-9ffb-e30dfe744389": {
+      "name": "Egon, God of Death // Throne of Death",
+      "rating": 3,
+      "scryfallId": "9dfdb73d-b001-4a59-b79e-8c8c1baea116",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-05T09:59:33.8596672+00:00"
     },
     "7edb3d15-4f70-4ebe-8c5e-caf6a225076d": {
       "name": "Eiganjo, Seat of the Empire",
@@ -8208,7 +8212,7 @@
     },
     "06b7987d-c876-4369-9c2d-ce1d35a01097": {
       "name": "Eradicator Valkyrie",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "d00edda3-ddbc-44ee-a14b-47a701445bb0",
       "effects": [
         "Removal"
@@ -10069,6 +10073,13 @@
       ],
       "reviewedAt": "2026-12-06T19:57:58.1999559+00:00"
     },
+    "10c0f814-e302-49ff-aded-1b8d8424fd60": {
+      "name": "Foulmire Knight // Profane Insight",
+      "rating": 3,
+      "scryfallId": "c5f6c745-e46a-42eb-8eca-b7b74ab1245e",
+      "effects": [],
+      "reviewedAt": "2026-10-29T18:59:33.6453381+00:00"
+    },
     "8b7a3613-f1bd-4262-9b11-b631167c2c2d": {
       "name": "Foundation Breaker",
       "rating": 3,
@@ -11452,7 +11463,7 @@
     },
     "8bd41805-5903-4f3f-927e-2391f0ab9478": {
       "name": "Graf Reaver",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "0bb2103b-3462-4439-a1e1-243a15c5f318",
       "effects": [
         "Removal"
@@ -11705,6 +11716,12 @@
       "scryfallId": "819257c8-9806-48bd-ba49-e117ca31de54",
       "effects": [],
       "reviewedAt": "2026-11-27T12:00:25.4455776+00:00"
+    },
+    "3db0207d-d80b-4915-b157-6a3e5b3a154e": {
+      "name": "Grinning Demon",
+      "rating": 3,
+      "scryfallId": "72de2f66-0b86-4c21-b4c8-c2d97e3fd095",
+      "effects": []
     },
     "5a6bbc45-6cb8-40ff-9f7c-7b2c5713dd78": {
       "name": "Griptide",
@@ -13252,7 +13269,7 @@
     },
     "064f371c-e4f2-423b-9f35-443191dfbb4c": {
       "name": "Infesting Radroach",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "5b51b691-e226-44c9-b7cb-26f19c060597",
       "effects": [
         "Mill"
@@ -14539,7 +14556,7 @@
     },
     "3b4eaa50-dff6-4825-97da-42b2f5554218": {
       "name": "Knight of the Ebon Legion",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "29425426-7bf2-4872-aa35-c12c22801edd",
       "effects": [],
       "reviewedAt": "2026-10-20T19:27:14.9888924+00:00"
@@ -16061,6 +16078,15 @@
         "Filter"
       ],
       "reviewedAt": "2026-09-10T13:21:15.3363917+00:00"
+    },
+    "63e6cb7d-cc27-4200-85fc-ff6472318c1a": {
+      "name": "Massacre Girl",
+      "rating": 3,
+      "scryfallId": "be8ec9e1-2c8e-496d-9111-4d453b75b578",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-11-11T20:02:54.6995191+00:00"
     },
     "ccb39f4a-2684-4eb7-9066-aad81ae08962": {
       "name": "Massacre Girl, Known Killer",
@@ -19269,6 +19295,15 @@
         "Protection"
       ],
       "reviewedAt": "2026-09-29T14:50:20.5207243+00:00"
+    },
+    "df130616-8efe-42ed-a7f0-b58bef3f11c4": {
+      "name": "Plague Engineer",
+      "rating": 3,
+      "scryfallId": "8f32b0e9-5eb2-4b26-8c06-5d4561f0295d",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-10-20T19:57:28.0866283+00:00"
     },
     "eef50ef8-958b-4f5c-b261-16926d9fe672": {
       "name": "Plague Reaver",
@@ -23166,6 +23201,16 @@
       ],
       "reviewedAt": "2026-11-06T15:33:36.6572333+00:00"
     },
+    "e5e6229a-3422-4afd-9a87-86daa2d31d3a": {
+      "name": "Shambling Ghast",
+      "rating": 3,
+      "scryfallId": "d96198a7-dd19-4940-bf8f-23135011fc84",
+      "effects": [
+        "Removal",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-11-13T11:34:55.7448557+00:00"
+    },
     "08734dc6-71d9-46c1-a116-187a92ce3867": {
       "name": "Shard",
       "rating": 5,
@@ -26686,13 +26731,6 @@
       ],
       "reviewedAt": "2026-09-10T15:35:04.3360782+00:00"
     },
-    "af6351a9-ac01-4fed-9ea9-a352d21a8312": {
-      "name": "Tenacious Drone",
-      "rating": 3,
-      "scryfallId": "206ae042-09af-4fc1-8441-69cecdd087de",
-      "effects": [],
-      "reviewedAt": "2026-11-28T14:49:57.999403+00:00"
-    },
     "598e3ed2-659f-4400-b41d-3aee8068fba6": {
       "name": "Tenacious Underdog",
       "rating": 4,
@@ -30110,6 +30148,15 @@
       ],
       "reviewedAt": "2026-11-03T18:56:18.9274974+00:00"
     },
+    "2e037c5e-3e07-4ffc-a388-7976459f6ff7": {
+      "name": "Voracious Fell Beast",
+      "rating": 3,
+      "scryfallId": "d9b7d7f8-503d-4660-9a18-6a8e2fcaa25f",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-10-09T09:58:48.1078511+00:00"
+    },
     "5d96840e-f9b3-4c86-8f59-f12e5736318f": {
       "name": "Voracious Greatshark",
       "rating": 4,
@@ -30611,7 +30658,7 @@
     },
     "0a07a676-890f-49a2-9a2d-17d7b1dc6868": {
       "name": "Wight",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "f62abe9c-7599-433b-a964-10d6641f3586",
       "effects": [
         "Tokens"

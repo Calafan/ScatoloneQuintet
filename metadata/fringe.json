@@ -3155,6 +3155,15 @@
       ],
       "reviewedAt": "2026-09-11T19:46:03.682845+00:00"
     },
+    "7d79fb4e-2ca0-404a-9663-1f5abce6e733": {
+      "name": "Ancient Brass Dragon",
+      "rating": 1,
+      "scryfallId": "6430c61b-407d-471d-9012-07f1ddef28aa",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-10-23T09:49:57.8476968+00:00"
+    },
     "84122d1e-7657-42fa-8724-c4a3a19729a6": {
       "name": "Ancient Carp",
       "rating": 1,
@@ -21540,6 +21549,13 @@
         "CardAdvantage"
       ]
     },
+    "9c39bc53-52d3-4610-920e-5607a625b01f": {
+      "name": "Crooked Custodian",
+      "rating": 1,
+      "scryfallId": "723d6f60-3e8a-4c58-8b3c-9ba59a01c867",
+      "effects": [],
+      "reviewedAt": "2026-10-23T11:53:23.8717143+00:00"
+    },
     "49c47768-fcc7-4091-b06d-d8a2bd7d1cc9": {
       "name": "Crooked Scales",
       "rating": 1,
@@ -29983,15 +29999,6 @@
       ],
       "reviewedAt": "2026-10-06T14:00:11.0270879+00:00"
     },
-    "8fa7bd8f-f712-4dd1-9ffb-e30dfe744389": {
-      "name": "Egon, God of Death // Throne of Death",
-      "rating": 1,
-      "scryfallId": "9dfdb73d-b001-4a59-b79e-8c8c1baea116",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-11-05T09:59:33.8596672+00:00"
-    },
     "4c9b8b82-7f61-4dc0-aeac-fba5dc115e91": {
       "name": "Eidolon of Astral Winds",
       "rating": 1,
@@ -38228,13 +38235,6 @@
       "effects": [],
       "reviewedAt": "2026-11-10T18:26:02.1242672+00:00"
     },
-    "10c0f814-e302-49ff-aded-1b8d8424fd60": {
-      "name": "Foulmire Knight // Profane Insight",
-      "rating": 1,
-      "scryfallId": "c5f6c745-e46a-42eb-8eca-b7b74ab1245e",
-      "effects": [],
-      "reviewedAt": "2026-10-29T18:59:33.6453381+00:00"
-    },
     "ad37551c-9d20-4902-8190-6a0aa32a7947": {
       "name": "Found Footage",
       "rating": 1,
@@ -44597,12 +44597,6 @@
       "effects": [
         "Tutor"
       ]
-    },
-    "3db0207d-d80b-4915-b157-6a3e5b3a154e": {
-      "name": "Grinning Demon",
-      "rating": 1,
-      "scryfallId": "72de2f66-0b86-4c21-b4c8-c2d97e3fd095",
-      "effects": []
     },
     "0144d9bb-d3cb-4c23-b133-6653d7c3a76d": {
       "name": "Grip of Amnesia",
@@ -60440,6 +60434,15 @@
       ],
       "reviewedAt": "2026-10-16T14:57:19.0207028+00:00"
     },
+    "6c87c261-00a8-46f2-92c8-42009a0a2faf": {
+      "name": "Lorcan, Warlock Collector",
+      "rating": 1,
+      "scryfallId": "5f6f90ae-340c-4eb7-b091-58db550be742",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-11-06T15:51:45.4135889+00:00"
+    },
     "59258149-1c18-421b-b940-d0aa29da572a": {
       "name": "Lord Magnus",
       "rating": 1,
@@ -75762,15 +75765,6 @@
       "effects": [],
       "reviewedAt": "2026-11-03T15:50:58.0079098+00:00"
     },
-    "df130616-8efe-42ed-a7f0-b58bef3f11c4": {
-      "name": "Plague Engineer",
-      "rating": 1,
-      "scryfallId": "8f32b0e9-5eb2-4b26-8c06-5d4561f0295d",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-10-20T19:57:28.0866283+00:00"
-    },
     "d287c11e-0684-42ed-abdb-758852ed0502": {
       "name": "Plague Fiend",
       "rating": 1,
@@ -77040,18 +77034,6 @@
       "scryfallId": "df520254-0c72-496b-9222-263ca9d3c5d5",
       "effects": [],
       "reviewedAt": "2026-11-27T11:58:38.3099077+00:00"
-    },
-    "2ad8ff62-d090-4835-9274-3b755ba0f8e6": {
-      "name": "Priest of Forgotten Gods",
-      "rating": 1,
-      "scryfallId": "e3378fe8-3355-48aa-90d4-9cb739200160",
-      "effects": [
-        "Removal",
-        "Ramp",
-        "CardAdvantage",
-        "Burn"
-      ],
-      "reviewedAt": "2026-11-11T18:58:39.8506467+00:00"
     },
     "d93f82ce-0eed-45cc-a7b1-50fd4cbb6152": {
       "name": "Priest of Gix",
@@ -85018,13 +85000,6 @@
       "scryfallId": "0a2db4b2-6209-4a49-b868-e5d229ffcbc1",
       "effects": []
     },
-    "acdbaa99-18c9-4aa1-8797-69837ca7d8f5": {
-      "name": "Rotting Regisaur",
-      "rating": 1,
-      "scryfallId": "d88c61cb-dbf9-46c3-8795-8896ba1208d5",
-      "effects": [],
-      "reviewedAt": "2026-10-20T19:32:55.7901026+00:00"
-    },
     "27b5d9d8-cc19-46be-9862-405cf7ef5408": {
       "name": "Rotwidow Pack",
       "rating": 1,
@@ -90711,16 +90686,6 @@
       "scryfallId": "f02ce338-4fe2-44b0-a896-3ed7e6c874a3",
       "effects": [],
       "reviewedAt": "2026-09-11T22:05:16.4822085+00:00"
-    },
-    "e5e6229a-3422-4afd-9a87-86daa2d31d3a": {
-      "name": "Shambling Ghast",
-      "rating": 1,
-      "scryfallId": "d96198a7-dd19-4940-bf8f-23135011fc84",
-      "effects": [
-        "Removal",
-        "ManaFixing"
-      ],
-      "reviewedAt": "2026-11-13T11:34:55.7448557+00:00"
     },
     "9d8c39f2-ddb5-4b79-861a-e1e25f447c29": {
       "name": "Shambling Goblin",
@@ -103678,6 +103643,13 @@
       "scryfallId": "3cdb383f-bc04-46d1-aa3a-7459d57f1fec",
       "effects": [],
       "reviewedAt": "2026-10-26T22:00:27.9198718+00:00"
+    },
+    "af6351a9-ac01-4fed-9ea9-a352d21a8312": {
+      "name": "Tenacious Drone",
+      "rating": 1,
+      "scryfallId": "206ae042-09af-4fc1-8441-69cecdd087de",
+      "effects": [],
+      "reviewedAt": "2026-11-28T14:49:57.999403+00:00"
     },
     "b07bf08b-d9ec-429f-be6d-a7afa27c60c4": {
       "name": "Tenacious Tomeseeker",
