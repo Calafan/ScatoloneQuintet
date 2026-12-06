@@ -639,15 +639,6 @@
       ],
       "reviewedAt": "2026-10-11T19:33:19.831621+00:00"
     },
-    "f0950c95-a297-489d-b166-74bba6af5376": {
-      "name": "Ancient Cornucopia",
-      "rating": 3,
-      "scryfallId": "f977975d-0439-4731-b129-270cc4cdbb23",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-10-26T21:21:15.022565+00:00"
-    },
     "44cb725a-72fc-4e0d-b966-f0b6d33f6b79": {
       "name": "Ancient Gold Dragon",
       "rating": 3,
@@ -2250,7 +2241,7 @@
     },
     "7c06a368-3306-48e0-825e-a8fdc81fa343": {
       "name": "Biophagus",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "cfd188ec-5e63-414e-a949-20a0daa82690",
       "effects": [
         "Ramp",
@@ -5650,6 +5641,15 @@
       ],
       "reviewedAt": "2026-10-08T22:34:30.1086571+00:00"
     },
+    "8b755881-a72d-4e21-a369-d2924eb4585a": {
+      "name": "Cultivate",
+      "rating": 5,
+      "scryfallId": "2ef3dbe4-5c03-4be4-ab48-45b6689b6712",
+      "effects": [
+        "Ramp",
+        "ManaFixing"
+      ]
+    },
     "9938d178-0ce6-45c0-b317-fd5c54231579": {
       "name": "Curator of Destinies",
       "rating": 3,
@@ -6257,7 +6257,7 @@
     },
     "a823e880-3d5f-4186-a7da-e710a7db583c": {
       "name": "Deep Reconnaissance",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "148ce683-3911-4b77-9e07-3985766a3777",
       "effects": [
         "Ramp"
@@ -8415,6 +8415,14 @@
       ],
       "reviewedAt": "2026-10-16T12:52:22.4300159+00:00"
     },
+    "0a79237e-0811-4a8a-bd4d-db3ca91bff22": {
+      "name": "Everflowing Chalice",
+      "rating": 4,
+      "scryfallId": "1fdcc0c3-4029-4fc3-a486-5d7f45c910bd",
+      "effects": [
+        "Ramp"
+      ]
+    },
     "39213de3-6a4a-4879-a7f9-70f45013765e": {
       "name": "Everybody Lives!",
       "rating": 4,
@@ -8645,14 +8653,6 @@
         "Removal"
       ],
       "reviewedAt": "2026-09-11T13:56:00.8218471+00:00"
-    },
-    "a0abd957-01a0-4aa9-8fc8-0e6840d21606": {
-      "name": "Explosive Vegetation",
-      "rating": 3,
-      "scryfallId": "da6efd31-ab5e-46ff-80d2-9382438e302c",
-      "effects": [
-        "Ramp"
-      ]
     },
     "c8195fcd-1858-4f23-aa73-b654d25035aa": {
       "name": "Expose to Daylight",
@@ -11530,7 +11530,7 @@
     },
     "79e69a91-d580-47fb-be76-1e32c50d2fa0": {
       "name": "Great Divide Guide",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "cc3063ec-5ea6-46c1-8331-c740cbaf6c76",
       "effects": [
         "Ramp"
@@ -11623,7 +11623,7 @@
     },
     "229d6627-1292-4ae1-8849-b0f956fa6540": {
       "name": "Grim Monolith",
-      "rating": 4,
+      "rating": 5,
       "scryfallId": "9ddc9fe1-17c8-4e1d-aeb8-c4214e881280",
       "effects": [
         "Ramp"
@@ -11659,15 +11659,6 @@
         "Steal"
       ],
       "reviewedAt": "2026-10-06T14:40:23.0305112+00:00"
-    },
-    "34bcc217-dd91-45a0-90d7-a94d02f1f317": {
-      "name": "Growth Spiral",
-      "rating": 3,
-      "scryfallId": "7c77a6b1-ef06-4da5-8e86-a5204216cb77",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-11-11T19:57:43.5400113+00:00"
     },
     "32de1b70-f993-4423-b0ef-0762c2b4d1b1": {
       "name": "Gruff Triplets",
@@ -12058,6 +12049,16 @@
       ],
       "reviewedAt": "2026-11-10T18:11:36.795755+00:00"
     },
+    "49f92c0b-16ac-4cf0-8ec3-e3638990ee75": {
+      "name": "Haunted Screen",
+      "rating": 3,
+      "scryfallId": "5e7d552f-a7ac-4a49-a582-9d378137005f",
+      "effects": [
+        "Tokens",
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-23T13:04:02.8983272+00:00"
+    },
     "09c275bd-8323-485e-81f6-aff1f99d0d03": {
       "name": "Hauntwoods Shrieker",
       "rating": 3,
@@ -12285,7 +12286,7 @@
     },
     "78b6dd40-c182-4037-a4d3-9fd012b2c584": {
       "name": "Herd Heirloom",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "a88c7713-b3a9-4685-b1d3-623d35b62365",
       "effects": [
         "Ramp",
@@ -13405,6 +13406,15 @@
       ],
       "reviewedAt": "2026-11-10T18:04:49.2181767+00:00"
     },
+    "d6026309-aae9-43e7-938b-69db7af7139c": {
+      "name": "Intrepid Paleontologist",
+      "rating": 4,
+      "scryfallId": "871a164a-0fe6-480e-a1be-cbffce884bd3",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-10-06T21:12:17.9679909+00:00"
+    },
     "147d1e5c-fcfd-4115-a2f9-bea9b7ad7bb6": {
       "name": "Intrepid Trufflesnout // Go Hog Wild",
       "rating": 3,
@@ -13568,15 +13578,6 @@
       "scryfallId": "b3c1a371-5ded-4a3a-bf96-503c4f1a665d",
       "effects": [
         "ManaFixing"
-      ]
-    },
-    "ef5d7b38-b782-4fb0-b6cd-3da36995ab39": {
-      "name": "Isolinear Processor",
-      "rating": 4,
-      "scryfallId": "8c1a2c13-5e36-4707-9d90-18c2e58a2b26",
-      "effects": [
-        "Ramp",
-        "Filter"
       ]
     },
     "f976a244-1240-4430-9182-bb8d6d932ea0": {
@@ -13769,15 +13770,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-10-23T09:20:48.6926481+00:00"
-    },
-    "e2ad4b4d-d5fe-4a64-9b40-296c8fc8bcce": {
-      "name": "Jeweled Amulet",
-      "rating": 3,
-      "scryfallId": "34f7bad2-d28f-42d2-9246-fe3545ef49a7",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-09-05T10:34:52.303538+00:00"
     },
     "c6655e05-9e31-4a74-a97d-1eeb473fe900": {
       "name": "Jill, Shiva's Dominant // Shiva, Warden of Ice",
@@ -14489,6 +14481,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-10-26T20:44:08.0323322+00:00"
+    },
+    "1593ea18-2f2f-4ab4-83fb-6ccc0bec8a90": {
+      "name": "Kodama's Reach",
+      "rating": 5,
+      "scryfallId": "85d207ac-0680-47ef-85d9-4323c1321d6f",
+      "effects": [
+        "Ramp",
+        "ManaFixing"
+      ]
     },
     "fe8c2b7e-f80d-4acb-a976-edcf436a78a9": {
       "name": "Kogla and Yidaro",
@@ -15216,7 +15217,7 @@
     },
     "b7d4b7dd-fbb1-4ca3-875f-ef13a95e66ad": {
       "name": "Liquimetal Torque",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "13c6101a-da40-4785-8ccb-4e779bbbdb55",
       "effects": [
         "Ramp"
@@ -15628,15 +15629,6 @@
       ],
       "reviewedAt": "2026-11-11T19:26:42.0981668+00:00"
     },
-    "64ebdd6f-acde-4aab-a86b-2798bad5f70c": {
-      "name": "Machine God's Effigy",
-      "rating": 3,
-      "scryfallId": "637f69c2-ba24-42d1-9345-8ebdb04b6904",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-10-23T09:48:24.934741+00:00"
-    },
     "37069c66-c17a-40ac-80f4-14ef49d18008": {
       "name": "Machine Over Matter",
       "rating": 3,
@@ -15845,24 +15837,6 @@
       ],
       "reviewedAt": "2026-09-04T14:33:18.5489093+00:00"
     },
-    "97159138-c34b-416e-b079-5c952383a243": {
-      "name": "Mana Flare",
-      "rating": 3,
-      "scryfallId": "7fb99a26-beeb-4aca-bb02-b2d2ce0595f9",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-09-04T14:13:59.9526098+00:00"
-    },
-    "0844f4e6-2b98-4d09-a5c5-92f0a3b6a517": {
-      "name": "Mana Geode",
-      "rating": 3,
-      "scryfallId": "17315a12-a7f8-45ba-ac3b-a62c789e75d0",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-11-28T12:32:27.9373105+00:00"
-    },
     "c61fe162-2202-4e56-9ba0-393547f9875f": {
       "name": "Mana Leak",
       "rating": 4,
@@ -15939,15 +15913,6 @@
       "status": "Token",
       "effects": [],
       "reviewedAt": "2026-10-20T16:21:02.9952519+00:00"
-    },
-    "11a46cb6-ab01-4630-9541-782db2ef3b91": {
-      "name": "Map the Frontier",
-      "rating": 3,
-      "scryfallId": "165f4428-e1a1-477d-bd90-138189e88163",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-11-10T08:17:43.0282206+00:00"
     },
     "013e4281-4e3e-47c2-ac9a-f570668bcb16": {
       "name": "Maraleaf Pixie",
@@ -16301,15 +16266,6 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-10-06T14:36:15.8387441+00:00"
-    },
-    "db4907f3-4071-47c4-9329-96b4813435be": {
-      "name": "Migration Path",
-      "rating": 3,
-      "scryfallId": "d345ca63-16a3-4988-93f5-d0e00e8d6ab0",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-11-15T21:08:04.2131441+00:00"
     },
     "ee524e82-35c4-4cae-b65e-3e147eac2927": {
       "name": "Mila, Crafty Companion // Lukka, Wayward Bonder",
@@ -16950,15 +16906,6 @@
         "Ramp"
       ],
       "reviewedAt": "2026-09-02T08:53:01.0839614+00:00"
-    },
-    "cc319819-68f9-4c1e-8d60-25a5e3e50669": {
-      "name": "Mox Tantalite",
-      "rating": 3,
-      "scryfallId": "dcd05b01-dc73-4dd2-970a-32ec6e153c86",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-10-20T19:55:39.7954375+00:00"
     },
     "1e825298-7c99-40cc-81c9-280cc7ed98d3": {
       "name": "Mu Yanling, Sky Dancer",
@@ -17615,7 +17562,7 @@
     },
     "f3f10173-fead-48a2-9726-a4e7efec3951": {
       "name": "Noble's Purse",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "be533558-3b16-4df0-a0ca-faa1ebf2e641",
       "effects": [
         "Ramp",
@@ -17860,7 +17807,7 @@
     },
     "92a5e50d-8477-4654-9c1b-219e4fe3c5ab": {
       "name": "Obsidian Obelisk",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "2dcf9804-ccd6-4a03-90ca-088388800e7f",
       "effects": [
         "Ramp"
@@ -18113,6 +18060,16 @@
         "Filter"
       ],
       "reviewedAt": "2026-11-28T14:03:15.6575166+00:00"
+    },
+    "8b067e44-2001-4b49-aa4a-2c86f8929751": {
+      "name": "Omenpath Journey",
+      "rating": 3,
+      "scryfallId": "c49c9b72-61c0-4e3a-a3a6-994b149398a9",
+      "effects": [
+        "Ramp",
+        "Tutor"
+      ],
+      "reviewedAt": "2026-11-10T08:13:08.3843691+00:00"
     },
     "26445dc7-8363-4205-aee8-1cafeb4ba4c0": {
       "name": "Omnath, Locus of All",
@@ -18494,6 +18451,14 @@
         "ManaFixing"
       ]
     },
+    "e6ccebf4-f4f0-404f-a634-4d751ef9c8aa": {
+      "name": "Overgrowth",
+      "rating": 3,
+      "scryfallId": "bb9179f5-c3e0-4499-9cfb-6cb7e8329a59",
+      "effects": [
+        "Ramp"
+      ]
+    },
     "571cb4b6-b4e5-40a2-a970-42c1ab65c8a9": {
       "name": "Overkill",
       "rating": 3,
@@ -18660,7 +18625,7 @@
     },
     "e119869d-1f66-402b-8251-d351965cf0d3": {
       "name": "Paradise Druid",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "6ed8d9e7-cdad-450d-8329-fa653d387a63",
       "effects": [
         "Ramp"
@@ -18714,15 +18679,6 @@
         "Pacify"
       ],
       "reviewedAt": "2026-11-27T11:18:42.5382022+00:00"
-    },
-    "85ccae95-92c4-41ff-96fd-dcb515dc568e": {
-      "name": "Path of the Animist",
-      "rating": 3,
-      "scryfallId": "daf5fe01-6f27-4a78-bff0-0bfbb1bbd49f",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-10-06T14:40:17.7586063+00:00"
     },
     "602f3203-91ae-423c-8a19-c6c1a5034f27": {
       "name": "Path of the Enigma",
@@ -19182,14 +19138,6 @@
       ],
       "reviewedAt": "2026-10-26T21:08:08.711485+00:00"
     },
-    "9e62f30d-3130-416e-b459-48b5f71f8be9": {
-      "name": "Pillar of Origins",
-      "rating": 4,
-      "scryfallId": "f888facd-e462-4794-a774-d765d1a1edfd",
-      "effects": [
-        "Ramp"
-      ]
-    },
     "961e3023-39ea-4141-99b6-738280a2815d": {
       "name": "Pinecone Strike",
       "rating": 3,
@@ -19256,7 +19204,7 @@
     },
     "4f14bf38-13ec-461d-8a1b-340843b5d95d": {
       "name": "Planar Atlas",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "909b15e4-c6c8-44bf-a993-13a97de40e36",
       "effects": [
         "Ramp",
@@ -20654,15 +20602,6 @@
         "ManaFixing"
       ]
     },
-    "14bc29ee-4f84-4e62-8ede-5741b99414c9": {
-      "name": "Reach the Horizon",
-      "rating": 3,
-      "scryfallId": "c25960e0-5779-4e20-89f3-03950ad9d91c",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-09-10T13:23:33.376391+00:00"
-    },
     "504d5c29-7c37-4c31-8549-2a49eeef74c8": {
       "name": "Reality Ripple",
       "rating": 3,
@@ -21687,7 +21626,7 @@
     },
     "cf2355f3-11d2-4b03-b663-9fad6b07e4b2": {
       "name": "Roamer's Routine",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "fb8c2d5c-ba0c-4d50-8898-5c6574b1e974",
       "effects": [
         "Ramp"
@@ -23884,14 +23823,6 @@
       ],
       "reviewedAt": "2026-10-26T20:41:18.9931699+00:00"
     },
-    "376c9d3f-21d3-4251-bb6a-026fa9e1b0e1": {
-      "name": "Skyshroud Claim",
-      "rating": 3,
-      "scryfallId": "cf3e09ff-c917-4c0c-8ddb-e152b4b0b82c",
-      "effects": [
-        "Ramp"
-      ]
-    },
     "862798c6-1c38-4bb9-b4a1-3ef1fcf8f7f7": {
       "name": "Skystrike Officer",
       "rating": 4,
@@ -24198,7 +24129,7 @@
     },
     "cb377c27-39a6-42b4-8c89-80a9a2350e81": {
       "name": "Solar Transformer",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "b87315b3-d3a3-4eef-8a20-90587b36f551",
       "effects": [
         "Ramp"
@@ -24551,7 +24482,7 @@
     },
     "7c709413-dacf-48af-8ac9-8f61b2699bf1": {
       "name": "Sphere of the Suns",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "7a2c0735-1816-489b-9793-89d1060d78f7",
       "effects": [
         "Ramp"
@@ -26661,7 +26592,7 @@
     },
     "74868bc0-6081-4f46-a2c6-9521cd5465aa": {
       "name": "Tender Wildguide",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "6b8bfa91-adb0-4596-8c16-d8bb64fdb26d",
       "effects": [
         "Ramp"
@@ -27119,7 +27050,7 @@
     },
     "8c89ba89-9bb3-4609-873c-6f5a961733ce": {
       "name": "The Irencrag",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "8051c5ec-54a6-45a8-8945-fb93c5feaa39",
       "effects": [
         "Ramp"
@@ -27610,7 +27541,7 @@
     },
     "a699c663-8131-4045-9265-a83e86609374": {
       "name": "Thran Dynamo",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "3f0c9dee-fab5-4522-9821-343f84b0c8ab",
       "effects": [
         "Ramp"
@@ -27647,7 +27578,7 @@
     },
     "1b882a0e-0ede-4d1a-bd1a-9b7cffbcde8e": {
       "name": "Three Visits",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "306d22ae-657e-4b52-8cd9-6fc3df9e8376",
       "effects": [
         "Ramp"
@@ -29527,16 +29458,6 @@
       "effects": [],
       "reviewedAt": "2026-10-06T14:21:52.8835989+00:00"
     },
-    "8ba2a7ad-a09b-4f52-9c76-c70510dc4feb": {
-      "name": "Vastwood Surge",
-      "rating": 3,
-      "scryfallId": "6974363c-0d0d-4270-a25e-ab84b0c03f4e",
-      "effects": [
-        "Ramp",
-        "Buff"
-      ],
-      "reviewedAt": "2026-11-15T21:01:16.8563943+00:00"
-    },
     "80e5d768-cc1f-48f8-b0fe-ed974e4d1a56": {
       "name": "Vault Plunderer",
       "rating": 3,
@@ -30223,6 +30144,15 @@
         "Filter"
       ],
       "reviewedAt": "2026-11-13T13:54:43.004009+00:00"
+    },
+    "9d14c7bd-7802-401c-b02b-c7f3c51b007f": {
+      "name": "Wandertale Mentor",
+      "rating": 3,
+      "scryfallId": "8c399a55-d02e-41ed-b827-8784b738c118",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-12T10:25:01.5034023+00:00"
     },
     "13bf8103-3db3-4ee6-a6bb-441aabfd9e41": {
       "name": "Warden of the Grove",

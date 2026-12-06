@@ -1666,15 +1666,6 @@
       ],
       "reviewedAt": "2026-11-12T07:59:50.8851161+00:00"
     },
-    "e05029b4-552d-4691-a5c4-885284fb1636": {
-      "name": "Cartographer's Survey",
-      "rating": 2,
-      "scryfallId": "b9a41cfc-f329-4e69-a785-835f69c7d2ba",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-11-13T11:42:43.6458047+00:00"
-    },
     "2380fd04-6d19-4f5a-8a9e-c17d9ae09fb6": {
       "name": "Case of the Locked Hothouse",
       "rating": 2,
@@ -3320,14 +3311,6 @@
       ],
       "reviewedAt": "2026-10-20T19:47:28.754321+00:00"
     },
-    "0a79237e-0811-4a8a-bd4d-db3ca91bff22": {
-      "name": "Everflowing Chalice",
-      "rating": 2,
-      "scryfallId": "1fdcc0c3-4029-4fc3-a486-5d7f45c910bd",
-      "effects": [
-        "Ramp"
-      ]
-    },
     "a3468804-26ad-4919-b030-a1906a7029e8": {
       "name": "Evidence Examiner",
       "rating": 2,
@@ -3370,6 +3353,14 @@
       ],
       "reviewedAt": "2026-09-04T14:57:12.80964+00:00"
     },
+    "b8f566ea-8283-4afa-9ac8-737e26419283": {
+      "name": "Explore",
+      "rating": 2,
+      "scryfallId": "d8f81e8a-e309-4bac-81de-326756cd8901",
+      "effects": [
+        "Ramp"
+      ]
+    },
     "30d79f61-f9d9-441a-b600-83721af8553b": {
       "name": "Explosive Singularity",
       "rating": 2,
@@ -3379,6 +3370,14 @@
         "Burn"
       ],
       "reviewedAt": "2026-10-11T19:48:48.5809731+00:00"
+    },
+    "a0abd957-01a0-4aa9-8fc8-0e6840d21606": {
+      "name": "Explosive Vegetation",
+      "rating": 2,
+      "scryfallId": "da6efd31-ab5e-46ff-80d2-9382438e302c",
+      "effects": [
+        "Ramp"
+      ]
     },
     "4b1fee86-360d-41d8-9238-eff216376732": {
       "name": "Expunge",
@@ -4095,6 +4094,16 @@
       ],
       "reviewedAt": "2026-11-03T10:54:29.6103445+00:00"
     },
+    "bb86849c-fdec-4ca5-a8c0-ed682d921759": {
+      "name": "Genesis Device",
+      "rating": 2,
+      "scryfallId": "6a5b94ba-ac1f-478e-981f-7dfc31ad02f9",
+      "effects": [
+        "Ramp",
+        "Tutor"
+      ],
+      "reviewedAt": "2026-11-29T10:44:39.5650144+00:00"
+    },
     "01591d42-4ef8-471d-beda-d31186bba6a6": {
       "name": "Gerrard's Hourglass Pendant",
       "rating": 2,
@@ -4480,6 +4489,15 @@
         "Removal"
       ]
     },
+    "34bcc217-dd91-45a0-90d7-a94d02f1f317": {
+      "name": "Growth Spiral",
+      "rating": 2,
+      "scryfallId": "7c77a6b1-ef06-4da5-8e86-a5204216cb77",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-11T19:57:43.5400113+00:00"
+    },
     "80911151-1e72-4d10-b00a-9fcff2dd131a": {
       "name": "Gruul Cluestone",
       "rating": 2,
@@ -4589,16 +4607,6 @@
         "Removal"
       ],
       "reviewedAt": "2026-10-20T19:25:56.5646982+00:00"
-    },
-    "49f92c0b-16ac-4cf0-8ec3-e3638990ee75": {
-      "name": "Haunted Screen",
-      "rating": 2,
-      "scryfallId": "5e7d552f-a7ac-4a49-a582-9d378137005f",
-      "effects": [
-        "Tokens",
-        "Ramp"
-      ],
-      "reviewedAt": "2026-09-23T13:04:02.8983272+00:00"
     },
     "c96ed5b2-6286-4f54-becb-c07f54335e63": {
       "name": "Haunting Imitation",
@@ -4915,15 +4923,6 @@
       ],
       "reviewedAt": "2026-09-11T21:59:40.1795742+00:00"
     },
-    "81b06e8d-ed30-4f90-b729-0aa93b0d870f": {
-      "name": "Ichor Elixir",
-      "rating": 2,
-      "scryfallId": "5ff34beb-9a69-4e15-91d3-be2100b73797",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-10-09T12:05:14.0454744+00:00"
-    },
     "915aa871-4c5e-4799-9a07-d7b855df4e7a": {
       "name": "Ignite the Future",
       "rating": 2,
@@ -5140,15 +5139,6 @@
       ],
       "reviewedAt": "2026-09-29T14:31:57.9828333+00:00"
     },
-    "d6026309-aae9-43e7-938b-69db7af7139c": {
-      "name": "Intrepid Paleontologist",
-      "rating": 2,
-      "scryfallId": "871a164a-0fe6-480e-a1be-cbffce884bd3",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-10-06T21:12:17.9679909+00:00"
-    },
     "60e36f86-e284-468e-8073-07f19a3ed65e": {
       "name": "Introduction to Annihilation",
       "rating": 2,
@@ -5225,6 +5215,15 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-10-09T13:19:14.0554998+00:00"
+    },
+    "4b1874af-4ea5-4e22-a4d4-e718d75fe95e": {
+      "name": "Invasion of Zendikar // Awakened Skyclave",
+      "rating": 2,
+      "scryfallId": "8fed056f-a8f5-41ec-a7d2-a80a238872d1",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-10-06T18:29:25.0250729+00:00"
     },
     "22e0e822-c4aa-4ec1-b7e4-0c1c869ef71b": {
       "name": "Investigator's Journal",
@@ -5881,6 +5880,15 @@
       "effects": [],
       "reviewedAt": "2026-11-05T09:57:36.966015+00:00"
     },
+    "b3f3d55c-a3f6-441b-a380-60c0734dc514": {
+      "name": "Larval Scoutlander",
+      "rating": 2,
+      "scryfallId": "d6083f43-58dc-46fc-aeff-347b1080417b",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-11T15:04:16.3110586+00:00"
+    },
     "a82c3860-4dd6-4ffd-aa8f-ab8df687db6c": {
       "name": "Last Gasp",
       "rating": 2,
@@ -6126,14 +6134,6 @@
       ],
       "reviewedAt": "2026-09-11T21:56:48.8490014+00:00"
     },
-    "04cf02dc-f053-414e-87d8-1537f25bcbf4": {
-      "name": "Lotus Bloom",
-      "rating": 2,
-      "scryfallId": "73127ee0-9a0c-48fa-9c60-b4c600ace8f7",
-      "effects": [
-        "Ramp"
-      ]
-    },
     "134d5b82-7940-4b33-a922-7f9d1f403e50": {
       "name": "Lotus Field",
       "rating": 2,
@@ -6206,6 +6206,15 @@
       ],
       "reviewedAt": "2026-09-29T14:29:29.7299345+00:00"
     },
+    "7e60a641-1f2d-45ff-b3f2-d389be938b22": {
+      "name": "Lumbering Worldwagon",
+      "rating": 2,
+      "scryfallId": "9f989c59-7b2a-4036-9ea2-cd0c7e85c15b",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-11T12:24:06.6339816+00:00"
+    },
     "3aa0cda4-fb2d-4fd4-84f6-482089a85547": {
       "name": "Lumen-Class Frigate",
       "rating": 2,
@@ -6267,6 +6276,15 @@
       "scryfallId": "86a3866e-68a8-402c-baf0-1908e98e3995",
       "effects": [],
       "reviewedAt": "2026-11-28T14:23:54.8059878+00:00"
+    },
+    "64ebdd6f-acde-4aab-a86b-2798bad5f70c": {
+      "name": "Machine God's Effigy",
+      "rating": 2,
+      "scryfallId": "637f69c2-ba24-42d1-9345-8ebdb04b6904",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-10-23T09:48:24.934741+00:00"
     },
     "2da7f1b7-316b-4e8e-9fa3-5880b258d601": {
       "name": "Magmatic Sinkhole",
@@ -6349,6 +6367,15 @@
       "scryfallId": "3a97f019-5ad9-4520-ba79-2c9b259748d9",
       "effects": []
     },
+    "0844f4e6-2b98-4d09-a5c5-92f0a3b6a517": {
+      "name": "Mana Geode",
+      "rating": 2,
+      "scryfallId": "17315a12-a7f8-45ba-ac3b-a62c789e75d0",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-28T12:32:27.9373105+00:00"
+    },
     "cbcb6d9a-6ae5-4bcd-8013-2b657553764a": {
       "name": "Mangara, the Diplomat",
       "rating": 2,
@@ -6357,6 +6384,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-13T22:45:54.5524905+00:00"
+    },
+    "11a46cb6-ab01-4630-9541-782db2ef3b91": {
+      "name": "Map the Frontier",
+      "rating": 2,
+      "scryfallId": "165f4428-e1a1-477d-bd90-138189e88163",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-10T08:17:43.0282206+00:00"
     },
     "8745b061-d5c6-46c1-a3fc-4d71d717f19e": {
       "name": "Marauding Knight",
@@ -6567,6 +6603,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-09-25T08:17:00.3380404+00:00"
+    },
+    "db4907f3-4071-47c4-9329-96b4813435be": {
+      "name": "Migration Path",
+      "rating": 2,
+      "scryfallId": "d345ca63-16a3-4988-93f5-d0e00e8d6ab0",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-15T21:08:04.2131441+00:00"
     },
     "fb7070ab-c234-4d54-8cdc-caf106bf24a6": {
       "name": "Mild-Mannered Librarian",
@@ -7313,16 +7358,6 @@
       ],
       "reviewedAt": "2026-09-11T21:55:07.330717+00:00"
     },
-    "8b067e44-2001-4b49-aa4a-2c86f8929751": {
-      "name": "Omenpath Journey",
-      "rating": 2,
-      "scryfallId": "c49c9b72-61c0-4e3a-a3a6-994b149398a9",
-      "effects": [
-        "Ramp",
-        "Tutor"
-      ],
-      "reviewedAt": "2026-11-10T08:13:08.3843691+00:00"
-    },
     "0aa2ab46-c5ad-462b-b441-dbbc4b2c3532": {
       "name": "Omnivorous Flytrap",
       "rating": 2,
@@ -7480,23 +7515,6 @@
       ],
       "reviewedAt": "2026-10-26T21:17:52.5989667+00:00"
     },
-    "5146b291-1170-481f-a4b9-709dd5c4b09c": {
-      "name": "Overgrown Zealot",
-      "rating": 2,
-      "scryfallId": "96d68d29-499a-4864-be18-bd98fda0d173",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-09-23T13:04:26.2067934+00:00"
-    },
-    "e6ccebf4-f4f0-404f-a634-4d751ef9c8aa": {
-      "name": "Overgrowth",
-      "rating": 2,
-      "scryfallId": "bb9179f5-c3e0-4499-9cfb-6cb7e8329a59",
-      "effects": [
-        "Ramp"
-      ]
-    },
     "ed4cd3a1-688b-4c05-948d-39d3336e00c0": {
       "name": "Oversold Cemetery",
       "rating": 2,
@@ -7630,6 +7648,15 @@
       ],
       "reviewedAt": "2026-11-11T20:56:58.8138754+00:00"
     },
+    "85ccae95-92c4-41ff-96fd-dcb515dc568e": {
+      "name": "Path of the Animist",
+      "rating": 2,
+      "scryfallId": "daf5fe01-6f27-4a78-bff0-0bfbb1bbd49f",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-10-06T14:40:17.7586063+00:00"
+    },
     "71da5acb-78bc-453a-ae28-d22faa5a4e43": {
       "name": "Pay No Heed",
       "rating": 2,
@@ -7728,16 +7755,6 @@
         "Tokens"
       ],
       "reviewedAt": "2026-11-13T22:47:32.0082838+00:00"
-    },
-    "b85d54e9-4f21-4440-9fd4-7b73b560c99d": {
-      "name": "Phyrexian Atlas",
-      "rating": 2,
-      "scryfallId": "b5adb509-6ad3-4838-925d-1cafa926b83a",
-      "effects": [
-        "Ramp",
-        "Burn"
-      ],
-      "reviewedAt": "2026-10-06T14:41:33.3995846+00:00"
     },
     "4c77de57-29fd-45ba-b2c7-eef231c6b7c7": {
       "name": "Phyrexian Censor",
@@ -7888,6 +7905,14 @@
         "Tokens"
       ],
       "reviewedAt": "2026-11-11T20:58:48.0950761+00:00"
+    },
+    "3cbdf37b-7fe3-4791-b33c-8591158b0ce5": {
+      "name": "Primal Growth",
+      "rating": 2,
+      "scryfallId": "1d4a3c83-faaa-4dd9-9349-abcaf09cc7a8",
+      "effects": [
+        "Ramp"
+      ]
     },
     "5e961d15-5972-4e4b-9385-1cd7cd7c6bbe": {
       "name": "Prodigal Sorcerer",
@@ -8233,6 +8258,15 @@
       ],
       "reviewedAt": "2026-09-12T10:44:00.3375549+00:00"
     },
+    "14bc29ee-4f84-4e62-8ede-5741b99414c9": {
+      "name": "Reach the Horizon",
+      "rating": 2,
+      "scryfallId": "c25960e0-5779-4e20-89f3-03950ad9d91c",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-10T13:23:33.376391+00:00"
+    },
     "80c663a5-2794-4748-b47a-34352fb2112f": {
       "name": "Reaping the Graves",
       "rating": 2,
@@ -8491,6 +8525,16 @@
         "Buff"
       ],
       "reviewedAt": "2026-11-10T17:50:28.4501487+00:00"
+    },
+    "d37e595f-afe7-4ad9-87db-b9ceb3f435e8": {
+      "name": "Ring of the Lucii",
+      "rating": 2,
+      "scryfallId": "75761f1e-9449-4c58-8265-8abac71dafc1",
+      "effects": [
+        "Ramp",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-09-11T10:22:09.9754498+00:00"
     },
     "f89de40f-52d3-44b1-8faa-6ddaa32880d0": {
       "name": "Rith, Liberated Primeval",
@@ -9394,6 +9438,14 @@
       "effects": [],
       "reviewedAt": "2026-09-25T10:18:55.8252414+00:00"
     },
+    "376c9d3f-21d3-4251-bb6a-026fa9e1b0e1": {
+      "name": "Skyshroud Claim",
+      "rating": 2,
+      "scryfallId": "cf3e09ff-c917-4c0c-8ddb-e152b4b0b82c",
+      "effects": [
+        "Ramp"
+      ]
+    },
     "58aac732-3f03-4551-a684-6cb0e3b31c09": {
       "name": "Skyway Robber",
       "rating": 2,
@@ -9713,6 +9765,14 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-10-10T19:10:46.7330879+00:00"
+    },
+    "852bd598-6e48-43c8-9211-740ae9e0c42e": {
+      "name": "Spoils of Victory",
+      "rating": 2,
+      "scryfallId": "54ed2d85-0e28-40d1-bd44-d36caa0d4e31",
+      "effects": [
+        "Ramp"
+      ]
     },
     "2e7c3881-6fa6-4fd2-ae86-9e3a0fcecdbd": {
       "name": "Sporeweb Weaver",
@@ -10507,6 +10567,18 @@
       ],
       "reviewedAt": "2026-10-22T14:40:21.3116865+00:00"
     },
+    "e41e8754-028c-4399-b530-de9e134d04b0": {
+      "name": "The Legend of Kyoshi // Avatar Kyoshi",
+      "rating": 2,
+      "scryfallId": "4887ce64-7c98-4bd7-95db-0c43ab71cc6e",
+      "effects": [
+        "Tokens",
+        "Ramp",
+        "CardAdvantage",
+        "Protection"
+      ],
+      "reviewedAt": "2026-09-29T09:19:57.8132189+00:00"
+    },
     "58678469-77e5-4c1b-88d6-5e6642b0c8ca": {
       "name": "The Mana Rig",
       "rating": 2,
@@ -10752,6 +10824,15 @@
       "scryfallId": "da05bca9-a756-4492-b085-221daa384a93",
       "effects": [],
       "reviewedAt": "2026-10-06T14:18:16.9172888+00:00"
+    },
+    "fec77e0a-433e-4d32-9260-e26a37f6ad23": {
+      "name": "Timeless Lotus",
+      "rating": 2,
+      "scryfallId": "6f566387-3342-4325-ba4c-eee7626072ac",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-10-22T22:48:18.3947317+00:00"
     },
     "254878f0-be90-4653-a395-0c41258fceaf": {
       "name": "Tinker",
@@ -11339,6 +11420,16 @@
       ],
       "reviewedAt": "2026-11-10T18:25:48.3835315+00:00"
     },
+    "8ba2a7ad-a09b-4f52-9c76-c70510dc4feb": {
+      "name": "Vastwood Surge",
+      "rating": 2,
+      "scryfallId": "6974363c-0d0d-4270-a25e-ab84b0c03f4e",
+      "effects": [
+        "Ramp",
+        "Buff"
+      ],
+      "reviewedAt": "2026-11-15T21:01:16.8563943+00:00"
+    },
     "bc9d75e7-1f64-4376-8e19-f6622ffbeb28": {
       "name": "Vault 12: The Necropolis",
       "rating": 2,
@@ -11463,16 +11554,6 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-11-03T18:29:53.3401457+00:00"
-    },
-    "2e338e09-5758-4cc2-9143-21f050a28677": {
-      "name": "Viewpoint Synchronization",
-      "rating": 2,
-      "scryfallId": "b0f10999-c7c2-462e-bd75-e3710f7a3364",
-      "effects": [
-        "Ramp",
-        "ManaFixing"
-      ],
-      "reviewedAt": "2026-11-10T16:36:45.1420124+00:00"
     },
     "6824a6ed-37d0-4db5-b2d4-9c737d0c49f9": {
       "name": "Viper, Cruel Conspirator",
