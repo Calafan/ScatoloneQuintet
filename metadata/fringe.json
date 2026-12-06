@@ -5737,7 +5737,6 @@
       "rating": 1,
       "scryfallId": "77a2d9f6-0750-403d-879f-e3a98c36c3bb",
       "effects": [
-        "Filter",
         "Burn"
       ],
       "reviewedAt": "2026-11-27T11:30:06.3556718+00:00"
@@ -11589,7 +11588,7 @@
       "rating": 1,
       "scryfallId": "1f46aea3-ea00-46c4-b207-522ceeeae68b",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-09-08T06:44:17.7708766+00:00"
     },
@@ -12105,7 +12104,9 @@
       "name": "Bottomless Vault",
       "rating": 1,
       "scryfallId": "639ae988-d1d1-4ead-b0f8-47fc39eb64a0",
-      "effects": [],
+      "effects": [
+        "Ramp"
+      ],
       "reviewedAt": "2026-09-04T14:56:00.0976463+00:00"
     },
     "1654cab1-0697-4547-b1fe-2d0a61385199": {
@@ -17390,7 +17391,7 @@
       "rating": 1,
       "scryfallId": "42c9d49d-61eb-4f33-b06b-03bdd990efd0",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-12-06T22:12:44.6255672+00:00"
     },
@@ -17809,7 +17810,7 @@
       "rating": 1,
       "scryfallId": "22ebd5a3-fef8-4097-b038-89a6cb38227d",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-09-04T15:07:57.8364926+00:00"
     },
@@ -17818,7 +17819,7 @@
       "rating": 1,
       "scryfallId": "fa47b4cd-8da4-4544-b011-ba92b7009203",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-09-04T14:15:01.5524557+00:00"
     },
@@ -17827,7 +17828,7 @@
       "rating": 1,
       "scryfallId": "848b1a7f-e8ba-40b5-92b7-af1e963a0319",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-09-04T15:17:24.5111517+00:00"
     },
@@ -17836,7 +17837,7 @@
       "rating": 1,
       "scryfallId": "1ae32d20-b438-4f43-b603-e8f706ecfb03",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-09-04T15:16:19.3501104+00:00"
     },
@@ -17845,7 +17846,7 @@
       "rating": 1,
       "scryfallId": "b3dd94c5-42f6-4148-be6e-2a3a4226cc0e",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-09-04T15:16:13.0534072+00:00"
     },
@@ -17854,7 +17855,7 @@
       "rating": 1,
       "scryfallId": "49f29a3b-7136-496c-bc29-8808bfff0f82",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-09-08T10:54:41.7181733+00:00"
     },
@@ -17863,7 +17864,7 @@
       "rating": 1,
       "scryfallId": "92df19c9-e127-42d9-8dd2-7fa5a7095428",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-09-04T15:16:22.2782862+00:00"
     },
@@ -18016,6 +18017,7 @@
       "rating": 1,
       "scryfallId": "76e5ee8a-34e5-4a2e-a04e-9fcdc7e53dda",
       "effects": [
+        "Ramp",
         "Sacrifice"
       ],
       "reviewedAt": "2026-09-04T14:52:27.7524972+00:00"
@@ -21629,9 +21631,7 @@
       "name": "Crosswinds",
       "rating": 1,
       "scryfallId": "f182a85b-a119-46e2-8b8b-48b6758d9c39",
-      "effects": [
-        "Pacify"
-      ],
+      "effects": [],
       "reviewedAt": "2026-12-06T21:00:53.9425808+00:00"
     },
     "e1b74ef7-ab6b-4d40-8087-3f3a448b7e0a": {
@@ -25178,7 +25178,6 @@
       "rating": 1,
       "scryfallId": "53117fac-5bb0-4bc3-b9ec-f0453c38d7f8",
       "effects": [
-        "Filter",
         "Sacrifice"
       ],
       "reviewedAt": "2026-10-29T18:36:58.7175003+00:00"
@@ -29122,7 +29121,9 @@
       "name": "Dwarven Hold",
       "rating": 1,
       "scryfallId": "a3142ded-ff62-4817-aa54-75a7ea4498a6",
-      "effects": [],
+      "effects": [
+        "Ramp"
+      ],
       "reviewedAt": "2026-09-04T14:52:41.891663+00:00"
     },
     "5231a7d6-b6cf-4fa8-8da8-f0ecf023e054": {
@@ -44235,7 +44236,7 @@
       "rating": 1,
       "scryfallId": "5e236816-0c49-4b48-b18b-03add5a80d72",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-09-04T14:28:31.7068626+00:00"
     },
@@ -47328,7 +47329,8 @@
       "rating": 1,
       "scryfallId": "3efc0622-ac2c-4722-ba05-961cc98c5940",
       "effects": [
-        "Filter"
+        "CardAdvantage",
+        "ManaFixing"
       ],
       "reviewedAt": "2026-12-06T20:19:17.8147704+00:00"
     },
@@ -47506,9 +47508,7 @@
       "name": "Hesitation",
       "rating": 1,
       "scryfallId": "e3ce5dbc-3597-42e8-859a-cac105c8102e",
-      "effects": [
-        "Counter"
-      ],
+      "effects": [],
       "reviewedAt": "2026-12-06T20:54:19.9346241+00:00"
     },
     "8818bbf8-58ec-4070-a81a-c7ce248057ab": {
@@ -48240,7 +48240,9 @@
       "name": "Hollow Trees",
       "rating": 1,
       "scryfallId": "90845410-e09a-4753-ad4c-bf2b2f3c95ac",
-      "effects": [],
+      "effects": [
+        "Ramp"
+      ],
       "reviewedAt": "2026-09-04T14:42:15.6620062+00:00"
     },
     "18ca77d9-4740-4be4-913a-e21c9ed9e43f": {
@@ -49662,7 +49664,9 @@
       "name": "Icatian Store",
       "rating": 1,
       "scryfallId": "d7cd8d8c-52c7-402f-92e1-5e5866f2555a",
-      "effects": [],
+      "effects": [
+        "Ramp"
+      ],
       "reviewedAt": "2026-09-04T14:57:25.1716059+00:00"
     },
     "aa8b60b6-cf55-4aaa-9caa-2b17942d8269": {
@@ -52295,9 +52299,7 @@
       "name": "Invulnerability",
       "rating": 1,
       "scryfallId": "d66d1f00-e857-4bc3-a36d-a33669d281e9",
-      "effects": [
-        "Protection"
-      ],
+      "effects": [],
       "reviewedAt": "2026-09-08T10:27:54.5426535+00:00"
     },
     "af6e4c3e-0276-4f72-9a70-25868fe8bba5": {
@@ -70321,6 +70323,7 @@
       "rating": 1,
       "scryfallId": "18506777-cd69-42f6-99c9-cde9b0958868",
       "effects": [
+        "Wipe",
         "Bounce"
       ],
       "reviewedAt": "2026-12-06T20:10:41.5784173+00:00"
@@ -70954,7 +70957,7 @@
       "rating": 1,
       "scryfallId": "cf14de50-d123-400c-862e-2c95fd2aa23f",
       "effects": [
-        "Filter"
+        "CardAdvantage"
       ],
       "reviewedAt": "2026-12-06T20:50:23.1695626+00:00"
     },
@@ -74319,7 +74322,7 @@
       "rating": 1,
       "scryfallId": "b8d889a5-f6c7-410d-97f9-acf08b9091c8",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-09-05T10:32:16.8802804+00:00"
     },
@@ -77292,7 +77295,7 @@
       "rating": 1,
       "scryfallId": "8d4e3de4-f173-4bcc-a5fb-089eee7108d3",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-09-08T06:46:32.9251927+00:00"
     },
@@ -82837,9 +82840,7 @@
       "name": "Reverse Damage",
       "rating": 1,
       "scryfallId": "943baea8-b173-4863-a3ab-dd217d483cd9",
-      "effects": [
-        "Protection"
-      ],
+      "effects": [],
       "reviewedAt": "2026-09-04T14:09:31.2699014+00:00"
     },
     "c7076e2c-81f1-44ad-a4dd-45a01802d364": {
@@ -83200,7 +83201,7 @@
       "rating": 1,
       "scryfallId": "fed82843-2853-42d3-bcf6-b831032b7a69",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-09-08T12:41:01.8707068+00:00"
     },
@@ -85574,49 +85575,63 @@
       "name": "Rune of Protection: Artifacts",
       "rating": 1,
       "scryfallId": "e18cce33-92be-4189-9f99-cb47bd617fd2",
-      "effects": [],
+      "effects": [
+        "Pacify"
+      ],
       "reviewedAt": "2026-12-06T20:40:02.154831+00:00"
     },
     "b027302f-80c2-441d-a9fd-bbe64bf5cf8a": {
       "name": "Rune of Protection: Black",
       "rating": 1,
       "scryfallId": "3f69050b-c54d-43f2-8348-2801c365dc4c",
-      "effects": [],
+      "effects": [
+        "Pacify"
+      ],
       "reviewedAt": "2026-12-06T20:06:05.0460673+00:00"
     },
     "092dd5be-da62-4198-b7fa-0813f075047c": {
       "name": "Rune of Protection: Blue",
       "rating": 1,
       "scryfallId": "85f4ed3a-1851-49b1-baac-fdc8c00b6b71",
-      "effects": [],
+      "effects": [
+        "Pacify"
+      ],
       "reviewedAt": "2026-12-06T20:41:35.9457414+00:00"
     },
     "c7fca3f3-b48e-4ac5-be31-ce7ae3c7432c": {
       "name": "Rune of Protection: Green",
       "rating": 1,
       "scryfallId": "905712b2-3177-4935-bca1-6990439b8d78",
-      "effects": [],
+      "effects": [
+        "Pacify"
+      ],
       "reviewedAt": "2026-12-06T21:01:24.7875821+00:00"
     },
     "605dd1b5-8946-4bd0-b31b-e99bf63a1bc4": {
       "name": "Rune of Protection: Lands",
       "rating": 1,
       "scryfallId": "4e874700-8002-41e7-8861-b4ce29ba6d9e",
-      "effects": [],
+      "effects": [
+        "Pacify"
+      ],
       "reviewedAt": "2026-12-06T21:01:57.8633323+00:00"
     },
     "9b3f6b29-675a-4153-9582-03318851b20e": {
       "name": "Rune of Protection: Red",
       "rating": 1,
       "scryfallId": "2916023b-cf67-443f-9ac7-f03313f9d3b7",
-      "effects": [],
+      "effects": [
+        "Pacify"
+      ],
       "reviewedAt": "2026-12-06T20:46:54.217301+00:00"
     },
     "6f214a42-e38f-4923-8afc-832efdde7975": {
       "name": "Rune of Protection: White",
       "rating": 1,
       "scryfallId": "6408417e-aca3-43f3-9eea-fed5a402d8ab",
-      "effects": [],
+      "effects": [
+        "Pacify"
+      ],
       "reviewedAt": "2026-12-06T20:18:05.7942192+00:00"
     },
     "94d57b98-0f96-43c6-bf04-441339c89063": {
@@ -86909,7 +86924,9 @@
       "name": "Sand Silos",
       "rating": 1,
       "scryfallId": "3f6f1fcb-d903-4a31-abab-40488569eef6",
-      "effects": [],
+      "effects": [
+        "Ramp"
+      ],
       "reviewedAt": "2026-09-04T14:54:19.2008563+00:00"
     },
     "40578245-2cb8-4a6a-aeff-2252719c2d1c": {
@@ -89129,7 +89146,7 @@
       "rating": 1,
       "scryfallId": "f8be4b6b-23a2-42d2-911d-fa14f7f5a95b",
       "effects": [
-        "Protection"
+        "Pacify"
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
@@ -91750,8 +91767,7 @@
       "rating": 1,
       "scryfallId": "54428999-a83d-40a5-9753-dfefdf705a9e",
       "effects": [
-        "Removal",
-        "Burn"
+        "Removal"
       ],
       "reviewedAt": "2026-12-06T20:52:25.4604779+00:00"
     },
