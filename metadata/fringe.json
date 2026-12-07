@@ -133,6 +133,13 @@
       ],
       "reviewedAt": "2026-09-11T10:20:22.8546362+00:00"
     },
+    "c1882cb4-f69e-441e-8871-743ed636cad0": {
+      "name": "Aarakocra Sneak",
+      "rating": 1,
+      "scryfallId": "2a83882c-3e03-4e85-aaac-97fa1d08a772",
+      "effects": [],
+      "reviewedAt": "2026-10-27T15:11:07.8121706+00:00"
+    },
     "1c385880-3eea-45c8-8e89-330ad8ad92b1": {
       "name": "Aardvark Sloth",
       "rating": 1,
@@ -322,6 +329,14 @@
       "rating": 1,
       "scryfallId": "137b701e-6140-463e-84b5-58d8a728df40",
       "effects": []
+    },
+    "d4d44264-b276-4bd7-8fbe-6af292b08773": {
+      "name": "Aboshan, Cephalid Emperor",
+      "rating": 1,
+      "scryfallId": "82db4a41-03e8-4f0c-946c-a98fc5c9f7c8",
+      "effects": [
+        "Pacify"
+      ]
     },
     "8a810017-06ac-4824-bc2f-a7d303d58ad7": {
       "name": "About Face",
@@ -2072,15 +2087,6 @@
       "effects": [],
       "reviewedAt": "2026-12-06T20:02:38.5199779+00:00"
     },
-    "cdc7356c-9621-4420-9fda-c8b91df0ec7c": {
-      "name": "Alchemax Slayer-Bots",
-      "rating": 1,
-      "scryfallId": "0c28edfe-8b30-41b6-889b-c42d5eca778b",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-09-11T21:31:05.5013814+00:00"
-    },
     "2844d274-cb60-46c1-a73b-e763c633e496": {
       "name": "Alchemist's Assistant",
       "rating": 1,
@@ -2320,16 +2326,6 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-10T15:04:53.4185066+00:00"
-    },
-    "f15460d9-0133-436c-b0fe-1661989124f0": {
-      "name": "All-Seeing Arbiter",
-      "rating": 1,
-      "scryfallId": "c832c0b8-aefa-459c-8de8-aa32400612cd",
-      "effects": [
-        "CardAdvantage",
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-22T09:19:06.4943625+00:00"
     },
     "664d982a-5cd8-4289-afb8-fa2e083042c9": {
       "name": "Allay",
@@ -6553,13 +6549,6 @@
       "scryfallId": "40ead30e-9f96-4fca-b619-fdc8d1b5e2e0",
       "effects": []
     },
-    "ba7aad10-6897-4e85-a976-1bf9282de5de": {
-      "name": "Aven Eternal",
-      "rating": 1,
-      "scryfallId": "fe479484-a827-4d3c-8e35-e905e4f6664a",
-      "effects": [],
-      "reviewedAt": "2026-11-28T12:47:08.8128666+00:00"
-    },
     "4591e1e5-5cac-4812-80e0-67c1237862d3": {
       "name": "Aven Farseer",
       "rating": 1,
@@ -9586,15 +9575,6 @@
       ],
       "reviewedAt": "2026-09-23T10:30:54.5557994+00:00"
     },
-    "fa85f9e6-69ff-4669-b70a-440aa7b16c97": {
-      "name": "Bilbo Baggins, Burglar // Take a Glance",
-      "rating": 1,
-      "scryfallId": "6a109b3e-9f5b-4625-abb7-6b992c10530b",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-11-28T14:56:45.1622394+00:00"
-    },
     "4c054431-3667-4e28-9d68-03b43447c35b": {
       "name": "Bilbo's Deadly Slice",
       "rating": 1,
@@ -9622,16 +9602,6 @@
         "Cheat"
       ],
       "reviewedAt": "2026-10-09T13:39:08.4140724+00:00"
-    },
-    "a73d9109-36e0-40ea-ab06-5c5f7eb4ac54": {
-      "name": "Bilbo, Luckwearer // Burglar's Plot",
-      "rating": 1,
-      "scryfallId": "8bff0aa6-16d9-4c83-b598-ef00a3b33d2c",
-      "effects": [
-        "Filter",
-        "Steal"
-      ],
-      "reviewedAt": "2026-11-29T11:00:08.6773445+00:00"
     },
     "2e7e3be5-04dd-4ff4-b121-3e65b3e00699": {
       "name": "Bilbo, Retired Burglar",
@@ -19015,15 +18985,6 @@
       ],
       "reviewedAt": "2026-11-11T20:14:09.1167497+00:00"
     },
-    "ae791b61-5825-4987-a8c2-80813758d3f7": {
-      "name": "Codecracker Hound",
-      "rating": 1,
-      "scryfallId": "6723b891-6013-4ec6-b439-2233d270dc48",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-09-11T15:01:11.7077905+00:00"
-    },
     "4388af80-118f-4bf4-8fd7-e68c58398ee8": {
       "name": "Codespell Cleric",
       "rating": 1,
@@ -19140,6 +19101,13 @@
         "Removal"
       ],
       "reviewedAt": "2026-09-08T10:45:03.2441545+00:00"
+    },
+    "2e18ee5b-cda3-428b-be91-939c410256ac": {
+      "name": "Cold Case Cracker",
+      "rating": 1,
+      "scryfallId": "f082111b-9b1c-4a25-8c5d-d6ef77533a9b",
+      "effects": [],
+      "reviewedAt": "2026-09-12T10:44:02.8516521+00:00"
     },
     "3dcbcf5e-bdbe-46b3-881e-5ac4030c6e38": {
       "name": "Cold Snap",
@@ -21448,15 +21416,6 @@
       ],
       "reviewedAt": "2026-10-06T07:22:00.370134+00:00"
     },
-    "5e238e67-00f2-4656-bf69-0115e47321a5": {
-      "name": "Crimestopper Sprite",
-      "rating": 1,
-      "scryfallId": "dc4ac597-38f0-48b5-ac2d-dfb0b169f834",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-09-12T10:29:40.2884426+00:00"
-    },
     "8a98f48d-a5e6-497f-ba9a-92af7b489871": {
       "name": "Criminal Enterprise",
       "rating": 1,
@@ -22844,6 +22803,15 @@
       "scryfallId": "cea2bb34-e328-44fb-918a-72208c9457e4",
       "effects": [],
       "reviewedAt": "2026-09-12T16:37:15.1005225+00:00"
+    },
+    "dc638413-c4f8-4f6a-a003-5ce8a10a8f94": {
+      "name": "Daggermaw Megalodon",
+      "rating": 1,
+      "scryfallId": "e72a38b9-29aa-4804-ab27-4c40321f0bc3",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-25T10:28:48.2514976+00:00"
     },
     "7c0ef3b7-b368-4a5b-8cbe-bf1f47610f74": {
       "name": "Daggersail Aeronaut",
@@ -45667,15 +45635,6 @@
       "effects": [],
       "reviewedAt": "2026-12-06T20:22:14.0344626+00:00"
     },
-    "7830f600-c7c7-48f8-8020-3493c5745eed": {
-      "name": "Hammerhead Tyrant",
-      "rating": 1,
-      "scryfallId": "87d4d694-c80e-435a-ba1b-f2f1949f91fc",
-      "effects": [
-        "Bounce"
-      ],
-      "reviewedAt": "2026-09-10T16:03:08.803015+00:00"
-    },
     "c7476beb-7923-4994-8476-bc69187ecb72": {
       "name": "Hammerheim",
       "rating": 1,
@@ -46036,15 +45995,6 @@
       "scryfallId": "bcdc68c9-f5f3-4c5b-80df-85508cf15f84",
       "effects": [],
       "reviewedAt": "2026-12-06T19:57:15.1673849+00:00"
-    },
-    "eb154ebb-d02f-405a-a557-3d5ec7648c42": {
-      "name": "Harrier Strix",
-      "rating": 1,
-      "scryfallId": "70ca61a9-8938-41bf-bd14-5759f4de6521",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-10-16T12:52:01.1574891+00:00"
     },
     "1fa272bf-8759-4750-b40b-8e2f6972d570": {
       "name": "Harsh Judgment",
@@ -49260,6 +49210,14 @@
       ],
       "reviewedAt": "2026-11-12T07:39:36.7430901+00:00"
     },
+    "d5978943-52fc-4b57-9c1c-d802ade1b014": {
+      "name": "Hunting Drake",
+      "rating": 1,
+      "scryfallId": "5b0293a9-48fe-4018-bd25-3e02c227a3dd",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "2f3fec87-3dd2-4e5d-835c-eae535da4ecb": {
       "name": "Hunting Grounds",
       "rating": 1,
@@ -50031,15 +49989,6 @@
         "Tutor"
       ],
       "reviewedAt": "2026-11-03T18:27:47.9233333+00:00"
-    },
-    "299ffd3a-29cf-4667-b191-dd30d09f799c": {
-      "name": "Illithid Harvester // Plant Tadpoles",
-      "rating": 1,
-      "scryfallId": "df9573a3-d013-4631-98ed-78418bf0bc78",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-10T19:44:03.7896504+00:00"
     },
     "f944c245-08ff-41a8-bdfc-7d21a6a63eae": {
       "name": "Illuminate",
@@ -56196,16 +56145,6 @@
       "scryfallId": "0535b69f-247d-49c9-97e1-d988700578ab",
       "effects": [],
       "reviewedAt": "2026-10-08T22:33:30.5303315+00:00"
-    },
-    "16414460-11ce-481d-ab54-6f0e0ea7d83d": {
-      "name": "Kitsa, Otterball Elite",
-      "rating": 1,
-      "scryfallId": "c8ff751a-ec64-41d5-b22c-2a483ad9a9b2",
-      "effects": [
-        "Filter",
-        "Redirect"
-      ],
-      "reviewedAt": "2026-09-23T12:47:35.1082865+00:00"
     },
     "1dbadf75-28cd-4525-8f51-9c53049b9b54": {
       "name": "Kitsune Ace",
@@ -70334,17 +70273,6 @@
       "effects": [],
       "reviewedAt": "2026-09-23T12:31:56.7519992+00:00"
     },
-    "aa5b06a4-90c3-45e7-ab83-cb5c96ded21d": {
-      "name": "Norman Osborn // Green Goblin",
-      "rating": 1,
-      "scryfallId": "d5c53af9-7150-4e78-8771-2de7980aa307",
-      "effects": [
-        "Ramp",
-        "CardAdvantage",
-        "Regrowth"
-      ],
-      "reviewedAt": "2026-09-29T09:20:33.4553662+00:00"
-    },
     "92c43ee1-0f7d-4993-8d3a-689cc87d7480": {
       "name": "Norn's Decree",
       "rating": 1,
@@ -71197,6 +71125,15 @@
       "scryfallId": "3fda8b66-fdf1-43e9-9d65-60b991348aac",
       "effects": [],
       "reviewedAt": "2026-10-23T09:33:26.7952948+00:00"
+    },
+    "65681a2a-8395-4390-845f-9be974994dcb": {
+      "name": "Octavia, Living Thesis",
+      "rating": 1,
+      "scryfallId": "eb5e63cc-eb4f-40c6-b298-99cb8fe8585f",
+      "effects": [
+        "Buff"
+      ],
+      "reviewedAt": "2026-11-13T13:37:54.671883+00:00"
     },
     "1cf7e5a0-cc8f-4bf7-9767-2f3bcae26339": {
       "name": "Octomancer",
@@ -75534,6 +75471,15 @@
       ],
       "reviewedAt": "2026-09-04T14:14:04.3758579+00:00"
     },
+    "09ea5508-78fd-4bbc-8395-38ec13202d9a": {
+      "name": "Pirated Copy",
+      "rating": 1,
+      "scryfallId": "8a0567fb-2b4f-4fa9-8dfe-df4e665a4c5c",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-23T09:32:44.1012169+00:00"
+    },
     "dcd13eab-7ed7-4e95-bdae-d140c1ff84df": {
       "name": "Piru, the Volatile",
       "rating": 1,
@@ -76802,13 +76748,6 @@
         "CardAdvantage"
       ]
     },
-    "e1c458ca-10f6-4da8-a93d-3adfb86fe97d": {
-      "name": "Preening Champion",
-      "rating": 1,
-      "scryfallId": "44178ece-af31-4a94-88bc-c9ce43bb4573",
-      "effects": [],
-      "reviewedAt": "2026-10-08T11:08:27.256708+00:00"
-    },
     "1d05d2d6-3ea1-4d8a-9f1c-6fc3f5e38ea9": {
       "name": "Preferred Selection",
       "rating": 1,
@@ -77918,13 +77857,6 @@
       "scryfallId": "ecd33152-e290-4505-addd-a8d08cefdddd",
       "effects": [],
       "reviewedAt": "2026-11-29T10:43:39.0762301+00:00"
-    },
-    "00187de2-bc48-4137-97d8-a9a0fafc76c1": {
-      "name": "Pteramander",
-      "rating": 1,
-      "scryfallId": "280f2a85-1900-460b-a768-164fc2dea636",
-      "effects": [],
-      "reviewedAt": "2026-11-11T18:59:46.9078406+00:00"
     },
     "b1412eda-e3a4-41b2-932e-795a0ba0f7f8": {
       "name": "PuPu UFO",
@@ -82255,6 +82187,15 @@
       "effects": [],
       "reviewedAt": "2026-11-11T19:50:52.9167287+00:00"
     },
+    "ba5055ce-6809-47a4-bee6-fb97a5b60f8a": {
+      "name": "Research Thief",
+      "rating": 1,
+      "scryfallId": "d0ef159d-657a-4566-b9e0-f545df230025",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-23T11:19:46.5278188+00:00"
+    },
     "71d6aa12-4888-458d-9dc8-9954b247a246": {
       "name": "Resentful Revelation",
       "rating": 1,
@@ -85032,15 +84973,6 @@
       ],
       "reviewedAt": "2026-10-09T12:22:20.8692273+00:00"
     },
-    "74224cce-c2ce-4456-8a97-3abbbb199385": {
-      "name": "Rowdy Snowballers",
-      "rating": 1,
-      "scryfallId": "17d71522-b133-4003-b787-0c742a2fd70e",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-09-11T13:32:11.9141764+00:00"
-    },
     "eb44f5eb-1c6a-49f0-9751-23d167bf8288": {
       "name": "Rowen",
       "rating": 1,
@@ -86246,6 +86178,13 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-10T15:05:50.0978721+00:00"
+    },
+    "6eaf5cdc-2843-4167-bd18-df4c2ac73ac0": {
+      "name": "Sage's Row Savant",
+      "rating": 1,
+      "scryfallId": "d573626b-e7fa-4c31-a3d4-b853adfe787e",
+      "effects": [],
+      "reviewedAt": "2026-11-11T19:27:45.6838539+00:00"
     },
     "d4c4c7d7-744a-4548-adad-a5fc4fb3f586": {
       "name": "Sagittars' Volley",
@@ -89880,13 +89819,6 @@
       "effects": [],
       "reviewedAt": "2026-09-04T13:16:02.112928+00:00"
     },
-    "dd520d83-297a-487f-b8f3-4997bbc056e0": {
-      "name": "Serendib Efreet",
-      "rating": 1,
-      "scryfallId": "cf56e862-3169-4f63-acd0-731080fa32f2",
-      "effects": [],
-      "reviewedAt": "2026-09-04T13:16:04.9856272+00:00"
-    },
     "f38b03dd-a200-48a6-ab65-fb2ac47456df": {
       "name": "Serene Heart",
       "rating": 1,
@@ -90124,15 +90056,6 @@
         "Removal"
       ],
       "reviewedAt": "2026-09-08T12:20:32.7930954+00:00"
-    },
-    "d52ecb32-26ed-484b-b1a7-ee47b66f0f94": {
-      "name": "Serum Sovereign",
-      "rating": 1,
-      "scryfallId": "70d562aa-8b49-40a3-a5c1-3af8afa98edc",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-10-08T11:11:49.898698+00:00"
     },
     "62a3f892-11cf-4064-8186-381ae0f9aa23": {
       "name": "Serum Tank",
@@ -91570,16 +91493,6 @@
       "effects": [],
       "reviewedAt": "2026-10-29T18:45:45.3974911+00:00"
     },
-    "c15cad77-e70f-42cc-a9f5-50e1fd8c9c96": {
-      "name": "Shoreline Looter",
-      "rating": 1,
-      "scryfallId": "d5bf8cf0-419a-4dc9-9342-aad55c1af05a",
-      "effects": [
-        "CardAdvantage",
-        "Filter"
-      ],
-      "reviewedAt": "2026-09-23T15:06:51.5745519+00:00"
-    },
     "79dcc432-e8f5-4f2b-bff8-5ae964714666": {
       "name": "Shoreline Raider",
       "rating": 1,
@@ -91925,15 +91838,6 @@
         "Steal"
       ],
       "reviewedAt": "2026-11-03T15:52:55.0143691+00:00"
-    },
-    "5b51958d-533a-45e4-aac1-3c157670978b": {
-      "name": "Sibsig Appraiser",
-      "rating": 1,
-      "scryfallId": "670c5b96-bac6-449b-a2bd-cb43750d3911",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-09-10T12:13:27.2096662+00:00"
     },
     "70718e4a-c3c2-4fcd-96f8-98cd7fee257c": {
       "name": "Sibylline Soothsayer",
@@ -92588,6 +92492,15 @@
       "scryfallId": "fc0474b7-3d32-49b4-80c7-822de6cdbfa6",
       "effects": [],
       "reviewedAt": "2026-09-10T13:20:40.7918334+00:00"
+    },
+    "dc81069b-b2cf-44b3-98fc-45bb24b815cb": {
+      "name": "Sindbad",
+      "rating": 1,
+      "scryfallId": "7b112a10-ac40-4353-bbdd-e5efd4546330",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-04T13:16:24.4334434+00:00"
     },
     "a605864a-f46f-4ebc-8e56-ce7322c918b0": {
       "name": "Sinew Dancer",
@@ -93693,6 +93606,15 @@
       "effects": [],
       "reviewedAt": "2026-11-13T13:54:11.6101127+00:00"
     },
+    "58aac732-3f03-4551-a684-6cb0e3b31c09": {
+      "name": "Skyway Robber",
+      "rating": 1,
+      "scryfallId": "7df5aaae-4fa6-4945-bdd4-577ff3235a7d",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-10-11T19:44:23.9957091+00:00"
+    },
     "8d907825-25f9-4b25-9fac-e0a207ed1797": {
       "name": "Skyway Sniper",
       "rating": 1,
@@ -94481,6 +94403,15 @@
       "effects": [
         "Buff"
       ]
+    },
+    "b0632f1b-14e5-4534-b2c5-af9d557fdcc0": {
+      "name": "Snaremaster Sprite",
+      "rating": 1,
+      "scryfallId": "eaa37390-5c32-46ae-89d1-c094c9aa01e5",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-10-06T14:15:20.8520786+00:00"
     },
     "0f63de7b-03f2-49ad-b217-88fe9c50d68a": {
       "name": "Snarespinner",
@@ -100431,6 +100362,16 @@
       ],
       "reviewedAt": "2026-10-06T07:13:14.7177511+00:00"
     },
+    "b38d1811-64d7-4a35-a86c-3291eecd8391": {
+      "name": "Summon: Leviathan",
+      "rating": 1,
+      "scryfallId": "ea7f26a9-b203-4ee7-88f1-3d9c77a25bcb",
+      "effects": [
+        "Bounce",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-11T22:05:31.91336+00:00"
+    },
     "aaf9e711-94e1-4869-81b0-baa6380ee873": {
       "name": "Summon: Primal Garuda",
       "rating": 1,
@@ -100439,6 +100380,16 @@
         "Removal"
       ],
       "reviewedAt": "2026-09-10T07:26:42.4164161+00:00"
+    },
+    "5846718c-7d31-4d2c-80a2-b1534e2aebc1": {
+      "name": "Summon: Shiva",
+      "rating": 1,
+      "scryfallId": "a80511f8-7cb1-4974-afde-8a5cebe13ad7",
+      "effects": [
+        "CardAdvantage",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-09-11T22:05:35.1391502+00:00"
     },
     "66ce0c60-f406-4ece-915f-675da4e8b16d": {
       "name": "Summon: Titan",
@@ -100488,6 +100439,15 @@
         "Filter"
       ],
       "reviewedAt": "2026-10-09T09:34:58.9101039+00:00"
+    },
+    "93b0185c-b86f-4137-bc6d-96212eee1708": {
+      "name": "Sun Ce, Young Conquerer",
+      "rating": 1,
+      "scryfallId": "16114a68-58d1-4aad-9b3a-890e9c84b253",
+      "effects": [
+        "Bounce"
+      ],
+      "reviewedAt": "2026-12-06T22:00:46.370645+00:00"
     },
     "cb8f5ee4-285a-4c37-adcb-514b3e4bdad3": {
       "name": "Sun Clasp",
@@ -105300,16 +105260,6 @@
       ],
       "reviewedAt": "2026-11-28T14:25:30.0620694+00:00"
     },
-    "bad27b43-7716-4ce1-82ba-2a6d437363e7": {
-      "name": "The Mechanist, Aerial Artisan",
-      "rating": 1,
-      "scryfallId": "b910851e-9332-4c83-a790-d379667cabfc",
-      "effects": [
-        "Tokens",
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-10-16T09:52:15.1534877+00:00"
-    },
     "ff2448d0-7a45-45be-bf02-19650f490b54": {
       "name": "The Meep",
       "rating": 1,
@@ -106756,15 +106706,6 @@
         "Sacrifice"
       ],
       "reviewedAt": "2026-10-10T19:34:12.7155203+00:00"
-    },
-    "bd575e82-99e7-44c7-ab93-d33f5678e1ad": {
-      "name": "Threadbind Clique // Rip the Seams",
-      "rating": 1,
-      "scryfallId": "dd6ed252-c262-4062-97ba-75c50d6b5579",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-10-06T14:14:44.7858686+00:00"
     },
     "5c104ac8-738a-4a9d-a68b-5706018d2061": {
       "name": "Threats Around Every Corner",
@@ -110201,15 +110142,6 @@
       "rating": 1,
       "scryfallId": "0dee69f8-cceb-41b9-a0ee-6b2ac9f4bad9",
       "effects": []
-    },
-    "781c9391-0322-40ad-8050-07151e2e6fc7": {
-      "name": "Tui and La, Moon and Ocean",
-      "rating": 1,
-      "scryfallId": "edf0d06a-4eef-40cb-951c-74d7e0ffae13",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-11T10:25:26.0881437+00:00"
     },
     "dab16c93-9788-46e0-9345-838ebeda8d54": {
       "name": "Tuinvale Guide",
@@ -113666,6 +113598,13 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-11-11T19:15:09.5234858+00:00"
+    },
+    "aeaccab9-3e2c-4a40-a483-52c4972b2014": {
+      "name": "Vesuvan Doppelganger",
+      "rating": 1,
+      "scryfallId": "768f3a05-bd06-4a23-b9f2-94f6e618fd9f",
+      "effects": [],
+      "reviewedAt": "2026-09-04T14:13:40.8572118+00:00"
     },
     "6058fab1-9878-42b7-93be-b0a5aa99bd6d": {
       "name": "Vesuvan Duplimancy",
@@ -120480,6 +120419,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-10-23T09:22:16.1126981+00:00"
+    },
+    "fff28b30-9903-4a0a-a723-31216abd457d": {
+      "name": "Young Blue Dragon // Sand Augury",
+      "rating": 1,
+      "scryfallId": "56b0f66b-dca9-4a01-9394-20a513c2b225",
+      "effects": [
+        "Filter"
+      ],
+      "reviewedAt": "2026-11-29T11:29:31.8809195+00:00"
     },
     "f24fc213-6341-482c-a056-946d0f1dd76b": {
       "name": "Young Deathclaws",
