@@ -95641,7 +95641,8 @@
       "rating": 1,
       "scryfallId": "520f5a03-ff5a-43ed-8f15-cf24596d60cd",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "ManaFixing"
       ],
       "reviewedAt": "2026-10-16T09:51:05.8294708+00:00"
     },
@@ -119419,6 +119420,7 @@
       "effects": [
         "Tokens",
         "Ramp",
+        "ManaFixing",
         "Regrowth"
       ],
       "reviewedAt": "2026-11-06T15:46:20.461817+00:00"
