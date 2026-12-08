@@ -11706,6 +11706,7 @@
       "rating": 0,
       "scryfallId": "184e0964-1e04-49f9-bb76-0a6e682c52f5",
       "effects": [
+        "Removal",
         "Protection"
       ]
     },
@@ -45405,6 +45406,7 @@
       "rating": 0,
       "scryfallId": "b6e1ec29-508f-4e5e-b601-79e27743bcea",
       "effects": [
+        "Removal",
         "Protection"
       ]
     },
@@ -65194,6 +65196,7 @@
       "rating": 0,
       "scryfallId": "c4580cc4-ee26-41d9-a81c-91505c9e2a99",
       "effects": [
+        "Removal",
         "Protection"
       ]
     },
@@ -70298,7 +70301,9 @@
       "name": "Savra, Queen of the Golgari",
       "rating": 0,
       "scryfallId": "15accf35-a174-4ba5-a633-cc46da848dbe",
-      "effects": []
+      "effects": [
+        "Removal"
+      ]
     },
     "e96a9f9a-9326-4f0b-98ad-23210c97299f": {
       "name": "Savvy Profiteer",
@@ -72922,6 +72927,7 @@
       "rating": 0,
       "scryfallId": "a1b922ce-c398-43d4-9f79-2d15f28eae2f",
       "effects": [
+        "Removal",
         "Sacrifice"
       ]
     },
@@ -82081,7 +82087,8 @@
       "rating": 0,
       "scryfallId": "45b24d47-633b-405d-935e-57ecb5b4fd35",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Removal"
       ]
     },
     "c9367dd3-1a50-4eae-993e-c055dc6c4dc5": {
