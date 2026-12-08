@@ -9281,7 +9281,8 @@
       "scryfallId": "8644c60f-7d06-4026-bcf3-df054701ca0a",
       "effects": [
         "Removal",
-        "Burn"
+        "Burn",
+        "ManaFixing"
       ]
     },
     "378a78d8-9001-4aa5-a66b-2aca27fa8180": {
@@ -23923,7 +23924,9 @@
       "name": "Elder Pine of Jukai",
       "rating": 0,
       "scryfallId": "51c3e47b-a788-46b7-bf15-1216692e637a",
-      "effects": []
+      "effects": [
+        "ManaFixing"
+      ]
     },
     "0431b67e-ce09-4009-ba5b-9fd41e6f1df4": {
       "name": "Elder of Laurels",
@@ -51644,7 +51647,9 @@
       "name": "Merfolk Wayfinder",
       "rating": 0,
       "scryfallId": "71ab86f3-aa75-40ce-a71e-90d40dad4bdc",
-      "effects": []
+      "effects": [
+        "ManaFixing"
+      ]
     },
     "263df914-aea1-48dc-b517-7d515307789e": {
       "name": "Merfolk of the Depths",
