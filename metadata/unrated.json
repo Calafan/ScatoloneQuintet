@@ -25105,7 +25105,10 @@
       "name": "Engulf the Shore",
       "rating": 0,
       "scryfallId": "22909767-a088-49ff-83be-37f967d1da3d",
-      "effects": []
+      "effects": [
+        "Wipe",
+        "Bounce"
+      ]
     },
     "0340cfcb-fc96-40d2-8175-31a0093615bb": {
       "name": "Engulfing Slagwurm",
@@ -62596,7 +62599,10 @@
       "name": "Profaner of the Dead",
       "rating": 0,
       "scryfallId": "87630910-47cc-4347-b126-fd779e7dadc0",
-      "effects": []
+      "effects": [
+        "Wipe",
+        "Bounce"
+      ]
     },
     "8c5fe985-69e1-4a03-99fc-a6fd2314a9a7": {
       "name": "Professor Dellian Fel",
