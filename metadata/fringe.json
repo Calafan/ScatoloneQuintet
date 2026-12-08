@@ -13902,6 +13902,7 @@
       "rating": 1,
       "scryfallId": "2b934c78-258e-4b1e-9783-ec9f734e8776",
       "effects": [
+        "Ramp",
         "ManaFixing"
       ]
     },
@@ -18700,7 +18701,9 @@
       "name": "Cloudpost",
       "rating": 1,
       "scryfallId": "2f28ecdc-a4f0-4327-a78c-340be41555ee",
-      "effects": []
+      "effects": [
+        "Ramp"
+      ]
     },
     "fe4af83a-3554-44cd-94ed-18b773cf6d60": {
       "name": "Cloudreach Cavalry",
@@ -38127,7 +38130,9 @@
       "name": "Fountain of Cho",
       "rating": 1,
       "scryfallId": "41f352c3-4b63-4174-b2b4-6c19fb8c06ff",
-      "effects": []
+      "effects": [
+        "Ramp"
+      ]
     },
     "b906923c-9997-4da5-a05e-53eb4d2dff32": {
       "name": "Fountain of Youth",

@@ -10939,6 +10939,7 @@
       "rating": 0,
       "scryfallId": "0bda51ef-ee3e-48d4-92e2-c9083bbe0f80",
       "effects": [
+        "Ramp",
         "ManaFixing"
       ]
     },
@@ -16491,6 +16492,7 @@
       "rating": 0,
       "scryfallId": "6bf563e0-1f42-4768-a667-3e120bdb6534",
       "effects": [
+        "Ramp",
         "ManaFixing"
       ]
     },
@@ -16766,6 +16768,7 @@
       "rating": 0,
       "scryfallId": "672869d6-5314-422e-92f6-6a328fe0c6f6",
       "effects": [
+        "Ramp",
         "ManaFixing"
       ]
     },
@@ -30915,6 +30918,7 @@
       "scryfallId": "ca6f13a2-9243-4ce9-9f71-bed74355b781",
       "effects": [
         "Tokens",
+        "Ramp",
         "Buff"
       ]
     },
@@ -47062,7 +47066,9 @@
       "name": "Ley Weaver",
       "rating": 0,
       "scryfallId": "2c7e9d68-d419-4ec5-97e9-2478ecb7007f",
-      "effects": []
+      "effects": [
+        "Ramp"
+      ]
     },
     "af642b8d-a085-4a07-8a1d-ca385d4700f7": {
       "name": "Leyline Phantom",
@@ -49236,7 +49242,9 @@
       "name": "Mage-Ring Network",
       "rating": 0,
       "scryfallId": "4988180b-a374-43fd-b299-fb61c781df2e",
-      "effects": []
+      "effects": [
+        "Ramp"
+      ]
     },
     "1d84fb81-2de5-4be1-9638-9ae28e3d867a": {
       "name": "Mage-Ring Responder",
@@ -49468,6 +49476,7 @@
       "rating": 0,
       "scryfallId": "cf6b93ea-8ada-404c-9920-7976690c3e8c",
       "effects": [
+        "Ramp",
         "ManaFixing"
       ]
     },
