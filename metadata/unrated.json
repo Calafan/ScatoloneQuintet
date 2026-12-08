@@ -19509,9 +19509,7 @@
       "name": "Deflecting Palm",
       "rating": 0,
       "scryfallId": "32374918-1bcb-4516-96af-f27da752517e",
-      "effects": [
-        "Protection"
-      ]
+      "effects": []
     },
     "7cbe863a-6654-4f54-b4ec-e1040e830174": {
       "name": "Deft Dismissal",
@@ -36031,7 +36029,7 @@
       "rating": 0,
       "scryfallId": "8940e8c6-1423-4dbf-89c8-9055bf15d4ec",
       "effects": [
-        "Protection"
+        "Pacify"
       ]
     },
     "2a174adc-0536-4e12-a6fe-c44305822714": {
@@ -41393,9 +41391,7 @@
       "name": "Intervention Pact",
       "rating": 0,
       "scryfallId": "bca127ef-349e-4380-875d-49c14fa03b18",
-      "effects": [
-        "Protection"
-      ]
+      "effects": []
     },
     "9518ffbc-bb3d-4f48-a900-f5bad8302a87": {
       "name": "Intet, the Dreamer",
@@ -50519,7 +50515,8 @@
       "rating": 0,
       "scryfallId": "81d7ad75-1fa9-4683-b0d0-737368de3796",
       "effects": [
-        "Sacrifice"
+        "Sacrifice",
+        "Pacify"
       ]
     },
     "7a315db3-e66c-4648-b7a0-5aef2ce9b580": {
