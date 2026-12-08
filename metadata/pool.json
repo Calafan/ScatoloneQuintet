@@ -971,6 +971,15 @@
       ],
       "reviewedAt": "2026-09-12T10:32:18.328288+00:00"
     },
+    "792f8235-f23b-4858-bdd4-c7a186b7a470": {
+      "name": "Arcane Proxy",
+      "rating": 3,
+      "scryfallId": "d6d74d2e-7382-4fe3-ac3e-6906203ffcc7",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-10-27T15:11:21.0282202+00:00"
+    },
     "7d7cf15c-06b9-4062-a1eb-32614c458a3b": {
       "name": "Arcane Sanctum",
       "rating": 3,
@@ -2202,7 +2211,7 @@
     },
     "c12e2563-4ad4-4637-b9ae-72f23cca31d8": {
       "name": "Benthic Anomaly",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "08ff764d-2c0d-4599-a22a-6a64766dad3a",
       "effects": [],
       "reviewedAt": "2026-09-25T10:29:28.4276895+00:00"
@@ -2510,7 +2519,7 @@
     },
     "e469bb22-57f1-4555-b3c0-9ea108e6cc12": {
       "name": "Bladecoil Serpent",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "08c5a528-d16d-4cb9-b532-b85648c8395a",
       "effects": [
         "Discard",
@@ -3874,6 +3883,16 @@
       ],
       "reviewedAt": "2026-10-09T15:00:19.0687769+00:00"
     },
+    "678b3fb5-aa9f-4268-9433-2a89dd37b927": {
+      "name": "Canoptek Tomb Sentinel",
+      "rating": 3,
+      "scryfallId": "aec9ba42-4c58-4e40-a8c5-63da81c44616",
+      "effects": [
+        "RemovePermanent",
+        "Burn"
+      ],
+      "reviewedAt": "2026-11-03T18:26:53.4996679+00:00"
+    },
     "61849685-b407-4ed0-aafc-ec3a003200b9": {
       "name": "Canoptek Wraith",
       "rating": 3,
@@ -4741,6 +4760,16 @@
       "effects": [],
       "reviewedAt": "2026-10-20T16:18:15.3739686+00:00"
     },
+    "d4d65797-2b92-4265-9169-133120c86c7f": {
+      "name": "Cityscape Leveler",
+      "rating": 3,
+      "scryfallId": "67a87278-4c82-4056-8354-253d86b0ef3d",
+      "effects": [
+        "RemovePermanent",
+        "Burn"
+      ],
+      "reviewedAt": "2026-10-27T15:18:05.2549146+00:00"
+    },
     "9c2f25af-0b16-488d-9249-026a84bdb27f": {
       "name": "Clackbridge Troll",
       "rating": 3,
@@ -4774,6 +4803,24 @@
       "scryfallId": "f892d156-371c-4391-8ae6-25513c5032b0",
       "effects": [],
       "reviewedAt": "2026-10-26T20:57:07.6075386+00:00"
+    },
+    "80920ac0-2bbe-4439-a937-282f63e23141": {
+      "name": "Clay Champion",
+      "rating": 3,
+      "scryfallId": "625f3b20-4b9a-4f61-8afe-31a761711b43",
+      "effects": [
+        "Buff"
+      ],
+      "reviewedAt": "2026-10-23T10:11:25.8073438+00:00"
+    },
+    "8773c2ea-ef41-4403-bb52-07f0d70d9bbe": {
+      "name": "Clay Golem",
+      "rating": 3,
+      "scryfallId": "3a949c88-07bb-4526-9460-9324574cc466",
+      "effects": [
+        "RemovePermanent"
+      ],
+      "reviewedAt": "2026-11-11T20:31:13.1991775+00:00"
     },
     "a610c77c-fe31-4465-a1c1-392db4ce4ed1": {
       "name": "Cleanse",
@@ -4836,6 +4883,13 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-13T14:45:46.9667636+00:00"
+    },
+    "0aa875dc-89ae-4e7a-b10d-aadde8e2b95c": {
+      "name": "Clockwork Droid",
+      "rating": 3,
+      "scryfallId": "9b4fa6d0-dc2d-4903-bbba-6cf83be2b187",
+      "effects": [],
+      "reviewedAt": "2026-10-06T14:22:51.5846759+00:00"
     },
     "3b74c8ac-9c19-45b0-935f-8630b8da4543": {
       "name": "Clockwork Percussionist",
@@ -5772,7 +5826,7 @@
     },
     "49a46cfa-f2e9-4718-a6cb-47dbb0792b56": {
       "name": "Crystalline Giant",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "1146c418-2176-466e-8a06-f2ef6bf2b1a9",
       "effects": [],
       "reviewedAt": "2026-11-15T21:06:20.6570186+00:00"
@@ -7630,7 +7684,7 @@
     },
     "ea86abfa-6cab-4ef0-8463-34136fc25b59": {
       "name": "Duplicant",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "d48a96f2-738f-433f-bfae-fbf378832a3b",
       "effects": [
         "Removal"
@@ -7680,6 +7734,15 @@
         "Wipe"
       ],
       "reviewedAt": "2026-09-08T07:11:37.9672246+00:00"
+    },
+    "1b1bbad2-13b3-4716-85ef-3956268e23ad": {
+      "name": "ED-E, Lonesome Eyebot",
+      "rating": 3,
+      "scryfallId": "b319f0e1-6f18-4fea-9f72-a21da5513aa4",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-23T14:30:25.965291+00:00"
     },
     "7f2ba562-8d5e-4915-967e-54916c3c5876": {
       "name": "Eager Trufflesnout",
@@ -8267,6 +8330,15 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-09-25T09:22:58.978923+00:00"
+    },
+    "f1409c9e-f0d9-49e1-b02e-d0f04a658331": {
+      "name": "Emrakul's Messenger",
+      "rating": 3,
+      "scryfallId": "f0f818d7-320c-47b9-a083-40007f3d91ea",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-09-23T21:40:16.8488658+00:00"
     },
     "33300e69-29f6-41e4-92ab-82d8b018b217": {
       "name": "Emrakul, the World Anew",
@@ -10281,6 +10353,15 @@
       ],
       "reviewedAt": "2026-12-06T19:58:27.0954957+00:00"
     },
+    "d8c0f103-4658-4f4f-8429-c06bdd017846": {
+      "name": "Foreboding Statue // Forsaken Thresher",
+      "rating": 3,
+      "scryfallId": "a27b9d82-f613-4789-9e8b-f37db5597027",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-05T15:03:13.2648604+00:00"
+    },
     "2ef75cf3-30dc-4852-a6d1-1d6391fad022": {
       "name": "Forgotten Ancient",
       "rating": 3,
@@ -11142,6 +11223,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-10-16T12:48:22.8275935+00:00"
+    },
+    "ca02cb31-9850-48bf-bc8d-ed86a4d4d4f7": {
+      "name": "Giggling Skitterspike",
+      "rating": 3,
+      "scryfallId": "fba20e7e-9581-4a9b-bdda-5c85d3450d4c",
+      "effects": [
+        "Burn"
+      ],
+      "reviewedAt": "2026-09-25T08:52:05.2754149+00:00"
     },
     "7f06c098-6482-4bf3-a9a1-110d6d5b5703": {
       "name": "Gilded Drake",
@@ -16503,6 +16593,15 @@
       "effects": [],
       "reviewedAt": "2026-10-06T14:18:28.5878394+00:00"
     },
+    "0405e0a9-6d02-4691-bdb8-59c72b824dab": {
+      "name": "Marketback Walker",
+      "rating": 3,
+      "scryfallId": "c2152030-6007-493f-a616-545723a00249",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-11T21:51:51.3922022+00:00"
+    },
     "dab520d0-20b4-4273-ba6b-eb07f85ea433": {
       "name": "Marsh Flats",
       "rating": 5,
@@ -17573,6 +17672,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-11-03T15:51:38.2308817+00:00"
+    },
+    "f54111c8-9c20-4a73-a7c4-24d216e7de07": {
+      "name": "Myriad Construct",
+      "rating": 3,
+      "scryfallId": "db9b1de4-9aba-4145-804d-2072f258af3b",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-11-27T12:07:46.1180022+00:00"
     },
     "933afaa3-3b23-454c-9465-8f2ba9652b4f": {
       "name": "Myrkul's Edict",
@@ -19763,6 +19871,14 @@
         "Wipe"
       ],
       "reviewedAt": "2026-10-20T19:57:28.0866283+00:00"
+    },
+    "2f328e05-5edf-4b21-9c2a-50dcf1e7b3ec": {
+      "name": "Plague Myr",
+      "rating": 3,
+      "scryfallId": "8f932690-9a38-4a3f-8805-a192208152a3",
+      "effects": [
+        "Ramp"
+      ]
     },
     "eef50ef8-958b-4f5c-b261-16926d9fe672": {
       "name": "Plague Reaver",
@@ -25046,7 +25162,7 @@
     },
     "63a19c7c-49d7-4b75-aac8-d0ff36c45fb8": {
       "name": "Sowing Mycospawn",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "cdfadb17-76ad-4d4d-9fa7-33c4b88b4c0a",
       "effects": [
         "Ramp",
@@ -26802,7 +26918,7 @@
     },
     "2eb16535-718f-4b88-92bc-96429d796327": {
       "name": "Syr Ginger, the Meal Ender",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "7fbdba12-1369-41ae-b0e9-c405c0f0a2e5",
       "effects": [
         "Filter"
@@ -28104,6 +28220,15 @@
       ],
       "reviewedAt": "2026-11-29T10:49:49.9651223+00:00"
     },
+    "32aee76a-e738-4898-985a-801d1cce15ea": {
+      "name": "The Vision",
+      "rating": 3,
+      "scryfallId": "2961cf20-33c8-4e66-9d0f-6daca8ea7880",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-28T14:51:59.1213362+00:00"
+    },
     "4c2196e5-6ed7-4cd2-b8e7-f01aff236569": {
       "name": "The Wanderer",
       "rating": 3,
@@ -28123,6 +28248,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-10-11T19:44:00.3573684+00:00"
+    },
+    "df0b5995-117b-4ba8-964d-ea3c592621ef": {
+      "name": "The Warring Triad",
+      "rating": 3,
+      "scryfallId": "99fd1cd5-4740-4a0f-b773-3d3b66861d77",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-11T22:11:31.402634+00:00"
     },
     "8d35c7c8-1342-40b7-82ec-2f7973ee8af8": {
       "name": "The Wasp, Janet Van Dyne",
@@ -31055,6 +31189,16 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-10T08:56:26.7554344+00:00"
+    },
+    "6556c4c0-b10d-4208-821b-0c0a49abd188": {
+      "name": "Wandering Archaic // Explore the Vastlands",
+      "rating": 3,
+      "scryfallId": "18a2bdc8-b705-4eb5-b3a5-ff2e2ab8f312",
+      "effects": [
+        "Filter",
+        "Redirect"
+      ],
+      "reviewedAt": "2026-11-12T07:37:59.5291899+00:00"
     },
     "0fa886c2-9b58-4368-b2d0-e619c62a554f": {
       "name": "Wandering Mind",

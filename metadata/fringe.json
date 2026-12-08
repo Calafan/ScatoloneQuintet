@@ -18496,13 +18496,6 @@
       ],
       "reviewedAt": "2026-11-03T15:49:03.2542076+00:00"
     },
-    "0aa875dc-89ae-4e7a-b10d-aadde8e2b95c": {
-      "name": "Clockwork Droid",
-      "rating": 1,
-      "scryfallId": "9b4fa6d0-dc2d-4903-bbba-6cf83be2b187",
-      "effects": [],
-      "reviewedAt": "2026-10-06T14:22:51.5846759+00:00"
-    },
     "eb73db77-4050-4617-a29b-f9a8c885b424": {
       "name": "Clockwork Fox",
       "rating": 1,
@@ -31239,15 +31232,6 @@
         "Buff"
       ]
     },
-    "f1409c9e-f0d9-49e1-b02e-d0f04a658331": {
-      "name": "Emrakul's Messenger",
-      "rating": 1,
-      "scryfallId": "f0f818d7-320c-47b9-a083-40007f3d91ea",
-      "effects": [
-        "Tokens"
-      ],
-      "reviewedAt": "2026-09-23T21:40:16.8488658+00:00"
-    },
     "da3e7d3d-2ca0-40c3-9602-fca37c92f507": {
       "name": "Emry, Lurker of the Loch",
       "rating": 1,
@@ -37607,15 +37591,6 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-11T18:57:37.2577839+00:00"
-    },
-    "d8c0f103-4658-4f4f-8429-c06bdd017846": {
-      "name": "Foreboding Statue // Forsaken Thresher",
-      "rating": 1,
-      "scryfallId": "a27b9d82-f613-4789-9e8b-f37db5597027",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-11-05T15:03:13.2648604+00:00"
     },
     "a5a05edd-2a30-414b-b766-f0651d5783f5": {
       "name": "Forecasting Fortune Teller",
@@ -45133,6 +45108,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-09-11T19:52:34.4049583+00:00"
+    },
+    "393ff8c5-4da0-4290-b498-222cc0244026": {
+      "name": "H.E.R.B.I.E. Scout Unit",
+      "rating": 1,
+      "scryfallId": "3496d0d4-3fab-4ea4-8986-afe5a7155ec6",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-29T11:22:56.7444599+00:00"
     },
     "cfb1a656-0bf1-484d-b099-33087914250b": {
       "name": "HELIOS One",
@@ -63167,6 +63151,14 @@
       ],
       "reviewedAt": "2026-10-26T21:08:59.0548653+00:00"
     },
+    "621476a4-44bf-4f55-adb1-880cdd213f38": {
+      "name": "Masticore",
+      "rating": 1,
+      "scryfallId": "908a2215-7231-43a4-8fec-5d1e4233c028",
+      "effects": [
+        "Removal"
+      ]
+    },
     "797d8776-9dcf-45b1-8c5e-1d025f916773": {
       "name": "Match the Odds",
       "rating": 1,
@@ -75697,6 +75689,17 @@
       "scryfallId": "59bb5aee-b334-4c24-875b-56751d4add02",
       "effects": []
     },
+    "339c39d9-7e10-458e-b602-4f0550840436": {
+      "name": "Platoon Dispenser",
+      "rating": 1,
+      "scryfallId": "6c4825e3-c549-4bcb-84b5-2d0782c5c4e5",
+      "effects": [
+        "Tokens",
+        "CardAdvantage",
+        "Burn"
+      ],
+      "reviewedAt": "2026-10-27T15:12:05.0233808+00:00"
+    },
     "933e4e8a-01ea-4f58-8f5e-4f6c43f4e105": {
       "name": "Platypus-Bear",
       "rating": 1,
@@ -83630,6 +83633,13 @@
         "Bounce"
       ],
       "reviewedAt": "2026-11-15T21:12:48.0394365+00:00"
+    },
+    "3640c29b-1534-4952-b297-619ade948431": {
+      "name": "Roaming Throne",
+      "rating": 1,
+      "scryfallId": "32fd8b7c-baf3-4d3d-be6f-044a917b11a0",
+      "effects": [],
+      "reviewedAt": "2026-10-09T13:20:26.3360818+00:00"
     },
     "a0753b28-e693-4f5b-a4e4-846e933058d3": {
       "name": "Roar of Resistance",
@@ -99767,6 +99777,13 @@
       "effects": [],
       "reviewedAt": "2026-09-04T15:08:04.0534985+00:00"
     },
+    "28264920-9d14-4661-83b8-56f950fbff39": {
+      "name": "Su-Chi Cave Guard",
+      "rating": 1,
+      "scryfallId": "bb04dad2-4561-4cef-9cee-80d6f1a44bee",
+      "effects": [],
+      "reviewedAt": "2026-10-23T11:45:23.3722259+00:00"
+    },
     "81bac4b8-277b-415a-9064-a80a68fd7051": {
       "name": "Subdue",
       "rating": 1,
@@ -105531,15 +105548,6 @@
       "scryfallId": "d63218a4-afaf-4ad8-9ca4-4f9af87877b9",
       "effects": [],
       "reviewedAt": "2026-10-06T14:12:06.8685092+00:00"
-    },
-    "32aee76a-e738-4898-985a-801d1cce15ea": {
-      "name": "The Vision",
-      "rating": 1,
-      "scryfallId": "2961cf20-33c8-4e66-9d0f-6daca8ea7880",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-11-28T14:51:59.1213362+00:00"
     },
     "af7d7da5-aff5-48e1-901a-f81257a85f71": {
       "name": "The Walls of Ba Sing Se",
@@ -115702,16 +115710,6 @@
       "scryfallId": "52ac6290-1401-41c5-90a1-99acb344719e",
       "effects": []
     },
-    "6556c4c0-b10d-4208-821b-0c0a49abd188": {
-      "name": "Wandering Archaic // Explore the Vastlands",
-      "rating": 1,
-      "scryfallId": "18a2bdc8-b705-4eb5-b3a5-ff2e2ab8f312",
-      "effects": [
-        "Filter",
-        "Redirect"
-      ],
-      "reviewedAt": "2026-11-12T07:37:59.5291899+00:00"
-    },
     "59015068-6868-4235-981b-96137123c685": {
       "name": "Wandering Eye",
       "rating": 1,
@@ -116745,6 +116743,13 @@
       "scryfallId": "0fc2478f-e624-46fb-85af-1254564cd4d2",
       "effects": [],
       "reviewedAt": "2026-11-05T11:38:37.5586108+00:00"
+    },
+    "0903b941-82f1-4d3e-9717-29ab7d0c8cef": {
+      "name": "Weathered Sentinels",
+      "rating": 1,
+      "scryfallId": "ead6a871-43e1-4ebb-a685-e6fdc39aa5cc",
+      "effects": [],
+      "reviewedAt": "2026-11-03T15:45:57.2209471+00:00"
     },
     "060a7d77-61a8-4964-8fb6-35bd9a999517": {
       "name": "Weatherlight Compleated",
@@ -120487,6 +120492,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-04T15:06:23.973096+00:00"
+    },
+    "9fed6494-3bdd-4bc6-901f-da5fb623b152": {
+      "name": "Zenith Chronicler",
+      "rating": 1,
+      "scryfallId": "1431fe83-7dc7-4c40-8d66-6525560e4323",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-09T08:17:26.3920585+00:00"
     },
     "ae005f00-3817-40ca-b8be-069a4085cfee": {
       "name": "Zenith Flare",
