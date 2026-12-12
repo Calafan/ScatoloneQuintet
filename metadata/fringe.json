@@ -27470,7 +27470,9 @@
       "name": "Diviner's Lockbox",
       "rating": 1,
       "scryfallId": "da55c6a1-1f26-4254-ac62-fdbe94278de5",
-      "effects": [],
+      "effects": [
+        "CardAdvantage"
+      ],
       "reviewedAt": "2026-10-20T19:20:48.0759894+00:00"
     },
     "119585c7-ddfa-47ed-b2f8-488ebc156222": {
@@ -31149,7 +31151,8 @@
       "rating": 1,
       "scryfallId": "abb06b1c-5d4e-49b9-9c4a-e60ab656a257",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Burn"
       ],
       "reviewedAt": "2026-09-23T10:14:47.5109189+00:00"
     },
@@ -39273,7 +39276,7 @@
       "rating": 1,
       "scryfallId": "be54e1d7-1388-4184-ad0d-dde4b0a3d02d",
       "effects": [
-        "Filter"
+        "CardAdvantage"
       ],
       "reviewedAt": "2026-12-10T09:53:06.0137354+00:00"
     },
@@ -41153,7 +41156,7 @@
       "scryfallId": "c28fd840-e633-46d3-991a-b9fea95a2f28",
       "effects": [
         "Ramp",
-        "Filter"
+        "CardAdvantage"
       ],
       "reviewedAt": "2026-12-10T13:55:30.1558505+00:00"
     },
@@ -64498,7 +64501,8 @@
       "rating": 1,
       "scryfallId": "5bb52acb-dedb-4ed6-a6da-8c036f2b2958",
       "effects": [
-        "Filter"
+        "Filter",
+        "Tutor"
       ],
       "reviewedAt": "2026-12-10T14:47:43.6422824+00:00"
     },
@@ -76106,7 +76110,9 @@
       "name": "Part in Friendship",
       "rating": 1,
       "scryfallId": "b4ff1eac-6d97-40ab-9b7c-c2fdca0917d9",
-      "effects": [],
+      "effects": [
+        "CardAdvantage"
+      ],
       "reviewedAt": "2026-12-09T19:47:26.706086+00:00"
     },
     "03cd7583-d054-4359-8c94-7776c54198ed": {
@@ -93432,6 +93438,7 @@
       "rating": 1,
       "scryfallId": "449baad3-9a4a-4f5f-9e9f-02cc97ab71e6",
       "effects": [
+        "Reanimate",
         "Buff"
       ],
       "reviewedAt": "2026-12-10T13:18:40.4449203+00:00"
@@ -94301,8 +94308,7 @@
       "rating": 1,
       "scryfallId": "2ea66a41-cb2e-49d6-81fe-3f69b0dfd40e",
       "effects": [
-        "Protection",
-        "Regrowth"
+        "Protection"
       ],
       "reviewedAt": "2026-12-10T11:34:05.8991568+00:00"
     },
@@ -119369,7 +119375,7 @@
       "rating": 1,
       "scryfallId": "dd6c0c12-01b8-4f68-9401-7430a7f94bf7",
       "effects": [
-        "Filter"
+        "CardAdvantage"
       ],
       "reviewedAt": "2026-12-09T20:28:59.9342803+00:00"
     },
