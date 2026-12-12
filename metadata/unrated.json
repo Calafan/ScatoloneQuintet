@@ -10553,8 +10553,7 @@
       "rating": 0,
       "scryfallId": "0bda51ef-ee3e-48d4-92e2-c9083bbe0f80",
       "effects": [
-        "Ramp",
-        "ManaFixing"
+        "Ramp"
       ]
     },
     "57947037-91b2-4058-be22-158d3257317e": {
@@ -16204,8 +16203,7 @@
       "rating": 0,
       "scryfallId": "672869d6-5314-422e-92f6-6a328fe0c6f6",
       "effects": [
-        "Ramp",
-        "ManaFixing"
+        "Ramp"
       ]
     },
     "cc78776b-822b-4f11-8982-0805a25a9d36": {
@@ -18832,7 +18830,9 @@
       "name": "Deflecting Palm",
       "rating": 0,
       "scryfallId": "32374918-1bcb-4516-96af-f27da752517e",
-      "effects": []
+      "effects": [
+        "Burn"
+      ]
     },
     "7cbe863a-6654-4f54-b4ec-e1040e830174": {
       "name": "Deft Dismissal",
@@ -20956,7 +20956,9 @@
       "name": "Dovescape",
       "rating": 0,
       "scryfallId": "b6e3d6e6-ac17-4d73-acac-089442de4af6",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "5b33bfbf-e4e1-43de-9c96-ccdc2916510a": {
       "name": "Dovin Baan",
@@ -35902,7 +35904,8 @@
       "rating": 0,
       "scryfallId": "a432470c-7f68-4429-970a-3da8eabcf0b8",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Burn"
       ]
     },
     "03d3fee8-f7de-4152-8c18-6d279cc6c125": {
@@ -47529,8 +47532,7 @@
       "rating": 0,
       "scryfallId": "cf6b93ea-8ada-404c-9920-7976690c3e8c",
       "effects": [
-        "Ramp",
-        "ManaFixing"
+        "Ramp"
       ]
     },
     "3996aa0c-3322-43be-bbaf-7b66836a8ff4": {
@@ -47554,7 +47556,7 @@
       "rating": 0,
       "scryfallId": "31961041-a9e6-4d96-bd4a-5c5f88a79e74",
       "effects": [
-        "Discard"
+        "CardAdvantage"
       ]
     },
     "69266cb7-50eb-43d2-96d6-fc3c85be49f7": {
@@ -52739,7 +52741,9 @@
       "name": "Myth Realized",
       "rating": 0,
       "scryfallId": "37bd9f67-32a7-4022-bb53-5bfc671520c7",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "83e047ac-aaa9-4bd8-9ea0-49761d39139c": {
       "name": "Myth Unbound",
@@ -53295,9 +53299,7 @@
       "name": "Necrotic Plague",
       "rating": 0,
       "scryfallId": "2e7573a8-be2b-46a5-8862-db0980968088",
-      "effects": [
-        "Reanimate"
-      ]
+      "effects": []
     },
     "9655569d-bfa5-4665-9371-9f275b8d223e": {
       "name": "Necrotic Sliver",
@@ -59435,7 +59437,9 @@
       "name": "Prahv, Spires of Order",
       "rating": 0,
       "scryfallId": "2a315f63-96ad-4a5f-8eb4-d81361797348",
-      "effects": []
+      "effects": [
+        "Protection"
+      ]
     },
     "1ec95969-4a6f-49f3-af23-1680276e7da2": {
       "name": "Prakhata Pillar-Bug",
@@ -62855,6 +62859,7 @@
       "rating": 0,
       "scryfallId": "4e469f84-004d-4a92-98fe-9869b4945181",
       "effects": [
+        "CardAdvantage",
         "Tutor",
         "ManaFixing"
       ]
@@ -65178,7 +65183,9 @@
       "name": "Rite of the Raging Storm",
       "rating": 0,
       "scryfallId": "d44411e5-4046-422e-bf85-c0883c0f16ab",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "f009ef70-d718-45cf-bb22-e560484bbfe5": {
       "name": "Rite of the Serpent",
@@ -69834,7 +69841,8 @@
       "rating": 0,
       "scryfallId": "a3e9c8f7-2232-4a2a-8a00-0a2908bc7543",
       "effects": [
-        "Ramp"
+        "Ramp",
+        "Burn"
       ]
     },
     "4f87eb3c-c261-4d92-a260-4b20daddb601": {
