@@ -5850,8 +5850,7 @@
       "rating": 2,
       "scryfallId": "55ff776a-fc3b-4338-8864-d57a85b3f123",
       "effects": [
-        "CardAdvantage",
-        "Buff"
+        "CardAdvantage"
       ],
       "reviewedAt": "2026-12-09T21:08:53.5898147+00:00"
     },
@@ -6165,7 +6164,9 @@
       "name": "Liesa, Forgotten Archangel",
       "rating": 2,
       "scryfallId": "532fca6b-f788-43f8-b29f-7273e7a48449",
-      "effects": [],
+      "effects": [
+        "Protection"
+      ],
       "reviewedAt": "2026-11-13T13:52:31.4797057+00:00"
     },
     "932177b8-70f8-4908-a48f-fe03204daddc": {

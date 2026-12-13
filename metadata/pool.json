@@ -9359,7 +9359,9 @@
       "name": "Eye for an Eye",
       "rating": 3,
       "scryfallId": "2933ca2a-097b-44f4-ae56-ad524d26fd06",
-      "effects": [],
+      "effects": [
+        "Burn"
+      ],
       "reviewedAt": "2026-09-02T16:27:13.7009857+00:00"
     },
     "c8f802ad-4621-4f71-b52d-fbc55853dc88": {
@@ -11763,7 +11765,6 @@
       "rating": 4,
       "scryfallId": "3b087bd4-bbb7-4963-bdb6-0a700ff19a04",
       "effects": [
-        "Ramp",
         "CardAdvantage",
         "ManaFixing"
       ],
@@ -11904,6 +11905,7 @@
       "rating": 3,
       "scryfallId": "ea3ac678-8b74-4865-a896-c42692c02341",
       "effects": [
+        "CardAdvantage",
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-11T12:22:19.8885695+00:00"

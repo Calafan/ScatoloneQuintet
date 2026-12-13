@@ -3697,9 +3697,7 @@
       "name": "Animal Magnetism",
       "rating": 1,
       "scryfallId": "c33db646-b30d-4a15-9f8a-63bda74e2d81",
-      "effects": [
-        "Filter"
-      ],
+      "effects": [],
       "reviewedAt": "2026-12-10T10:22:46.5054671+00:00"
     },
     "f3c40943-1d7c-4ea2-b34f-8df8b6775701": {
@@ -27909,7 +27907,6 @@
       "scryfallId": "9b99894b-c774-45c2-9ee9-4d6a8e7522f5",
       "effects": [
         "CardAdvantage",
-        "Burn",
         "Mill"
       ],
       "reviewedAt": "2026-12-09T19:51:37.3059249+00:00"
@@ -32525,7 +32522,9 @@
       "name": "Enduring Renewal",
       "rating": 1,
       "scryfallId": "be77edac-9a8b-4b7f-a859-27df76b10aa6",
-      "effects": [],
+      "effects": [
+        "Protection"
+      ],
       "reviewedAt": "2026-09-04T23:20:49.9530681+00:00"
     },
     "f9726123-f87b-41bb-9b6f-6d2fbcf0eae2": {
@@ -75717,9 +75716,7 @@
       "name": "Palazzo Archers",
       "rating": 1,
       "scryfallId": "d37a14c4-5398-491b-8b37-8c4eeff3054f",
-      "effects": [
-        "Removal"
-      ],
+      "effects": [],
       "reviewedAt": "2026-09-23T10:52:27.166827+00:00"
     },
     "0acb070b-6e81-4e0e-925d-14da9b931355": {
@@ -90181,8 +90178,7 @@
       "rating": 1,
       "scryfallId": "2bb96971-5bf1-4ae3-98f4-7cd7a614bf97",
       "effects": [
-        "Tokens",
-        "Removal"
+        "Tokens"
       ],
       "reviewedAt": "2026-11-28T12:37:29.5292919+00:00"
     },
