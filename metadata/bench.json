@@ -1005,6 +1005,15 @@
         "Counter"
       ]
     },
+    "8d1a3935-8a8c-4754-b474-189611188bc5": {
+      "name": "Bind the Monster",
+      "rating": 2,
+      "scryfallId": "080be8d1-e453-4250-b917-f0eb26644895",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-11-10T18:09:56.4033309+00:00"
+    },
     "447de961-106c-4189-83ce-ca63d487e1cd": {
       "name": "Biorhythm",
       "rating": 2,
@@ -1323,15 +1332,6 @@
         "Ramp"
       ],
       "reviewedAt": "2026-12-09T21:40:51.7314481+00:00"
-    },
-    "ca597a0d-b510-4b25-9a83-4d4e613546f5": {
-      "name": "Bound in Gold",
-      "rating": 2,
-      "scryfallId": "074d526a-1eef-4045-bd38-f6d68c4bc4b9",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-11-12T13:53:21.8548279+00:00"
     },
     "257f7c29-8857-429e-a421-9262982804e0": {
       "name": "Bounding Wolf",
@@ -2631,6 +2631,16 @@
       ],
       "reviewedAt": "2026-11-28T14:52:35.7037489+00:00"
     },
+    "c547c9ab-a303-48fb-9579-37f9de9a558b": {
+      "name": "Depose // Deploy",
+      "rating": 2,
+      "scryfallId": "ab0ba4ef-9e82-4177-a80f-8fa6f6a5bd60",
+      "effects": [
+        "Tokens",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-11-28T12:52:38.0436836+00:00"
+    },
     "3edf9201-265f-4cd9-b27b-8073bf1a4cf2": {
       "name": "Desolate Mire",
       "rating": 2,
@@ -3308,6 +3318,15 @@
         "Pacify"
       ],
       "reviewedAt": "2026-12-06T20:22:41.1956349+00:00"
+    },
+    "f763d95e-87af-473f-9b1f-cf16221e5792": {
+      "name": "Enervate",
+      "rating": 2,
+      "scryfallId": "c4fdfc5b-c2ab-4c4d-b120-301e17f3d9c6",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-09-05T10:28:52.7585542+00:00"
     },
     "c5229c17-b7be-4b05-b683-f2277edc4849": {
       "name": "Enlightened Tutor",
@@ -5261,15 +5280,6 @@
       "effects": [],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
-    "d75357f4-d439-48ff-8fd7-52a02f07cc81": {
-      "name": "Intercessor's Arrest",
-      "rating": 2,
-      "scryfallId": "e83f2148-bb5d-4236-8d12-150deed0577e",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-11-03T19:01:33.5516248+00:00"
-    },
     "93771480-2672-4bc7-81a8-011d3b8878b0": {
       "name": "Interdict",
       "rating": 2,
@@ -5651,6 +5661,14 @@
         "Tokens"
       ],
       "reviewedAt": "2026-11-15T21:08:55.1814904+00:00"
+    },
+    "efd73b8a-1caa-4fc8-855a-cad33ea54097": {
+      "name": "Juntu Stakes",
+      "rating": 2,
+      "scryfallId": "3ab7cf53-f62d-47e1-af70-ab12be0d22e2",
+      "effects": [
+        "Pacify"
+      ]
     },
     "a52ccb40-e950-4cd0-93ab-50daa52b03f3": {
       "name": "Juxtapose",
@@ -6658,6 +6676,15 @@
       ],
       "reviewedAt": "2026-09-11T21:55:00.0166453+00:00"
     },
+    "5ba73182-30a7-4bad-9cb6-c0feecc2db33": {
+      "name": "Meekstone",
+      "rating": 2,
+      "scryfallId": "13a68a17-22ee-47c9-870a-83e911862b94",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-09-04T14:08:30.1259873+00:00"
+    },
     "86e0e718-82b5-4c99-9837-1b4d8729a27e": {
       "name": "Melded Moxite",
       "rating": 2,
@@ -7225,15 +7252,6 @@
       ],
       "reviewedAt": "2026-11-15T21:01:29.2137282+00:00"
     },
-    "8f674382-78b5-462c-9a7f-c5f613c317d4": {
-      "name": "Nahiri's Binding",
-      "rating": 2,
-      "scryfallId": "421eac28-d6f2-44f2-b7ca-eb73fbf23887",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-11-28T14:14:31.1880049+00:00"
-    },
     "171a0a09-4aee-466c-aebd-3b0d4c1f51b4": {
       "name": "Namor, Atlantean King",
       "rating": 2,
@@ -7482,6 +7500,16 @@
         "Wipe"
       ],
       "reviewedAt": "2026-12-10T11:47:43.8103375+00:00"
+    },
+    "0c729806-3a23-491e-847f-23a394d27291": {
+      "name": "Observed Stasis",
+      "rating": 2,
+      "scryfallId": "6301c10c-8c27-4595-a0a7-30c621332b2c",
+      "effects": [
+        "CardAdvantage",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-09-10T15:38:23.3576216+00:00"
     },
     "7e7abb44-47b0-4d80-b8a1-36f0c1032aa3": {
       "name": "Obsessive Pursuit",
@@ -9854,6 +9882,15 @@
         "Burn"
       ],
       "reviewedAt": "2026-10-16T09:52:23.4163019+00:00"
+    },
+    "163f1fce-70c8-44e3-a679-f97d52cd1e9a": {
+      "name": "Spider-Man No More",
+      "rating": 2,
+      "scryfallId": "72dbab11-96ed-43db-8b59-ceca47c8cd22",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-09-10T07:22:38.1890007+00:00"
     },
     "d21d7557-9702-46c1-8277-42a3442084c2": {
       "name": "Spiders-Man, Heroic Horde",

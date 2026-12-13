@@ -9939,15 +9939,6 @@
       "effects": [],
       "reviewedAt": "2026-09-12T10:24:42.262251+00:00"
     },
-    "8d1a3935-8a8c-4754-b474-189611188bc5": {
-      "name": "Bind the Monster",
-      "rating": 1,
-      "scryfallId": "080be8d1-e453-4250-b917-f0eb26644895",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-11-10T18:09:56.4033309+00:00"
-    },
     "dcd41ed1-4a12-416b-8ba0-51a9c0927ddb": {
       "name": "Binding Agony",
       "rating": 1,
@@ -10135,15 +10126,6 @@
         "Removal"
       ],
       "reviewedAt": "2026-09-23T21:19:13.7323893+00:00"
-    },
-    "be0dcad2-8e84-4e9f-b69c-837b40b8fb83": {
-      "name": "Bitter Chill",
-      "rating": 1,
-      "scryfallId": "888e3c71-e21d-4e77-b1b6-09769f9cd3d6",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-09T14:38:09.9675337+00:00"
     },
     "19c22e08-29b6-4b3d-bf6e-28a5add620bb": {
       "name": "Bitter Downfall",
@@ -12489,6 +12471,15 @@
       "scryfallId": "8656bdd4-0c45-43f9-b2dc-d11a355ff747",
       "effects": [],
       "reviewedAt": "2026-12-06T22:04:48.893851+00:00"
+    },
+    "ca597a0d-b510-4b25-9a83-4d4e613546f5": {
+      "name": "Bound in Gold",
+      "rating": 1,
+      "scryfallId": "074d526a-1eef-4045-bd38-f6d68c4bc4b9",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-11-12T13:53:21.8548279+00:00"
     },
     "1189b5d5-ca8f-4b4e-a5f1-91122a485cf3": {
       "name": "Boundary Lands Ranger",
@@ -25806,16 +25797,6 @@
       "scryfallId": "15f236ce-41ad-4a49-a6f9-7853a2395a84",
       "effects": []
     },
-    "c547c9ab-a303-48fb-9579-37f9de9a558b": {
-      "name": "Depose // Deploy",
-      "rating": 1,
-      "scryfallId": "ab0ba4ef-9e82-4177-a80f-8fa6f6a5bd60",
-      "effects": [
-        "Tokens",
-        "Pacify"
-      ],
-      "reviewedAt": "2026-11-28T12:52:38.0436836+00:00"
-    },
     "33f89437-885b-4850-88b7-239f5dfcc8b1": {
       "name": "Depower",
       "rating": 1,
@@ -26220,6 +26201,15 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-09-11T10:46:00.3417217+00:00"
+    },
+    "5383a1c1-662f-46fe-a0e5-0f38efe1a37a": {
+      "name": "Detention Vortex",
+      "rating": 1,
+      "scryfallId": "54ebe581-be17-415a-a160-28d8f4e95636",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-11-11T20:44:29.0860716+00:00"
     },
     "e4ed7935-0263-4cde-8118-ac18fffce3ef": {
       "name": "Determined Iteration",
@@ -32581,15 +32571,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-10T16:03:27.5482538+00:00"
-    },
-    "f763d95e-87af-473f-9b1f-cf16221e5792": {
-      "name": "Enervate",
-      "rating": 1,
-      "scryfallId": "c4fdfc5b-c2ab-4c4d-b120-301e17f3d9c6",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-09-05T10:28:52.7585542+00:00"
     },
     "42b2db4c-4a1d-436f-9eeb-53a04db46c58": {
       "name": "Enfeeblement",
@@ -49595,15 +49576,6 @@
       ],
       "reviewedAt": "2026-11-03T18:56:07.5106168+00:00"
     },
-    "0c9336c0-c0ec-4fb4-af7c-a7766265e927": {
-      "name": "Hold for Ransom",
-      "rating": 1,
-      "scryfallId": "53e74a99-11d9-40b8-b1d6-8f68a3f490fa",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-16T14:59:35.2370961+00:00"
-    },
     "7e108285-52da-473c-accd-d48e646a49c0": {
       "name": "Holistic Wisdom",
       "rating": 1,
@@ -53170,6 +53142,15 @@
       ],
       "reviewedAt": "2026-09-23T12:54:12.4525358+00:00"
     },
+    "d75357f4-d439-48ff-8fd7-52a02f07cc81": {
+      "name": "Intercessor's Arrest",
+      "rating": 1,
+      "scryfallId": "e83f2148-bb5d-4236-8d12-150deed0577e",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-11-03T19:01:33.5516248+00:00"
+    },
     "456dbec4-1b0e-48c4-abae-5c8205651872": {
       "name": "Interdimensional Web Watch",
       "rating": 1,
@@ -55960,14 +55941,6 @@
         "Sacrifice"
       ],
       "reviewedAt": "2026-10-10T19:49:41.7140573+00:00"
-    },
-    "efd73b8a-1caa-4fc8-855a-cad33ea54097": {
-      "name": "Juntu Stakes",
-      "rating": 1,
-      "scryfallId": "3ab7cf53-f62d-47e1-af70-ab12be0d22e2",
-      "effects": [
-        "Pacify"
-      ]
     },
     "afda663e-c5f7-4182-86f7-d95d71793717": {
       "name": "Junún Efreet",
@@ -70514,6 +70487,15 @@
       "effects": [],
       "reviewedAt": "2026-11-11T19:04:36.0113428+00:00"
     },
+    "8f674382-78b5-462c-9a7f-c5f613c317d4": {
+      "name": "Nahiri's Binding",
+      "rating": 1,
+      "scryfallId": "421eac28-d6f2-44f2-b7ca-eb73fbf23887",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-11-28T14:14:31.1880049+00:00"
+    },
     "888e711a-1251-4704-8ef1-b4b98ec54b5a": {
       "name": "Nahiri's Lithoforming",
       "rating": 1,
@@ -73386,16 +73368,6 @@
       "scryfallId": "c1ae35e6-5401-481a-8104-24f53e3d160f",
       "effects": [],
       "reviewedAt": "2026-11-15T20:28:00.9980978+00:00"
-    },
-    "0c729806-3a23-491e-847f-23a394d27291": {
-      "name": "Observed Stasis",
-      "rating": 1,
-      "scryfallId": "6301c10c-8c27-4595-a0a7-30c621332b2c",
-      "effects": [
-        "CardAdvantage",
-        "Pacify"
-      ],
-      "reviewedAt": "2026-09-10T15:38:23.3576216+00:00"
     },
     "fde06097-1cf1-4774-b6ca-7cf15dfe4837": {
       "name": "Obsessive Astronomer",
@@ -79872,15 +79844,6 @@
         "Filter"
       ],
       "reviewedAt": "2026-12-10T10:15:38.8978749+00:00"
-    },
-    "6f8fa68e-e961-4ae1-b27d-22d87e90f26b": {
-      "name": "Procrastinate",
-      "rating": 1,
-      "scryfallId": "1edb449d-620f-4e21-9d76-2c840635eb9d",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-12-09T21:09:01.6048741+00:00"
     },
     "405a54b3-fb9f-4503-a4fc-3ba6a5e58205": {
       "name": "Prodigy's Prototype",
@@ -99797,15 +99760,6 @@
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
-    "163f1fce-70c8-44e3-a679-f97d52cd1e9a": {
-      "name": "Spider-Man No More",
-      "rating": 1,
-      "scryfallId": "72dbab11-96ed-43db-8b59-ceca47c8cd22",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-09-10T07:22:38.1890007+00:00"
-    },
     "2efd6494-c5e1-41de-bc6e-8490ff046cd1": {
       "name": "Spider-Man Noir",
       "rating": 1,
@@ -101271,15 +101225,6 @@
       "scryfallId": "f12cc4e9-010a-4ff7-a026-dcb6113a36fb",
       "effects": [],
       "reviewedAt": "2026-09-08T07:11:39.0694644+00:00"
-    },
-    "ce55c0a9-3334-440e-ae1b-c04a9e1c3d87": {
-      "name": "Stall Out",
-      "rating": 1,
-      "scryfallId": "4ea0e0d3-833f-4353-b648-57b0b657cc1c",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-09-11T12:34:16.3295173+00:00"
     },
     "09a400bd-83f1-4fac-a218-64c9f041874f": {
       "name": "Stall for Time",
