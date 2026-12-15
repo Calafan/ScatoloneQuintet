@@ -1720,8 +1720,7 @@
       "scryfallId": "ec9796ac-11e2-4295-bf00-f684d0111970",
       "effects": [
         "Removal",
-        "Burn",
-        "Sacrifice"
+        "Burn"
       ],
       "reviewedAt": "2026-12-10T14:44:28.3365522+00:00"
     },
@@ -3128,7 +3127,8 @@
       "rating": 1,
       "scryfallId": "5563967f-09fd-4ccf-8892-4dd0c2544c98",
       "effects": [
-        "Tutor"
+        "Tutor",
+        "ManaFixing"
       ],
       "reviewedAt": "2026-09-23T21:33:42.3767729+00:00"
     },
@@ -3684,7 +3684,8 @@
       "rating": 1,
       "scryfallId": "462e887d-6b91-4b31-9487-2780ffe8943f",
       "effects": [
-        "Sacrifice"
+        "Sacrifice",
+        "Redirect"
       ],
       "reviewedAt": "2026-10-23T11:07:22.7195992+00:00"
     },
@@ -5605,6 +5606,7 @@
       "rating": 1,
       "scryfallId": "ccd88d6c-7d3a-45b1-85b4-b390d60cae14",
       "effects": [
+        "Buff",
         "Burn"
       ],
       "reviewedAt": "2026-11-03T15:50:54.1667738+00:00"
@@ -5780,7 +5782,8 @@
       "rating": 1,
       "scryfallId": "2dc19e32-4f78-492f-8586-54ad4ae6fcec",
       "effects": [
-        "Sacrifice"
+        "Sacrifice",
+        "Redirect"
       ],
       "reviewedAt": "2026-10-09T14:28:05.9336879+00:00"
     },
@@ -6253,9 +6256,7 @@
       "name": "Atogatog",
       "rating": 1,
       "scryfallId": "4a3e6eb5-6d0f-4f82-86f9-bbce8d27afbb",
-      "effects": [
-        "Sacrifice"
-      ],
+      "effects": [],
       "reviewedAt": "2026-12-10T10:33:12.7357177+00:00"
     },
     "048c3b0b-48ef-42f5-a2af-90aa1d133296": {
@@ -11605,7 +11606,8 @@
       "rating": 1,
       "scryfallId": "7811a45d-6bfb-4c2a-b5a2-cccbd8cff186",
       "effects": [
-        "Ramp"
+        "Ramp",
+        "Buff"
       ],
       "reviewedAt": "2026-10-09T14:37:04.7032174+00:00"
     },
@@ -17267,7 +17269,9 @@
       "name": "Champion of the Weird",
       "rating": 1,
       "scryfallId": "e600dd01-65ac-489c-a52a-decbc3a9a4f3",
-      "effects": [],
+      "effects": [
+        "Removal"
+      ],
       "reviewedAt": "2026-12-09T20:10:21.6331398+00:00"
     },
     "8df38d95-1707-4f83-9d64-41f0be2a3b3b": {
@@ -18196,7 +18200,9 @@
       "name": "Choking Vines",
       "rating": 1,
       "scryfallId": "6cc4a7ee-f6f0-454a-9074-5988fdee1f34",
-      "effects": [],
+      "effects": [
+        "Removal"
+      ],
       "reviewedAt": "2026-09-08T10:00:16.8894363+00:00"
     },
     "20a362c3-d278-437f-881c-e7d9fe78fc2d": {
@@ -18932,7 +18938,8 @@
       "rating": 1,
       "scryfallId": "363d63ce-a9a8-46bf-b5e4-837aa10efca8",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Buff"
       ],
       "reviewedAt": "2026-11-28T14:51:47.3672161+00:00"
     },
@@ -20085,9 +20092,7 @@
       "name": "Colossal Grave-Reaver",
       "rating": 1,
       "scryfallId": "7c3f7d76-528a-490a-852a-071adcd7bd55",
-      "effects": [
-        "Reanimate"
-      ],
+      "effects": [],
       "reviewedAt": "2026-11-10T08:10:11.5396683+00:00"
     },
     "0611beb7-a38d-4fbf-af9b-ee2a5b9a2896": {
@@ -40790,7 +40795,8 @@
       "rating": 1,
       "scryfallId": "9d2bd0ca-521c-45d9-85ed-2f36f583408e",
       "effects": [
-        "Buff"
+        "Buff",
+        "Protection"
       ],
       "reviewedAt": "2026-10-09T10:01:15.5075754+00:00"
     },
@@ -51266,7 +51272,8 @@
       "rating": 1,
       "scryfallId": "7430065e-eebe-42fa-a2c9-639e4bc1b48d",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "Redirect"
       ],
       "reviewedAt": "2026-11-28T14:39:30.4445453+00:00"
     },
@@ -67196,9 +67203,7 @@
       "name": "Mercadian Lift",
       "rating": 1,
       "scryfallId": "395a1a8a-785f-442b-8e95-8b4ca44af2a3",
-      "effects": [
-        "Cheat"
-      ],
+      "effects": [],
       "reviewedAt": "2026-12-06T22:06:30.8721495+00:00"
     },
     "9d96671c-7a98-48ec-b479-bc451e18264d": {
@@ -79241,6 +79246,7 @@
       "rating": 1,
       "scryfallId": "c2248694-aab0-47a8-ae8b-8d5283075e10",
       "effects": [
+        "Ramp",
         "Filter"
       ],
       "reviewedAt": "2026-10-26T21:31:10.3753077+00:00"
@@ -103226,8 +103232,7 @@
       "rating": 1,
       "scryfallId": "ace5e601-2583-4d9c-8bdf-aa33666c717c",
       "effects": [
-        "Burn",
-        "Sacrifice"
+        "Burn"
       ],
       "reviewedAt": "2026-12-13T11:35:34.6506602+00:00"
     },
@@ -106017,7 +106022,9 @@
       "name": "Supplementation Node",
       "rating": 1,
       "scryfallId": "6bef9fb1-444a-42f4-940a-d49899c56c27",
-      "effects": [],
+      "effects": [
+        "Buff"
+      ],
       "reviewedAt": "2026-12-09T20:57:39.2387563+00:00"
     },
     "9594b8e0-a176-447a-a52e-e1a77175b748": {
@@ -109704,6 +109711,7 @@
       "rating": 1,
       "scryfallId": "3fb0d788-8e6a-4109-bd0a-d245866a6dcb",
       "effects": [
+        "Buff",
         "Steal"
       ],
       "reviewedAt": "2026-12-09T20:15:57.0532041+00:00"
@@ -118162,7 +118170,8 @@
       "rating": 1,
       "scryfallId": "5a7329cd-95af-4d71-984f-f5f28982520c",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Buff"
       ],
       "reviewedAt": "2026-11-03T18:37:17.4414342+00:00"
     },

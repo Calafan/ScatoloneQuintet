@@ -1157,7 +1157,8 @@
       "rating": 2,
       "scryfallId": "ff80029e-650e-469d-8393-0edf7d9cd695",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Protection"
       ],
       "reviewedAt": "2026-11-15T20:28:31.2531572+00:00"
     },
@@ -4933,7 +4934,6 @@
       "rating": 2,
       "scryfallId": "b17e9216-b1ed-4101-a04e-2bb139ccfa55",
       "effects": [
-        "Reanimate",
         "Mill"
       ],
       "reviewedAt": "2026-09-08T09:49:20.3652307+00:00"
@@ -5684,7 +5684,9 @@
       "name": "Jester's Cap",
       "rating": 2,
       "scryfallId": "47ac44d0-8090-4e7b-ac47-c567294f185e",
-      "effects": [],
+      "effects": [
+        "Mill"
+      ],
       "reviewedAt": "2026-09-05T08:17:00.6260498+00:00"
     },
     "bcc797b9-d2e5-4fde-8d80-c890c871f344": {
@@ -6087,9 +6089,7 @@
       "name": "Kraul Whipcracker",
       "rating": 2,
       "scryfallId": "0c08ed44-2c13-4029-af2e-68585a76bb03",
-      "effects": [
-        "RemovePermanent"
-      ],
+      "effects": [],
       "reviewedAt": "2026-09-25T08:16:37.9585697+00:00"
     },
     "91b2520e-85b6-4e1f-88cf-a585feeb8e65": {
@@ -9878,7 +9878,9 @@
       "name": "Slow Motion",
       "rating": 2,
       "scryfallId": "2860a20d-e1bf-4e46-8c07-a858f616d5a5",
-      "effects": [],
+      "effects": [
+        "Removal"
+      ],
       "reviewedAt": "2026-12-06T22:04:07.1535778+00:00"
     },
     "cb19d2f7-0511-4c66-ba4c-f38516920c20": {
@@ -10673,7 +10675,6 @@
       "effects": [
         "Tokens",
         "Wipe",
-        "Bounce",
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-10T19:03:23.4675719+00:00"

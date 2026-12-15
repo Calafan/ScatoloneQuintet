@@ -1423,8 +1423,7 @@
         "Tokens",
         "Bounce",
         "Discard",
-        "CardAdvantage",
-        "Mill"
+        "CardAdvantage"
       ],
       "reviewedAt": "2026-11-27T12:01:26.3261086+00:00"
     },
@@ -3417,8 +3416,7 @@
       "rating": 4,
       "scryfallId": "4dcdcad5-e4fb-480e-984f-1ac5cdc986b9",
       "effects": [
-        "Wipe",
-        "Disenchant"
+        "Wipe"
       ],
       "reviewedAt": "2026-12-10T10:18:30.6027192+00:00"
     },
@@ -3866,7 +3864,9 @@
       "name": "Bumi, Unleashed",
       "rating": 3,
       "scryfallId": "b20a5185-7e31-4fc9-be11-9423bfc389bf",
-      "effects": [],
+      "effects": [
+        "Ramp"
+      ],
       "reviewedAt": "2026-11-10T08:11:13.8753178+00:00"
     },
     "2f807301-37df-4724-871a-08e3512b07b3": {
@@ -4198,7 +4198,6 @@
       "rating": 4,
       "scryfallId": "55c02dc8-0743-400c-b334-ca029caf0463",
       "effects": [
-        "Reanimate",
         "Mill"
       ],
       "reviewedAt": "2026-10-27T15:51:48.9428356+00:00"
@@ -5970,7 +5969,10 @@
       "name": "Crackle with Power",
       "rating": 4,
       "scryfallId": "de547f52-3798-4b3a-947d-24873251204b",
-      "effects": [],
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
       "reviewedAt": "2026-11-13T13:52:46.4952368+00:00"
     },
     "727ca426-f4cc-4218-8ae5-8c427af2e816": {
@@ -29866,7 +29868,8 @@
       "rating": 3,
       "scryfallId": "d0f0e463-9eed-4348-af7c-fde5f0d8188c",
       "effects": [
-        "Removal"
+        "Removal",
+        "Protection"
       ],
       "reviewedAt": "2026-11-28T13:26:05.9815364+00:00"
     },
@@ -30697,7 +30700,9 @@
       "name": "Toph, Greatest Earthbender",
       "rating": 3,
       "scryfallId": "b15acc09-dd32-4e93-a788-7c0ae965a0c8",
-      "effects": [],
+      "effects": [
+        "Buff"
+      ],
       "reviewedAt": "2026-10-26T21:00:17.295396+00:00"
     },
     "e3fc10d2-2733-4265-8275-112c285fd11a": {
