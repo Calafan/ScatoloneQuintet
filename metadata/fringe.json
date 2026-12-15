@@ -50171,8 +50171,7 @@
       "rating": 1,
       "scryfallId": "dc33920a-f05c-46fa-b94b-278af0022b78",
       "effects": [
-        "Ramp",
-        "Tutor"
+        "Ramp"
       ]
     },
     "f3a0f155-05d8-465c-b0ef-35aa12e93013": {
@@ -67590,9 +67589,7 @@
       "name": "Metathran Aerostat",
       "rating": 1,
       "scryfallId": "59f34850-fb6f-4ac5-8309-4d53d770e28c",
-      "effects": [
-        "Cheat"
-      ]
+      "effects": []
     },
     "c8a1b3dd-bc36-4d97-8f93-1151446f04e2": {
       "name": "Metathran Elite",
@@ -106086,7 +106083,9 @@
       "name": "Supreme Inquisitor",
       "rating": 1,
       "scryfallId": "867de3d2-2178-4931-823e-ff439e1a45ea",
-      "effects": []
+      "effects": [
+        "Mill"
+      ]
     },
     "db43b866-13e0-4336-a580-b64fe1ee5954": {
       "name": "Suq'Ata Assassin",

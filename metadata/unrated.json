@@ -3946,9 +3946,7 @@
       "name": "As Foretold",
       "rating": 0,
       "scryfallId": "0f91d225-788e-42fc-9d01-8668f672b717",
-      "effects": [
-        "Cheat"
-      ]
+      "effects": []
     },
     "4317f4f1-d339-4940-b46e-659641035595": {
       "name": "Ascended Lawmage",
@@ -4202,7 +4200,9 @@
       "name": "Assault Drone",
       "rating": 0,
       "scryfallId": "5ca2da7a-afbf-4b32-8ff6-ae899b9f70ad",
-      "effects": []
+      "effects": [
+        "Buff"
+      ]
     },
     "4d6d3e6d-f958-4c17-b117-960fb8033601": {
       "name": "Assault Formation",
@@ -6118,6 +6118,7 @@
       "rating": 0,
       "scryfallId": "212a953b-3205-41bf-a5b2-5b852e889c5a",
       "effects": [
+        "Ramp",
         "Buff"
       ]
     },
@@ -7681,8 +7682,7 @@
       "rating": 0,
       "scryfallId": "4eb00d55-de56-4bbb-9545-e8cfb25a4f23",
       "effects": [
-        "Burn",
-        "Sacrifice"
+        "Burn"
       ]
     },
     "a7036d08-6ee4-49b1-bbbf-c96a937afa15": {
@@ -8380,9 +8380,7 @@
       "name": "Boldwyr Heavyweights",
       "rating": 0,
       "scryfallId": "88d90bc4-7f70-4203-b554-800c70c775ef",
-      "effects": [
-        "Tutor"
-      ]
+      "effects": []
     },
     "6ad1d8d0-06c0-4804-af5f-60ffb358f371": {
       "name": "Boldwyr Intimidator",
@@ -8794,7 +8792,9 @@
       "name": "Borg Queen, Perfection Manifest",
       "rating": 0,
       "scryfallId": "cb07e5e4-154e-4ba5-85a4-ecc78f1555d2",
-      "effects": []
+      "effects": [
+        "Buff"
+      ]
     },
     "cf5bf1ef-e40b-4fb5-8148-d4ca7a307501": {
       "name": "Boros Battleshaper",
@@ -10175,7 +10175,9 @@
       "name": "Burrenton Forge-Tender",
       "rating": 0,
       "scryfallId": "c000c3e4-d71a-43c8-8ded-f3da54bc088d",
-      "effects": []
+      "effects": [
+        "Protection"
+      ]
     },
     "8d038c81-b43f-4721-abda-5dacfc194ed3": {
       "name": "Burrenton Shield-Bearers",
@@ -14797,7 +14799,9 @@
       "name": "Council's Judgment",
       "rating": 0,
       "scryfallId": "17f28b16-da65-41a8-ba4f-f1c5e104aad6",
-      "effects": []
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "088dfd02-c0e0-41d1-9923-efe023fb2ad1": {
       "name": "Counterbalance",
@@ -22164,7 +22168,9 @@
       "name": "Earwig Squad",
       "rating": 0,
       "scryfallId": "0116416b-ed95-4fa2-abc5-446de5c3106b",
-      "effects": []
+      "effects": [
+        "Mill"
+      ]
     },
     "e2ef355a-2472-47e0-9b2e-987994291921": {
       "name": "East Wind Avatar",
@@ -26225,7 +26231,8 @@
       "rating": 0,
       "scryfallId": "a9793ce9-5a0b-41fe-b9ad-02f6f7da2481",
       "effects": [
-        "Buff"
+        "Buff",
+        "Protection"
       ]
     },
     "724bcd6b-4deb-49c0-aa0e-1245bb40dd56": {
@@ -30233,7 +30240,9 @@
       "name": "Gideon's Intervention",
       "rating": 0,
       "scryfallId": "6e2524fb-ec90-4f8e-b851-f78034edef3f",
-      "effects": []
+      "effects": [
+        "Protection"
+      ]
     },
     "bae86bb0-5a97-4f6a-8a3f-4e6848bfacc0": {
       "name": "Gideon's Lawkeeper",
@@ -32877,7 +32886,8 @@
       "scryfallId": "59c4dceb-6889-4a79-87c2-98952f3478bb",
       "effects": [
         "Counter",
-        "CardAdvantage"
+        "CardAdvantage",
+        "Mill"
       ]
     },
     "922c6e1b-abcf-40e0-847e-9ebb7d0b6fd4": {
@@ -39226,7 +39236,9 @@
       "name": "Iron Man, Bleeding Edge",
       "rating": 0,
       "scryfallId": "b14b6721-6491-41a4-afb4-93bd76f21173",
-      "effects": []
+      "effects": [
+        "Redirect"
+      ]
     },
     "eabe9a02-ea47-4548-8933-e5d1269fab25": {
       "name": "Iron Man, Futurist Paragon",
@@ -40098,7 +40110,8 @@
       "scryfallId": "7118c2e0-04d6-4a71-8ffd-b9365b154050",
       "effects": [
         "Counter",
-        "CardAdvantage"
+        "CardAdvantage",
+        "Mill"
       ]
     },
     "191f5f95-bfb8-4d3c-a223-c7654cc507d8": {
@@ -45085,7 +45098,8 @@
       "rating": 0,
       "scryfallId": "296f1127-14a0-42c4-9e4a-c0d929720748",
       "effects": [
-        "Removal"
+        "Removal",
+        "Buff"
       ]
     },
     "a698c9f5-325a-49f6-8902-eef09f4260c5": {
@@ -47959,8 +47973,7 @@
       "rating": 0,
       "scryfallId": "21157461-5435-4879-80a9-100afc5bbf4c",
       "effects": [
-        "Burn",
-        "Cheat"
+        "Burn"
       ]
     },
     "52e8ec03-23ed-43a0-bce2-ad0cd5c4d737": {
@@ -49163,7 +49176,8 @@
       "scryfallId": "87912ae7-3edc-4ea2-9b4b-caf2bc149ad1",
       "effects": [
         "Counter",
-        "CardAdvantage"
+        "CardAdvantage",
+        "Mill"
       ]
     },
     "b259f4e4-04a9-40e0-85e9-34b4b74ee388": {
@@ -51711,7 +51725,9 @@
       "name": "Nature's Will",
       "rating": 0,
       "scryfallId": "75a291a0-db0d-4ccc-b7ae-240cafa41883",
-      "effects": []
+      "effects": [
+        "Ramp"
+      ]
     },
     "affdf41e-c851-4f5d-bd3a-7ca7ada4416a": {
       "name": "Nav Squad Commandos",
@@ -52336,7 +52352,9 @@
       "name": "Neverending Torment",
       "rating": 0,
       "scryfallId": "3f91f678-9d3a-4502-81a6-3e1676aa447a",
-      "effects": []
+      "effects": [
+        "Mill"
+      ]
     },
     "38a2ef3e-3311-4e0a-807d-e5ccdd05af49": {
       "name": "Nevermaker",
@@ -52665,7 +52683,9 @@
       "name": "Nightmare Incursion",
       "rating": 0,
       "scryfallId": "7cccd244-9fd4-4f58-85da-af6d235ef7bb",
-      "effects": []
+      "effects": [
+        "Mill"
+      ]
     },
     "4121b7d9-5fbe-40e2-a2a6-d7633f423b5f": {
       "name": "Nightmare Sower",
@@ -54429,9 +54449,7 @@
       "name": "Omnibian",
       "rating": 0,
       "scryfallId": "12a5a212-395c-427e-81b8-893745274068",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "8dad1fa8-3533-4e3c-b9b3-fcd57b20a33d": {
       "name": "Omnipresence",
@@ -54543,6 +54561,7 @@
       "rating": 0,
       "scryfallId": "85b7aef6-33fd-45ff-bbe7-1e943e43bb19",
       "effects": [
+        "Buff",
         "Protection"
       ]
     },
@@ -58413,7 +58432,9 @@
       "name": "Primary Unimatrix Adjunct",
       "rating": 0,
       "scryfallId": "b94a582c-11bb-4463-a826-bd0c79366752",
-      "effects": []
+      "effects": [
+        "Buff"
+      ]
     },
     "311e9368-696a-47e7-aa2f-3ef1b1a92e2b": {
       "name": "Prime Speaker Zegana",
@@ -64833,7 +64854,9 @@
       "name": "Sadistic Sacrament",
       "rating": 0,
       "scryfallId": "f3d82fd7-6af1-4a97-9d51-486a41224b35",
-      "effects": []
+      "effects": [
+        "Mill"
+      ]
     },
     "9e1fe5ec-1669-4587-8e42-b189fd6d39e0": {
       "name": "Sadistic Skymarcher",
@@ -69815,7 +69838,8 @@
       "rating": 0,
       "scryfallId": "1742c9cd-5ba0-4335-9999-acc7f9d4f73c",
       "effects": [
-        "Sacrifice"
+        "Sacrifice",
+        "Redirect"
       ]
     },
     "4eb24ae3-da1a-4565-934f-e25f56036d71": {
@@ -76743,6 +76767,7 @@
       "rating": 0,
       "scryfallId": "580b4818-2a01-46ad-b4d9-7d895a625bb3",
       "effects": [
+        "Ramp",
         "Discard",
         "Buff"
       ]
@@ -77968,7 +77993,9 @@
       "name": "Tempered Steel",
       "rating": 0,
       "scryfallId": "6661b39d-505a-48f4-bc06-59084c6a3b0c",
-      "effects": []
+      "effects": [
+        "Buff"
+      ]
     },
     "b6ec5a5c-144d-4ac3-bd05-2dc360c670fd": {
       "name": "Tempest Caller",
@@ -78803,7 +78830,9 @@
       "name": "The Borg Queen",
       "rating": 0,
       "scryfallId": "8ed939ba-bf8d-4a68-ae9f-f8ca4eb301ab",
-      "effects": []
+      "effects": [
+        "Buff"
+      ]
     },
     "fb88fb3d-6a85-4bb1-b316-7f759b45a0fa": {
       "name": "The Chain Veil",
