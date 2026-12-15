@@ -121,7 +121,8 @@
       "effects": [
         "Tokens",
         "Bounce"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T10:33:30.1805349+00:00"
     },
     "d8956775-fda8-475d-9e8a-b61196a958ea": {
       "name": "Aether Syphon",
@@ -935,7 +936,8 @@
       "scryfallId": "6a5ebe27-2083-400e-8943-b506be470e3f",
       "effects": [
         "Tokens"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T11:51:22.4029956+00:00"
     },
     "19a32e29-45ec-433e-9cb4-b2c32cac8f80": {
       "name": "Beastbond Outcaster",
@@ -1725,7 +1727,12 @@
       "name": "Captain's Maneuver",
       "rating": 2,
       "scryfallId": "fb50813c-72df-49e7-bac5-e6e247649241",
-      "effects": []
+      "effects": [
+        "Removal",
+        "Protection",
+        "Burn"
+      ],
+      "reviewedAt": "2026-12-15T11:14:43.8395434+00:00"
     },
     "89aa65d9-2502-40b0-90b6-b25a8e9f6155": {
       "name": "Capture of Jingzhou",
@@ -2258,6 +2265,15 @@
       ],
       "reviewedAt": "2026-09-12T10:29:40.2884426+00:00"
     },
+    "969626f0-19d9-47ae-8766-4d59269e389c": {
+      "name": "Crimson Acolyte",
+      "rating": 2,
+      "scryfallId": "c1718028-3009-4bdd-9f6f-59c17edd1344",
+      "effects": [
+        "Protection"
+      ],
+      "reviewedAt": "2026-12-15T11:51:01.8896771+00:00"
+    },
     "d5862292-9ef9-4bf2-b468-45bfe0d70f7a": {
       "name": "Crisis of Conscience",
       "rating": 2,
@@ -2361,7 +2377,8 @@
       "scryfallId": "db9a57d6-bba6-463d-ad12-6f93c035d16b",
       "effects": [
         "RemovePermanent"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T11:51:33.6753714+00:00"
     },
     "e7eb7ac8-08ab-419b-8508-987afd0bb93b": {
       "name": "Cunning Rhetoric",
@@ -2492,7 +2509,8 @@
       "scryfallId": "2583b941-6156-4c4b-a068-0d0ac75a3dd3",
       "effects": [
         "ManaFixing"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T10:32:17.3381634+00:00"
     },
     "37df5ade-6a21-4b0c-89f8-e2e917589a8d": {
       "name": "Dawn of a New Age",
@@ -3669,6 +3687,15 @@
       ],
       "reviewedAt": "2026-09-12T09:52:31.9361929+00:00"
     },
+    "422e1869-134f-463d-9fa1-86b66a998b3e": {
+      "name": "Fabricate",
+      "rating": 2,
+      "scryfallId": "a742e23c-1991-4dce-b670-dea92a1cf4ec",
+      "effects": [
+        "Tutor"
+      ],
+      "reviewedAt": "2026-12-15T11:54:30.3132868+00:00"
+    },
     "d3912c82-37f8-456e-ba49-65c7f5b39d13": {
       "name": "Fae Flight",
       "rating": 2,
@@ -4051,7 +4078,8 @@
       "scryfallId": "96503ed7-aa68-439f-95b0-6ac2c48e3935",
       "effects": [
         "Tokens"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T10:57:21.2435441+00:00"
     },
     "469bdca3-d373-4420-9266-921b6605f327": {
       "name": "Force Void",
@@ -4513,7 +4541,8 @@
       "scryfallId": "cbe6e7e5-ffea-4c6c-8a42-28e695029f24",
       "effects": [
         "Burn"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T10:34:24.8390147+00:00"
     },
     "79d99305-b3dd-4687-af69-bf4b28704aae": {
       "name": "Goblin Gang Leader",
@@ -4668,7 +4697,8 @@
       "name": "Gratuitous Violence",
       "rating": 2,
       "scryfallId": "4b0c5d14-4fab-4034-a2d3-0d851ef67cbd",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-15T11:56:02.4733975+00:00"
     },
     "6f4ac4a4-53ec-4bc9-8f5c-d4b801d867b2": {
       "name": "Grave Pact",
@@ -4990,7 +5020,8 @@
       "scryfallId": "b17e9216-b1ed-4101-a04e-2bb139ccfa55",
       "effects": [
         "Mill"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T11:13:30.1846428+00:00"
     },
     "78f22413-4e61-4191-9d30-7b5d6538446e": {
       "name": "Helm of Possession",
@@ -5731,7 +5762,8 @@
       "scryfallId": "47ac44d0-8090-4e7b-ac47-c567294f185e",
       "effects": [
         "Mill"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T11:13:24.3821244+00:00"
     },
     "bcc797b9-d2e5-4fde-8d80-c890c871f344": {
       "name": "Jester's Mask",
@@ -6721,7 +6753,8 @@
       "name": "Marauding Knight",
       "rating": 2,
       "scryfallId": "cea2a7de-c67e-4541-be8c-e5ef7b64d94a",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-15T11:15:03.4072766+00:00"
     },
     "9eb427ab-1483-4c40-8cb2-fd463e1e5fe0": {
       "name": "March of the Canonized",
@@ -7386,7 +7419,8 @@
       "name": "Mystic Enforcer",
       "rating": 2,
       "scryfallId": "eb68983d-fd8c-4844-8ceb-afd3cae7e4df",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-15T11:49:41.6887259+00:00"
     },
     "fb1a6986-39f7-4592-9039-7e30f5ccd009": {
       "name": "Mystical Tether",
@@ -7685,6 +7719,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-11T21:55:06.3298953+00:00"
+    },
+    "dd1e7e89-72d7-44d7-922c-f08f0b7d5166": {
+      "name": "Obsidian Acolyte",
+      "rating": 2,
+      "scryfallId": "868efcee-bb13-4b6f-b81b-99408685e4c4",
+      "effects": [
+        "Protection"
+      ],
+      "reviewedAt": "2026-12-15T10:32:41.5812083+00:00"
     },
     "be4499e6-616a-4c11-b37e-9201d2492682": {
       "name": "Offer Immortality",
@@ -9581,7 +9624,8 @@
       "scryfallId": "69a5f84a-9e9b-42b6-a973-864409d6e564",
       "effects": [
         "ManaFixing"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T11:06:47.3649599+00:00"
     },
     "10be1b27-bc9f-4c6e-ac85-f1fa8b2a34d6": {
       "name": "Shady Traveler // Stalking Predator",
@@ -9901,7 +9945,8 @@
       "scryfallId": "c8c0da61-59c5-4206-83d9-c4676e169f01",
       "effects": [
         "ManaFixing"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T10:56:33.2298764+00:00"
     },
     "7e497f6b-69e1-4fab-bb04-f687c99a8310": {
       "name": "Skyknight Squire",
@@ -10218,7 +10263,8 @@
       "scryfallId": "54ed2d85-0e28-40d1-bd44-d36caa0d4e31",
       "effects": [
         "Ramp"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T11:07:06.3429332+00:00"
     },
     "2e7c3881-6fa6-4fd2-ae86-9e3a0fcecdbd": {
       "name": "Sporeweb Weaver",
@@ -10796,7 +10842,8 @@
       "scryfallId": "b584dfd1-a56c-406e-8504-47ea136dc102",
       "effects": [
         "Bounce"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T11:50:19.2573203+00:00"
     },
     "8a35f23d-f59a-4677-9736-035c60c22a2b": {
       "name": "Temur Banner",
@@ -11326,6 +11373,16 @@
         "Burn"
       ],
       "reviewedAt": "2026-09-25T10:28:04.4383612+00:00"
+    },
+    "382b7873-e78d-473b-8346-d92d16e8f634": {
+      "name": "Tooth and Nail",
+      "rating": 2,
+      "scryfallId": "02f0067c-2d38-46bd-b52e-070c2ce424f0",
+      "effects": [
+        "Tutor",
+        "Cheat"
+      ],
+      "reviewedAt": "2026-12-15T10:32:29.3919188+00:00"
     },
     "efddf972-94c4-49d1-a844-b4aba70c93aa": {
       "name": "Topiary Panther",
