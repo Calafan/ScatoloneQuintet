@@ -577,7 +577,7 @@
     },
     "fa9b6be2-b88c-4302-b7e2-faf25a60bcb9": {
       "name": "Altar's Light",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "dd037f62-7cef-4737-b575-942c5959f1ea",
       "effects": [
         "Disenchant"
@@ -7006,15 +7006,6 @@
       ],
       "reviewedAt": "2026-12-09T20:36:21.1590847+00:00"
     },
-    "08c6d2fd-d9ae-4f95-bb9d-7e16b1039814": {
-      "name": "Demolish",
-      "rating": 3,
-      "scryfallId": "9162a4df-ca6d-4f07-ae48-d333f1cb74b9",
-      "effects": [
-        "Disenchant",
-        "LandDestruction"
-      ]
-    },
     "6e786f0b-e2cb-40ee-96bc-81945a0b35a3": {
       "name": "Demon Bolt",
       "rating": 4,
@@ -8123,15 +8114,6 @@
       "scryfallId": "70719e7b-6f02-4c1a-9f11-79b2b0d9846a",
       "effects": [],
       "reviewedAt": "2026-09-23T13:43:11.8151538+00:00"
-    },
-    "b17eb586-0272-4d02-be75-de06ea044b6f": {
-      "name": "Dust to Dust",
-      "rating": 3,
-      "scryfallId": "ade075fd-73ee-4d12-a2da-48e5938043af",
-      "effects": [
-        "Disenchant"
-      ],
-      "reviewedAt": "2026-09-04T14:46:47.6472706+00:00"
     },
     "d0e6203b-cef2-470f-8c79-7b139290e2d5": {
       "name": "Dystopia",
@@ -13490,7 +13472,7 @@
     },
     "09955b4b-6052-4c27-8b63-9548482b3c5c": {
       "name": "Heritage Reclamation",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "4f8fee37-a050-4329-8b10-46d150e7a95e",
       "effects": [
         "Disenchant"
@@ -18935,7 +18917,7 @@
     },
     "bdb3ca68-ec1f-4e16-81cc-d23f8f52c728": {
       "name": "Naturalize",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "c0acc41f-b55b-47cb-8803-d39d72788799",
       "effects": [
         "Disenchant"
@@ -20202,6 +20184,16 @@
         "Mill"
       ],
       "reviewedAt": "2026-11-29T11:29:06.2016999+00:00"
+    },
+    "26b441b9-fdfb-43e2-bc02-b358653eadf4": {
+      "name": "Over the Edge",
+      "rating": 3,
+      "scryfallId": "23dddddb-5409-4c28-bf32-e6473f2cc620",
+      "effects": [
+        "Disenchant",
+        "Filter"
+      ],
+      "reviewedAt": "2026-10-08T22:38:06.3599733+00:00"
     },
     "709d2f10-1585-48c3-9058-ddd5f62f0452": {
       "name": "Overgrown Farmland",
@@ -25397,15 +25389,6 @@
       "effects": [],
       "reviewedAt": "2026-11-27T12:01:02.0874207+00:00"
     },
-    "96ce2403-4607-440a-92ae-80aceb458c5d": {
-      "name": "Shatterstorm",
-      "rating": 3,
-      "scryfallId": "0987461a-45c0-4956-8627-cd27a7e038d0",
-      "effects": [
-        "Disenchant"
-      ],
-      "reviewedAt": "2026-09-04T14:46:25.5674404+00:00"
-    },
     "f406630b-d9f1-4fc5-b3f3-5327384b2901": {
       "name": "Shellshock",
       "rating": 4,
@@ -30048,6 +30031,16 @@
       "effects": [],
       "reviewedAt": "2026-11-29T11:05:36.8076535+00:00"
     },
+    "3c4da169-1e50-4790-abdc-214e7b8a2ad5": {
+      "name": "Thorin's Last Stand",
+      "rating": 3,
+      "scryfallId": "127367b6-9cfe-4516-9bfd-5b951468a25c",
+      "effects": [
+        "Disenchant",
+        "Buff"
+      ],
+      "reviewedAt": "2026-12-09T20:36:50.4134777+00:00"
+    },
     "99720c65-be96-4220-8ed4-720660bf6928": {
       "name": "Thornglint Bridge",
       "rating": 4,
@@ -33560,7 +33553,7 @@
     },
     "77b6c3bb-bd05-4547-8f3e-9c50879973f1": {
       "name": "Wilt",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "55987bab-c24f-4261-b97e-f0ad4474b0a0",
       "effects": [
         "Disenchant"

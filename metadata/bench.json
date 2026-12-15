@@ -2665,6 +2665,15 @@
       ],
       "reviewedAt": "2026-11-13T13:37:46.9355159+00:00"
     },
+    "08c6d2fd-d9ae-4f95-bb9d-7e16b1039814": {
+      "name": "Demolish",
+      "rating": 2,
+      "scryfallId": "9162a4df-ca6d-4f07-ae48-d333f1cb74b9",
+      "effects": [
+        "Disenchant",
+        "LandDestruction"
+      ]
+    },
     "93953926-a644-49bb-9b5a-4c8f19114c7e": {
       "name": "Demolition Field",
       "rating": 2,
@@ -3078,6 +3087,15 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-10-08T15:13:05.7305394+00:00"
+    },
+    "b17eb586-0272-4d02-be75-de06ea044b6f": {
+      "name": "Dust to Dust",
+      "rating": 2,
+      "scryfallId": "ade075fd-73ee-4d12-a2da-48e5938043af",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-09-04T14:46:47.6472706+00:00"
     },
     "b51e0ae3-126b-4b7e-9dd1-818a5b8e512a": {
       "name": "Dwarven Castle Guard",
@@ -7838,16 +7856,6 @@
       ],
       "reviewedAt": "2026-09-11T21:52:14.3625099+00:00"
     },
-    "26b441b9-fdfb-43e2-bc02-b358653eadf4": {
-      "name": "Over the Edge",
-      "rating": 2,
-      "scryfallId": "23dddddb-5409-4c28-bf32-e6473f2cc620",
-      "effects": [
-        "Disenchant",
-        "Filter"
-      ],
-      "reviewedAt": "2026-10-08T22:38:06.3599733+00:00"
-    },
     "d4838305-5392-42b2-81d1-9b9da71b20b1": {
       "name": "Overcharged Amalgam",
       "rating": 2,
@@ -8457,6 +8465,15 @@
       "scryfallId": "56efe72c-6d7f-44f6-ac74-01af9305c4b6",
       "effects": [],
       "reviewedAt": "2026-09-08T12:40:34.2615732+00:00"
+    },
+    "e04552f4-41c1-40f3-996e-de796c9967e4": {
+      "name": "Rack and Ruin",
+      "rating": 2,
+      "scryfallId": "a46e8f6a-3a1a-4c30-9348-4b31882267eb",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-06T22:13:28.6001171+00:00"
     },
     "50f144f8-29eb-4af7-9a50-eded3b9c83c2": {
       "name": "Radagast, Wizard of Wilds",
@@ -11103,16 +11120,6 @@
         "Bounce"
       ],
       "reviewedAt": "2026-09-23T21:45:12.5864642+00:00"
-    },
-    "3c4da169-1e50-4790-abdc-214e7b8a2ad5": {
-      "name": "Thorin's Last Stand",
-      "rating": 2,
-      "scryfallId": "127367b6-9cfe-4516-9bfd-5b951468a25c",
-      "effects": [
-        "Disenchant",
-        "Buff"
-      ],
-      "reviewedAt": "2026-12-09T20:36:50.4134777+00:00"
     },
     "33b6555e-035d-4241-a341-a9b9139ca6f0": {
       "name": "Thornplate Intimidator",
