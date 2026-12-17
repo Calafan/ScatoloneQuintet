@@ -79,7 +79,8 @@
       "scryfallId": "5d6a0f3e-457f-41f5-be26-5fb249874f1a",
       "effects": [
         "Counter"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T08:23:50.7900961+00:00"
     },
     "ec8e310f-e871-498f-8d80-c3617c5e1433": {
       "name": "Absorbing Man",
@@ -582,7 +583,8 @@
       "scryfallId": "dd037f62-7cef-4737-b575-942c5959f1ea",
       "effects": [
         "Disenchant"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T07:47:12.5069163+00:00"
     },
     "322d2407-fa9f-48d0-bdf0-88f6d24cf865": {
       "name": "Amarant Coral",
@@ -845,7 +847,8 @@
       "scryfallId": "c95d5cb7-3121-430b-80c3-84c75e5f869e",
       "effects": [
         "Steal"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:24:29.593454+00:00"
     },
     "a75087aa-41bd-4e0f-a118-61b5209356f5": {
       "name": "Annihilating Glare",
@@ -1892,6 +1895,13 @@
       ],
       "reviewedAt": "2026-12-13T11:33:21.8492648+00:00"
     },
+    "6f14f61f-e533-4541-b861-4dbaf0d88833": {
+      "name": "Backup Plan",
+      "rating": 5,
+      "scryfallId": "84c5a45a-adc2-41f9-893c-58a03bebbf0c",
+      "effects": [],
+      "reviewedAt": "2026-12-17T15:52:17.0725889+00:00"
+    },
     "2b0afb89-0944-4861-b9c3-e909e2ac215e": {
       "name": "Badgermole Cub",
       "rating": 5,
@@ -2130,7 +2140,8 @@
       "scryfallId": "beccbb2c-ca1d-4b72-9eca-a64a313fd830",
       "effects": [
         "Wipe"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:34:52.2018218+00:00"
     },
     "6b8cf2a0-b045-4d91-9d91-c602d40c6237": {
       "name": "Basalt Monolith",
@@ -2232,7 +2243,8 @@
       "scryfallId": "c3c38264-0d79-47d4-bca2-a20a991bbac9",
       "effects": [
         "Tokens"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:39:06.772263+00:00"
     },
     "076584c8-ec58-4711-8f59-4839a4fa88ad": {
       "name": "Battle at the Helvault",
@@ -2257,7 +2269,8 @@
       "scryfallId": "a9c25e71-0140-48fe-8b9e-33b4b50c5c12",
       "effects": [
         "ManaFixing"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T11:21:38.8130912+00:00"
     },
     "1396e7f1-ac91-4778-9f71-493c7a44bd51": {
       "name": "Battlefly Swarm",
@@ -2775,7 +2788,8 @@
       "name": "Blastoderm",
       "rating": 3,
       "scryfallId": "9db5d6c2-b11f-442a-b172-c0c99c9bec07",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-17T11:19:01.8938872+00:00"
     },
     "8bb51dd2-cc62-48ea-ae8e-52351073a8c9": {
       "name": "Blatant Thievery",
@@ -2818,7 +2832,8 @@
       "scryfallId": "3bd397be-0e61-4f41-b0cf-f0c9d2440da7",
       "effects": [
         "Discard"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:27:59.4499551+00:00"
     },
     "2b8144a0-08d2-4c28-9fd7-5d90f90105e4": {
       "name": "Bleachbone Verge",
@@ -4204,8 +4219,10 @@
       "rating": 4,
       "scryfallId": "55c02dc8-0743-400c-b334-ca029caf0463",
       "effects": [
+        "CardAdvantage",
         "Mill"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T11:21:28.1157755+00:00"
     },
     "fc25ca51-f351-4877-a092-525fb48524a1": {
       "name": "Captive Audience",
@@ -4596,7 +4613,8 @@
       "scryfallId": "30f6b4a2-5780-46e9-b239-459d2cf37743",
       "effects": [
         "Bounce"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:40:46.3973924+00:00"
     },
     "c45423ad-1920-46f7-bcc1-ecade5880821": {
       "name": "Chainweb Aracnir",
@@ -6024,6 +6042,15 @@
       ],
       "reviewedAt": "2026-10-20T18:33:36.8126558+00:00"
     },
+    "4459117a-d11c-44f4-9aac-caefc5b2d6f2": {
+      "name": "Crippling Chill",
+      "rating": 3,
+      "scryfallId": "79791bd9-aded-48d9-866d-9f7bd6848905",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-17T13:47:55.8164424+00:00"
+    },
     "e7a7ba65-ad14-41d5-889b-9bbeae9ab3f7": {
       "name": "Crippling Fear",
       "rating": 3,
@@ -6123,7 +6150,8 @@
       "scryfallId": "b1c1d05b-92be-40d7-859f-75293a531a84",
       "effects": [
         "Bounce"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:38:15.2044449+00:00"
     },
     "8c2d2888-38be-41f9-aaf2-8337e87d2aed": {
       "name": "Crystal Slipper",
@@ -6751,7 +6779,8 @@
         "Removal",
         "Disenchant",
         "LandDestruction"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:14:34.1061641+00:00"
     },
     "2d0bd780-b754-44a3-894c-a9c8aa711f05": {
       "name": "Decisive Denial",
@@ -6788,7 +6817,8 @@
       "scryfallId": "5e8a7e5c-f252-4de8-94d7-e7327210bf26",
       "effects": [
         "Tokens"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:57:15.3588689+00:00"
     },
     "932668fa-d6e3-41c0-ad0c-8e0a00e68d11": {
       "name": "Decree of Pain",
@@ -7273,7 +7303,8 @@
       "scryfallId": "7bb40e09-6855-46d5-9bc9-bc6b2b0d7653",
       "effects": [
         "Ramp"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:40:43.2126442+00:00"
     },
     "8f0777bc-4fca-4601-beed-1fd060f28075": {
       "name": "Dimensional Exile",
@@ -7516,7 +7547,8 @@
       "scryfallId": "8eb6e9f8-a508-451e-8a72-5f9834ba5352",
       "effects": [
         "Redirect"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T07:52:41.0113162+00:00"
     },
     "7b1c1a0c-f443-4eb5-a430-9eea886361ca": {
       "name": "Divide by Zero",
@@ -9097,7 +9129,8 @@
       "scryfallId": "0596928c-2b20-4dbb-aa78-3ab6c3ce0d72",
       "effects": [
         "ManaFixing"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T10:37:41.2924091+00:00"
     },
     "8f69a103-d557-4d28-847e-aa94a440e908": {
       "name": "Eternal Isolation",
@@ -10295,7 +10328,8 @@
         "Removal",
         "Burn",
         "Pacify"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T07:51:45.2547448+00:00"
     },
     "50463946-1ce3-4ff0-ad68-2fb87adbe2fd": {
       "name": "Fire Ambush",
@@ -10422,7 +10456,8 @@
       "scryfallId": "967f1658-8777-46fc-a648-07fb19e46745",
       "effects": [
         "Buff"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:12:39.1546305+00:00"
     },
     "1cad92ce-55c8-4b78-8d8c-56645ef8e6ee": {
       "name": "Firespitter Whelp",
@@ -10565,7 +10600,8 @@
       "scryfallId": "e5056bca-bd90-4b50-8630-105558f8ef92",
       "effects": [
         "Removal"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:53:06.0254777+00:00"
     },
     "8181f131-626b-4f9a-812c-9fddaae58025": {
       "name": "Flametongue Yearling",
@@ -10794,7 +10830,8 @@
       "scryfallId": "870fb793-3107-4cb2-ba78-34fbf5c9da2f",
       "effects": [
         "Counter"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:28:40.0087081+00:00"
     },
     "9030d508-5cfe-46ed-954b-21d970bc3b5a": {
       "name": "Folio of Fancies",
@@ -10926,7 +10963,10 @@
       "name": "Forgotten Ancient",
       "rating": 3,
       "scryfallId": "49d3b91d-2e4f-4574-89f8-7b804f1d21bf",
-      "effects": []
+      "effects": [
+        "Buff"
+      ],
+      "reviewedAt": "2026-12-17T07:48:52.6354008+00:00"
     },
     "50c53ae0-51ba-4046-ac74-87c65e688032": {
       "name": "Fork",
@@ -12344,7 +12384,8 @@
       "scryfallId": "fa9b4040-ab49-476b-b101-5ef2b1824e10",
       "effects": [
         "Ramp"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:42:46.8980525+00:00"
     },
     "c9b7ea9c-3bcb-4538-aa25-cdb82a52037e": {
       "name": "Goldmire Bridge",
@@ -12470,7 +12511,8 @@
         "Removal",
         "Burn",
         "Steal"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T07:49:32.2908018+00:00"
     },
     "8bd41805-5903-4f3f-927e-2391f0ab9478": {
       "name": "Graf Reaver",
@@ -12725,7 +12767,8 @@
       "effects": [
         "Removal",
         "Burn"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:58:00.0531471+00:00"
     },
     "229d6627-1292-4ae1-8849-b0f956fa6540": {
       "name": "Grim Monolith",
@@ -12733,7 +12776,8 @@
       "scryfallId": "9ddc9fe1-17c8-4e1d-aeb8-c4214e881280",
       "effects": [
         "Ramp"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:40:13.2852658+00:00"
     },
     "edf429a8-6a4d-4d2a-b0ca-c0c72a0698a3": {
       "name": "Grim Reaper, Lethal Legionnaire",
@@ -13102,6 +13146,16 @@
         "Removal"
       ],
       "reviewedAt": "2026-10-20T19:25:56.5646982+00:00"
+    },
+    "f4905c40-003e-4992-b8d7-3f07ba09c686": {
+      "name": "Hanweir, the Writhing Township",
+      "rating": 5,
+      "scryfallId": "671fe14d-0070-4bc7-8983-707b570f4492",
+      "status": "Token",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-12-17T14:48:29.1486563+00:00"
     },
     "d827575f-e364-4a20-887e-3091e5501a4f": {
       "name": "Harbin, Vanguard Aviator",
@@ -13895,7 +13949,8 @@
       "scryfallId": "6907fa19-29ed-4319-8835-68f424c92831",
       "effects": [
         "Disenchant"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T07:50:40.2597955+00:00"
     },
     "2f533667-e29b-4bec-897a-e7a9eee08314": {
       "name": "Hullbreacher",
@@ -14633,7 +14688,8 @@
       "scryfallId": "4b0e3894-5dfe-4d03-9996-eebf96c58168",
       "effects": [
         "Counter"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T11:20:49.5004749+00:00"
     },
     "176f5ba8-6e7b-4234-a298-b6164f51656f": {
       "name": "Inti, Seneschal of the Sun",
@@ -14848,7 +14904,8 @@
       "scryfallId": "08e17883-0767-40b5-ac44-a52a1ea54993",
       "effects": [
         "Ramp"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T07:50:59.1869448+00:00"
     },
     "e123fd7d-ace9-48a4-9510-eedcc837d8e8": {
       "name": "Iron Spider, Stark Upgrade",
@@ -16504,7 +16561,8 @@
       "effects": [
         "Tokens",
         "Reanimate"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:08:02.9802349+00:00"
     },
     "7cbdba72-ed33-40c6-a9c0-4d65c280a4d0": {
       "name": "Lifestream's Blessing",
@@ -16752,6 +16810,15 @@
       "scryfallId": "80be0580-7948-4d8e-8c0f-5e2797ac411b",
       "effects": [],
       "reviewedAt": "2026-09-04T14:18:02.5614991+00:00"
+    },
+    "ffa40f10-4efb-48d8-b16e-8a5711fcfad1": {
+      "name": "Living Terrain",
+      "rating": 3,
+      "scryfallId": "64558128-7990-470c-88c9-d47d622e44db",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-12-17T10:23:16.8447891+00:00"
     },
     "48d1b217-b068-468c-bc6c-4bef9e44cc6e": {
       "name": "Lizard, Connors's Curse",
@@ -17780,7 +17847,8 @@
       "scryfallId": "b6edd4ea-c587-4d93-a675-4cdec3e0b1ca",
       "effects": [
         "Discard"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T10:35:47.3635+00:00"
     },
     "f36d3d87-5596-4c26-b8d0-f2979a166b57": {
       "name": "Mesmerizing Benthid",
@@ -18058,7 +18126,8 @@
       "scryfallId": "4b4956a2-9a39-4152-9c98-70e4b2acfa26",
       "effects": [
         "Counter"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:21:49.6891311+00:00"
     },
     "e08c71aa-d35c-4c20-b4db-ae9d36ee3169": {
       "name": "Miscast",
@@ -19516,7 +19585,8 @@
       "effects": [
         "Wipe",
         "LandDestruction"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T07:53:18.9243423+00:00"
     },
     "57fe941c-a830-4570-afe2-18f93c7a7b84": {
       "name": "Obliterating Bolt",
@@ -19891,7 +19961,8 @@
       "scryfallId": "95be2701-af7c-483e-8165-e8bd4b2774ed",
       "effects": [
         "Pacify"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:22:46.9630057+00:00"
     },
     "1f438b8f-fe23-4f3b-ab2e-f6c33676c462": {
       "name": "Opposition Agent",
@@ -19906,7 +19977,8 @@
       "scryfallId": "958262ec-8e52-40cf-a9fd-a60e42643e15",
       "effects": [
         "Filter"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T10:25:26.2124709+00:00"
     },
     "f9e7e855-1e3b-42d3-91b0-64ba8b5b8982": {
       "name": "Opulent Palace",
@@ -20566,7 +20638,8 @@
       "scryfallId": "9520a1be-db77-4f31-a67d-6309a3ddc566",
       "effects": [
         "Protection"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:35:23.6976249+00:00"
     },
     "b19ce6f2-7778-4779-8173-973eb7ee0b02": {
       "name": "Peace in Our Time",
@@ -20713,7 +20786,8 @@
       "scryfallId": "7db5d930-23b4-4726-8f5c-3c690b36f4a4",
       "effects": [
         "Steal"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:07:29.7104932+00:00"
     },
     "1b704798-0c69-4c18-ac7e-42933ce90028": {
       "name": "Pest Infestation",
@@ -20778,7 +20852,8 @@
       "name": "Phantom Centaur",
       "rating": 3,
       "scryfallId": "c421c2f1-2137-41bd-9a89-74d8a76fb5c5",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-15T14:59:14.7349624+00:00"
     },
     "22c643b1-62dd-477c-8944-97b3becdfdbe": {
       "name": "Phantom Steed",
@@ -21163,7 +21238,8 @@
       "name": "Plated Slagwurm",
       "rating": 4,
       "scryfallId": "24fc3c5e-025d-4b21-af86-9c861658d32e",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-15T14:28:12.9348911+00:00"
     },
     "5ffc1e77-152b-4a82-8ea8-2c79cc31d5ef": {
       "name": "Play with Fire",
@@ -21253,7 +21329,8 @@
       "scryfallId": "0f7585c8-9e21-4eef-afc1-2852de23db2f",
       "effects": [
         "ManaFixing"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:06:52.431458+00:00"
     },
     "7a9fa906-b43e-4d98-b134-5936d3085851": {
       "name": "Polukranos Reborn // Polukranos, Engine of Ruin",
@@ -21696,7 +21773,8 @@
         "Removal",
         "Filter",
         "Burn"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:07:54.262492+00:00"
     },
     "134a9877-5cfb-4a2a-a0f0-930dce45f58b": {
       "name": "Prophetic Prism",
@@ -22375,7 +22453,8 @@
         "Wipe",
         "Burn",
         "LandDestruction"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T15:00:34.3988771+00:00"
     },
     "9d2d6479-531c-4ce1-b52b-00e36fa63b64": {
       "name": "Rancor",
@@ -22759,7 +22838,8 @@
       "effects": [
         "Bounce",
         "Discard"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:14:25.0725173+00:00"
     },
     "97fad58a-8ee4-4f01-a47a-5ddc9ed845af": {
       "name": "Reconstruct History",
@@ -23583,7 +23663,8 @@
       "name": "Rishadan Cutpurse",
       "rating": 3,
       "scryfallId": "947fc270-11e3-46cd-9086-e880a5845c79",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-17T08:02:07.9578956+00:00"
     },
     "a59f147b-3e03-4e82-aa34-48c220ea32e6": {
       "name": "Rishadan Footpad",
@@ -23596,7 +23677,8 @@
       "name": "Rising Waters",
       "rating": 4,
       "scryfallId": "ec9c84db-cf45-43e1-b38f-8bbf53cf088b",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-17T08:23:49.6229795+00:00"
     },
     "434a20f8-3f87-4004-9155-0f196fc2257e": {
       "name": "Rising of the Day",
@@ -23880,7 +23962,8 @@
       "scryfallId": "94bc55ed-b89b-4e22-b3f1-4ce0f8d180d7",
       "effects": [
         "Wipe"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:07:30.6796962+00:00"
     },
     "6474f6b3-4e8e-4056-a01c-2f5e5e59c8de": {
       "name": "Roving Harper",
@@ -24082,7 +24165,8 @@
       "scryfallId": "52ddf7bf-de9c-4657-8d5b-79869d36fa63",
       "effects": [
         "Bounce"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T10:25:10.9559418+00:00"
     },
     "a3faf70d-c034-4692-9e92-1922029e3852": {
       "name": "Rustvale Bridge",
@@ -24642,7 +24726,8 @@
       "name": "Scrabbling Claws",
       "rating": 3,
       "scryfallId": "415027f8-ccef-4b38-ace2-db4e94f066fe",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-15T14:14:00.8412641+00:00"
     },
     "0ad3b788-eb3d-4876-9c89-893429595e0e": {
       "name": "Scrap",
@@ -24723,7 +24808,8 @@
       "name": "Sculpting Steel",
       "rating": 3,
       "scryfallId": "3aac5f6f-97c1-4546-94ed-016292e98c9d",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-15T14:41:26.4435689+00:00"
     },
     "73109353-51fa-43a1-93e0-b74536f372a5": {
       "name": "Sculptor of Winter",
@@ -25571,7 +25657,8 @@
       "scryfallId": "c3403143-2b4e-4408-b138-c856bbc1e9a5",
       "effects": [
         "ManaFixing"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:24:31.0408177+00:00"
     },
     "a9d288b8-cdc1-4e55-a0c9-d6edfc95e65d": {
       "name": "Shock",
@@ -26045,7 +26132,8 @@
       "name": "Skizzik",
       "rating": 3,
       "scryfallId": "dc7732bc-e168-44d9-923a-db7e985bd6db",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-15T14:52:26.5882911+00:00"
     },
     "a36dda2e-4cb8-4821-9c93-bd637ae7b333": {
       "name": "Skullslither Worm",
@@ -26468,7 +26556,8 @@
       "effects": [
         "Removal",
         "Burn"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T10:38:45.501751+00:00"
     },
     "cb377c27-39a6-42b4-8c89-80a9a2350e81": {
       "name": "Solar Transformer",
@@ -26814,7 +26903,8 @@
       "scryfallId": "3eda8c7b-ce35-482a-bece-52a30cc78a9a",
       "effects": [
         "Counter"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T08:24:34.7106727+00:00"
     },
     "7c709413-dacf-48af-8ac9-8f61b2699bf1": {
       "name": "Sphere of the Suns",
@@ -27135,7 +27225,8 @@
       "scryfallId": "22eccb27-1723-4c5a-96b8-85e6e5739c30",
       "effects": [
         "Tokens"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T11:12:01.2700623+00:00"
     },
     "b4ee6843-bb79-4665-9763-83f656863dc5": {
       "name": "Stab",
@@ -27185,7 +27276,8 @@
       "name": "Standard Bearer",
       "rating": 3,
       "scryfallId": "e0f8e16a-55f0-4147-a01a-dba7938f31c4",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-15T14:36:17.9070761+00:00"
     },
     "fea4cb32-0329-4199-9abe-bff0cc45882a": {
       "name": "Standstill",
@@ -27193,7 +27285,8 @@
       "scryfallId": "3ede3f6f-e642-4fe4-aa37-0f01cdf4d149",
       "effects": [
         "CardAdvantage"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T10:39:45.6596417+00:00"
     },
     "aaf2a587-ced7-4615-b10f-164e7384b073": {
       "name": "Stangg, Echo Warrior",
@@ -27367,7 +27460,8 @@
       "scryfallId": "2d7643c0-b2db-478f-944e-b27b77bad3eb",
       "effects": [
         "Counter"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:58:45.1512852+00:00"
     },
     "5cc6ca73-c38f-4ef8-a2c9-4f0342eebb73": {
       "name": "Stingerback Terror",
@@ -27661,7 +27755,8 @@
       "scryfallId": "d2741fe4-37fe-427f-ae85-5107991d4eee",
       "effects": [
         "Bounce"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:22:30.0742604+00:00"
     },
     "7f82bae3-feaa-4967-a843-32a4f72806d5": {
       "name": "Subterranean Schooner",
@@ -27772,7 +27867,8 @@
       "scryfallId": "79955e27-eef7-43bd-9895-e9209ed1537f",
       "effects": [
         "Burn"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:42:42.4811325+00:00"
     },
     "77cf536e-246e-4c18-8e04-c904fcad3f40": {
       "name": "Sulfurous Mire",
@@ -27915,7 +28011,8 @@
       "name": "Sun Droplet",
       "rating": 3,
       "scryfallId": "9bdd01de-2ac6-4393-ad53-d52df137bc08",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-15T14:35:40.4917341+00:00"
     },
     "1729c6f2-2452-4fbc-a1bc-3e625f2ad8e1": {
       "name": "Sun-Blessed Healer",
@@ -28171,6 +28268,15 @@
       "scryfallId": "ad4adc3e-ec41-4406-8ff2-59ba8067cf4e",
       "effects": [],
       "reviewedAt": "2026-09-10T14:29:17.2735319+00:00"
+    },
+    "65756e6d-9825-4ed6-91c4-79f1e3bd4ae5": {
+      "name": "Supernatural Stamina",
+      "rating": 4,
+      "scryfallId": "8cac5753-54e7-45a8-b486-4860533ce93c",
+      "effects": [
+        "Protection"
+      ],
+      "reviewedAt": "2026-12-17T13:27:37.2409088+00:00"
     },
     "2d1bbeda-2e81-4aaa-9494-094ec3dd6c3b": {
       "name": "Suplex",
@@ -28452,7 +28558,8 @@
       "scryfallId": "f1b8413f-c9fc-4cea-b416-a1fcf651b009",
       "effects": [
         "Protection"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:42:41.4261655+00:00"
     },
     "ee24bf27-484d-4e1c-998e-6a74e3d3f6c4": {
       "name": "Sylvan Scrying",
@@ -28645,7 +28752,8 @@
       "scryfallId": "991037a2-fea2-49f5-8ace-ebbf9f678cff",
       "effects": [
         "Ramp"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T15:00:25.0069587+00:00"
     },
     "b693c3de-2eaf-4850-b405-e79d00adefda": {
       "name": "Talisman of Hierarchy",
@@ -28698,7 +28806,8 @@
       "scryfallId": "d6cc8a5a-b98b-4758-a168-bf2ef738fb05",
       "effects": [
         "Ramp"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:06:51.5191419+00:00"
     },
     "48db03c4-c847-4901-8ecb-f480ede94a37": {
       "name": "Tamiyo's Epiphany",
@@ -31693,7 +31802,8 @@
       "effects": [
         "Counter",
         "Burn"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T08:00:56.691512+00:00"
     },
     "b446c3bd-3c7d-4d59-ba59-3dd80818465e": {
       "name": "Undo",
@@ -32084,7 +32194,8 @@
       "effects": [
         "Removal",
         "Burn"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:28:21.850355+00:00"
     },
     "db3b294a-87b1-4dda-b1f6-ea63a9722faf": {
       "name": "Urza's Rebuff",
@@ -32610,6 +32721,16 @@
       ],
       "reviewedAt": "2026-12-13T13:02:23.0557089+00:00"
     },
+    "d48d9e93-72a2-48f2-8164-8032615ee217": {
+      "name": "Violent Impact",
+      "rating": 3,
+      "scryfallId": "49b8673a-ce93-4881-b712-8db82446d83c",
+      "effects": [
+        "Disenchant",
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-12-17T13:54:53.5697329+00:00"
+    },
     "5aa6d553-a144-4c5b-83fa-65e931903899": {
       "name": "Viridian Shaman",
       "rating": 3,
@@ -32770,7 +32891,8 @@
       "effects": [
         "Wipe",
         "Discard"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:42:48.6971562+00:00"
     },
     "82e52a09-ce6f-417d-8460-8806df63f0bf": {
       "name": "Void Helix",
@@ -33212,7 +33334,8 @@
       "effects": [
         "Wipe",
         "Bounce"
-      ]
+      ],
+      "reviewedAt": "2026-12-17T08:00:52.0429034+00:00"
     },
     "8d4e0866-d8f5-4eb6-a0fd-3fa9d4b9cf4a": {
       "name": "Waste Management",
@@ -34101,7 +34224,8 @@
       "scryfallId": "325d9372-01c9-4e99-a966-13c8f8566e2e",
       "effects": [
         "ManaFixing"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T14:06:08.4319073+00:00"
     },
     "53d6113d-acdb-4754-9641-f7991a96c7b9": {
       "name": "Yavimaya Hollow",
@@ -34109,7 +34233,8 @@
       "scryfallId": "47dd5c4b-5972-43e1-ae2a-ebf275006458",
       "effects": [
         "Protection"
-      ]
+      ],
+      "reviewedAt": "2026-12-15T15:00:19.3829544+00:00"
     },
     "9900c771-ab81-415e-90a7-123c1bacfa83": {
       "name": "Yavimaya Iconoclast",
