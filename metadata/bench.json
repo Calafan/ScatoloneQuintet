@@ -124,16 +124,6 @@
       ],
       "reviewedAt": "2026-12-15T10:33:30.1805349+00:00"
     },
-    "d8956775-fda8-475d-9e8a-b61196a958ea": {
-      "name": "Aether Syphon",
-      "rating": 2,
-      "scryfallId": "d7033739-4cd8-4727-b9b5-099fb597006b",
-      "effects": [
-        "CardAdvantage",
-        "Mill"
-      ],
-      "reviewedAt": "2026-09-11T12:14:18.871054+00:00"
-    },
     "381a3e8e-71dd-48e4-ab62-53478bde4a14": {
       "name": "Agate-Blade Assassin",
       "rating": 2,
@@ -4363,15 +4353,6 @@
       ],
       "reviewedAt": "2026-09-05T08:18:24.2365674+00:00"
     },
-    "26c09127-8225-4ba2-9f97-f5558b1c41b5": {
-      "name": "Gastal Raider",
-      "rating": 2,
-      "scryfallId": "6e4877b5-4ce5-466a-810f-6501f2a0f217",
-      "effects": [
-        "Discard"
-      ],
-      "reviewedAt": "2026-09-11T21:50:45.3930243+00:00"
-    },
     "85e1556d-c4da-4979-a5db-4ce3842c7797": {
       "name": "Gathering of Darkness",
       "rating": 2,
@@ -6596,13 +6577,6 @@
       ],
       "reviewedAt": "2026-10-26T21:06:09.5901908+00:00"
     },
-    "970f26d4-c916-444a-a2d2-4c1f5bb5556b": {
-      "name": "Loxodon Surveyor",
-      "rating": 2,
-      "scryfallId": "cd1cecb1-6776-4495-be56-b7dde65453f1",
-      "effects": [],
-      "reviewedAt": "2026-09-11T21:51:34.3777653+00:00"
-    },
     "ea658352-abef-4201-b20c-f5c5809d1d3e": {
       "name": "Lu Xun, Scholar General",
       "rating": 2,
@@ -7303,15 +7277,6 @@
       ],
       "reviewedAt": "2026-10-09T10:58:37.4403426+00:00"
     },
-    "087d2e42-c69f-4cd2-b2e3-e0b64ac2893b": {
-      "name": "Momentum Breaker",
-      "rating": 2,
-      "scryfallId": "38513b53-384f-45e7-9905-80dd2c3c4918",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-09-11T21:52:01.1919645+00:00"
-    },
     "fe83087d-c6c1-40be-9295-baaa1c6b2db1": {
       "name": "Mondrak, Glory Dominus",
       "rating": 2,
@@ -8002,16 +7967,6 @@
       ],
       "reviewedAt": "2026-09-12T09:44:10.4648345+00:00"
     },
-    "4d92f48d-c851-4b71-b7fa-916459928d59": {
-      "name": "Outpace Oblivion",
-      "rating": 2,
-      "scryfallId": "c22e415f-636f-4394-9b21-600ab720ac98",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-11T21:52:14.3625099+00:00"
-    },
     "d4838305-5392-42b2-81d1-9b9da71b20b1": {
       "name": "Overcharged Amalgam",
       "rating": 2,
@@ -8207,16 +8162,6 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-09-11T22:15:07.108636+00:00"
-    },
-    "cff7499a-44b0-4a2a-b96c-ed2cafb1a90d": {
-      "name": "Perilous Snare",
-      "rating": 2,
-      "scryfallId": "47f7e468-2196-4960-a612-37ab326e2a17",
-      "effects": [
-        "RemovePermanent",
-        "Buff"
-      ],
-      "reviewedAt": "2026-09-11T21:52:20.5114052+00:00"
     },
     "8682266c-2b0f-496e-b1c6-1fb338feac24": {
       "name": "Perplexing Test",
@@ -10416,16 +10361,6 @@
       ],
       "reviewedAt": "2026-10-23T10:46:44.5121789+00:00"
     },
-    "d608a3fa-faee-44a4-9ab6-be701d3b7a49": {
-      "name": "Starting Column",
-      "rating": 2,
-      "scryfallId": "0530b343-98c2-440a-b32e-d1566d318c3b",
-      "effects": [
-        "Ramp",
-        "Filter"
-      ],
-      "reviewedAt": "2026-09-11T21:52:48.8822691+00:00"
-    },
     "2ca969eb-3d79-4d1f-8d9d-7b8204ad166a": {
       "name": "Starving Revenant",
       "rating": 2,
@@ -10444,6 +10379,16 @@
         "Pacify"
       ],
       "reviewedAt": "2026-10-06T18:14:20.9495839+00:00"
+    },
+    "3f285781-ee03-4a58-a85e-a33f5efffc9d": {
+      "name": "Static Net",
+      "rating": 2,
+      "scryfallId": "5ab5cb30-3ced-4450-a3c4-b519f3762620",
+      "effects": [
+        "RemovePermanent",
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-03T15:32:14.9168505+00:00"
     },
     "ec8bf245-4b2c-432b-9b2a-8d7b9224258c": {
       "name": "Staunch Defenders",

@@ -1313,6 +1313,16 @@
       "effects": [],
       "reviewedAt": "2026-09-05T10:33:52.0381028+00:00"
     },
+    "d8956775-fda8-475d-9e8a-b61196a958ea": {
+      "name": "Aether Syphon",
+      "rating": 1,
+      "scryfallId": "d7033739-4cd8-4727-b9b5-099fb597006b",
+      "effects": [
+        "CardAdvantage",
+        "Mill"
+      ],
+      "reviewedAt": "2026-09-11T12:14:18.871054+00:00"
+    },
     "b07ef53e-46db-457e-a5a2-846bb9805b70": {
       "name": "Aether Theorist",
       "rating": 1,
@@ -43276,6 +43286,15 @@
       ],
       "reviewedAt": "2026-09-25T13:08:56.1213562+00:00"
     },
+    "26c09127-8225-4ba2-9f97-f5558b1c41b5": {
+      "name": "Gastal Raider",
+      "rating": 1,
+      "scryfallId": "6e4877b5-4ce5-466a-810f-6501f2a0f217",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-09-11T21:50:45.3930243+00:00"
+    },
     "d185ad9f-c7fc-41f0-b852-4fe2cde0a8ae": {
       "name": "Gastal Thrillseeker",
       "rating": 1,
@@ -66056,6 +66075,13 @@
       "effects": [],
       "reviewedAt": "2026-11-11T19:56:47.3488786+00:00"
     },
+    "970f26d4-c916-444a-a2d2-4c1f5bb5556b": {
+      "name": "Loxodon Surveyor",
+      "rating": 1,
+      "scryfallId": "cd1cecb1-6776-4495-be56-b7dde65453f1",
+      "effects": [],
+      "reviewedAt": "2026-09-11T21:51:34.3777653+00:00"
+    },
     "dba35ac5-7ad3-488a-a006-6b9a1d54eea5": {
       "name": "Loxodon Warhammer",
       "rating": 1,
@@ -72473,6 +72499,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-12-06T22:05:42.6721385+00:00"
+    },
+    "087d2e42-c69f-4cd2-b2e3-e0b64ac2893b": {
+      "name": "Momentum Breaker",
+      "rating": 1,
+      "scryfallId": "38513b53-384f-45e7-9905-80dd2c3c4918",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-11T21:52:01.1919645+00:00"
     },
     "502230fb-3a7a-439c-adfa-f7820deacf87": {
       "name": "Momentum Rumbler",
@@ -79303,6 +79338,16 @@
       ],
       "reviewedAt": "2026-11-28T13:26:22.0454559+00:00"
     },
+    "4d92f48d-c851-4b71-b7fa-916459928d59": {
+      "name": "Outpace Oblivion",
+      "rating": 1,
+      "scryfallId": "c22e415f-636f-4394-9b21-600ab720ac98",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-09-11T21:52:14.3625099+00:00"
+    },
     "b82d8bdf-e292-490a-aee7-d830cc2c29df": {
       "name": "Over the Top",
       "rating": 1,
@@ -80972,6 +81017,16 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-10T13:40:19.6002604+00:00"
+    },
+    "cff7499a-44b0-4a2a-b96c-ed2cafb1a90d": {
+      "name": "Perilous Snare",
+      "rating": 1,
+      "scryfallId": "47f7e468-2196-4960-a612-37ab326e2a17",
+      "effects": [
+        "RemovePermanent",
+        "Buff"
+      ],
+      "reviewedAt": "2026-09-11T21:52:20.5114052+00:00"
     },
     "be8d3788-709b-4d10-861c-a6f27d4b63a6": {
       "name": "Perimeter Enforcer",
@@ -96862,15 +96917,6 @@
       "effects": [],
       "reviewedAt": "2026-09-29T08:57:34.0645378+00:00"
     },
-    "dfd5939e-a71a-4e16-9b93-752162be4ccd": {
-      "name": "Seam Rip",
-      "rating": 1,
-      "scryfallId": "9d298847-2d02-4593-b4d3-c5b722edac1e",
-      "effects": [
-        "RemovePermanent"
-      ],
-      "reviewedAt": "2026-09-11T10:19:45.5359785+00:00"
-    },
     "9bdd6ece-b78c-4814-ac40-b48f91b405b5": {
       "name": "Search for Dagger",
       "rating": 1,
@@ -107241,6 +107287,14 @@
       ],
       "reviewedAt": "2026-09-25T10:00:56.0113715+00:00"
     },
+    "a0ddfd98-17ca-4327-b4db-8188af39f0f8": {
+      "name": "Start Your Engines! // Max Speed",
+      "rating": 1,
+      "scryfallId": "82613de6-ed37-48c1-8d2f-d91a3f496794",
+      "status": "Token",
+      "effects": [],
+      "reviewedAt": "2026-10-20T16:18:15.3739686+00:00"
+    },
     "d8e255ec-7d66-43f6-b5f0-712f5957687f": {
       "name": "Start from Scratch",
       "rating": 1,
@@ -107260,6 +107314,16 @@
         "Filter"
       ],
       "reviewedAt": "2026-10-08T10:14:18.3728177+00:00"
+    },
+    "d608a3fa-faee-44a4-9ab6-be701d3b7a49": {
+      "name": "Starting Column",
+      "rating": 1,
+      "scryfallId": "0530b343-98c2-440a-b32e-d1566d318c3b",
+      "effects": [
+        "Ramp",
+        "Filter"
+      ],
+      "reviewedAt": "2026-09-11T21:52:48.8822691+00:00"
     },
     "7996222e-68c8-4a5c-9531-c60cdd88ae05": {
       "name": "Startle",
@@ -107294,16 +107358,6 @@
       "scryfallId": "76dcd19e-8daf-4d53-946b-c07d5eca3cc9",
       "effects": [],
       "reviewedAt": "2026-12-06T21:06:41.9556966+00:00"
-    },
-    "3f285781-ee03-4a58-a85e-a33f5efffc9d": {
-      "name": "Static Net",
-      "rating": 1,
-      "scryfallId": "5ab5cb30-3ced-4450-a3c4-b519f3762620",
-      "effects": [
-        "RemovePermanent",
-        "Ramp"
-      ],
-      "reviewedAt": "2026-11-03T15:32:14.9168505+00:00"
     },
     "b5b742d2-f19b-47c9-84bd-e85d975900e6": {
       "name": "Static Snare",
