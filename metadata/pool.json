@@ -6,6 +6,7 @@
       "rating": 4,
       "scryfallId": "720fbd87-b1c1-4b3b-97a1-46b943b115e3",
       "effects": [
+        "RemovePermanent",
         "Filter"
       ],
       "reviewedAt": "2026-09-10T15:29:30.6226783+00:00"
@@ -22981,7 +22982,8 @@
       "rating": 3,
       "scryfallId": "3a2bf39b-9665-426b-b618-eb731d24a1ee",
       "effects": [
-        "Protection"
+        "Protection",
+        "Burn"
       ],
       "reviewedAt": "2026-09-08T09:34:05.483116+00:00"
     },

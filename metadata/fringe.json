@@ -10278,7 +10278,9 @@
       "name": "Benevolent Unicorn",
       "rating": 1,
       "scryfallId": "2a243bd7-af98-4e44-af6e-3b0b71d4837b",
-      "effects": [],
+      "effects": [
+        "Protection"
+      ],
       "reviewedAt": "2026-09-08T08:24:28.9188218+00:00"
     },
     "17bd7ef7-8b4b-4a2d-a667-c751e10e2a47": {
@@ -22335,7 +22337,7 @@
       "rating": 1,
       "scryfallId": "73b5a0a5-5486-409a-b324-668ae03fc62a",
       "effects": [
-        "Removal"
+        "RemovePermanent"
       ],
       "reviewedAt": "2026-11-10T18:06:09.0544144+00:00"
     },
@@ -26267,7 +26269,9 @@
       "name": "Daughter of Autumn",
       "rating": 1,
       "scryfallId": "972e9c59-f340-414c-b55b-39d46dd97e8e",
-      "effects": [],
+      "effects": [
+        "Protection"
+      ],
       "reviewedAt": "2026-09-05T08:16:36.0416922+00:00"
     },
     "63e0f03f-16da-4c09-ad03-8945f660942d": {
@@ -26459,7 +26463,8 @@
       "rating": 1,
       "scryfallId": "baabadd3-3fc1-4c9a-ad3b-c79d60fb3390",
       "effects": [
-        "Reanimate"
+        "Reanimate",
+        "Burn"
       ],
       "reviewedAt": "2026-12-17T07:52:28.4919654+00:00"
     },
@@ -26880,7 +26885,9 @@
       "name": "Death Pits of Rath",
       "rating": 1,
       "scryfallId": "72122e8f-97ab-495e-aade-5d736c432873",
-      "effects": [],
+      "effects": [
+        "Removal"
+      ],
       "reviewedAt": "2026-09-08T12:23:00.9130068+00:00"
     },
     "2227bab2-36a0-47f1-a797-7b82323eca9d": {
@@ -27693,7 +27700,9 @@
       "name": "Deification",
       "rating": 1,
       "scryfallId": "52ce799e-cb9e-4d74-8b13-a5f4559e13a9",
-      "effects": [],
+      "effects": [
+        "Protection"
+      ],
       "reviewedAt": "2026-10-06T14:56:36.6644004+00:00"
     },
     "e03b553a-3d0d-453e-ad3e-f7d4b9fb2624": {
@@ -36394,7 +36403,7 @@
       "rating": 1,
       "scryfallId": "9099b2e6-9ed8-4a9c-97ca-77cc47678228",
       "effects": [
-        "Removal"
+        "RemovePermanent"
       ],
       "reviewedAt": "2026-12-15T11:13:37.9993409+00:00"
     },
@@ -62066,7 +62075,7 @@
       "rating": 1,
       "scryfallId": "e071665e-bb72-42e0-a42d-0d0ff02abd2b",
       "effects": [
-        "Removal"
+        "Wipe"
       ],
       "reviewedAt": "2026-12-13T11:45:31.6264286+00:00"
     },
@@ -126722,7 +126731,9 @@
       "name": "Vassal's Duty",
       "rating": 1,
       "scryfallId": "8ef25165-2458-4c00-8b7c-0ad6fd98e3af",
-      "effects": [],
+      "effects": [
+        "Protection"
+      ],
       "reviewedAt": "2026-12-18T20:16:54.182453+00:00"
     },
     "ce148a0c-6c63-49d5-a156-99efae4e367a": {
@@ -129611,6 +129622,7 @@
       "scryfallId": "a8c32faa-c6d1-418a-aed6-ccc5849daa1f",
       "effects": [
         "Wipe",
+        "Protection",
         "Burn"
       ],
       "reviewedAt": "2026-12-10T15:33:49.1519283+00:00"
