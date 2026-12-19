@@ -102,7 +102,6 @@
       "rating": 0,
       "scryfallId": "711979c3-e70b-4973-a4f1-020db534fc73",
       "effects": [
-        "Removal",
         "Disenchant"
       ]
     },
@@ -558,7 +557,6 @@
       "rating": 0,
       "scryfallId": "5feddbd0-3d29-4428-b70d-107c1e26930d",
       "effects": [
-        "Removal",
         "RemovePermanent"
       ]
     },
@@ -2549,7 +2547,9 @@
       "name": "Antler Skulkin",
       "rating": 0,
       "scryfallId": "ca66c361-3cea-4f9c-836d-3513f05d6b22",
-      "effects": []
+      "effects": [
+        "Protection"
+      ]
     },
     "d87ebd8c-ad2c-45c9-8c97-f046aeda861c": {
       "name": "Anvilwrought Raptor",
@@ -4869,9 +4869,7 @@
       "name": "Baleful Ammit",
       "rating": 0,
       "scryfallId": "fb662d58-ae50-423d-b1c5-abd45baca12b",
-      "effects": [
-        "Removal"
-      ]
+      "effects": []
     },
     "0930a976-f69e-44a8-8b19-72095f20ed13": {
       "name": "Baleful Eidolon",
@@ -5810,9 +5808,7 @@
       "name": "Belfry Spirit",
       "rating": 0,
       "scryfallId": "556e4e71-b149-49c8-8a22-83660bef57bb",
-      "effects": [
-        "Removal"
-      ]
+      "effects": []
     },
     "fa2d8440-a44a-44fe-8624-0e8b4be53f44": {
       "name": "Belligerent Brontodon",
@@ -6456,7 +6452,8 @@
       "rating": 0,
       "scryfallId": "b2ff592c-bd35-4947-ba17-8b6170d5388e",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "Burn"
       ]
     },
     "dcddeac9-8de7-4347-a956-522f4f2fc63b": {
@@ -6779,7 +6776,6 @@
       "rating": 0,
       "scryfallId": "be1c8995-be36-43f6-9bd7-7b8712894331",
       "effects": [
-        "Removal",
         "Burn"
       ]
     },
@@ -10378,7 +10374,9 @@
       "name": "Cauldron Haze",
       "rating": 0,
       "scryfallId": "a8d0def7-42dd-46f4-8499-d79876783a39",
-      "effects": []
+      "effects": [
+        "Protection"
+      ]
     },
     "45d35128-76e6-43f9-8d23-41f7506c3a71": {
       "name": "Caustic Caterpillar",
@@ -11093,7 +11091,6 @@
       "rating": 0,
       "scryfallId": "bef38c5a-07fc-477f-a1c0-70cc3ad64f96",
       "effects": [
-        "Removal",
         "Ramp"
       ]
     },
@@ -14131,9 +14128,7 @@
       "name": "Crocodile of the Crossing",
       "rating": 0,
       "scryfallId": "2f64ca9c-99c4-45d4-bd21-3ede61702250",
-      "effects": [
-        "Removal"
-      ]
+      "effects": []
     },
     "afc8df6d-7291-400e-b768-0c0c3e3fdc32": {
       "name": "Crook of Condemnation",
@@ -14456,7 +14451,6 @@
       "rating": 0,
       "scryfallId": "62016f24-3f40-406b-8e29-30a6545d0fc1",
       "effects": [
-        "Removal",
         "Discard"
       ]
     },
@@ -22830,9 +22824,7 @@
       "name": "Exemplar of Strength",
       "rating": 0,
       "scryfallId": "d30501c5-f6d9-47b3-b12b-8bd1c5ea6a9b",
-      "effects": [
-        "Removal"
-      ]
+      "effects": []
     },
     "feb9cce1-6c3c-4e04-93ee-d646a888bc29": {
       "name": "Exert Influence",
@@ -22964,7 +22956,9 @@
       "name": "Explosive Revelation",
       "rating": 0,
       "scryfallId": "d7a38cd0-2cd3-436d-bb44-79778d5808ad",
-      "effects": []
+      "effects": [
+        "Burn"
+      ]
     },
     "b5483037-5dd2-4282-a201-de2e08aaa76e": {
       "name": "Expose Evil",
@@ -28826,7 +28820,6 @@
       "rating": 0,
       "scryfallId": "a326a7d0-8e24-4ae4-9014-ca6eb6983644",
       "effects": [
-        "Removal",
         "Disenchant"
       ]
     },
@@ -29371,7 +29364,8 @@
       "scryfallId": "48fce388-eefc-4234-8dd9-1260c1ba97eb",
       "effects": [
         "Wipe",
-        "Disenchant"
+        "Disenchant",
+        "Protection"
       ]
     },
     "9fb2eb66-d33b-40e8-9d0d-06d73650a9ac": {
@@ -29901,9 +29895,7 @@
       "name": "Graven Dominator",
       "rating": 0,
       "scryfallId": "b6dc44f8-ff1d-4c5a-971d-c3ce9a65f35d",
-      "effects": [
-        "Removal"
-      ]
+      "effects": []
     },
     "cc94462f-a207-4fdb-8704-aa979c244cab": {
       "name": "Gravepurge",
@@ -32870,7 +32862,9 @@
       "name": "Heretic's Punishment",
       "rating": 0,
       "scryfallId": "d2c9e963-bb0c-4490-8238-9476b924abf7",
-      "effects": []
+      "effects": [
+        "Burn"
+      ]
     },
     "0b7f9c71-6f3c-4056-9bed-04b9f2296f3b": {
       "name": "Heritage Druid",
@@ -42111,7 +42105,9 @@
       "name": "Loxodon Hierarch",
       "rating": 0,
       "scryfallId": "a1d3ccca-8040-4a5f-9f2b-6fdb1a033234",
-      "effects": []
+      "effects": [
+        "Protection"
+      ]
     },
     "f3e22884-a9ca-4479-b400-df1c1d2fd153": {
       "name": "Loxodon Mystic",
@@ -43324,7 +43320,6 @@
       "rating": 0,
       "scryfallId": "82b6ece3-1574-4634-b940-829e54c4f78d",
       "effects": [
-        "Removal",
         "Burn"
       ]
     },
@@ -50995,9 +50990,7 @@
       "name": "Ornery Kudu",
       "rating": 0,
       "scryfallId": "8ba1d3a1-8c1b-4b77-b149-13d5ad9f125a",
-      "effects": [
-        "Removal"
-      ]
+      "effects": []
     },
     "19639595-c59b-4233-a167-f5cffcb0e38b": {
       "name": "Ornitharch",
@@ -51075,7 +51068,6 @@
       "rating": 0,
       "scryfallId": "f2b5813b-955b-469a-b287-65325c589b59",
       "effects": [
-        "Removal",
         "Wipe",
         "Buff"
       ]
@@ -53113,9 +53105,7 @@
       "name": "Plague Belcher",
       "rating": 0,
       "scryfallId": "280ae211-f025-4971-83e6-118ca08a1911",
-      "effects": [
-        "Removal"
-      ]
+      "effects": []
     },
     "fef502af-6e79-4c55-a86a-b45adb3fc64a": {
       "name": "Plague Boiler",
@@ -58250,7 +58240,7 @@
       "rating": 0,
       "scryfallId": "338be9e2-c0b8-4b69-b7b6-6ba9927a3a4d",
       "effects": [
-        "Filter"
+        "Burn"
       ]
     },
     "cc261487-060f-47e6-ac5e-a204254058b3": {
@@ -63309,6 +63299,7 @@
       "rating": 0,
       "scryfallId": "3bb8347b-8663-40b8-bdfb-411236d2efc8",
       "effects": [
+        "Removal",
         "Reanimate"
       ]
     },
@@ -66301,6 +66292,7 @@
       "scryfallId": "da1a9643-34d6-4b4b-b896-2d4626eca40a",
       "effects": [
         "Tokens",
+        "Removal",
         "Buff"
       ]
     },
@@ -69806,9 +69798,7 @@
       "name": "Sudden Disappearance",
       "rating": 0,
       "scryfallId": "a51b792c-b987-49b6-9cc6-80d613c7d065",
-      "effects": [
-        "Wipe"
-      ]
+      "effects": []
     },
     "c34dec60-031a-4cd3-b2e5-db7a02a34d96": {
       "name": "Sudden Reclamation",
@@ -76934,7 +76924,9 @@
       "name": "Undying Evil",
       "rating": 0,
       "scryfallId": "325f2243-54fd-484b-a742-166cea7ec179",
-      "effects": []
+      "effects": [
+        "Protection"
+      ]
     },
     "5db128ed-69c0-41f3-b8b4-fb7cefdb236c": {
       "name": "Undying Flames",
