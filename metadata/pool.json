@@ -1358,6 +1358,16 @@
       ],
       "reviewedAt": "2026-11-13T13:45:20.514863+00:00"
     },
+    "f5e2fb92-4678-410c-8c83-42aead9d29d3": {
+      "name": "Arterial Flow",
+      "rating": 5,
+      "scryfallId": "13c41212-9f16-48e0-8c4b-985ce331164b",
+      "effects": [
+        "Discard",
+        "Burn"
+      ],
+      "reviewedAt": "2026-12-18T20:22:12.8675072+00:00"
+    },
     "e77e8768-3ea8-44f9-aba6-1e023e006946": {
       "name": "Artifact Mutation",
       "rating": 3,
@@ -13540,6 +13550,13 @@
       ],
       "reviewedAt": "2026-09-10T14:16:04.4738267+00:00"
     },
+    "87f1a840-021c-4699-a2c4-f2926daf98eb": {
+      "name": "Hero in Training",
+      "rating": 3,
+      "scryfallId": "105a937b-289c-47b5-96a4-654c697bbb7d",
+      "effects": [],
+      "reviewedAt": "2026-12-18T16:00:53.09799+00:00"
+    },
     "9f2f12cc-0adb-482d-bbce-05e4ce8850c4": {
       "name": "Heroes in a Half Shell",
       "rating": 3,
@@ -19239,6 +19256,13 @@
       "effects": [],
       "reviewedAt": "2026-11-14T19:48:59.3119621+00:00"
     },
+    "eb8a373a-ba15-4b3f-959a-b7c708fea616": {
+      "name": "Nighthawk, Dark Defender",
+      "rating": 3,
+      "scryfallId": "ee250dd3-72fe-4387-be53-97e3ac5e5945",
+      "effects": [],
+      "reviewedAt": "2026-12-18T20:19:54.8778159+00:00"
+    },
     "2808d652-907d-4071-b386-814507a1549e": {
       "name": "Nightkin Ambusher",
       "rating": 3,
@@ -19382,6 +19406,15 @@
         "Filter"
       ],
       "reviewedAt": "2026-12-09T21:31:02.8545924+00:00"
+    },
+    "a2f33166-6cfc-4dc5-8edc-088bf40f06b5": {
+      "name": "Noggle Robber",
+      "rating": 3,
+      "scryfallId": "0082ca96-10f3-4823-be16-117556b2afc3",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-18T16:02:05.8250072+00:00"
     },
     "b49efbe8-e15b-4dc7-82de-970cbce92b79": {
       "name": "Noggle the Mind",
@@ -25192,6 +25225,16 @@
       ],
       "reviewedAt": "2026-12-09T21:51:29.4860448+00:00"
     },
+    "955bfcb8-6477-4ed0-b6e7-8940874ae5e4": {
+      "name": "Send in the Pest",
+      "rating": 4,
+      "scryfallId": "283b508b-89f0-4c23-9686-b049e402b73c",
+      "effects": [
+        "Tokens",
+        "Discard"
+      ],
+      "reviewedAt": "2026-12-18T20:17:11.8148368+00:00"
+    },
     "8c489e39-b9ff-400f-a855-3cddf7e112e6": {
       "name": "Sensational Spider-Man",
       "rating": 3,
@@ -27422,6 +27465,15 @@
       ],
       "reviewedAt": "2026-10-20T18:55:31.0088244+00:00"
     },
+    "c77c23bc-efde-43ce-bf6f-7a8531d81d89": {
+      "name": "Stave Off",
+      "rating": 3,
+      "scryfallId": "3bb09157-5d7a-4da2-92b6-9354489e607f",
+      "effects": [
+        "Protection"
+      ],
+      "reviewedAt": "2026-12-18T20:20:12.6959137+00:00"
+    },
     "17039058-822d-409f-938c-b727a366ba63": {
       "name": "Steam Vents",
       "rating": 5,
@@ -27592,6 +27644,13 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-09-25T08:50:46.433755+00:00"
+    },
+    "b35c1b30-c1dc-489f-bd79-ad6566fb9389": {
+      "name": "Stormfront Pegasus",
+      "rating": 3,
+      "scryfallId": "d2429a15-ccbe-463c-9218-968709d9e878",
+      "effects": [],
+      "reviewedAt": "2026-12-18T20:03:18.9004483+00:00"
     },
     "8a31c49f-5b3f-4f84-a08e-58b30a6bff7c": {
       "name": "Stormkeld Vanguard // Bear Down",
