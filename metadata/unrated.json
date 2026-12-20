@@ -38232,7 +38232,6 @@
       "rating": 0,
       "scryfallId": "368ee06f-9021-4b65-9f53-9c326bf3a27f",
       "effects": [
-        "Discard",
         "Filter"
       ]
     },
@@ -45005,7 +45004,9 @@
       "name": "Noggle Ransacker",
       "rating": 0,
       "scryfallId": "e6dbe4e2-77f3-4764-b9fb-b555a1228bf3",
-      "effects": []
+      "effects": [
+        "Discard"
+      ]
     },
     "a9a0088a-3c86-4baf-9754-79006f733ce1": {
       "name": "Nomads' Assembly",
