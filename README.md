@@ -14,6 +14,8 @@ are done by [ScatoloneDownloader](https://github.com/Calafan/ScatoloneDownloader
 
 ```
 ScatoloneQuintet/
+├── docs/
+│   └── ratings/              tracked: how cards are rated, in Italian
 ├── metadata/                 tracked: the source of truth
 │   ├── pool.json             rating 3–5, the cube itself
 │   ├── bench.json            rating 2, cut but only just: the bench
@@ -40,6 +42,10 @@ printing. No rating, status or tag exists only inside an image file.
 | 1 | rejected | `fringe.json` | no |
 | 2 | cut, but only just: the bench | `bench.json` | its own appendix, to promote from |
 | 3–5 | in the cube | `pool.json` | every section |
+
+How a card earns its rating, the house rules function by function, is written
+in Italian in [docs/ratings](docs/ratings/README.md);
+[In breve](docs/ratings/In-breve.md) is the one-page version.
 
 ## Statuses
 
