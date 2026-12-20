@@ -62711,7 +62711,7 @@
       "rating": 1,
       "scryfallId": "7b599f53-614c-4b1f-9899-15d5d1e35879",
       "effects": [
-        "Filter"
+        "CardAdvantage"
       ],
       "reviewedAt": "2026-10-15T12:10:36.7451904+00:00"
     },
@@ -70707,7 +70707,8 @@
       "rating": 1,
       "scryfallId": "8fdb30c1-0551-48b7-8bcb-d7e0dbb6690a",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "Filter"
       ],
       "reviewedAt": "2026-09-23T13:04:18.2804818+00:00"
     },
@@ -76936,9 +76937,7 @@
       "name": "Nantuko Cultivator",
       "rating": 1,
       "scryfallId": "9d258fe7-7906-43ca-8ebd-344aa81cb85b",
-      "effects": [
-        "Filter"
-      ],
+      "effects": [],
       "reviewedAt": "2026-12-13T11:35:56.8820416+00:00"
     },
     "230be0f8-03a4-4452-84c1-ea14cfe49737": {
@@ -83437,7 +83436,7 @@
       "scryfallId": "e2a8c89c-2cd1-4f68-9758-449177be2880",
       "effects": [
         "Ramp",
-        "Filter"
+        "CardAdvantage"
       ],
       "reviewedAt": "2026-10-16T13:06:06.8697543+00:00"
     },
@@ -109625,6 +109624,7 @@
       "rating": 1,
       "scryfallId": "75fa0c72-427b-4797-b5b1-15f07fc5fa07",
       "effects": [
+        "Filter",
         "Buff"
       ],
       "reviewedAt": "2026-12-18T20:19:46.7736985+00:00"
