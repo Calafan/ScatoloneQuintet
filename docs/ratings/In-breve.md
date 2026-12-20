@@ -47,10 +47,10 @@ Il 2 è raro: "quelle vagamente interessanti a 2, le altre a 1". La massa delle 
 | [Rimbalzo](Bounce.md) | Unsummon 5, Geistwave 4, Boomerang Basics 1; il rimbalzo in stregoneria sta basso |
 | [Neutralizzare creature](Pacify.md) | Pacifism 3, Stasis 4; il metro è Pacifism a 2 mana, a 3 mana le stesse aure valgono 1 |
 | [Furto](Steal.md) | Threaten 3, Control Magic 4; le magie temporanee si misurano su Threaten, le aure su Control Magic |
+| [Distruzione di terre](LandDestruction.md) | Strip Mine 5, Stone Rain 4; Stone Rain a 3 mana è il metro |
 | [Danni ai giocatori](Burn.md) | Lightning Bolt 5, Incinerate 4; il mana in più non toglie un punto |
 | [Scarto](Discard.md) | Hymn to Tourach 5, Mind Twist 5; "lo scarto a caso è forte" |
 | [Macina](Mill.md) | Teferi's Tutelage 4; "Macina che parte subito e scala = 4" |
-| [Distruzione di terre](LandDestruction.md) | Strip Mine 5, Stone Rain 4; Stone Rain a 3 mana è il metro |
 | [Contromagie](Counter.md) | Counterspell 5, Mana Leak 4, Cancel 2; il metro è Cancel, ogni extra vero alza il voto |
 | [Deviare e copiare magie](Redirect.md) | Fork 4; copiare solo le tue magie vale 1, nessuna carta vale 5 |
 | [Protezione](Protection.md) | Feign Death 4, Collective Resistance 4; "Gli scudi da 1 mana a 3" |

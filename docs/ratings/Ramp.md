@@ -104,6 +104,20 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | fa molto più di un mana: uno per ogni Foresta, o quattro con una creatura di forza 4 | 4 | Rofellos, Llanowar Emissary, Fanatic of Rhonas |
 | mana per ogni permanente di un tipo: "ci sono più elfi che incantesimi" | 3 / 1 | Priest of Titania 3, Sanctum Weaver 1 |
 
+## Terre che fanno mana in più
+
+Le terre deposito bicolori sono in [Colori](ManaFixing.md).
+
+| carte | voto | esempi |
+|---|---|---|
+| due mana incolori dal primo turno; il prezzo è solo la vita | 4 | Ancient Tomb |
+| due mana incolori, ma si sacrifica quando giochi un'altra terra | 3 | City of Traitors |
+| un mana per ogni permanente che hai di solito: creature o artefatti | 2 | Gaea's Cradle, Tolarian Academy |
+| tre mana incolori, ma solo per lanciare artefatti | 2 | Mishra's Workshop |
+| un mana per ogni permanente che di solito non hai (incantesimi, Paludi, Locus): "troppo difficili da attivare" | 1 | Serra's Sanctum, Cabal Coffers, Cloudpost |
+| due mana incolori solo quando hai molte terre, solo per certe magie, o una volta sola | 1 | Temple of the False God, Eldrazi Temple, Crystal Vein |
+| deposito di un solo colore: entra tappata e accumula mana a turni, senza fix | 1 | Bottomless Vault, Icatian Store, Saprazzan Cove |
+
 ## Permanenti e incantesimi
 
 ### Che mettono terre in campo
@@ -122,7 +136,6 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | aura che aggiunge un mana a una terra: come Llanowar Elves | 4 | Wild Growth |
 | aura che aggiunge due mana a una terra: un punto sotto i sassi a mana multiplo (Thran Dynamo, Tablet of Discovery) | 3 | Overgrowth |
 | simmetrico: ogni giocatore raddoppia il mana delle sue terre | 1 | Mana Flare |
-| terre che fanno mana veloce o multiplo, senza fix colorato | 1 | Tolarian Academy, Cloudpost, Bottomless Vault, Icatian Store |
 
 ### Tesori, riduzioni e altri motori
 

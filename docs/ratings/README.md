@@ -52,7 +52,8 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - Una X alta tiene il voto solo se la carta fa anche altro.
 - Situazionale = basso. Il costo conta più dell'effetto base.
 - "Il mana singolo è forte": una magia da 1 mana che "sposta molto" tiene il voto (Envelop 3, Strix Serenade 4).
-- "Il pavimento conta": una carta con un costo alternativo si vota per ciò che resta senza.
+- "Il pavimento conta": di una carta con un costo alternativo si guarda anche cosa resta senza. Poterla giocare gratis
+  è un bonus forte (Misdirection 4, Force of Will 5), ma senza Isole Thwart è una contromagia a 4 mana e vale 3.
 
 ## Velocità
 
@@ -126,10 +127,9 @@ principi e i gradini con le carte d'esempio.
 
 - [Creature](Creature.md)
 - Togliere permanenti: [Rimozione di creature](Removal.md), [Spazzate](Wipe.md),
-  [Rimozione di permanenti](RemovePermanent.md), [Artefatti e incantesimi](Disenchant.md), [Rimbalzo](Bounce.md),
-  [Neutralizzare creature](Pacify.md), [Furto](Steal.md)
-- Colpire gli avversari: [Danni ai giocatori](Burn.md), [Scarto](Discard.md), [Macina](Mill.md),
-  [Distruzione di terre](LandDestruction.md)
+  [Rimozione di permanenti](RemovePermanent.md), [Artefatti e incantesimi](Disenchant.md),
+  [Distruzione di terre](LandDestruction.md), [Rimbalzo](Bounce.md), [Neutralizzare creature](Pacify.md), [Furto](Steal.md)
+- Colpire gli avversari: [Danni ai giocatori](Burn.md), [Scarto](Discard.md), [Macina](Mill.md)
 - Rispondere: [Contromagie](Counter.md), [Deviare e copiare magie](Redirect.md), [Protezione](Protection.md)
 - Carte: [Pescate](CardAdvantage.md), [Filtro](Filter.md), [Tutori](Tutor.md), [Recupero dal cimitero](Regrowth.md),
   [Rianimazione](Reanimate.md), [Giocare senza pagare](Cheat.md)
