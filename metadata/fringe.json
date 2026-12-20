@@ -32067,7 +32067,9 @@
       "name": "Druid's Deliverance",
       "rating": 1,
       "scryfallId": "83b35961-f4d5-4e14-a793-335147110627",
-      "effects": [],
+      "effects": [
+        "Tokens"
+      ],
       "reviewedAt": "2026-12-18T17:14:16.2092304+00:00"
     },
     "79edf527-2de1-433a-9cac-c91f461b1ebf": {
@@ -32110,7 +32112,9 @@
       "name": "Dual Nature",
       "rating": 1,
       "scryfallId": "6890e414-d7e1-4320-924c-083e65a2ae72",
-      "effects": [],
+      "effects": [
+        "Tokens"
+      ],
       "reviewedAt": "2026-12-17T11:13:43.4943836+00:00"
     },
     "a498ca5f-7743-47b7-a57a-471efa1a99e8": {
@@ -63494,7 +63498,9 @@
       "name": "Kormus Bell",
       "rating": 1,
       "scryfallId": "3f4ef7a1-148d-44ac-89ed-0ef379cca0c6",
-      "effects": [],
+      "effects": [
+        "Tokens"
+      ],
       "reviewedAt": "2026-09-04T14:20:09.9768892+00:00"
     },
     "2f0bad22-a3f5-4b2b-96bf-ff1473e2262d": {
@@ -119176,6 +119182,7 @@
       "rating": 1,
       "scryfallId": "cd8772dd-513d-4dd0-a5db-5214dc8da4e0",
       "effects": [
+        "Tokens",
         "Sacrifice"
       ],
       "reviewedAt": "2026-09-04T14:59:27.4894314+00:00"
