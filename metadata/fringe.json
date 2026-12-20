@@ -44186,7 +44186,9 @@
       "name": "Forgotten Lore",
       "rating": 1,
       "scryfallId": "fb01dd39-a957-4c1a-86cf-f31a699a154a",
-      "effects": [],
+      "effects": [
+        "Regrowth"
+      ],
       "reviewedAt": "2026-09-05T10:30:54.8719435+00:00"
     },
     "71393988-ad6f-43fd-9978-c0de15ae8e87": {
@@ -122948,7 +122950,8 @@
       "effects": [
         "RemovePermanent",
         "Bounce",
-        "Discard"
+        "Discard",
+        "Regrowth"
       ],
       "reviewedAt": "2026-10-10T19:08:04.5440175+00:00"
     },
