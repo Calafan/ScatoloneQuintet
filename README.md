@@ -165,6 +165,7 @@ back:
 - The Ring tempts you
 - Start your engines!
 - The Initiative
+- Conjure (a card created out of nothing, from the digital-only sets)
 
 ---
 
