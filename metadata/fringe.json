@@ -119044,7 +119044,10 @@
       "name": "The Weaver King",
       "rating": 1,
       "scryfallId": "34390921-6fe4-463a-af1c-2aa5f0bfe82a",
-      "effects": [],
+      "effects": [
+        "CardAdvantage",
+        "Mill"
+      ],
       "reviewedAt": "2026-11-28T14:28:20.4497954+00:00"
     },
     "1ff91cc1-2233-4ceb-91ba-6a49c7147f32": {
@@ -135689,6 +135692,7 @@
       "rating": 1,
       "scryfallId": "87b56584-8a61-40bc-99b5-7434a681fcdc",
       "effects": [
+        "CardAdvantage",
         "Regrowth"
       ],
       "reviewedAt": "2026-10-26T21:34:24.5991986+00:00"
