@@ -4569,7 +4569,9 @@
       "name": "Awaken the Ancient",
       "rating": 0,
       "scryfallId": "e4125304-fd68-4051-96d5-625ffa9b0d3c",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "0607b289-74a6-4f3a-b15c-a639244873b6": {
       "name": "Awaken the Sky Tyrant",
@@ -13271,7 +13273,9 @@
       "name": "Convincing Mirage",
       "rating": 0,
       "scryfallId": "fb757102-4636-46ae-b202-c2095aeb187c",
-      "effects": []
+      "effects": [
+        "ManaFixing"
+      ]
     },
     "cd201ded-cfaf-4a51-9fcc-6a61b3c910b0": {
       "name": "Convolute",
@@ -21142,7 +21146,9 @@
       "name": "Elvish Branchbender",
       "rating": 0,
       "scryfallId": "5154fc12-a8f2-4a16-8b1f-f7415c87566d",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "a8f5440e-5d4b-420a-8cfd-27a3c72be0d2": {
       "name": "Elvish Clancaller",
@@ -27352,7 +27358,9 @@
       "name": "Genju of the Cedars",
       "rating": 0,
       "scryfallId": "9d621b82-c863-437b-b42c-31a0872be6d4",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "c546747a-1935-4c59-a45f-cad7da41fe38": {
       "name": "Genju of the Falls",
@@ -27366,13 +27374,17 @@
       "name": "Genju of the Fens",
       "rating": 0,
       "scryfallId": "924fa2d7-ec9b-4b82-8384-0f904cb624f7",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "5cd35d18-115b-4d7c-8d05-3d4c8303f46e": {
       "name": "Genju of the Fields",
       "rating": 0,
       "scryfallId": "e0cf9142-be8e-48d8-a1b4-9a7fb71718d0",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "1da3a0c0-43f0-4feb-b20a-414b023e710c": {
       "name": "Genju of the Realm",
@@ -27386,7 +27398,9 @@
       "name": "Genju of the Spires",
       "rating": 0,
       "scryfallId": "c4302b20-d445-4ef4-a6b7-6db311aa24a2",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "adbef171-3640-4f77-8c92-b50c109ca303": {
       "name": "Geordi La Forge, Innovator",
@@ -30539,7 +30553,9 @@
       "name": "Grixis Illusionist",
       "rating": 0,
       "scryfallId": "48352b88-857d-4386-83c6-0e047d11c15b",
-      "effects": []
+      "effects": [
+        "ManaFixing"
+      ]
     },
     "9087928a-4732-4661-b3ed-d0b1ea06edf6": {
       "name": "Grixis Slavedriver",
@@ -47797,7 +47813,9 @@
       "name": "Navigator's Compass",
       "rating": 0,
       "scryfallId": "6a283135-7a51-4cf7-82a6-7e50894e64a5",
-      "effects": []
+      "effects": [
+        "ManaFixing"
+      ]
     },
     "cd830c46-3444-488d-ae5b-0a2533158a13": {
       "name": "Navigator's Ruin",
@@ -60955,7 +60973,8 @@
       "rating": 0,
       "scryfallId": "84829605-50eb-455d-a236-ebfa11e883c5",
       "effects": [
-        "Tutor"
+        "Tutor",
+        "ManaFixing"
       ]
     },
     "4eafe158-abff-43e9-aeae-596430c5ce21": {
@@ -64012,7 +64031,9 @@
       "name": "Siege of Towers",
       "rating": 0,
       "scryfallId": "4db24da9-8901-4e2d-9565-39ce1b7639c9",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "fcd281e3-f336-449f-a887-4b98dc14dfe7": {
       "name": "Siegebreaker Giant",
