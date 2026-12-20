@@ -6174,7 +6174,9 @@
       "name": "Blinding Spray",
       "rating": 0,
       "scryfallId": "9b588355-c349-458d-aeb7-0e2780caa3f9",
-      "effects": []
+      "effects": [
+        "Pacify"
+      ]
     },
     "8788f555-8c18-4842-9716-385afae2b9a4": {
       "name": "Blinkmoth Infusion",
@@ -30244,9 +30246,7 @@
       "name": "Hidden Strings",
       "rating": 0,
       "scryfallId": "216e8047-6f54-49ce-bf86-27dc8fc8c8f7",
-      "effects": [
-        "Pacify"
-      ]
+      "effects": []
     },
     "60e59923-ecd9-457e-b772-693138e05ab2": {
       "name": "Hide // Seek",
