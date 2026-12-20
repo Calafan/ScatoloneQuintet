@@ -1061,7 +1061,7 @@
       "rating": 0,
       "scryfallId": "884f6948-3e03-48c6-8be2-6f2539386c9d",
       "effects": [
-        "Filter"
+        "CardAdvantage"
       ]
     },
     "88aa032d-dc11-4cae-81f3-ce66353963e0": {
@@ -9947,6 +9947,7 @@
       "rating": 0,
       "scryfallId": "642be353-a46a-4d14-a35a-7716fd552870",
       "effects": [
+        "Filter",
         "Steal"
       ]
     },
@@ -24596,7 +24597,9 @@
       "name": "Fire Juggler",
       "rating": 0,
       "scryfallId": "f04d5eef-da88-496b-a902-b87b0b386f96",
-      "effects": []
+      "effects": [
+        "Filter"
+      ]
     },
     "dbf64afa-ace6-44b9-b47f-750c7e52cc29": {
       "name": "Fire Servant",
