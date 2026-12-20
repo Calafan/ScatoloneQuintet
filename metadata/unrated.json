@@ -21035,7 +21035,9 @@
       "name": "Elite Arcanist",
       "rating": 0,
       "scryfallId": "99b225fe-c07d-4d8a-bf2b-c1777bd29061",
-      "effects": []
+      "effects": [
+        "CardAdvantage"
+      ]
     },
     "4f7e865b-6ab0-4361-b864-63c38cdb2fed": {
       "name": "Elite Inquisitor",
@@ -43936,6 +43938,7 @@
       "rating": 0,
       "scryfallId": "bed6b0c6-6e25-4129-9d11-3e80157ddb42",
       "effects": [
+        "CardAdvantage",
         "Regrowth"
       ]
     },
@@ -67098,7 +67101,9 @@
       "name": "Spellbinder",
       "rating": 0,
       "scryfallId": "4d193d4f-1beb-4938-b3fb-b2e96d0c9ec4",
-      "effects": []
+      "effects": [
+        "CardAdvantage"
+      ]
     },
     "86b8a9ef-7cdf-47e9-accb-16fe1eab718f": {
       "name": "Spellbound Dragon",
