@@ -63,5 +63,5 @@ Il 2 è raro: "quelle vagamente interessanti a 2, le altre a 1". La massa delle 
 | [Accelerazione](Ramp.md) | Rampant Growth 5, Sol Ring 5, Mind Stone 4; una terra cercata nel grimorio vale più di una pescata |
 | [Colori](ManaFixing.md) | Underground Sea 5, Alpine Meadow 4, Arctic Flats 1; i tipi base contano perché fetch e ramp li cercano |
 | [Pedine](Tokens.md) | Inkshield 5, Raise the Alarm 2; una pedina 1/1 da sola vale 1, serve un bonus vero per salire |
-| [Potenziamenti](Buff.md) | Might of Oaks 3, Giant Growth 2; contano i pump grossi, a costo basso e istantanei |
+| [Potenziamenti](Buff.md) | Giant Growth 3, Mammoth Growth 1; contano i pump grossi, a costo basso e istantanei |
 | [Sacrificio](Sacrifice.md) | Altar of Dementia 4; niente sinergie di sacrificio, l'uscita si vota per ciò che dà da sola |

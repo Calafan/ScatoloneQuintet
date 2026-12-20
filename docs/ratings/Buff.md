@@ -6,8 +6,8 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 
 ## Principi
 
-- "I pump grossi a costo relativamente basso e istantanei sono forti, gli altri non tanto": +3/+3 per {G} vale 2,
-  +7/+7 per 4 mana vale 3, mentre un +4/+4 a 3 mana vale 1 (Giant Growth, Might of Oaks, Mammoth Growth).
+- "I pump grossi a costo relativamente basso e istantanei sono forti, gli altri non tanto": +3/+3 per {G} e
+  +7/+7 per 4 mana valgono 3, mentre un +4/+4 a 3 mana vale 1 (Giant Growth, Might of Oaks, Mammoth Growth).
 - "Doppio attacco meglio di +3/+3": il doppio attacco per un turno vale 3 se la carta ha anche un ciclo o un
   presagio (Raking Claws, Kaya's Onslaught).
 
@@ -17,7 +17,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 
 | carte | voto | esempi |
 |---|---|---|
-| +3/+3 per {G} | 2 | Giant Growth |
+| +3/+3 per {G} | 3 | Giant Growth |
 | +7/+7 per {3}{G} | 3 | Might of Oaks |
 | +4/+4 per 3 mana (con presagio o con travolgere): "gli altri non tanto" | 1 | Mammoth Growth, Bestow Greatness |
 
