@@ -6732,7 +6732,9 @@
       "name": "Blighted Woodland",
       "rating": 0,
       "scryfallId": "7508d531-da52-41fb-a729-3f5704c9a194",
-      "effects": []
+      "effects": [
+        "Ramp"
+      ]
     },
     "a6496440-dc0c-4d9b-bf37-f537b6f0187b": {
       "name": "Blightning",
@@ -60953,7 +60955,6 @@
       "rating": 0,
       "scryfallId": "84829605-50eb-455d-a236-ebfa11e883c5",
       "effects": [
-        "Ramp",
         "Tutor"
       ]
     },
@@ -62106,7 +62107,6 @@
       "rating": 0,
       "scryfallId": "b9caddbe-1329-4ac2-9071-6fc5059d4dec",
       "effects": [
-        "Ramp",
         "LandDestruction"
       ]
     },
