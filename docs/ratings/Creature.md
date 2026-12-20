@@ -152,6 +152,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, presagio più volante che rimbalza due permanenti | 4 | Marang River Regent // Coil and Catch |
 | 6 o 7 mana, volante grosso che pesca all'ingresso | 3 | All-Seeing Arbiter, Lord of Change |
 | 7 mana, il mill "serve ai mazzi che macinano" | 3 | Sphinx Mindbreaker |
+| 7 mana, 8/8 anti-malocchio: lo stesso voto del Wurm verde | 3 | The Terror of Serpent's Pass |
 
 ## Rosso
 
@@ -250,7 +251,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, corpo da 5 che il confronto con il bianco non alza | 1 | Owlbear, Blossom Prancer, Germinating Wurm |
 | 6 mana, finisher senza ingresso con un potere vero: "pompa tutte le tue, può tornare" | 4 | Quilled Greatwurm, Fin-Clade Fugitives |
 | 6 mana, statistiche più rimozione se bersagliano una tua creatura | 3 | Gargos, Vicious Watcher |
-| 7 mana, 8/8 anti-malocchio: "statistiche e costo" | 4 | Plated Slagwurm |
+| 7 mana, 8/8 anti-malocchio | 3 | Plated Slagwurm |
 | 7 mana, i draghi antichi: "gli diamo una possibilità quest'anno, il prossimo vediamo" | 3 | Ancient Bronze Dragon |
 
 ## Oro
