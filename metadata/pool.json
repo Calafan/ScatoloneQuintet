@@ -491,6 +491,27 @@
       ],
       "reviewedAt": "2026-12-13T13:19:18.2211348+00:00"
     },
+    "8a70ddc5-bb51-45eb-96f2-8ecaecac0cc2": {
+      "name": "Ajani Unyielding",
+      "rating": 3,
+      "scryfallId": "23b82ee9-2ac6-4b81-8c64-dd4f47c2d8cb",
+      "effects": [
+        "Removal",
+        "CardAdvantage",
+        "Buff"
+      ]
+    },
+    "f953afdf-96f7-4851-994c-1617e8f5e5c9": {
+      "name": "Ajani Vengeant",
+      "rating": 3,
+      "scryfallId": "8fc108a3-15e5-44ab-a6e2-182b309f9c0c",
+      "effects": [
+        "Removal",
+        "Burn",
+        "Pacify",
+        "LandDestruction"
+      ]
+    },
     "4a37f4a0-2869-4f81-b51b-4c3e7e0e0671": {
       "name": "Ajani's Anguish",
       "rating": 4,
@@ -900,6 +921,17 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-11-28T13:07:11.9017499+00:00"
+    },
+    "092ceffb-1ee4-452c-b15e-5b79267d42a6": {
+      "name": "Angrath, the Flame-Chained",
+      "rating": 5,
+      "scryfallId": "a4d76d03-4fcf-42f8-8c2e-ad6b03d58677",
+      "effects": [
+        "Removal",
+        "Discard",
+        "Burn",
+        "Steal"
+      ]
     },
     "05551d91-50c6-46d1-86a4-cd3d177d0923": {
       "name": "Anim Pakal, Thousandth Moon",
@@ -1412,6 +1444,17 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-09T21:47:59.2214362+00:00"
+    },
+    "6bb7d0df-7a9f-4e17-8c31-7628c4b12356": {
+      "name": "Arlinn Kord // Arlinn, Embraced by the Moon",
+      "rating": 3,
+      "scryfallId": "b37aa12c-a6b3-4cf8-b5a4-0a999ff12d02",
+      "effects": [
+        "Tokens",
+        "Removal",
+        "Buff",
+        "Burn"
+      ]
     },
     "f227ce07-7e96-4a36-ab7c-9be6e777d649": {
       "name": "Arlinn, the Pack's Hope // Arlinn, the Moon's Fury",
@@ -5329,6 +5372,27 @@
       ],
       "reviewedAt": "2026-10-09T08:13:47.4542701+00:00"
     },
+    "12cc800c-c7be-4811-8207-fd01a99cc892": {
+      "name": "Chandra, Torch of Defiance",
+      "rating": 5,
+      "scryfallId": "ff8086cd-b868-4f4e-823e-2635ad7ebc07",
+      "effects": [
+        "Removal",
+        "Ramp",
+        "CardAdvantage",
+        "Burn"
+      ]
+    },
+    "536c1112-694f-42f8-a7b1-604389e54a95": {
+      "name": "Chandra, the Firebrand",
+      "rating": 3,
+      "scryfallId": "efb37556-186f-4660-8b75-c52ef16a6d8f",
+      "effects": [
+        "Removal",
+        "Burn",
+        "Redirect"
+      ]
+    },
     "93409d98-93c8-4742-a635-2a4408e66c32": {
       "name": "Changeling Wayfinder",
       "rating": 3,
@@ -8710,6 +8774,16 @@
       "scryfallId": "a6e0adb7-a030-4dcc-9284-cd91c7598a22",
       "effects": [],
       "reviewedAt": "2026-09-23T21:13:57.0443136+00:00"
+    },
+    "0c4a2c42-0874-40b4-8d12-47eeadc3e976": {
+      "name": "Domri Rade",
+      "rating": 3,
+      "scryfallId": "21b48170-99dd-440f-9954-fc229d6094d3",
+      "effects": [
+        "Removal",
+        "CardAdvantage",
+        "Protection"
+      ]
     },
     "afc2269c-d3b5-487d-9445-800c7a8e526b": {
       "name": "Domri, Anarch of Bolas",
@@ -13006,6 +13080,18 @@
       "effects": [],
       "reviewedAt": "2026-11-15T21:10:37.4813128+00:00"
     },
+    "7cec9021-6f25-4fd8-b40e-adf4ffd3a7b8": {
+      "name": "Garruk Relentless // Garruk, the Veil-Cursed",
+      "rating": 3,
+      "scryfallId": "b4160322-ff40-41a4-887a-73cd6b85ae45",
+      "effects": [
+        "Tokens",
+        "Removal",
+        "Buff",
+        "Sacrifice",
+        "Tutor"
+      ]
+    },
     "2dbe384b-71c4-43f9-be35-ba2894021b85": {
       "name": "Garruk's Harbinger",
       "rating": 3,
@@ -13023,6 +13109,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-27T12:04:53.5574408+00:00"
+    },
+    "ef9a8bdc-3361-440d-89f6-0bf5ff7a09e8": {
+      "name": "Garruk, Apex Predator",
+      "rating": 4,
+      "scryfallId": "a3957b43-4d7e-41f9-b7a1-6f57d6603ab8",
+      "effects": [
+        "Tokens",
+        "Removal"
+      ]
     },
     "184d4672-05a9-4182-8b3f-3561fb33ed62": {
       "name": "Garruk, Curse Breaker",
@@ -13478,6 +13573,14 @@
         "RemovePermanent"
       ],
       "reviewedAt": "2026-11-11T19:44:42.132188+00:00"
+    },
+    "7340dbcb-4b26-4038-be8c-a89e76294221": {
+      "name": "Gideon Jura",
+      "rating": 3,
+      "scryfallId": "e0440668-1b0e-437c-9e42-7166dd14dfe5",
+      "effects": [
+        "Removal"
+      ]
     },
     "7afa530f-ea51-4bee-af3b-59b83ea5cb25": {
       "name": "Gideon the Oathless",
@@ -17524,16 +17627,6 @@
       ],
       "reviewedAt": "2026-10-09T10:39:25.7560359+00:00"
     },
-    "7dd4a1a1-d5f4-4ac7-a9f6-34af411f070b": {
-      "name": "Kaya, Orzhov Usurper",
-      "rating": 3,
-      "scryfallId": "fdb4b2ef-5196-4f7f-88ff-64b2cdb36c6b",
-      "effects": [
-        "RemovePermanent",
-        "Burn"
-      ],
-      "reviewedAt": "2026-11-11T19:55:22.3227981+00:00"
-    },
     "3d937cd9-b1e1-406d-9e29-3b9d3ceea3be": {
       "name": "Kayla's Command",
       "rating": 3,
@@ -18007,6 +18100,16 @@
         "Pacify"
       ],
       "reviewedAt": "2026-12-10T14:47:01.5953747+00:00"
+    },
+    "589186e0-3ebe-46a3-a9e7-798b1712fa93": {
+      "name": "Koth of the Hammer",
+      "rating": 4,
+      "scryfallId": "af8b9c79-a161-4d7d-944d-82a44a5f2ab9",
+      "effects": [
+        "Removal",
+        "Ramp",
+        "Burn"
+      ]
     },
     "3b17da84-ae4d-4fc1-a327-85e54e6156c6": {
       "name": "Koth, the Geomancer",
@@ -18768,6 +18871,15 @@
       "effects": [],
       "reviewedAt": "2026-09-10T16:01:16.2110797+00:00"
     },
+    "0ba134d8-ee7d-48ec-8dc6-57942b8e9261": {
+      "name": "Liliana of the Veil",
+      "rating": 4,
+      "scryfallId": "ac506c17-adc8-49c6-9d8d-43db7cb1ec9d",
+      "effects": [
+        "Removal",
+        "Discard"
+      ]
+    },
     "c2e68ac5-cfff-4b76-8062-25a82fdf9a5c": {
       "name": "Liliana's Triumph",
       "rating": 5,
@@ -18801,6 +18913,16 @@
         "Burn"
       ],
       "reviewedAt": "2026-11-15T21:09:14.9335871+00:00"
+    },
+    "64a9a6b4-26b5-4d23-be86-85c54e9c4727": {
+      "name": "Liliana, the Last Hope",
+      "rating": 4,
+      "scryfallId": "fa6ac7d2-0127-49a8-b7d2-a38308d3c27b",
+      "effects": [
+        "Tokens",
+        "Removal",
+        "Regrowth"
+      ]
     },
     "3f8e7a45-4c6e-4ee6-93d0-b7de9715ec97": {
       "name": "Lim-Dûl's Vault",
@@ -21567,6 +21689,17 @@
       ],
       "reviewedAt": "2026-11-28T12:54:10.0032633+00:00"
     },
+    "524b00ea-0372-40f9-a6a1-76a8497a1ea6": {
+      "name": "Nicol Bolas, the Deceiver",
+      "rating": 3,
+      "scryfallId": "74239d78-1608-4b27-b2fd-8c7453f6b86b",
+      "effects": [
+        "Removal",
+        "Discard",
+        "CardAdvantage",
+        "Burn"
+      ]
+    },
     "e3559565-0512-4525-addb-bf27903bcd13": {
       "name": "Night Nurse, Healer of Heroes",
       "rating": 3,
@@ -21951,6 +22084,16 @@
       "effects": [
         "Tokens",
         "Removal"
+      ]
+    },
+    "65481ae1-54b2-44d2-91e1-20cd486386da": {
+      "name": "Ob Nixilis Reignited",
+      "rating": 3,
+      "scryfallId": "53b2d6e9-2a43-4ebe-9ae8-944375b46cce",
+      "effects": [
+        "Removal",
+        "CardAdvantage",
+        "Burn"
       ]
     },
     "c638957f-88bf-40c2-834c-2be39d73bf41": {
@@ -25076,7 +25219,7 @@
     },
     "3c970f43-17da-4187-a084-efd53b579067": {
       "name": "Ral, Crackling Wit",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "acfde780-899a-4c5b-a39b-f4a3ff129103",
       "effects": [
         "Tokens",
@@ -29993,6 +30136,16 @@
       "effects": [],
       "reviewedAt": "2026-09-29T14:48:42.878625+00:00"
     },
+    "c151e8b7-4b28-4f03-8a81-9bf623f893d7": {
+      "name": "Sorin Markov",
+      "rating": 3,
+      "scryfallId": "29606aca-f23f-4dfe-b685-2065193109c8",
+      "effects": [
+        "Removal",
+        "Burn",
+        "Steal"
+      ]
+    },
     "84e84532-498b-40ea-9510-46fb2403939b": {
       "name": "Sorin of House Markov // Sorin, Ravenous Neonate",
       "rating": 4,
@@ -30015,6 +30168,27 @@
         "Burn"
       ],
       "reviewedAt": "2026-11-13T13:20:53.700705+00:00"
+    },
+    "0a01dd05-e289-489f-b3ad-88e15e157bd0": {
+      "name": "Sorin, Grim Nemesis",
+      "rating": 3,
+      "scryfallId": "c2933144-c931-498a-9e91-f5165873c3b7",
+      "effects": [
+        "Tokens",
+        "Removal",
+        "CardAdvantage",
+        "Burn"
+      ]
+    },
+    "5c780dda-ee76-482a-a610-53c321c4fdec": {
+      "name": "Sorin, Lord of Innistrad",
+      "rating": 3,
+      "scryfallId": "27bb371f-d49f-41bd-bbe0-d5e1e2067e36",
+      "effects": [
+        "Tokens",
+        "Removal",
+        "Buff"
+      ]
     },
     "2cfd5c18-47d0-4549-aacc-2428db21df2f": {
       "name": "Soul Partition",
@@ -33123,6 +33297,15 @@
       ],
       "reviewedAt": "2026-09-23T14:50:39.9627497+00:00"
     },
+    "49d64ecb-3a4f-4013-9a34-8b1539a91e96": {
+      "name": "Tezzeret the Schemer",
+      "rating": 3,
+      "scryfallId": "58265203-bc16-41d2-875c-2ff3b4870824",
+      "effects": [
+        "Tokens",
+        "Removal"
+      ]
+    },
     "422a76e1-97a2-4a90-b07d-f487a2d8c236": {
       "name": "Thalia and The Gitrog Monster",
       "rating": 3,
@@ -35595,6 +35778,18 @@
       ],
       "reviewedAt": "2026-10-29T18:51:23.1818619+00:00"
     },
+    "eecb3047-a563-441a-9175-200421981ac3": {
+      "name": "Ugin, the Spirit Dragon",
+      "rating": 5,
+      "scryfallId": "58c1e824-c8a9-4312-8e4c-a29a26d189a4",
+      "effects": [
+        "Removal",
+        "Wipe",
+        "CardAdvantage",
+        "Burn",
+        "Cheat"
+      ]
+    },
     "6cc07a7e-e70c-45c5-83c5-a2704e57dbc5": {
       "name": "Uktabi Orangutan",
       "rating": 3,
@@ -37041,6 +37236,17 @@
       ],
       "reviewedAt": "2026-12-09T21:49:04.9095179+00:00"
     },
+    "b5f20a6d-8c3e-452f-9d98-4886f0fa052a": {
+      "name": "Vivien Reid",
+      "rating": 4,
+      "scryfallId": "681fbd66-b622-4f20-a860-f101aff21109",
+      "effects": [
+        "Removal",
+        "Disenchant",
+        "CardAdvantage",
+        "Buff"
+      ]
+    },
     "146eb8c8-93d5-4dd5-af7a-46d5acd4a89d": {
       "name": "Vivien, Champion of the Wilds",
       "rating": 3,
@@ -37328,6 +37534,18 @@
         "Filter"
       ],
       "reviewedAt": "2026-12-09T21:19:41.1218512+00:00"
+    },
+    "3c037103-5af0-40a8-bbbe-7f3f5958b6e9": {
+      "name": "Vraska, Relic Seeker",
+      "rating": 3,
+      "scryfallId": "967b7272-33a6-46e9-b0aa-4757aee54b3a",
+      "effects": [
+        "Tokens",
+        "Removal",
+        "Ramp",
+        "Disenchant",
+        "ManaFixing"
+      ]
     },
     "580de511-863c-4b7a-9d2e-fcdf6e12d54b": {
       "name": "Vraska, the Cutting Glare",

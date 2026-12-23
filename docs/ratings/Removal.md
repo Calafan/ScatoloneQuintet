@@ -148,6 +148,28 @@ Rimozioni attaccate a un permanente che resta in campo o che si sacrifica.
 | danni a ripetizione con una condizione o una carta scartata | 1 | Molten Vortex, Burning Vengeance, Pyroconvergence |
 | uccide solo dopo aver pagato ancora, con un prezzo o lentamente | 1 | Soul Snare, Sinister Concoction, Profane Procession // Tomb of the Dusk Rose |
 
+## Planeswalker
+
+Solo quelli che hanno anche una rimozione.
+
+| carte | voto | esempi |
+|---|---|---|
+| 4 mana, un solo colore: ogni turno danno, carte o una creatura forte, e uccidono | 5 | Chandra, Torch of Defiance, Minsc & Boo, Timeless Heroes |
+| ogni avversario scarta e perde 2 vite, a ogni turno | 5 | Angrath, the Flame-Chained |
+| 8 mana senza colore: 3 danni a turno, oppure spazza tutto ciò che ha un colore | 5 | Ugin, the Spirit Dragon |
+| 3 mana, un solo colore: uccide o fa sacrificare subito e resta in campo | 4 | Liliana of the Veil, Liliana, the Last Hope |
+| 4 mana, un solo colore: un 4/4 che attacca a ogni turno | 4 | Koth of the Hammer |
+| 5 mana: una carta quasi a ogni turno, e toglie artefatti, incantesimi e volanti | 4 | Vivien Reid |
+| 6-7 mana, oro: creature a ogni turno, e distrugge una creatura | 4 | Garruk, Cursed Huntsman, Garruk, Apex Predator |
+| 4 mana: una pedina a turno, 3 danni o il blocco di un permanente | 3 | Garruk Relentless // Garruk, the Veil-Cursed, Ajani Vengeant, Sorin, Lord of Innistrad |
+| 5 mana: pesca o si difende, e uccide | 3 | Ob Nixilis Reignited, Gideon Jura |
+| 6 mana: un vantaggio a ogni turno, e uccide o porta un avversario a 10 vite | 3 | Vraska, Relic Seeker, Sorin, Grim Nemesis, Sorin Markov, Ajani Unyielding |
+| 3-4 mana, oro: una pedina a turno o un effetto piccolo, e una rimozione | 2 | Daretti, Ingenious Iconoclast, Grist, the Hunger Tide, Sorin, Solemn Visitor, Ral Zarek |
+| 5 mana, rosso: 1 o 2 danni a turno | 2 | Chandra Nalaar, Chandra, Heart of Fire |
+| 6 mana, rosso, danni a turno: 2 a ogni avversario 2, a un solo bersaglio 1 | 2 / 1 | Chandra, Pyrogenius 2, Chandra, Bold Pyromancer 1, Chandra, Flame's Fury 1 |
+| 6-7 mana: uccide, ma non dà altro che conti | 1 | Liliana, Death Mage, Vraska, Scheming Gorgon, Vraska, Regal Gorgon |
+| vuole un mazzo apposta, o una creatura già grande | 1 | Liliana, Untouched by Death, Ral, Izzet Viceroy, Vivien of the Arkbow |
+
 ## Terre
 
 Le terre con canalizza si votano anche come la magia che fanno (sezione «3 mana, istantaneo»).

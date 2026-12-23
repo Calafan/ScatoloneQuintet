@@ -20319,6 +20319,18 @@
       ],
       "reviewedAt": "2026-09-04T23:16:12.174573+00:00"
     },
+    "3fae28e6-2ffc-460e-9dd3-e321e8a53ba9": {
+      "name": "Chandra Ablaze",
+      "rating": 1,
+      "scryfallId": "43da8995-77da-4ec4-94a5-5e7932a3c969",
+      "effects": [
+        "Removal",
+        "Discard",
+        "CardAdvantage",
+        "Burn",
+        "Regrowth"
+      ]
+    },
     "a57ad23b-cff3-45e5-98b3-1b20224aaa19": {
       "name": "Chandra's Defeat",
       "rating": 1,
@@ -20420,6 +20432,16 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-11-28T13:09:40.5728721+00:00"
+    },
+    "1cdba3c1-19e1-43c3-a0d8-5fb2b88060d8": {
+      "name": "Chandra, Bold Pyromancer",
+      "rating": 1,
+      "scryfallId": "ba9d2384-5c3f-4eb1-86b4-26ee13f1c767",
+      "effects": [
+        "Removal",
+        "Ramp",
+        "Burn"
+      ]
     },
     "408966d2-08c0-4531-a3b4-e666840ee95c": {
       "name": "Chandra, Flame's Fury",
@@ -59933,6 +59955,15 @@
       ],
       "reviewedAt": "2026-12-18T17:10:22.7468713+00:00"
     },
+    "3ec889bc-f4d7-492a-91c3-d3691eb90eac": {
+      "name": "Huatli, Warrior Poet",
+      "rating": 1,
+      "scryfallId": "a0cc61ba-e91a-4b30-841c-cae8dd288b40",
+      "effects": [
+        "Tokens",
+        "Removal"
+      ]
+    },
     "e1a13723-a6b1-4160-8eb5-f7a4860898a3": {
       "name": "Huatli, the Sun's Heart",
       "rating": 1,
@@ -68656,6 +68687,16 @@
       "effects": [],
       "reviewedAt": "2026-11-11T19:48:49.7885806+00:00"
     },
+    "0b829189-ff9d-4f6c-9a2a-fdb4a9bfeeb6": {
+      "name": "Kiora, Master of the Depths",
+      "rating": 1,
+      "scryfallId": "4b63c228-3265-4029-9bc0-36b3e31dfb53",
+      "effects": [
+        "Tokens",
+        "Removal",
+        "CardAdvantage"
+      ]
+    },
     "95df54e2-0196-4e54-8144-de5982ce07f5": {
       "name": "Kiora, Sovereign of the Deep",
       "rating": 1,
@@ -72968,6 +73009,15 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-12-18T16:24:40.4008261+00:00"
+    },
+    "4f66489c-5a19-40ad-9126-461fa8231f1b": {
+      "name": "Liliana, Untouched by Death",
+      "rating": 1,
+      "scryfallId": "a7939170-f84e-44c6-b8bc-a180cf7f85d9",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "f91a71b7-9bc0-4609-a312-ffede52dc0ad": {
       "name": "Lilting Refrain",
@@ -83872,6 +83922,18 @@
         "Removal"
       ],
       "reviewedAt": "2026-11-28T12:34:42.1466861+00:00"
+    },
+    "d492eb9a-1f3b-4bf2-9a5d-0f4a4433f33f": {
+      "name": "Nahiri, the Harbinger",
+      "rating": 1,
+      "scryfallId": "84d70487-21d1-4897-ac20-2a996e893b5b",
+      "effects": [
+        "Removal",
+        "Disenchant",
+        "Filter",
+        "Burn",
+        "Tutor"
+      ]
     },
     "d71d42e0-cd56-4f53-95ff-ecab7f8c6552": {
       "name": "Nahiri, the Unforgiving",
@@ -97753,6 +97815,27 @@
       "effects": [],
       "reviewedAt": "2026-12-18T16:43:28.4892571+00:00"
     },
+    "d7b10518-b6dc-4a39-881a-edd346034f28": {
+      "name": "Ral, Caller of Storms",
+      "rating": 1,
+      "scryfallId": "c44f0c60-5732-4c25-9ba9-4829f1891762",
+      "effects": [
+        "Removal",
+        "Wipe",
+        "CardAdvantage",
+        "Burn"
+      ]
+    },
+    "f29f4c73-5e5c-4341-8582-2873fbe5c5a3": {
+      "name": "Ral, Izzet Viceroy",
+      "rating": 1,
+      "scryfallId": "c52066b3-84dc-4198-8090-3336e7df8b5d",
+      "effects": [
+        "Removal",
+        "CardAdvantage",
+        "Burn"
+      ]
+    },
     "274f8860-c8c3-4aeb-ba87-94a5139397d8": {
       "name": "Rally",
       "rating": 1,
@@ -106144,6 +106227,17 @@
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
+    "fffdc2ac-bde4-4e4c-a5bd-0e6c6e49ad91": {
+      "name": "Samut, the Tested",
+      "rating": 1,
+      "scryfallId": "09f06f55-7918-46c4-80ff-0bf39e091a4a",
+      "effects": [
+        "Removal",
+        "Buff",
+        "Burn",
+        "Tutor"
+      ]
+    },
     "7ce37c26-91ea-493f-bfc3-a890d4538bc1": {
       "name": "Samwise Gamgee",
       "rating": 1,
@@ -106828,6 +106922,15 @@
       "scryfallId": "6225f139-f6eb-4eb5-9776-159a599d8255",
       "effects": [],
       "reviewedAt": "2026-10-26T21:58:45.5496027+00:00"
+    },
+    "80c26f58-04b0-4db0-b84e-9b136609abe0": {
+      "name": "Sarkhan, the Dragonspeaker",
+      "rating": 1,
+      "scryfallId": "c58064fd-4d8b-4f54-812f-0bb1d7e2ddc2",
+      "effects": [
+        "Removal",
+        "CardAdvantage"
+      ]
     },
     "b563a578-86ce-41a5-a83e-c70c6a4960e2": {
       "name": "Sarpadian Simulacrum",
@@ -139989,6 +140092,15 @@
       ],
       "reviewedAt": "2026-10-26T20:37:43.6969876+00:00"
     },
+    "34fe53c2-8909-4786-b5c0-331de997ff81": {
+      "name": "Vivien of the Arkbow",
+      "rating": 1,
+      "scryfallId": "8c185555-acd4-461a-821a-b21b7b0914a5",
+      "effects": [
+        "Removal",
+        "Buff"
+      ]
+    },
     "f6f927f3-dc3f-446c-aa7b-81048eb73243": {
       "name": "Vivien on the Hunt",
       "rating": 1,
@@ -140904,6 +141016,24 @@
         "Tutor"
       ],
       "reviewedAt": "2026-12-23T13:11:37.0141448+00:00"
+    },
+    "7616e834-4852-40c8-9de6-d89f96119f12": {
+      "name": "Vraska, Regal Gorgon",
+      "rating": 1,
+      "scryfallId": "4299dbe6-c94d-4ecc-8bfd-741d2649cba1",
+      "effects": [
+        "Removal",
+        "Buff"
+      ]
+    },
+    "83045a9c-57da-411f-80aa-56178d14856b": {
+      "name": "Vraska, Scheming Gorgon",
+      "rating": 1,
+      "scryfallId": "91685732-c118-4f52-ac77-f96866a687a3",
+      "effects": [
+        "Removal",
+        "Buff"
+      ]
     },
     "cad63b31-667b-4518-bc49-be4ffb82bc63": {
       "name": "Vraska, Soul of Stone",
