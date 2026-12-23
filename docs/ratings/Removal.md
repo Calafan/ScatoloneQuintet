@@ -103,3 +103,55 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | 3 mana, istantaneo, senza limite, ma con un prezzo (una pedina per l'avversario) o tre simboli colorati | 3 | Crib Swap, Unmake |
 | 3 mana, stregoneria con un limite, oppure solo forza 3 o meno | 1 | Topple, Bring to Trial |
 | 4 mana: come la distruzione, 3 con un bonus vero, altrimenti 1 | 3 / 1 | Suspended Sentence, Hurl Through Hell 3 |
+
+## Artefatti ed equipaggiamenti
+
+Rimozioni attaccate a un permanente che resta in campo o che si sacrifica.
+
+| carte | voto | esempi |
+|---|---|---|
+| gli equipaggiamenti di riferimento | 5 | Umezawa's Jitte, Sword of Fire and Ice |
+| 5 mana, 3 danni subito e a ogni attacco, su un veicolo 6/5 volante | 4 | Skysovereign, Consul Flagship |
+| esilia qualsiasi creatura, senza colore, 5 mana divisi in due volte | 3 | Brittle Effigy |
+| cresce da sola e poi colpisce qualsiasi bersaglio | 3 | Shrine of Burning Rage |
+| 1 danno ogni turno per {1}, e chi lo riceve crea una pedina 1/1 | 3 | Acorn Catapult |
+| 3 mana, un effetto continuo o più usi a scelta, con la rimozione in più | 3 | Bow of Nylea, Spear of Heliod |
+| 3 mana in tutto, distrugge una creatura non nera, ma si vede arrivare | 2 | Executioner's Capsule, Seal of Doom |
+| una carta e un danno ogni turno, ma a 6 mana | 2 | Staff of Nin |
+| si sacrifica per pochi danni, oppure costa 6-7 mana in tutto | 1 | Aeolipile, Silent Dart, Bloodtallow Candle |
+| spara 1 o 2 danni a ripetizione, ma costa troppo mana | 1 | Viridian Longbow, Rod of Ruin, Heavy Arbalest |
+| uccide più volte, ma lascia ogni volta un 2/4 all'avversario | 1 | Transmogrifying Wand |
+| vuole creature da sacrificare | 1 | Mortarpod, Blasting Station |
+
+## Incantesimi e aure
+
+| carte | voto | esempi |
+|---|---|---|
+| 2 mana, esilia una creatura finché resta in campo, senza limite o solo le tappate con il lampo | 4 | Journey to Nowhere, Ossification, Seal Away |
+| la stessa, solo costituzione 3 o più | 3 | Suspension Field |
+| la stessa, solo costo 3 o meno | 1 | Silkwrap, Circle of Confinement, Baffling End |
+| 1 mana, si attacca a una tua terra: terra snow 3, Montagna 1 | 3 / 1 | On Thin Ice 3, Chained to the Rocks 1 |
+| 3 mana con due simboli colorati: con il lampo 3, senza 1 | 3 / 1 | Stasis Snare 3, Citizen's Arrest 1 |
+| 3 mana, creatura o artefatto, senza lampo; 4 mana e più | 1 | Thopter Arrest, Isolation Zone, Faith Unbroken |
+| distrugge a ogni turno la creatura più debole | 3 | Porphyry Nodes, Drop of Honey |
+| ogni avversario sacrifica una creatura, 3 mana | 3 | Oath of Liliana, Origin of Black Widow |
+| la stessa a 5 mana, con lo scarto e una rianimazione | 4 | The Eldest Reborn |
+| un solo avversario sacrifica una creatura, 2 mana | 2 | Trial of Ambition |
+| 3 danni a qualsiasi bersaglio quando entra, 3 mana | 3 | Trial of Zeal, Galvanic Arc |
+| 3 danni solo a una creatura quando entra | 1 | Oath of Chandra, Case of the Burning Masks |
+| ruba una creatura che muore un po' alla volta, 5 mana | 3 | Biting Tether |
+| sacrifichi una creatura per 1 danno: gratis 3, pagando un mana 2 | 3 / 2 | Goblin Bombardment 3, Barrage of Expendables 2, Makeshift Munitions 2 |
+| quando muore una tua creatura, gli altri ne sacrificano una | 2 | Grave Pact, Dictate of Erebos |
+| 4-6 mana, forte nel mazzo giusto ma quando entra non fa quasi niente | 2 | Warstorm Surge, Sarkhan's Unsealing, Outpost Siege |
+| aure che rimpiccioliscono | 1 | Dead Weight, Debilitating Injury, Stab Wound |
+| aure con cui la creatura spara | 1 | Power of Fire, Lightning Prowess, Burning Anger |
+| danni a ripetizione con una condizione o una carta scartata | 1 | Molten Vortex, Burning Vengeance, Pyroconvergence |
+| uccide solo dopo aver pagato ancora, con un prezzo o lentamente | 1 | Soul Snare, Sinister Concoction, Profane Procession // Tomb of the Dusk Rose |
+
+## Terre
+
+Le terre con canalizza si votano anche come la magia che fanno (sezione «3 mana, istantaneo»).
+
+| carte | voto | esempi |
+|---|---|---|
+| 5 mana e la terra stessa per una rimozione, oppure una condizione | 1 | Mouth of Ronom, Blighted Fen, Valakut, the Molten Pinnacle |
