@@ -636,6 +636,14 @@
       ],
       "reviewedAt": "2026-11-10T17:46:53.5705051+00:00"
     },
+    "b400700c-1d82-4721-a166-56f88ba6ad19": {
+      "name": "Academy Journeymage",
+      "rating": 1,
+      "scryfallId": "a46a65e0-66a3-4896-8acc-0ad5e9927c40",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "7d540860-ae94-4773-a526-aaffca3eb057": {
       "name": "Academy Loremaster",
       "rating": 1,
@@ -1566,6 +1574,14 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-09-11T10:39:35.6371784+00:00"
+    },
+    "3e0be003-4f42-4917-b85d-46baf2afd734": {
+      "name": "Aethersnipe",
+      "rating": 1,
+      "scryfallId": "c44c623e-9ae1-495d-b72d-166f2ed4cf2c",
+      "effects": [
+        "Bounce"
+      ]
     },
     "8517e5f4-89c5-4879-9b4f-b35e268798df": {
       "name": "Aetherstream Leopard",
@@ -4289,6 +4305,14 @@
       "scryfallId": "fa2920af-e6a1-4939-ab59-67af4430e5b8",
       "effects": [],
       "reviewedAt": "2026-12-15T11:30:36.2359673+00:00"
+    },
+    "620d7146-b5b3-487c-a24b-f36b10f48df4": {
+      "name": "Angler Drake",
+      "rating": 1,
+      "scryfallId": "d14c753e-c5bf-4c34-b408-ac367b6ca6ab",
+      "effects": [
+        "Bounce"
+      ]
     },
     "61f3a549-77b4-4403-afa2-a0f02603f2e6": {
       "name": "Angrath's Fury",
@@ -7981,6 +8005,14 @@
       ],
       "reviewedAt": "2026-12-15T14:22:31.4179735+00:00"
     },
+    "e68d1b86-3996-4bbf-9086-a76a7f9ce2a4": {
+      "name": "Aven Augur",
+      "rating": 1,
+      "scryfallId": "c7599618-cbd9-4013-b0a5-4ba77fd52ab4",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "696fb1fa-5535-4f73-8235-ad4416dcfdd0": {
       "name": "Aven Battle Priest",
       "rating": 1,
@@ -9311,6 +9343,14 @@
         "RemovePermanent"
       ],
       "reviewedAt": "2026-10-09T10:58:35.679814+00:00"
+    },
+    "6f23621e-eceb-402e-a8d3-8e2b734762b3": {
+      "name": "Banishing Knack",
+      "rating": 1,
+      "scryfallId": "371a769a-ddae-47f6-b2c2-957de5c18417",
+      "effects": [
+        "Bounce"
+      ]
     },
     "10a66403-606d-4814-9583-50cdcd6976e0": {
       "name": "Bankrupt in Blood",
@@ -17918,6 +17958,14 @@
       ],
       "reviewedAt": "2026-09-05T12:00:36.6172941+00:00"
     },
+    "8ef3dd68-f6a1-43b9-8837-40b326019b1b": {
+      "name": "Call to Heel",
+      "rating": 1,
+      "scryfallId": "0206c951-e38f-43ae-b4d2-0c71b6ccf8b1",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "c2db2c28-3ddc-41ce-a0c2-ddc555dea133": {
       "name": "Call to the Void",
       "rating": 1,
@@ -23307,6 +23355,14 @@
       ],
       "reviewedAt": "2026-12-09T19:56:13.6341651+00:00"
     },
+    "2c6658c3-8c0e-46c9-8127-bc5b77eb0dab": {
+      "name": "Clutch of Currents",
+      "rating": 1,
+      "scryfallId": "3d20f482-e0b2-4e4a-be32-347ab112912c",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "5a68c925-db79-44f2-a5c1-5a607298f6cf": {
       "name": "Clutch of Undeath",
       "rating": 1,
@@ -23316,6 +23372,16 @@
         "Buff"
       ],
       "reviewedAt": "2026-12-13T11:36:11.473334+00:00"
+    },
+    "316cae8b-31b0-4b76-8b72-8122005e1b4e": {
+      "name": "Clutch of the Undercity",
+      "rating": 1,
+      "scryfallId": "24437641-85a1-4fcd-93dc-bd19a7abf969",
+      "effects": [
+        "Bounce",
+        "Burn",
+        "Tutor"
+      ]
     },
     "9a52cb6b-b0d8-4649-b65a-5f9a9d2a7eb2": {
       "name": "Cmdr. Troi, Outgoing Empath",
@@ -28050,6 +28116,14 @@
       ],
       "reviewedAt": "2026-10-16T14:16:36.9974281+00:00"
     },
+    "127ce189-2758-4789-9e02-4aa71d013431": {
+      "name": "Cut the Earthly Bond",
+      "rating": 1,
+      "scryfallId": "066f185d-5f81-472a-8aff-2c11ba10d18c",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "5707c278-dab9-43bc-b3a3-a6b7923511f4": {
       "name": "Cutthroat Centurion",
       "rating": 1,
@@ -29827,6 +29901,14 @@
         "Removal"
       ]
     },
+    "1355424e-9909-41dc-8d43-b8d21b0919bf": {
+      "name": "Deadeye Rig-Hauler",
+      "rating": 1,
+      "scryfallId": "db310d8f-0db7-44c9-9f2d-9a0773b565b0",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "6a7d6bb7-d6ad-48a4-8923-4083e0c90786": {
       "name": "Deadfall",
       "rating": 1,
@@ -31362,6 +31444,14 @@
       "scryfallId": "16a14eeb-1c85-4029-a047-39a4efef3f74",
       "effects": [
         "Counter"
+      ]
+    },
+    "f9e31993-bfe1-46fb-8a32-418e97f9cfe1": {
+      "name": "Deny Reality",
+      "rating": 1,
+      "scryfallId": "f138fe9f-3cb9-4f16-adc4-76fcb0c7e064",
+      "effects": [
+        "Bounce"
       ]
     },
     "0146de73-29bf-415a-b450-11074553f715": {
@@ -32976,6 +33066,14 @@
         "Counter"
       ],
       "reviewedAt": "2026-12-10T10:33:36.4795032+00:00"
+    },
+    "47a66451-8a4e-4fc6-8685-96e1feb8f997": {
+      "name": "Dispersal Technician",
+      "rating": 1,
+      "scryfallId": "5d93a915-ffea-4f50-88ac-2b3253f7dfdf",
+      "effects": [
+        "Bounce"
+      ]
     },
     "dabc4ba1-3f90-4cea-a737-d41537cce729": {
       "name": "Dispersing Orb",
@@ -34833,6 +34931,14 @@
       ],
       "reviewedAt": "2026-11-05T15:03:28.9242364+00:00"
     },
+    "a5386844-ea24-48ee-9337-ae10bcfddfb9": {
+      "name": "Dramatic Rescue",
+      "rating": 1,
+      "scryfallId": "041afd23-1ecc-4cca-9244-fe42203ad689",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "e3473ed5-f2b2-4a41-aed9-ee37caa9d7be": {
       "name": "Dramatist's Puppet",
       "rating": 1,
@@ -35640,6 +35746,14 @@
         "Removal"
       ],
       "reviewedAt": "2026-09-29T14:56:10.4837384+00:00"
+    },
+    "a3874282-9887-4b53-b80e-564ac99cca23": {
+      "name": "Drown in Shapelessness",
+      "rating": 1,
+      "scryfallId": "31420a65-5f13-4ae9-8d45-2531ee2771e8",
+      "effects": [
+        "Bounce"
+      ]
     },
     "3da87e58-6a4b-48c3-873c-bc654277d4df": {
       "name": "Drowned",
@@ -46145,6 +46259,14 @@
       "effects": [],
       "reviewedAt": "2026-09-08T09:29:57.6419745+00:00"
     },
+    "e89cce0e-4fd7-40fa-8a55-b07d72826956": {
+      "name": "Floodwaters",
+      "rating": 1,
+      "scryfallId": "3a211df0-fe9e-4d2c-9e0e-c7be50e6b906",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "a8966245-501c-47e4-8ce0-849dcb532eb2": {
       "name": "Flopsie, Bumi's Buddy",
       "rating": 1,
@@ -46999,6 +47121,15 @@
         "Pacify"
       ],
       "reviewedAt": "2026-11-28T12:52:04.4014988+00:00"
+    },
+    "4770ec88-bc7b-457e-8f67-ae46e2cf4caa": {
+      "name": "Force Away",
+      "rating": 1,
+      "scryfallId": "dda70b3e-4b70-404e-a579-41dd126be084",
+      "effects": [
+        "Bounce",
+        "Filter"
+      ]
     },
     "655ae8e7-372b-4d8d-b33f-4aca46831abb": {
       "name": "Force Bubble",
@@ -54609,6 +54740,15 @@
       ],
       "reviewedAt": "2026-12-23T13:16:08.0167913+00:00"
     },
+    "a10a4bb2-c6fa-482b-9c8b-e64cbb8424ba": {
+      "name": "Grasping Current",
+      "rating": 1,
+      "scryfallId": "e7344ffb-aada-4be1-bc82-2ed96e6cb5bf",
+      "effects": [
+        "Bounce",
+        "Tutor"
+      ]
+    },
     "47d16c11-3033-44f3-9a12-2daf3453cc5b": {
       "name": "Grasping Dunes",
       "rating": 1,
@@ -57294,6 +57434,14 @@
       "scryfallId": "d32d85d5-a6f0-4cc5-9fd6-6b329aae2e5b",
       "effects": [],
       "reviewedAt": "2026-11-11T19:51:19.1405679+00:00"
+    },
+    "daaf33d8-2ee2-41f8-9872-66b6493c6e13": {
+      "name": "Happy Hogan, Bodyguard",
+      "rating": 1,
+      "scryfallId": "e9711fc5-7878-4d38-ac65-46bd720879ab",
+      "effects": [
+        "Bounce"
+      ]
     },
     "557ce9d4-8fe3-4ffc-8e56-b9b73d58d41b": {
       "name": "Happy Hogan, Dauntless Driver",
@@ -61133,6 +61281,14 @@
       "effects": [],
       "reviewedAt": "2026-12-09T21:51:34.6140115+00:00"
     },
+    "853ef032-a2f7-4e6b-a210-03e96855d062": {
+      "name": "Hoverguard Sweepers",
+      "rating": 1,
+      "scryfallId": "55773fd5-86a2-4fd4-9849-a2f0d4c8298f",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "b58722c5-84f2-43c2-be7e-3577c2f2a60a": {
       "name": "Hovermyr",
       "rating": 1,
@@ -61307,6 +61463,14 @@
       "scryfallId": "d709742c-82a2-457e-9991-85e98d78029d",
       "effects": [],
       "reviewedAt": "2026-11-28T12:30:02.0404986+00:00"
+    },
+    "95fbd573-c04c-408a-a8c3-f7e1ad5ddac0": {
+      "name": "Hubris",
+      "rating": 1,
+      "scryfallId": "05f5b473-edad-43a9-b4e7-b6d3fc877cf2",
+      "effects": [
+        "Bounce"
+      ]
     },
     "81776a16-bf38-450b-995b-beb29121cab2": {
       "name": "Huddle Up",
@@ -64684,6 +64848,14 @@
       ],
       "reviewedAt": "2026-09-23T13:09:33.5110749+00:00"
     },
+    "06df923f-916e-49f4-960a-7b3fb108c704": {
+      "name": "Into Thin Air",
+      "rating": 1,
+      "scryfallId": "d0f31ff9-f403-4082-88f8-65807c0af812",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "58c131f3-c623-4324-b061-9535018676b6": {
       "name": "Into the Night",
       "rating": 1,
@@ -64711,6 +64883,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-09T12:54:15.4954597+00:00"
+    },
+    "4d5a970b-dd36-4871-a2aa-36ba21917cdf": {
+      "name": "Into the Void",
+      "rating": 1,
+      "scryfallId": "5ddd1050-8abd-4dfe-9e52-5b56af358653",
+      "effects": [
+        "Bounce"
+      ]
     },
     "cb8889c8-8ee3-4e27-9f47-ad1021ff61bb": {
       "name": "Intrepid Ace",
@@ -66190,6 +66370,17 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-12-13T12:02:35.9763037+00:00"
+    },
+    "55259de3-561d-4a9e-bb28-63c6a7ac5c68": {
+      "name": "Jace, the Living Guildpact",
+      "rating": 1,
+      "scryfallId": "99713bb4-186f-42b6-aa66-e94ec8858e6a",
+      "effects": [
+        "Bounce",
+        "Discard",
+        "CardAdvantage",
+        "Filter"
+      ]
     },
     "25b30117-03ef-49a5-8743-2d1c167d4bc3": {
       "name": "Jack of Hearts, Volatile Hero",
@@ -67956,6 +68147,14 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-06T20:47:57.7628781+00:00"
+    },
+    "761ebd6a-8f53-46fa-b3cd-16616b773007": {
+      "name": "Just the Wind",
+      "rating": 1,
+      "scryfallId": "98b3d18c-7029-4eff-a918-f75e7d9d79d7",
+      "effects": [
+        "Bounce"
+      ]
     },
     "0586fdc7-3025-4040-8eaf-f8a57a21aff0": {
       "name": "Justice",
@@ -70181,6 +70380,14 @@
       "scryfallId": "acd61fb0-a82b-4f46-8043-c6b89764720b",
       "effects": [],
       "reviewedAt": "2026-11-11T19:48:49.7885806+00:00"
+    },
+    "6f866b14-dcdd-4c7d-b935-6db431d83b86": {
+      "name": "Kiora's Dismissal",
+      "rating": 1,
+      "scryfallId": "21b040e5-651b-42ca-b487-66cf1d8180f9",
+      "effects": [
+        "Bounce"
+      ]
     },
     "0b829189-ff9d-4f6c-9a2a-fdb4a9bfeeb6": {
       "name": "Kiora, Master of the Depths",
@@ -72537,6 +72744,14 @@
       ],
       "reviewedAt": "2026-12-15T14:23:14.1305235+00:00"
     },
+    "a7dd75bf-ecda-406c-baa2-8c051f138809": {
+      "name": "Lashweed Lurker",
+      "rating": 1,
+      "scryfallId": "a13f9a76-3370-4809-88ff-c300bca31c9e",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "56035e66-e730-436d-8de2-4ded7fd1b51e": {
       "name": "Lashwhip Predator",
       "rating": 1,
@@ -74702,6 +74917,14 @@
       "scryfallId": "15cc59c7-6478-4f84-898a-7e0fed10f004",
       "effects": [],
       "reviewedAt": "2026-10-11T19:07:20.4137636+00:00"
+    },
+    "64337db7-a66b-42c5-89fd-c9dfc203c0dd": {
+      "name": "Linessa, Zephyr Mage",
+      "rating": 1,
+      "scryfallId": "799538af-e497-457b-b096-ee6f342f51b5",
+      "effects": [
+        "Bounce"
+      ]
     },
     "53463d3d-fa97-46fb-a73b-35bb0e0dac72": {
       "name": "Lingering Death",
@@ -82508,6 +82731,14 @@
       "effects": [],
       "reviewedAt": "2026-12-17T15:50:36.1953909+00:00"
     },
+    "16856e22-6f9e-4f8e-b4ee-622a7c2ee453": {
+      "name": "Mistblade Shinobi",
+      "rating": 1,
+      "scryfallId": "5c06f58f-0419-4637-8060-4a93670a4c68",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "a8011dce-17fb-46e1-8297-81a4acccbd05": {
       "name": "Mister Fantastic",
       "rating": 1,
@@ -84980,6 +85211,14 @@
       "effects": [],
       "reviewedAt": "2026-09-04T14:57:32.11513+00:00"
     },
+    "386b8c1f-620c-4561-a9d5-d01e2eb5f12a": {
+      "name": "Murk Strider",
+      "rating": 1,
+      "scryfallId": "130849ba-3893-490d-bfb0-51c76e53cf62",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "84e7be36-b8cd-4111-a91b-3628f421d5d5": {
       "name": "Murmuration",
       "rating": 1,
@@ -87089,6 +87328,14 @@
       "effects": [],
       "reviewedAt": "2026-12-18T16:50:56.4408869+00:00"
     },
+    "de8cdbd4-d8f7-4ce8-a69b-6d2020beff63": {
+      "name": "Neurok Replica",
+      "rating": 1,
+      "scryfallId": "4e32d5a8-0916-4728-9cb2-3903262bf873",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "d78cb7d8-9cfc-4d16-86ea-d49fc5d65db0": {
       "name": "Neurok Spy",
       "rating": 1,
@@ -87743,6 +87990,14 @@
         "Tokens"
       ],
       "reviewedAt": "2026-10-27T15:13:03.3498605+00:00"
+    },
+    "3a536065-d62a-44c9-886b-84209b6bce57": {
+      "name": "Nimbus Champion",
+      "rating": 1,
+      "scryfallId": "0b247847-25d9-4220-bd7b-1db9df445ec8",
+      "effects": [
+        "Bounce"
+      ]
     },
     "1b3b14b9-088d-48df-8d21-54ee68989ac0": {
       "name": "Nimbus Naiad",
@@ -98601,6 +98856,14 @@
       ],
       "reviewedAt": "2026-10-09T14:19:21.8871364+00:00"
     },
+    "ad5e2208-df68-4119-b225-a7c133b70359": {
+      "name": "Quarry Colossus",
+      "rating": 1,
+      "scryfallId": "d921128a-ebfd-4e3c-8728-481a8c3c03f3",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "ce5e52c9-4cb1-42aa-8403-bcd143d68704": {
       "name": "Quarum Trench Gnomes",
       "rating": 1,
@@ -98961,6 +99224,14 @@
       "scryfallId": "72486240-eabb-4b37-99cc-ab13413683fa",
       "effects": [
         "Removal"
+      ]
+    },
+    "736168bb-0a5c-4b29-9f82-1319cd112873": {
+      "name": "Quillmane Baku",
+      "rating": 1,
+      "scryfallId": "fe9140fc-9d50-4e63-aae6-1ba2974a25a3",
+      "effects": [
+        "Bounce"
       ]
     },
     "2acb15bd-6c89-4ff3-ab32-beac67e9c88a": {
@@ -99947,6 +100218,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-09-12T09:34:36.0761692+00:00"
+    },
+    "a81b7629-9db9-4351-8d0e-c45a7a6167d4": {
+      "name": "Ral's Dispersal",
+      "rating": 1,
+      "scryfallId": "a2660fae-6459-446d-85dc-3c9126c81cb3",
+      "effects": [
+        "Bounce",
+        "Tutor"
+      ]
     },
     "e7fa2fc2-8542-4069-b75f-5520dd30f74d": {
       "name": "Ral's Reinforcements",
@@ -101220,6 +101500,14 @@
       "effects": [],
       "reviewedAt": "2026-12-09T21:43:50.644966+00:00"
     },
+    "38a2ded4-77c5-4d2b-b411-7dca8108aa02": {
+      "name": "Razorfin Abolisher",
+      "rating": 1,
+      "scryfallId": "ed978036-c473-46d8-8302-3707d222aff5",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "45baa5d1-79aa-4583-b938-0d5feaa5aa0c": {
       "name": "Razorfin Hunter",
       "rating": 1,
@@ -101344,6 +101632,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-11T19:48:39.7653949+00:00"
+    },
+    "2097ac9e-0f9b-4cd0-8537-2518195e4549": {
+      "name": "Reality Strobe",
+      "rating": 1,
+      "scryfallId": "8e6d881a-f7b1-471f-bc0b-64a79bb491c9",
+      "effects": [
+        "Bounce"
+      ]
     },
     "2c6f9fdb-ee27-4cd8-9d4d-1ea8b2830f73": {
       "name": "Reality Twist",
@@ -102188,6 +102484,14 @@
       ],
       "reviewedAt": "2026-12-23T13:15:53.613775+00:00"
     },
+    "85bac6ad-b63a-4068-a813-ad685966e171": {
+      "name": "Reduce to Dreams",
+      "rating": 1,
+      "scryfallId": "10962b1b-4039-4d8a-88e0-fc67537920a9",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "2cdebbc2-2e0b-4d26-bb7f-4736f0318ca7": {
       "name": "Redwood Treefolk",
       "rating": 1,
@@ -102504,6 +102808,14 @@
         "Tokens"
       ],
       "reviewedAt": "2026-11-27T15:36:03.4826509+00:00"
+    },
+    "49d6a9be-1d10-4ce4-afa3-aa637f39b898": {
+      "name": "Release to the Wind",
+      "rating": 1,
+      "scryfallId": "4b4f72ef-3939-467c-8fe4-fd1c215f2b1e",
+      "effects": [
+        "Bounce"
+      ]
     },
     "f54573d1-9950-46c3-b8f1-cd6f081d62ad": {
       "name": "Relentless Advance",
@@ -103413,6 +103725,14 @@
       "effects": [],
       "reviewedAt": "2026-12-10T15:52:08.8794139+00:00"
     },
+    "2707f9f4-2b80-47ac-af0a-99fc53af94bf": {
+      "name": "Retraction Helix",
+      "rating": 1,
+      "scryfallId": "4fe8c0b9-fdf4-4fc0-aa7c-774546cdd792",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "3f8e5ff1-af89-427e-924c-19a44f9a3788": {
       "name": "Retreat to Kazandu",
       "rating": 1,
@@ -103994,6 +104314,15 @@
         "Tutor"
       ],
       "reviewedAt": "2026-12-17T07:46:39.8433494+00:00"
+    },
+    "373c6cd0-0bf7-4dab-bc18-7ecf5f015e10": {
+      "name": "Rhythmic Water Vortex",
+      "rating": 1,
+      "scryfallId": "be82ea29-66d4-471d-bef7-c6524207b96d",
+      "effects": [
+        "Bounce",
+        "Tutor"
+      ]
     },
     "785f55bb-d47c-470c-94d4-95f69055e35f": {
       "name": "Ria Ivor, Bane of Bladehold",
@@ -104902,6 +105231,14 @@
       ],
       "reviewedAt": "2026-09-11T21:39:50.6254767+00:00"
     },
+    "9dbfa026-e364-4111-a03a-e9b1693bc7b7": {
+      "name": "Rite of Undoing",
+      "rating": 1,
+      "scryfallId": "20afe614-a367-461a-a67b-02d5ed634cc5",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "5097f4e6-50af-4641-909f-db44abf0ce32": {
       "name": "Rite of the Dragoncaller",
       "rating": 1,
@@ -105118,6 +105455,15 @@
       "scryfallId": "27d7fa54-4b89-4a9a-b088-4b89c525c1ea",
       "effects": [],
       "reviewedAt": "2026-09-04T14:39:33.3892576+00:00"
+    },
+    "f671583f-bd22-4d3e-bf19-fb740c607f8f": {
+      "name": "River's Grasp",
+      "rating": 1,
+      "scryfallId": "1209bb9d-8aeb-4d7c-85bb-d9e9a24e36ac",
+      "effects": [
+        "Bounce",
+        "Discard"
+      ]
     },
     "0bdebad7-a05e-439a-b5a9-241a2d09f943": {
       "name": "Riverguard's Reflexes",
@@ -105790,6 +106136,15 @@
         "Burn"
       ],
       "reviewedAt": "2026-11-13T14:47:00.3025919+00:00"
+    },
+    "77fef82d-e8d0-444b-8d76-68e9b533f38b": {
+      "name": "Roiling Waters",
+      "rating": 1,
+      "scryfallId": "3d878c10-de5e-4224-98ce-d49902b5ab8b",
+      "effects": [
+        "Bounce",
+        "CardAdvantage"
+      ]
     },
     "ef919269-043f-45ab-a5da-403cdaa4da23": {
       "name": "Rok-Tahk, Budding Scientist",
@@ -108055,6 +108410,14 @@
       "scryfallId": "d573626b-e7fa-4c31-a3d4-b853adfe787e",
       "effects": [],
       "reviewedAt": "2026-11-11T19:27:45.6838539+00:00"
+    },
+    "97a1b49e-d6bc-46ba-88c1-991057e64170": {
+      "name": "Sage-Eye Avengers",
+      "rating": 1,
+      "scryfallId": "8050bb72-4fd4-4acd-ab21-e83f8503dcc1",
+      "effects": [
+        "Bounce"
+      ]
     },
     "d4c4c7d7-744a-4548-adad-a5fc4fb3f586": {
       "name": "Sagittars' Volley",
@@ -110511,6 +110874,14 @@
       ],
       "reviewedAt": "2026-12-09T21:39:55.0584232+00:00"
     },
+    "57308fc8-8915-4211-a5fd-9363caea9ab9": {
+      "name": "Scourge of Fleets",
+      "rating": 1,
+      "scryfallId": "0aaf1de7-1476-4f8d-b8b3-67675891df23",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "540d1878-7afe-48a5-8b40-3dd1b06a024a": {
       "name": "Scourge of Numai",
       "rating": 1,
@@ -111024,6 +111395,14 @@
         "Redirect"
       ],
       "reviewedAt": "2026-11-13T22:37:57.9536123+00:00"
+    },
+    "8ab71a49-ce81-44f7-b940-50e7aba64df9": {
+      "name": "Sea God's Revenge",
+      "rating": 1,
+      "scryfallId": "5acdf4e4-5933-43dc-bf8b-25f89415db5b",
+      "effects": [
+        "Bounce"
+      ]
     },
     "d2497a5e-ff2b-4024-9b14-634304d583fe": {
       "name": "Sea God's Scorn",
@@ -111974,6 +112353,14 @@
       ],
       "reviewedAt": "2026-09-23T10:41:27.0109259+00:00"
     },
+    "85442273-9596-47bf-9b40-6d48fd7183a6": {
+      "name": "Selective Snare",
+      "rating": 1,
+      "scryfallId": "2adfc0ac-08a9-487a-b01c-5de52fae0312",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "3db1ac09-e35a-4f50-97c4-f65dbc28daef": {
       "name": "Selenia, Dark Angel",
       "rating": 1,
@@ -112105,6 +112492,14 @@
         "Filter"
       ],
       "reviewedAt": "2026-11-12T14:34:27.925797+00:00"
+    },
+    "1f1c369a-3209-405b-9880-0e10b86e5698": {
+      "name": "Selkie Hedge-Mage",
+      "rating": 1,
+      "scryfallId": "5f66b0b4-44fc-444d-9181-0b717c9642fa",
+      "effects": [
+        "Bounce"
+      ]
     },
     "dbbf6379-01b4-400d-a277-5887e6be1d0f": {
       "name": "Seluma, Light of Aysen",
@@ -112310,6 +112705,14 @@
         "Filter"
       ],
       "reviewedAt": "2026-12-17T15:37:30.3551327+00:00"
+    },
+    "d9fabfa8-b930-428d-af4e-640fb310a5b2": {
+      "name": "Separatist Voidmage",
+      "rating": 1,
+      "scryfallId": "e5634d1a-ca4b-4528-9e0e-b88f1025d434",
+      "effects": [
+        "Bounce"
+      ]
     },
     "ac8952c9-bd30-48cd-b964-7e6271f9cbc8": {
       "name": "Sephara, Sky's Blade",
@@ -115005,6 +115408,14 @@
       ],
       "reviewedAt": "2026-11-10T08:10:52.1510782+00:00"
     },
+    "45de1caf-46c2-4acc-8be2-08e1840a3b98": {
+      "name": "Sidisi's Faithful",
+      "rating": 1,
+      "scryfallId": "d02daad9-701f-40d4-ad0b-44a3cbd32c3f",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "72074972-418d-4dce-83cf-ce8cf310fc42": {
       "name": "Sidisi, Regent of the Mire",
       "rating": 1,
@@ -115250,6 +115661,14 @@
       "scryfallId": "3af00fdd-6869-4080-8a75-66c8fceeb7de",
       "effects": [
         "Removal"
+      ]
+    },
+    "c41641f0-1abf-4776-9dec-1882f2d9badd": {
+      "name": "Silent Departure",
+      "rating": 1,
+      "scryfallId": "a18dea16-d535-4310-94ff-836645253d73",
+      "effects": [
+        "Bounce"
       ]
     },
     "c377c3e0-2b91-43c6-9f49-5dd6fbf94308": {
@@ -116888,6 +117307,14 @@
       "scryfallId": "beddac9b-e39c-4c7e-8ae7-0c3152178934",
       "effects": [],
       "reviewedAt": "2026-10-06T14:58:14.6323143+00:00"
+    },
+    "b7564801-e35c-4d5c-afa9-99b33b35309c": {
+      "name": "Skymark Roc",
+      "rating": 1,
+      "scryfallId": "60601296-2229-4c48-94cc-1903926750ce",
+      "effects": [
+        "Bounce"
+      ]
     },
     "974f788a-039f-4310-a2fe-16b14a1e2d35": {
       "name": "Skyscanner",
@@ -119602,6 +120029,14 @@
       ],
       "reviewedAt": "2026-12-17T14:25:39.3841182+00:00"
     },
+    "0b9a477b-f2dd-47b2-8493-eb63f44a2688": {
+      "name": "Soulquake",
+      "rating": 1,
+      "scryfallId": "4b3a7470-b93e-4c3a-ab1c-0a4dd401e95a",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "508ce3a9-9050-4494-9adf-7f9cd6cc2f9f": {
       "name": "Soulreaper of Mogis",
       "rating": 1,
@@ -120526,6 +120961,14 @@
       "scryfallId": "4e5ba4a9-a282-4d4b-b25a-179e05e458f4",
       "effects": [
         "Counter"
+      ]
+    },
+    "1fd4204f-f627-4919-9d48-79b172f4560e": {
+      "name": "Spellweaver Duo",
+      "rating": 1,
+      "scryfallId": "87ba22f6-5299-46c3-bd01-9140634e60ea",
+      "effects": [
+        "Bounce"
       ]
     },
     "9aa8eef1-fc67-4d54-9783-4d0175a76741": {
@@ -126369,6 +126812,14 @@
       ],
       "reviewedAt": "2026-10-16T14:54:01.6692824+00:00"
     },
+    "3f15349a-6ac6-4091-95a3-ae9f593e4650": {
+      "name": "Surgespanner",
+      "rating": 1,
+      "scryfallId": "1d5b00cb-ebc3-44e8-970d-724150eb7876",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "6d364283-617a-4661-865d-abd9c304b2f9": {
       "name": "Surgical Skullbomb",
       "rating": 1,
@@ -126387,6 +126838,14 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-23T14:43:57.222+00:00"
+    },
+    "060b1a76-22a4-48a5-a353-4d0501367956": {
+      "name": "Surging Aether",
+      "rating": 1,
+      "scryfallId": "bfba9fc2-8746-4693-bb75-01b5d78f7fee",
+      "effects": [
+        "Bounce"
+      ]
     },
     "0209dc74-ac49-4deb-907a-e9fa49d27a0f": {
       "name": "Surly Badgersaur",
@@ -134308,6 +134767,14 @@
       ],
       "reviewedAt": "2026-10-11T19:30:10.1815353+00:00"
     },
+    "331b44e4-cf08-44f4-8afd-a7374e5dc5ed": {
+      "name": "Tidespout Tyrant",
+      "rating": 1,
+      "scryfallId": "44865244-2b9f-4734-a4da-49613b23ee4d",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "5753f4d6-08d0-4e12-85c5-875ee6441626": {
       "name": "Tidings of War",
       "rating": 1,
@@ -137220,6 +137687,14 @@
         "Burn"
       ],
       "reviewedAt": "2026-09-04T15:03:33.5720436+00:00"
+    },
+    "0fd11de4-2dfd-4345-b3cb-d7d65e11c6d9": {
+      "name": "Triton Cavalry",
+      "rating": 1,
+      "scryfallId": "4b9b6c6b-35f8-4c8a-aa29-ae71d5166121",
+      "effects": [
+        "Bounce"
+      ]
     },
     "d8f6f61a-39c2-4bac-9f16-a5e6340f6301": {
       "name": "Triton Shorethief",
@@ -140435,6 +140910,14 @@
       ],
       "reviewedAt": "2026-12-20T13:57:26.0769614+00:00"
     },
+    "eb421a1b-147f-422b-bb8d-483a182a4096": {
+      "name": "Vacuumelt",
+      "rating": 1,
+      "scryfallId": "870cdf0b-f707-47b9-b977-f06dad8c345a",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "a9ab17ce-ba07-4ce8-99f9-9c4c633957f7": {
       "name": "Vadrik, Astral Archmage",
       "rating": 1,
@@ -141202,6 +141685,15 @@
       ],
       "reviewedAt": "2026-09-11T20:02:17.0723952+00:00"
     },
+    "271b37b6-b60b-4687-bd82-ecacf3b66cb3": {
+      "name": "Vedalken Aethermage",
+      "rating": 1,
+      "scryfallId": "496eb37d-5c8f-4dd7-a0a7-3ed1bd2210d6",
+      "effects": [
+        "Bounce",
+        "Tutor"
+      ]
+    },
     "7719fd5d-c9dc-49b8-87b4-24f7d42af62f": {
       "name": "Vedalken Anatomist",
       "rating": 1,
@@ -141218,6 +141710,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-12-10T13:23:34.236211+00:00"
+    },
+    "e6ed8820-4276-4ead-ba82-4654a92c415d": {
+      "name": "Vedalken Dismisser",
+      "rating": 1,
+      "scryfallId": "0656f4eb-40c5-4a21-b994-4ab07bc63981",
+      "effects": [
+        "Bounce"
+      ]
     },
     "17c3a888-84d2-4c21-8fa3-d2d825dd7601": {
       "name": "Vedalken Humiliator",
@@ -141690,6 +142190,14 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-15T14:40:39.1478015+00:00"
+    },
+    "048f4bb9-c5da-42d4-9af0-bd8754afce1a": {
+      "name": "Venser's Diffusion",
+      "rating": 1,
+      "scryfallId": "fbedfc40-7c2f-4a6e-8157-219cafca3548",
+      "effects": [
+        "Bounce"
+      ]
     },
     "54d65915-3833-4e4d-a066-37ae9507846f": {
       "name": "Venser's Sliver",
@@ -143487,6 +143995,22 @@
       "effects": [],
       "reviewedAt": "2026-11-05T11:34:40.6134834+00:00"
     },
+    "06e2ce8e-7341-4448-8625-cb1574eb179d": {
+      "name": "Void Snare",
+      "rating": 1,
+      "scryfallId": "94efe426-0fb2-4a24-9b50-914e48105b57",
+      "effects": [
+        "Bounce"
+      ]
+    },
+    "e8ca5c7e-7d8a-4e86-91ee-2d3576f9fd5d": {
+      "name": "Void Squall",
+      "rating": 1,
+      "scryfallId": "3d8a7aee-6403-44ce-a119-66147aa311fd",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "f7afe534-fbb0-4f8b-9e98-aa49d4005465": {
       "name": "Voidforged Titan",
       "rating": 1,
@@ -143511,6 +144035,14 @@
       "scryfallId": "1f9b8532-4f1a-4653-9cbb-befba8169e5a",
       "effects": [],
       "reviewedAt": "2026-09-23T14:51:03.734502+00:00"
+    },
+    "6686b897-64a9-4482-9563-57c88bc83d71": {
+      "name": "Voidwielder",
+      "rating": 1,
+      "scryfallId": "23723bc7-a68e-4810-bc87-60df916cbb8a",
+      "effects": [
+        "Bounce"
+      ]
     },
     "0dab592c-a230-408d-a383-044e561dbe5d": {
       "name": "Voidwing Hybrid",
@@ -146006,6 +146538,14 @@
       ],
       "reviewedAt": "2026-12-09T21:52:02.3339015+00:00"
     },
+    "77636154-962f-4ca8-85e7-c0c9c0c3cd2d": {
+      "name": "Waterwhirl",
+      "rating": 1,
+      "scryfallId": "9dd58503-d269-4756-a71c-a6a2bfb1658d",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "db65f874-6bf3-4fdb-a977-10b01b7ee2e9": {
       "name": "Waterwind Scout",
       "rating": 1,
@@ -146957,6 +147497,14 @@
       ],
       "reviewedAt": "2026-12-10T10:35:38.4898159+00:00"
     },
+    "1bd26692-c030-4493-883e-2d26b3a1d025": {
+      "name": "Whiplash Trap",
+      "rating": 1,
+      "scryfallId": "49ad0d5f-0245-4430-9803-281b1732cb64",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "e1ffb884-a89e-4e2a-9beb-8bd5838b6a94": {
       "name": "Whiplash Wordsmith // Vicious Verse",
       "rating": 1,
@@ -147064,6 +147612,14 @@
         "Filter"
       ],
       "reviewedAt": "2026-12-15T14:26:10.0193038+00:00"
+    },
+    "7f527852-bf7d-43a3-be0b-784c73ed88aa": {
+      "name": "Whirlpool Whelm",
+      "rating": 1,
+      "scryfallId": "1934c34a-c163-4fac-a80d-8b17e8d64efa",
+      "effects": [
+        "Bounce"
+      ]
     },
     "0c7e261f-45d5-4c86-8cba-9b6edce8ef49": {
       "name": "Whirlwind Adept",

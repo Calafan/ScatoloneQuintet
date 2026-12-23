@@ -15,8 +15,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | istantaneo a {U}: rimbalza una creatura (o un Veicolo di costo uguale), senza altro | 5 | Unsummon, Bounce Off |
-| Unsummon con un'abilità in più | 5 | Fading Hope, Word of Undoing |
-| rimbalza un permanente non terra a 2 mana, anche con un bonus (presagio, pescata): un punto sotto Unsummon | 4 | Blink of an Eye, Depart the Realm, Geistwave |
+| Unsummon con un'abilità in più | 5 | Fading Hope, Word of Undoing, Vapor Snag |
+| rimbalza un permanente non terra a 2 mana, con un bonus (presagio, pescata, pedine uguali): un punto sotto Unsummon; con un bonus piccolo o senza 3 | 4 / 3 | Blink of an Eye 4, Geistwave 4, Echoing Truth 4, Disperse 3, Winds of Rebuke 3 |
 | stregoneria a {U}: rimbalza un permanente non terra, e pesca se era tuo | 1 | Boomerang Basics |
 
 ## Rimbalzo di creatura con pescata, a 3 mana
@@ -25,7 +25,16 @@ valgono per tutte le carte sono nel [README](README.md).
 |---|---|---|
 | istantaneo | 3 | Repulse |
 | stregoneria: "stregoneria = istantaneo meno 1" | 2 | Drag Under, Symbol of Unsummoning |
-| la stessa stregoneria con un'opzione in più | 2 | Tolarian Geyser, Arrester's Admonition |
+| la stessa stregoneria con un'opzione in più | 2 | Tolarian Geyser, Arrester's Admonition, Crashing Tide |
+
+## Creature che rimbalzano entrando
+
+| carte | voto | esempi |
+|---|---|---|
+| 2-4 mana, una creatura; l'oro con un bonus resta qui | 3 | Man-o'-War, Aether Adept, Reflector Mage, Mist Raven |
+| 2 mana, 2/2 volante che rimbalza più tardi | 4 | Icefeather Aven |
+| 5 mana e più, un bersaglio | 1 | Aethersnipe, Voidwielder |
+| 6 mana, volante; con lampo 3 | 2 / 3 | Riddlemaster Sphinx 2, Dream Eater 3 |
 
 ## Rimbalzo istantaneo a 4 mana
 
