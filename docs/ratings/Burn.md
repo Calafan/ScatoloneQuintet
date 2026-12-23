@@ -46,8 +46,11 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | carte | voto | esempi |
 |---|---|---|
 | 3 danni, istantaneo | 4 | Slaying Fire, Carbonize |
-| 3 danni, stregoneria | 3 | Hammer of Bogardan |
+| 4 danni, anche in stregoneria o con 2 danni a te | 4 | Char, Exquisite Firecraft |
+| 2 danni due volte (rebound) | 4 | Staggershock |
+| 3 danni, stregoneria, anche con sospendi | 3 | Hammer of Bogardan, Rift Bolt |
 | 2 danni, stregoneria | 1 | Searing Barb |
+| 2 danni e peschi, ma ne prendi 3 | 1 | Orcish Cannonade |
 | fino a 2 danni, istantaneo: "il Treasure non basta" | 1 | Flick a Coin |
 | fino a 2 danni, istantaneo, più un danno alle creature di un avversario (mini-spazzata da un lato) | 3 | Seismic Wave |
 
@@ -90,6 +93,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | 4 o 5 danni, istantaneo | 3 | Fiery Annihilation, Rending Flame |
 | 4 o 5 danni, istantaneo, con foretell | 4 | Demon Bolt |
 | 4 o 5 danni, stregoneria, solo danni | 1 | Bathe in Dragonfire |
+| 3 danni, solo danni | 1 | Thunderclap, Welding Sparks |
 
 ### 4 mana
 

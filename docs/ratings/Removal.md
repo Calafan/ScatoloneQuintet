@@ -48,13 +48,17 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 
 | carte | voto | esempi |
 |---|---|---|
-| un solo simbolo colorato, senza limite: "un gradino sopra perché non ha vincoli" | 4 | Withering Torment, Foolish Fate, Nocturnal Hunger |
+| un solo simbolo colorato, senza limite, o con un limite che non si sente quasi mai (non Spirito, non Elfo): "un gradino sopra perché non ha vincoli" | 4 | Withering Torment, Foolish Fate, Nocturnal Hunger, Overkill, Rend Flesh |
 | un solo simbolo colorato, con un limite largo o solo le grandi | 3 | Dark Banishing, Defenestrate, Guiding Bolt |
 | la stessa, con un bonus vero | 4 | Radiant's Judgment, Make Your Move, Your Fate Ends Here |
 | un prezzo all'avversario, oppure solo le piccole | 3 | Afterlife, Feed the Cauldron |
 | solo un colore con una pescata, oppure solo volanti | 1 | Execute, Slay, Sagittars' Volley |
 | due simboli colorati (BB) | 1 | Murder |
-| due simboli colorati con un bonus | 3 | Breathe Your Last, Poison the Cup |
+| due simboli colorati con un bonus (anche solo prendere i planeswalker) | 3 | Breathe Your Last, Poison the Cup, Hero's Downfall |
+| oro senza limite: un punto meno del monocolore | 3 | Mortify, Putrefy, Unlicensed Disintegration |
+| ogni avversario sacrifica una creatura scelta da lui | 4 | Vraska's Fall, Vona's Hunger |
+| un solo avversario sacrifica una creatura scelta da lui, con al massimo un po' di vita per te | 2 | Undercity's Embrace, Tribute to Hunger |
+| solo creature attaccanti: come Immolating Glare, un mana in più | 1 | Rebuke, Kill Shot |
 | terra con canalizza: scarti la terra e fai danno a una creatura; si vota anche come la magia che fa | 4 | Eiganjo, Seat of the Empire |
 
 ### 3 mana, stregoneria
@@ -85,5 +89,6 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | 2 mana, istantaneo, con un prezzo (vita all'avversario, una pedina per lui, solo attaccanti, oro) | 3 | Last Breath, Not on My Watch, Angelic Ascension |
 | 2 mana, stregoneria: l'istantaneo meno 1 | 4 / 3 / 1 | Epic Downfall, Winds of Abandon 4; Devout Decree, Piercing Rays 3; Legion's End 1 |
 | 3 mana, istantaneo, solo tappate; oppure stregoneria BB su creatura o planeswalker | 3 | Expel, Flay Essence |
+| 3 mana, istantaneo, senza limite, ma con un prezzo (una pedina per l'avversario) o tre simboli colorati | 3 | Crib Swap, Unmake |
 | 3 mana, stregoneria con un limite, oppure solo forza 3 o meno | 1 | Topple, Bring to Trial |
 | 4 mana: come la distruzione, 3 con un bonus vero, altrimenti 1 | 3 / 1 | Suspended Sentence, Hurl Through Hell 3 |

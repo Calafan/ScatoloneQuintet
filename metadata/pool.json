@@ -927,6 +927,15 @@
       ],
       "reviewedAt": "2026-12-15T14:24:29.593454+00:00"
     },
+    "762f891e-5d88-42b0-8abf-c69f3421011b": {
+      "name": "Annihilating Fire",
+      "rating": 4,
+      "scryfallId": "ae12fd10-c13e-4777-a233-96204ec75ac1",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "a75087aa-41bd-4e0f-a118-61b5209356f5": {
       "name": "Annihilating Glare",
       "rating": 3,
@@ -2249,6 +2258,15 @@
       ],
       "reviewedAt": "2026-11-13T13:22:49.6824969+00:00"
     },
+    "f6e1eb52-9f13-425c-8309-1b08ed6557db": {
+      "name": "Barbed Lightning",
+      "rating": 4,
+      "scryfallId": "2509482a-68d8-4e94-9d1e-5b069ebdc2e4",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "28b22709-3e69-4eb7-8a3d-b75b6e65f30e": {
       "name": "Barbed Spike",
       "rating": 3,
@@ -3418,6 +3436,15 @@
       ],
       "reviewedAt": "2026-11-28T12:40:34.001397+00:00"
     },
+    "e07f50fb-98b2-40b7-9610-b8e9438be394": {
+      "name": "Bolt of Keranos",
+      "rating": 3,
+      "scryfallId": "4df70b14-5d67-4a92-aaba-72480c621d10",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "055e1799-8188-48f4-854e-d3e28363084f": {
       "name": "Boltbender",
       "rating": 4,
@@ -3435,6 +3462,14 @@
         "Burn"
       ],
       "reviewedAt": "2026-09-12T09:36:27.1581545+00:00"
+    },
+    "c0899c12-5462-4ff1-a9e5-d99cffa7c6cc": {
+      "name": "Bombard",
+      "rating": 3,
+      "scryfallId": "0a605abc-78e8-47ba-9022-0fad9006fd05",
+      "effects": [
+        "Removal"
+      ]
     },
     "62cca25f-3bf7-4b67-97d5-280bf2544722": {
       "name": "Bond of Revival",
@@ -3975,6 +4010,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-11-15T20:48:17.3310453+00:00"
+    },
+    "d12e374d-ed09-4d5e-bb7a-6c7d9ea80a1e": {
+      "name": "Brimstone Volley",
+      "rating": 4,
+      "scryfallId": "6960f2da-6b84-4680-8ab2-f0567a5d1b0a",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "916cb70f-3b06-48ed-972d-75f805aa0892": {
       "name": "Brineborn Cutthroat",
@@ -5192,6 +5236,15 @@
       "effects": [],
       "reviewedAt": "2026-11-11T20:25:24.2374316+00:00"
     },
+    "e57d90ad-2f54-46ca-8237-aa383353a0de": {
+      "name": "Char",
+      "rating": 4,
+      "scryfallId": "ff3a24af-e995-4d05-ac2c-e9676048675d",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "1386d111-a2a7-4df1-91d7-947664126989": {
       "name": "Charcoal Diamond",
       "rating": 4,
@@ -5819,6 +5872,26 @@
         "Removal",
         "Discard",
         "Burn"
+      ]
+    },
+    "43ddc3e8-936b-4be0-9e64-484bbbd69016": {
+      "name": "Collective Defiance",
+      "rating": 3,
+      "scryfallId": "8960883f-3813-412b-9a5b-f8cf8d566fac",
+      "effects": [
+        "Removal",
+        "Discard",
+        "Burn"
+      ]
+    },
+    "a97e760a-99c8-47ea-a875-451aca913ee7": {
+      "name": "Collective Effort",
+      "rating": 3,
+      "scryfallId": "d85a6369-c07f-47d5-8448-72d8ec7e7898",
+      "effects": [
+        "Removal",
+        "Disenchant",
+        "Buff"
       ]
     },
     "bffdfe7b-f17a-41b6-a460-80280fe497d4": {
@@ -6530,6 +6603,15 @@
       ],
       "reviewedAt": "2026-11-13T13:52:46.4952368+00:00"
     },
+    "ee81f37b-2a81-46d7-8d2f-9091123846c4": {
+      "name": "Crackling Doom",
+      "rating": 3,
+      "scryfallId": "f83c7d53-2599-42a9-ae96-a2699c5164cb",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "727ca426-f4cc-4218-8ae5-8c427af2e816": {
       "name": "Cragcrown Pathway // Timbercrown Pathway",
       "rating": 5,
@@ -6580,6 +6662,14 @@
       "scryfallId": "0bd17b9f-fd93-47d4-9cc4-cd333d0004f5",
       "effects": [],
       "reviewedAt": "2026-11-13T13:19:59.154649+00:00"
+    },
+    "2987c385-011a-4032-a516-a46d1e9dc9e8": {
+      "name": "Crib Swap",
+      "rating": 3,
+      "scryfallId": "a9044585-4d44-42fb-ad7b-e0e224fbc502",
+      "effects": [
+        "Removal"
+      ]
     },
     "d5ac319a-c870-4890-87c0-0e02f122f234": {
       "name": "Crimson Fleet Commodore",
@@ -6652,6 +6742,24 @@
         "Wipe"
       ],
       "reviewedAt": "2026-11-06T16:09:20.1790133+00:00"
+    },
+    "618cd1bc-4422-441b-906f-1a209277be93": {
+      "name": "Crushing Canopy",
+      "rating": 3,
+      "scryfallId": "a66b0e45-e585-44f3-8d2b-e887330ba138",
+      "effects": [
+        "Removal",
+        "Disenchant"
+      ]
+    },
+    "aebe0ba5-70b2-406b-b53b-03b12a95c2c2": {
+      "name": "Crushing Vines",
+      "rating": 3,
+      "scryfallId": "c59b3653-5a50-48f2-bcf1-ab305ef30902",
+      "effects": [
+        "Removal",
+        "Disenchant"
+      ]
     },
     "1b9a5170-39c0-4cbf-a041-f3c15f1359ae": {
       "name": "Cry of the Carnarium",
@@ -8209,6 +8317,14 @@
       ],
       "reviewedAt": "2026-11-13T22:36:35.0001908+00:00"
     },
+    "fd74f8eb-0253-42dd-8277-186d4934da38": {
+      "name": "Dismember",
+      "rating": 5,
+      "scryfallId": "064dfdeb-485f-473e-9fa0-8fdb7638cdc6",
+      "effects": [
+        "Removal"
+      ]
+    },
     "09ef446c-a13d-49d9-a94c-cd5f5a2d440b": {
       "name": "Displacer Kitten",
       "rating": 3,
@@ -8422,6 +8538,15 @@
       ],
       "reviewedAt": "2026-10-20T19:02:51.9051217+00:00"
     },
+    "ba2c2a65-256a-46db-bf2b-b02b7d114a42": {
+      "name": "Doomfall",
+      "rating": 3,
+      "scryfallId": "17db6ef5-1aa9-4b8c-b0b7-d6668a2347a1",
+      "effects": [
+        "Removal",
+        "Discard"
+      ]
+    },
     "01bc8bfa-2e46-4324-a848-cc68bc9330d0": {
       "name": "Doomsday Confluence",
       "rating": 3,
@@ -8594,7 +8719,7 @@
     },
     "86cb340f-ef06-4be9-b457-703784387dbe": {
       "name": "Dragon's Prey",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "7a6004ff-4180-4332-8b51-960f8c7521d9",
       "effects": [
         "Removal"
@@ -9312,6 +9437,15 @@
         "Burn"
       ],
       "reviewedAt": "2026-11-11T19:52:51.285918+00:00"
+    },
+    "07b222d7-24f2-4994-9004-ff6672ebe161": {
+      "name": "Electrolyze",
+      "rating": 4,
+      "scryfallId": "ef42b5b2-6504-486c-aaa0-9d5e4769ba1d",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "6fc26faa-94a8-433f-8863-126c2d2e73b0": {
       "name": "Electrostatic Bolt",
@@ -10416,6 +10550,15 @@
       ],
       "reviewedAt": "2026-11-13T13:23:20.9345545+00:00"
     },
+    "e83c617f-1e07-40db-9b12-ae01122a3e24": {
+      "name": "Exquisite Firecraft",
+      "rating": 4,
+      "scryfallId": "42eca98e-a164-4f70-a0b0-7a604863f30b",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "a867be6f-46ce-4a12-a827-9429bd94243f": {
       "name": "Exsanguinator Cavalry",
       "rating": 4,
@@ -10525,6 +10668,14 @@
         "Burn"
       ],
       "reviewedAt": "2026-12-09T20:15:29.5824302+00:00"
+    },
+    "9f3e1eef-31db-4e1a-b5a9-ac835f6a3eab": {
+      "name": "Eyeblight's Ending",
+      "rating": 4,
+      "scryfallId": "e0c08701-7038-4d6b-bbf8-056fd8ffb226",
+      "effects": [
+        "Removal"
+      ]
     },
     "6a7a5e93-fea8-4aa0-a2b1-73d466220cfb": {
       "name": "Eyetwitch",
@@ -11245,6 +11396,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-11-03T15:49:01.8380679+00:00"
+    },
+    "202b275e-e0c4-482d-abe9-c5e6360208f3": {
+      "name": "Fight with Fire",
+      "rating": 3,
+      "scryfallId": "72c94d7a-cad7-438f-bc96-e6a7158ab0e6",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "5d4ea910-3b16-4f98-89be-c1b2cfff4bf0": {
       "name": "Figure of Fable",
@@ -12865,6 +13025,15 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-10-16T09:55:01.1283147+00:00"
+    },
+    "3479a4e6-c67d-4958-8a47-43d3a2f69bb1": {
+      "name": "Ghostfire",
+      "rating": 4,
+      "scryfallId": "a60475e5-0d37-4af0-b717-da4c8dea45ac",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "986a7ad0-527a-4079-aa1b-c8acdf087020": {
       "name": "Ghostfire Slice",
@@ -14737,6 +14906,14 @@
         "Removal"
       ]
     },
+    "03df6a57-37c9-46d3-83b3-4a6240100714": {
+      "name": "Hero's Downfall",
+      "rating": 3,
+      "scryfallId": "596822f6-dbd4-4cc8-aa50-9331ff42544e",
+      "effects": [
+        "Removal"
+      ]
+    },
     "9f2f12cc-0adb-482d-bbce-05e4ce8850c4": {
       "name": "Heroes in a Half Shell",
       "rating": 3,
@@ -15219,6 +15396,14 @@
         "Sacrifice"
       ],
       "reviewedAt": "2026-11-28T13:55:29.4178626+00:00"
+    },
+    "a2c00788-14e7-4ab5-8c71-2a176621a177": {
+      "name": "Hungry Flames",
+      "rating": 3,
+      "scryfallId": "4ca23676-f36f-4266-ba4f-5e9ebf3adb57",
+      "effects": [
+        "Removal"
+      ]
     },
     "c1d9c41a-0941-4b7e-b8a6-890d30386458": {
       "name": "Hunted Bonebrute",
@@ -19411,6 +19596,15 @@
       "effects": [],
       "reviewedAt": "2026-09-12T10:07:41.996826+00:00"
     },
+    "0ba1837b-67a1-40d1-b617-8c94834d02ba": {
+      "name": "Meteor Blast",
+      "rating": 3,
+      "scryfallId": "b68d4f2a-77e7-42c4-9aed-07d33d717c9c",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "45f91d6a-eaab-4179-ac1f-5dc9e647a3da": {
       "name": "Methods of the Mighty",
       "rating": 3,
@@ -20168,6 +20362,15 @@
         "RemovePermanent"
       ],
       "reviewedAt": "2026-11-10T18:30:07.3802101+00:00"
+    },
+    "faa01ed1-ccfa-4e58-951f-cd81f9068027": {
+      "name": "Mortify",
+      "rating": 3,
+      "scryfallId": "3b2c5187-71c7-4801-8a76-339c67322d35",
+      "effects": [
+        "Removal",
+        "Disenchant"
+      ]
     },
     "c2e2f21a-0338-44d7-96a5-5a277f0ec419": {
       "name": "Moseo, Vein's New Dean",
@@ -21651,6 +21854,15 @@
       ],
       "reviewedAt": "2026-12-20T11:02:18.074326+00:00"
     },
+    "8b218023-50b8-4d9d-b17b-9647479d3675": {
+      "name": "Open Fire",
+      "rating": 4,
+      "scryfallId": "448f9fb5-ffb5-4325-9f81-ce8782e5f9e9",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "e07297c7-83bc-4162-bbb1-362bc737efe0": {
       "name": "Open the Way",
       "rating": 3,
@@ -22060,7 +22272,7 @@
     },
     "571cb4b6-b4e5-40a2-a970-42c1ab65c8a9": {
       "name": "Overkill",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "ae075e71-d33d-4d6c-b4a5-0b47dd6fd196",
       "effects": [
         "Removal"
@@ -22308,6 +22520,15 @@
         "Pacify"
       ],
       "reviewedAt": "2026-11-27T11:18:42.5382022+00:00"
+    },
+    "57fd34d3-3e30-4467-bace-3f4dc2a85c80": {
+      "name": "Parting Thoughts",
+      "rating": 3,
+      "scryfallId": "2e60b5a1-923c-4c67-ae06-2a498dc46506",
+      "effects": [
+        "Removal",
+        "CardAdvantage"
+      ]
     },
     "602f3203-91ae-423c-8a19-c6c1a5034f27": {
       "name": "Path of the Enigma",
@@ -22824,6 +23045,14 @@
         "Burn"
       ]
     },
+    "643c1ee3-a653-4a6c-b705-a61f3b67e38c": {
+      "name": "Pillar of Light",
+      "rating": 3,
+      "scryfallId": "018ff99e-a23d-4440-8c5c-cfb4942f1906",
+      "effects": [
+        "Removal"
+      ]
+    },
     "961e3023-39ea-4141-99b6-738280a2815d": {
       "name": "Pinecone Strike",
       "rating": 3,
@@ -22871,6 +23100,14 @@
         "Protection"
       ],
       "reviewedAt": "2026-09-29T14:50:20.5207243+00:00"
+    },
+    "26e75f0b-3a02-4989-8429-b6276e98ac33": {
+      "name": "Pitfall Trap",
+      "rating": 3,
+      "scryfallId": "2823d9a5-dd2f-4e6a-8e3d-554c4204aa32",
+      "effects": [
+        "Removal"
+      ]
     },
     "df130616-8efe-42ed-a7f0-b58bef3f11c4": {
       "name": "Plague Engineer",
@@ -23313,6 +23550,15 @@
       ],
       "reviewedAt": "2026-12-09T19:48:23.3225459+00:00"
     },
+    "5f9ea6e4-f5be-4ea2-95b4-fbdc69685ac5": {
+      "name": "Precision Bolt",
+      "rating": 3,
+      "scryfallId": "a59b4e5b-e9e0-4507-b9e7-8fba7e3a54f9",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "275d0b90-a8d6-4388-b7db-34615287f532": {
       "name": "Precognitive Perception",
       "rating": 3,
@@ -23693,6 +23939,15 @@
       "effects": [],
       "reviewedAt": "2026-10-09T09:31:59.6632563+00:00"
     },
+    "e296581d-01ac-43bf-898c-2edb4c81bcbe": {
+      "name": "Puncture Blast",
+      "rating": 4,
+      "scryfallId": "3bf90b4d-98cf-4953-b6ae-c41d21ab559b",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "1890ef1b-38e5-432d-b040-f33cea7814e7": {
       "name": "Punishing Fire",
       "rating": 3,
@@ -23741,6 +23996,15 @@
         "Burn"
       ],
       "reviewedAt": "2026-11-06T15:37:11.9695289+00:00"
+    },
+    "9b271430-f53d-42d6-a547-2f286dd9bcb6": {
+      "name": "Putrefy",
+      "rating": 3,
+      "scryfallId": "0a16086c-5a74-45d0-8b38-e832cfbc80f7",
+      "effects": [
+        "Removal",
+        "Disenchant"
+      ]
     },
     "f810e185-4498-483b-ab37-0c583dae0eaf": {
       "name": "Pyretic Prankster // Glistening Goremonger",
@@ -25096,6 +25360,14 @@
       ],
       "reviewedAt": "2026-09-04T15:04:22.0273019+00:00"
     },
+    "079d4698-dc11-4d29-91b6-725d78dfb75d": {
+      "name": "Rend Flesh",
+      "rating": 4,
+      "scryfallId": "92b300a3-e6a8-4ca9-bb26-03f57b5ff6ec",
+      "effects": [
+        "Removal"
+      ]
+    },
     "24ac7e7e-b60d-4965-91c1-7ea7e6387737": {
       "name": "Rending Flame",
       "rating": 3,
@@ -25111,6 +25383,15 @@
       "scryfallId": "8234090e-9df1-4915-90ef-8a4bc6212655",
       "effects": [
         "Removal"
+      ]
+    },
+    "a08c599e-ee75-4d2b-ae9b-0987c233dd17": {
+      "name": "Repeating Barrage",
+      "rating": 3,
+      "scryfallId": "ba90a2d6-8292-4ff1-91d0-b30ae9775f12",
+      "effects": [
+        "Removal",
+        "Burn"
       ]
     },
     "6e072b3a-7a83-4d77-bae3-72de0e646b81": {
@@ -25251,6 +25532,15 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-11-28T13:31:53.9655056+00:00"
+    },
+    "b0e1d26e-2fa1-4826-bfe9-01b0bd2c138b": {
+      "name": "Resounding Thunder",
+      "rating": 4,
+      "scryfallId": "680b7955-d939-4195-aba8-b46a8c925616",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "1fb4c1c1-b10c-463f-a97d-eca9f978e371": {
       "name": "Resplendent Marshal",
@@ -25601,6 +25891,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-09-29T14:17:57.2675592+00:00"
+    },
+    "2b8afa9f-4236-4c02-a8d5-3c145caecfd6": {
+      "name": "Rift Bolt",
+      "rating": 3,
+      "scryfallId": "88dde96e-6824-4d26-9fb5-86b9f3c50959",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "891d2690-7144-4f87-b6ef-96f2469780a9": {
       "name": "Righteous Valkyrie",
@@ -26153,6 +26452,14 @@
       ],
       "reviewedAt": "2026-11-13T11:27:54.4985864+00:00"
     },
+    "7b4aa101-3c8a-44b3-9d87-91a4fe4fbae4": {
+      "name": "Ruinous Path",
+      "rating": 3,
+      "scryfallId": "709ab9cf-eed8-4d73-b10d-c7f6d8750328",
+      "effects": [
+        "Removal"
+      ]
+    },
     "5020628c-5e47-4a83-89c3-7bf5726e69ad": {
       "name": "Ruinous Rampage",
       "rating": 3,
@@ -26637,6 +26944,15 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-10-09T09:16:38.9562221+00:00"
+    },
+    "57da1d3f-7469-4efa-9b82-b2d915177d89": {
+      "name": "Savage Alliance",
+      "rating": 3,
+      "scryfallId": "b5255da8-8511-48a7-98e5-ba43ca6e8681",
+      "effects": [
+        "Removal",
+        "Wipe"
+      ]
     },
     "a3292406-3f49-42d6-a547-e43dd5797f84": {
       "name": "Savage Lands",
@@ -28506,6 +28822,14 @@
       ],
       "reviewedAt": "2026-10-10T19:54:49.313308+00:00"
     },
+    "f3d4e48e-5f98-44a6-ad5c-a1c068aa01eb": {
+      "name": "Skywhaler's Shot",
+      "rating": 3,
+      "scryfallId": "54dd4948-dc79-4fe5-b4a0-fb257058f9dd",
+      "effects": [
+        "Removal"
+      ]
+    },
     "e040a8e6-b90c-42d1-a1b1-771d954c61ab": {
       "name": "Slagwoods Bridge",
       "rating": 4,
@@ -29485,6 +29809,14 @@
       "effects": [],
       "reviewedAt": "2026-12-10T13:56:39.5582627+00:00"
     },
+    "f63278e0-3c67-421d-87ce-67725e5e74df": {
+      "name": "Spit Flame",
+      "rating": 3,
+      "scryfallId": "94df6198-10c0-44e7-8226-dc96d12957c4",
+      "effects": [
+        "Removal"
+      ]
+    },
     "58cbac5c-d58e-4794-87f3-9563fce1b53f": {
       "name": "Spiteful Prankster",
       "rating": 3,
@@ -29668,6 +30000,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-09-29T14:56:42.1103399+00:00"
+    },
+    "056c3b7d-b603-40b8-8404-18c2eb7e7129": {
+      "name": "Staggershock",
+      "rating": 4,
+      "scryfallId": "75624ab3-ddbd-4fe8-8a07-7d1f78ec8a84",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "ce55c0a9-3334-440e-ae1b-c04a9e1c3d87": {
       "name": "Stall Out",
@@ -30272,6 +30613,14 @@
         "Pacify"
       ],
       "reviewedAt": "2026-10-09T09:58:26.2157726+00:00"
+    },
+    "a3475ca6-d88e-4855-a554-1338624d1635": {
+      "name": "Sudden Death",
+      "rating": 3,
+      "scryfallId": "16e889c4-105b-4f4e-8a3d-ace753a24a4e",
+      "effects": [
+        "Removal"
+      ]
     },
     "b95f704d-96b9-437e-8c49-aba874139e12": {
       "name": "Sudden Edict",
@@ -33105,6 +33454,15 @@
       ],
       "reviewedAt": "2026-09-11T20:01:20.2685412+00:00"
     },
+    "b4f31434-b7c4-489b-9385-70ee0cc3125e": {
+      "name": "Thunderblade Charge",
+      "rating": 3,
+      "scryfallId": "88a85be1-9de5-4f96-9fd1-15f3f17c4bea",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "88d0a394-79e2-42ac-9a37-1a7b78231941": {
       "name": "Thunderclap Drake",
       "rating": 3,
@@ -33459,6 +33817,14 @@
       ],
       "reviewedAt": "2026-10-11T19:34:09.3003655+00:00"
     },
+    "518cf9ce-14aa-4f51-81bf-f8c2692a4244": {
+      "name": "To the Slaughter",
+      "rating": 3,
+      "scryfallId": "5a645c8d-7cfb-466b-9fd0-e1c26bf6f652",
+      "effects": [
+        "Removal"
+      ]
+    },
     "234f1c4b-dd0c-4c4e-b3c1-3b9ccfc42226": {
       "name": "Together as One",
       "rating": 3,
@@ -33636,6 +34002,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-13T13:23:41.3894372+00:00"
+    },
+    "6b530534-5c02-4874-9256-501102ef8a5f": {
+      "name": "Touch of the Void",
+      "rating": 3,
+      "scryfallId": "006ead4a-dc57-4856-8e13-235ba55483e6",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "52f0dcbd-ccf3-4525-8e55-2d38b4991834": {
       "name": "Touch the Spirit Realm",
@@ -34746,6 +35121,14 @@
       ],
       "reviewedAt": "2026-09-10T14:17:31.9085071+00:00"
     },
+    "eaa2ff39-c3cf-428b-a2f1-a6a99a2c806b": {
+      "name": "Unlicensed Disintegration",
+      "rating": 3,
+      "scryfallId": "16ad8f86-7860-4896-a161-07bf347bbd5b",
+      "effects": [
+        "Removal"
+      ]
+    },
     "c640654c-487e-4a2c-aced-126ed835b78f": {
       "name": "Unlicensed Hearse",
       "rating": 3,
@@ -34761,6 +35144,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-10T19:18:05.1375135+00:00"
+    },
+    "c551ba63-2a74-439d-8996-d566e2efbd5f": {
+      "name": "Unmake",
+      "rating": 3,
+      "scryfallId": "338f7852-9f69-4406-b6ad-93a2574296f7",
+      "effects": [
+        "Removal"
+      ]
     },
     "7324abaa-48da-439d-9339-b0ea5eea612e": {
       "name": "Unnatural Growth",
@@ -35955,6 +36346,15 @@
       ],
       "reviewedAt": "2026-12-06T20:21:35.5961533+00:00"
     },
+    "c57907d1-c5a1-45c7-80a8-38fedf86dd19": {
+      "name": "Volt Charge",
+      "rating": 4,
+      "scryfallId": "aa88011c-a19d-4faa-8da6-86b9980cd571",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "1779af8e-38fc-4043-b5fa-ee16a7ea840c": {
       "name": "Voltage Surge",
       "rating": 3,
@@ -35963,6 +36363,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-11-03T18:56:18.9274974+00:00"
+    },
+    "da522912-1bc2-4d70-b426-94d10edb2afe": {
+      "name": "Vona's Hunger",
+      "rating": 4,
+      "scryfallId": "aab958d5-9c1f-420f-b358-ec0325f22f84",
+      "effects": [
+        "Removal",
+        "Wipe"
+      ]
     },
     "1b8be000-e2fd-4157-ace2-7b8603c03fba": {
       "name": "Voq, Torchbearer",
@@ -36019,7 +36428,7 @@
     },
     "33fd9192-3e9b-4d3a-92aa-06de29d449df": {
       "name": "Vraska's Fall",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "0173b7b4-2832-4943-ba45-8ba498d7a056",
       "effects": [
         "Removal"
@@ -36960,6 +37369,15 @@
       ],
       "reviewedAt": "2026-11-03T19:00:59.4632133+00:00"
     },
+    "2bd81743-84c8-43ec-86f5-68230036827b": {
+      "name": "Wizard's Lightning",
+      "rating": 4,
+      "scryfallId": "59bf371a-164c-4db8-9207-197c2e7c3c10",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "755153b5-81b8-4ebc-b6f8-9296654fcaa4": {
       "name": "Wizard's Rockets",
       "rating": 3,
@@ -37241,6 +37659,15 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-09-11T19:44:00.0751512+00:00"
+    },
+    "0462e985-c99e-4404-b212-e9d8baecce72": {
+      "name": "Yamabushi's Flame",
+      "rating": 4,
+      "scryfallId": "1a9bacba-55c4-4b92-bdd9-01b6035ed1b2",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "6bb60f1f-9295-41ce-bdcd-3fe67f8e175c": {
       "name": "Yarok's Fenlurker",
