@@ -654,7 +654,8 @@
       "effects": [
         "Counter",
         "Pacify"
-      ]
+      ],
+      "reviewedAt": "2026-12-20T17:43:03.8356023+00:00"
     },
     "7a6c4216-7aff-41d4-8d79-bd1ac0b263ae": {
       "name": "Amazing Spider-Girl",
@@ -2406,6 +2407,13 @@
       "effects": [],
       "reviewedAt": "2026-10-23T10:06:04.6643848+00:00"
     },
+    "40216d09-ae4d-4a41-b3f6-1a8035093045": {
+      "name": "Battlegrace Angel",
+      "rating": 4,
+      "scryfallId": "b9be1142-3ba8-4915-9541-757e59ed046c",
+      "effects": [],
+      "reviewedAt": "2026-12-20T18:00:26.9846202+00:00"
+    },
     "49f0b317-6b06-482e-ab64-e02713e6c7e8": {
       "name": "Battlewing Mystic",
       "rating": 3,
@@ -2939,6 +2947,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-10-23T09:18:45.4460698+00:00"
+    },
+    "7a2484a9-04fd-41a0-8224-610c1c07ed10": {
+      "name": "Blasphemous Act",
+      "rating": 4,
+      "scryfallId": "509ce648-fb76-486d-8b39-183e368b7cb7",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-12-20T18:00:23.1486863+00:00"
     },
     "6cf50e21-0f60-4e9a-b910-ebe1bad2a29e": {
       "name": "Blasphemous Edict",
@@ -5074,6 +5091,13 @@
         "Ramp"
       ],
       "reviewedAt": "2026-09-08T09:31:43.939275+00:00"
+    },
+    "21dd60d5-76c8-469e-8c4e-112e377d2d59": {
+      "name": "Charging Monstrosaur",
+      "rating": 4,
+      "scryfallId": "d5222448-95d1-4b63-ab76-d5060febcf38",
+      "effects": [],
+      "reviewedAt": "2026-12-20T17:54:18.7705155+00:00"
     },
     "b0b9a7c1-f515-4627-a050-b595d6641611": {
       "name": "Charging Strifeknight",
@@ -7774,6 +7798,17 @@
       ],
       "reviewedAt": "2026-12-09T21:51:16.2858198+00:00"
     },
+    "4d99e786-585d-4026-9253-19741fb357de": {
+      "name": "Dimir Charm",
+      "rating": 3,
+      "scryfallId": "f3f4cfa7-8ee4-4a85-9e6a-65a7541f62c1",
+      "effects": [
+        "Removal",
+        "Counter",
+        "Filter"
+      ],
+      "reviewedAt": "2026-12-20T17:44:50.8127567+00:00"
+    },
     "7685ff3f-6d61-4b1d-a381-49bc6274aa01": {
       "name": "Dimir Keyrune",
       "rating": 3,
@@ -8211,6 +8246,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-11-29T11:17:24.6804066+00:00"
+    },
+    "e25ab152-e166-44df-8f92-668bab0e9619": {
+      "name": "Double Stroke",
+      "rating": 5,
+      "scryfallId": "b0ec6d79-8a22-49d5-ac00-7fd60b278a4d",
+      "effects": [
+        "Redirect"
+      ],
+      "reviewedAt": "2026-12-20T17:43:19.1017058+00:00"
     },
     "1b388371-f9ef-45b4-82a3-ca20a8cd7807": {
       "name": "Dovin's Veto",
@@ -24044,6 +24088,16 @@
       ],
       "reviewedAt": "2026-12-09T21:43:48.8605037+00:00"
     },
+    "21465dcd-c93a-4a2c-ae10-e22ebd5cae2f": {
+      "name": "Reality Hemorrhage",
+      "rating": 3,
+      "scryfallId": "c044168d-cb08-493d-98c1-b66b6149fe5a",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-12-20T17:55:23.5856952+00:00"
+    },
     "504d5c29-7c37-4c31-8549-2a49eeef74c8": {
       "name": "Reality Ripple",
       "rating": 3,
@@ -30181,6 +30235,15 @@
       ],
       "reviewedAt": "2026-11-10T17:48:52.56126+00:00"
     },
+    "8ddfc283-c9b4-41a5-af88-cf0068e986cc": {
+      "name": "Swan Song",
+      "rating": 4,
+      "scryfallId": "efd26041-059b-4a1e-9ce8-c3cfd69a3721",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-12-20T17:55:20.7043276+00:00"
+    },
     "79090b00-d920-4134-a838-fb434cf3ee4d": {
       "name": "Swat Away",
       "rating": 3,
@@ -33024,6 +33087,16 @@
       ],
       "reviewedAt": "2026-11-03T15:51:45.0378512+00:00"
     },
+    "6eb9865e-513c-43c6-81e1-6ad000e9c48e": {
+      "name": "Transporter Malfunction",
+      "rating": 4,
+      "scryfallId": "85b108c3-00b5-4dfb-90de-57fa483c4926",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-12-20T17:58:12.4331435+00:00"
+    },
     "20f2fc0e-b1d4-4f80-9c7a-a9fb25fef7b8": {
       "name": "Trapped in the Screen",
       "rating": 4,
@@ -34984,6 +35057,15 @@
         "RemovePermanent"
       ],
       "reviewedAt": "2026-10-23T07:41:34.1491612+00:00"
+    },
+    "3d9f854e-1ee5-4aa1-a33b-d3ae08f15dd0": {
+      "name": "Void Shatter",
+      "rating": 3,
+      "scryfallId": "4bf13c5e-3968-48ad-ba08-99ba58873223",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-12-20T18:00:02.914916+00:00"
     },
     "7e2cacae-2934-4ff5-81c6-dfce7a2820ef": {
       "name": "Voidmage Prodigy",
