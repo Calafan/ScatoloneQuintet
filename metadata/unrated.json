@@ -7192,7 +7192,7 @@
       "rating": 0,
       "scryfallId": "01dfe640-5bd2-4d0b-8977-887b2ed4c2dd",
       "effects": [
-        "CardAdvantage"
+        "Filter"
       ]
     },
     "514fdac0-95f4-4034-b891-283fe0fb6da6": {
@@ -8891,7 +8891,9 @@
       "name": "Capricious Efreet",
       "rating": 0,
       "scryfallId": "3d844b29-3b5e-4824-befc-affe6aac6d87",
-      "effects": []
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "5228fffe-6347-4177-bccb-b15621c7159c": {
       "name": "Captain Kirk, Boldly Going",
@@ -10697,7 +10699,8 @@
       "rating": 0,
       "scryfallId": "63cbaab6-db0d-40bb-bdf4-aee6543d9f27",
       "effects": [
-        "Removal"
+        "Removal",
+        "Wipe"
       ]
     },
     "aff34f28-f707-4458-8af3-1bd5b13a6b10": {
@@ -17232,7 +17235,9 @@
       "name": "Dragon Throne of Tarkir",
       "rating": 0,
       "scryfallId": "d508e6a6-034c-424d-993e-7354ce212f13",
-      "effects": []
+      "effects": [
+        "Buff"
+      ]
     },
     "54884040-b426-43da-9bb1-016621e1446d": {
       "name": "Dragon Whisperer",
@@ -21372,6 +21377,7 @@
       "rating": 0,
       "scryfallId": "6b2d24b0-f0d3-40f0-a51f-074f8e95e6af",
       "effects": [
+        "Buff",
         "Sacrifice"
       ]
     },
@@ -52795,7 +52801,9 @@
       "name": "Restoration Angel",
       "rating": 0,
       "scryfallId": "c2ad8639-e586-47f4-baca-2a1af5aa281b",
-      "effects": []
+      "effects": [
+        "Protection"
+      ]
     },
     "447c7fe0-6ec7-4163-9d9c-f08f0a4c7109": {
       "name": "Restoration Gearsmith",
@@ -54023,7 +54031,9 @@
       "name": "Rollick of Abandon",
       "rating": 0,
       "scryfallId": "3f1a80c4-8119-437d-bf5b-549c5679c90a",
-      "effects": []
+      "effects": [
+        "Wipe"
+      ]
     },
     "9abe09fb-17ab-41e8-9d89-1467ed62f87b": {
       "name": "Rolling Spoil",
@@ -64087,7 +64097,9 @@
       "name": "Sulfur Elemental",
       "rating": 0,
       "scryfallId": "49cba6fd-2474-400d-8568-33fe447abc7c",
-      "effects": []
+      "effects": [
+        "Wipe"
+      ]
     },
     "f2b4f37b-270b-4746-83b3-51ff88ee3491": {
       "name": "Sulfurous Blast",
@@ -74406,7 +74418,9 @@
       "name": "Wild Swing",
       "rating": 0,
       "scryfallId": "320ade77-30be-4930-80ca-86028c010b1b",
-      "effects": []
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "ff16f889-9203-4874-919b-42e540cadcbc": {
       "name": "Wild Wanderer",
@@ -74968,7 +74982,8 @@
       "rating": 0,
       "scryfallId": "e1614866-fb0b-47bd-ab26-5c20ff175d10",
       "effects": [
-        "Removal"
+        "Removal",
+        "Wipe"
       ]
     },
     "96d6a400-f1bc-40f8-91ef-1d3cb96926f1": {
