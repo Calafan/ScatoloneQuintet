@@ -21,6 +21,9 @@ carta resta in campo (gli "O-ring"). La carta di riferimento è Vindicate. Cosa 
 |---|---|---|
 | incantesimo da {2}{W}, e lo stesso testo con ward o su un artefatto | 3 | Banishing Light, Seal from Existence, Malfunctioning Holodeck |
 | 1 mana, solo permanenti con mv 2 o meno | 3 | Seam Rip |
+| 3 mana, uno per ogni avversario | 4 | Grasp of Fate |
+| a 4 mana, con il lampo e il ciclo | 4 | Cast Out |
+| a {3}{W}, senza lampo; con convocazione 3 | 2 / 3 | Ixalan's Binding, Hieromancer's Cage; Conclave Tribunal 3 |
 | con il lampo, a 4-6 mana (il dominio non è affidabile) | 3 | Banishment, Prayer of Binding, Leyline Binding |
 | a {4}{W}, senza lampo | 1 | Banish to Another Universe, Journey to Oblivion |
 | temporaneo, a 1 mana: come l'esilio temporaneo istantaneo (Suspend 4), un punto sotto perché non è istantaneo | 3 | Static Prison |
@@ -48,12 +51,15 @@ carta resta in campo (gli "O-ring"). La carta di riferimento è Vindicate. Cosa 
 | l'istantaneo meno 1: il controllore crea un 3/2 | 2 | Reduce to Memory |
 | 5 mana senza vincolo di colore, il controllore pesca | 2 | Introduction to Annihilation |
 | il controllore può copiarla | 2 | Chain of Acid |
+| 4 mana, distruggi un permanente che non è una creatura | 3 | Bramblecrush |
+| ogni giocatore vota: il voto può cadere anche sui permanenti del socio | 1 | Council's Judgment |
 
 ## Oro e tre colori
 
 | carte | voto | esempi |
 |---|---|---|
 | distruggi qualsiasi permanente: la carta di riferimento | 5 | Vindicate |
+| 2-3 mana, quasi Vindicate: solo non terra, oppure con un costo in vita o una terra regalata | 4 | Maelstrom Pulse, Anguished Unmaking, Assassin's Trophy |
 | oro, con un bonus (proliferare) o solo i permanenti grandi (valore di mana 4 o più) | 4 | Atomize, Despark |
 | oro, senza bonus o con uno sconto solo a condizione | 3 | Drag to the Roots, Mortality Spear, Vanishing Verse |
 | tre colori | 3 | Void Rend, Inevitable Defeat, Kin-Tree Severance |
@@ -64,5 +70,8 @@ carta resta in campo (gli "O-ring"). La carta di riferimento è Vindicate. Cosa 
 |---|---|---|
 | planeswalker: il valore è il 4/4 nel tuo turno, il -6 è lontano | 4 | Gideon Blackblade |
 | velocità bandita in casa | 1 | Start Your Engines! // Max Speed, Perilous Snare, Aether Syphon |
+| creatura volante da 5-7 mana che toglie un permanente entrando o morendo | 3 | Angel of Sanctions, Archon of Justice, Angel of Despair |
+| tre mana bianchi, e quando la creatura se ne va torna tutto: "pericoloso" | 1 | Admonition Angel |
+| 7 mana incolore, un permanente e poco altro | 2 | Scour from Existence, Meteor Golem |
 | sacrifica X creature per distruggere X permanenti: niente sinergie di sacrificio | 1 | Immoral Bargain |
 | condizioni troppo strette o costi fuori scala | 1 | Winnow, Karmic Justice, Legacy Weapon, Thundering Broodwagon |

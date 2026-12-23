@@ -648,6 +648,14 @@
       ],
       "reviewedAt": "2026-11-28T14:16:01.1571607+00:00"
     },
+    "455f66eb-3e33-4b51-9ec1-32288bdd3a68": {
+      "name": "Ashen Rider",
+      "rating": 2,
+      "scryfallId": "602e43b1-1b1c-4eb1-be0a-61b673646c6f",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "67d66678-a8e6-4f80-bade-1f1daf4b0610": {
       "name": "Ashiok, Wicked Manipulator",
       "rating": 2,
@@ -1538,6 +1546,14 @@
       "scryfallId": "74e22ed6-9d39-4feb-8c64-64cdd8313816",
       "effects": [],
       "reviewedAt": "2026-11-05T14:47:36.7005051+00:00"
+    },
+    "056b5d53-f2fd-4e83-9fd3-d8f0d0be64b9": {
+      "name": "Bounty Agent",
+      "rating": 2,
+      "scryfallId": "6e938121-5917-4b67-9014-74fca106a471",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "4ad34f85-a185-458a-a7a1-eb60f7efce5b": {
       "name": "Brackish Blunder",
@@ -4402,6 +4418,14 @@
       ],
       "reviewedAt": "2026-11-27T11:31:43.6465375+00:00"
     },
+    "f825c98f-a327-440b-8c0d-ebe02e23bfb7": {
+      "name": "Field of Ruin",
+      "rating": 2,
+      "scryfallId": "d72afb21-7bb0-4fd8-a529-ada92a654f61",
+      "effects": [
+        "LandDestruction"
+      ]
+    },
     "a32e08fa-bea4-4ba9-a126-9bf0a91f67e2": {
       "name": "Fields of Strife",
       "rating": 2,
@@ -4854,6 +4878,14 @@
       ],
       "reviewedAt": "2026-11-28T13:56:28.2667483+00:00"
     },
+    "bd4c46a3-b723-4b35-9061-9a1dee7cc9d8": {
+      "name": "Fulminator Mage",
+      "rating": 2,
+      "scryfallId": "be1df367-8e85-4fd8-aa6f-f02a478fecb3",
+      "effects": [
+        "LandDestruction"
+      ]
+    },
     "38e1ab26-95f9-43dd-9bda-13c7d8ba47ea": {
       "name": "Furious Reprisal",
       "rating": 2,
@@ -5060,6 +5092,14 @@
         "Tokens"
       ],
       "reviewedAt": "2026-12-10T11:15:58.9659499+00:00"
+    },
+    "2ec4288e-34c6-4831-a2c0-ba1ca1d9d1dc": {
+      "name": "Ghost Quarter",
+      "rating": 2,
+      "scryfallId": "893eb7e4-5d8d-477b-aaa7-fb85ef2a54fc",
+      "effects": [
+        "LandDestruction"
+      ]
     },
     "73b6694a-47d4-417a-af9b-470da14b5b0e": {
       "name": "Ghostly Visit",
@@ -5808,6 +5848,14 @@
       ],
       "reviewedAt": "2026-09-12T09:59:39.2402215+00:00"
     },
+    "207c7f93-3abf-44c5-ace6-3f86359c9745": {
+      "name": "Hieromancer's Cage",
+      "rating": 2,
+      "scryfallId": "197743cd-249c-42ba-ac8d-027c088f8418",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "86fb3749-37d6-48a6-8524-71e996850307": {
       "name": "High Market",
       "rating": 2,
@@ -5816,6 +5864,14 @@
         "Sacrifice"
       ],
       "reviewedAt": "2026-12-17T11:14:02.0626612+00:00"
+    },
+    "d8070ee7-dbd1-4d38-9715-ba14e103e379": {
+      "name": "High Priest of Penance",
+      "rating": 2,
+      "scryfallId": "84a3ff8d-6d7e-49f0-8d30-7f8c23db568b",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "d81fc181-ecb0-43a5-88e8-c61aca3428d8": {
       "name": "High Score",
@@ -6453,6 +6509,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-22T18:19:15.1794531+00:00"
+    },
+    "5a2d0df9-950e-4c3d-8a08-275f179e33c7": {
+      "name": "Ixalan's Binding",
+      "rating": 2,
+      "scryfallId": "5f3c8c31-ceb8-4a2c-beb6-0ff5f7b6ae07",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "9fb7982f-fe35-4dea-a515-a0039ddbbaec": {
       "name": "Ixhel, Scion of Atraxa",
@@ -7370,6 +7434,16 @@
       ],
       "reviewedAt": "2026-09-23T22:13:58.312563+00:00"
     },
+    "38a55562-1e2d-4240-9454-219a4a25d38d": {
+      "name": "Lord Windgrace",
+      "rating": 2,
+      "scryfallId": "213d6fb8-5624-4804-b263-51f339482754",
+      "effects": [
+        "Tokens",
+        "RemovePermanent",
+        "Filter"
+      ]
+    },
     "1251691e-3c4c-4e45-9f59-f156852f2268": {
       "name": "Lossarnach Captain",
       "rating": 2,
@@ -7813,6 +7887,14 @@
       ],
       "reviewedAt": "2026-09-11T21:59:50.473883+00:00"
     },
+    "1c0940d6-9f0d-4d84-ab28-ff6595254675": {
+      "name": "Melt Terrain",
+      "rating": 2,
+      "scryfallId": "1d94a1d1-6d24-46e1-9568-42e1a810ad31",
+      "effects": [
+        "LandDestruction"
+      ]
+    },
     "6cdc6548-cb32-437f-850a-9002542ad3d5": {
       "name": "Memories Returning",
       "rating": 2,
@@ -7888,6 +7970,14 @@
       "scryfallId": "b0058b9b-e919-45eb-9da0-690f62aa252e",
       "effects": [],
       "reviewedAt": "2026-10-08T17:19:14.8936013+00:00"
+    },
+    "d9f11aa1-9219-42a8-85a9-a8f204160706": {
+      "name": "Meteor Golem",
+      "rating": 2,
+      "scryfallId": "1bdb0b15-d651-4730-8be9-d0e01145311b",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "068699a9-dd5c-428b-96eb-fd085dda71e9": {
       "name": "Mezzio Mugger",
@@ -8187,6 +8277,14 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-10-11T19:37:24.4154247+00:00"
+    },
+    "7aba1039-f108-423e-8aa4-d9d8b4da2414": {
+      "name": "Mold Shambler",
+      "rating": 2,
+      "scryfallId": "903cb570-d769-4d7f-afbe-90ebad96657c",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "ba944437-0b55-47cb-92dc-2477ce6726c3": {
       "name": "Molecule Man",
@@ -8493,6 +8591,14 @@
       ],
       "reviewedAt": "2026-09-08T10:55:07.0707933+00:00"
     },
+    "9655569d-bfa5-4665-9371-9f275b8d223e": {
+      "name": "Necrotic Sliver",
+      "rating": 2,
+      "scryfallId": "44e18843-06b4-480c-9291-c502542f72b1",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "0632f0f9-8d4f-4e94-8b53-1275b7f21a57": {
       "name": "Nefarox, Overlord of Grixis",
       "rating": 2,
@@ -8527,6 +8633,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-15T21:01:22.8712028+00:00"
+    },
+    "2341b59b-ce46-4efe-be94-c3851d3cd9e8": {
+      "name": "Nessian Demolok",
+      "rating": 2,
+      "scryfallId": "ee0683b2-8bc2-4c6a-964e-b909693b68c1",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "04c7f4fe-2098-4311-866d-6733c08d5178": {
       "name": "Nettlecyst",
@@ -9351,6 +9465,14 @@
       ],
       "reviewedAt": "2026-10-10T19:34:49.4665466+00:00"
     },
+    "a47ae84f-dcbc-4a60-9266-c1a02f92e7f8": {
+      "name": "Poison the Well",
+      "rating": 2,
+      "scryfallId": "cb86eeec-d50f-4823-86bd-35437926a6e4",
+      "effects": [
+        "LandDestruction"
+      ]
+    },
     "ffd6f55f-2592-46a5-94da-cb9424783004": {
       "name": "Polis Crusher",
       "rating": 2,
@@ -9959,6 +10081,16 @@
         "Ramp"
       ],
       "reviewedAt": "2026-09-10T13:23:33.376391+00:00"
+    },
+    "efce3575-66ee-412f-af5b-961fd242bbde": {
+      "name": "Reap and Sow",
+      "rating": 2,
+      "scryfallId": "ff6c4ae7-8509-47a2-bc28-d131b1e6676c",
+      "effects": [
+        "Ramp",
+        "Tutor",
+        "LandDestruction"
+      ]
     },
     "d3a50d73-3a1f-43aa-ab97-c6c0031bb734": {
       "name": "Reaper from the Abyss",
@@ -10760,6 +10892,14 @@
       "effects": [],
       "reviewedAt": "2026-12-20T09:26:53.9280364+00:00"
     },
+    "241a50c5-f65f-4847-89c7-5c0ef6025dc1": {
+      "name": "Scour from Existence",
+      "rating": 2,
+      "scryfallId": "6e47edb2-e43d-479f-a911-e72b67a06c3b",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "422aca0b-8e8f-4774-9a20-6f7a1cae967e": {
       "name": "Scout the Wilderness",
       "rating": 2,
@@ -10860,6 +11000,14 @@
       "scryfallId": "35b13321-e429-4497-aef2-93a9df421d38",
       "effects": [],
       "reviewedAt": "2026-12-10T13:18:54.7247143+00:00"
+    },
+    "25ec6309-0ccb-4f27-80f1-ec6dcc6461fa": {
+      "name": "Seismic Spike",
+      "rating": 2,
+      "scryfallId": "b9caddbe-1329-4ac2-9071-6fc5059d4dec",
+      "effects": [
+        "LandDestruction"
+      ]
     },
     "d54e4e37-042b-44a5-918d-757308545d4d": {
       "name": "Sejiri Shelter // Sejiri Glacier",
@@ -11689,6 +11837,14 @@
       ],
       "reviewedAt": "2026-09-04T14:57:16.434192+00:00"
     },
+    "02f062f5-8012-4440-ac12-49fc49822106": {
+      "name": "Spine of Ish Sah",
+      "rating": 2,
+      "scryfallId": "59313b00-ac75-484a-ad74-db9d8960c0f8",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "ff3bc67b-f435-4bb7-9c21-8d24d8808c1a": {
       "name": "Spirit of the Aldergard",
       "rating": 2,
@@ -12476,6 +12632,14 @@
       "scryfallId": "a63cfebd-8cab-48b4-814a-4d8751dd1b57",
       "effects": [
         "Disenchant"
+      ]
+    },
+    "17975a20-2c13-4325-be1e-0bcda5063a2d": {
+      "name": "Terastodon",
+      "rating": 2,
+      "scryfallId": "e66d2f62-8a4a-4e8d-93e1-5dc802684106",
+      "effects": [
+        "RemovePermanent"
       ]
     },
     "3a9b9fe0-1846-41fc-b7c3-ed9abef27a6a": {
@@ -13756,6 +13920,14 @@
       "effects": [],
       "reviewedAt": "2026-09-25T09:29:17.8789031+00:00"
     },
+    "a8bf8ff8-d924-4fd2-b5ed-05b38f55325a": {
+      "name": "Venser, the Sojourner",
+      "rating": 2,
+      "scryfallId": "3d48d62e-5c1f-464c-aa81-8a5d2690f48e",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "04853f06-3fd2-445d-9b0d-d68d0f116635": {
       "name": "Verrak, Warped Sengir",
       "rating": 2,
@@ -14357,6 +14529,14 @@
         "Tokens"
       ],
       "reviewedAt": "2026-09-11T21:53:52.4321835+00:00"
+    },
+    "2f70f1bb-29fa-4abb-afc2-653acd0a08b9": {
+      "name": "Woodfall Primus",
+      "rating": 2,
+      "scryfallId": "43aa7e35-55ee-4e02-a8aa-ea2b267055d1",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "df63e124-1542-48d6-b255-cf45855f1e93": {
       "name": "Woodland Liege",

@@ -17,6 +17,7 @@ Togliere le terre agli avversari: una sola, tutte, o quelle di un tipo. Cosa ent
 | carte | voto | esempi |
 |---|---|---|
 | terra: {c}; {t}, sacrifica: distrugge una terra (Wasteland: non base) | 5 | Strip Mine, Wasteland |
+| lo stesso, ma con una condizione; se restituisce una base 2; se attivarla costa 4 o più mana 1 | 3 / 2 / 1 | Tectonic Edge 3, Ghost Quarter 2, Encroaching Wastes 1 |
 | 3 mana, distruggi una terra | 4 | Stone Rain, Ice Storm |
 | 3 mana con pip doppio ({1}{B}{B} o {1}{G}{G}): il bonus "se era snow", dove c'è, non cambia il voto | 3 | Icequake, Thermokarst, Rain of Tears, Winter's Grasp |
 | 3 mana con pip doppio, e 2 danni al controllore se la terra era non base | 4 | Molten Rain, Choking Sands |
@@ -24,6 +25,8 @@ Togliere le terre agli avversari: una sola, tutte, o quelle di un tipo. Cosa ent
 | 4 mana, distruggi una terra: a 4 mana senza un bonus vero vale 1 | 1 | Craterize, Lay Waste, Earth Rift |
 | 5 mana, distruggi una terra e ricevi qualcosa in cambio (una carta, o una tua base tappata se è oro) | 1 | Implode, Frenzied Tilling |
 | 4 mana, distruggi una terra e il controllore perde 2 vite: bonus piccolo, nel nero che ha poche carte così | 2 | Despoil |
+| 4 mana con un bonus vero: 2 danni, due mana, un secondo modo; con una Foresta in campo 3 | 2 / 3 | Melt Terrain, Seismic Spike, Reap and Sow; Mwonvuli Acid-Moss 3 |
+| creatura da 4-5 mana che toglie una terra entrando | 3 | Goblin Ruinblaster, Avalanche Riders, Marshdrinker Giant |
 | distruggi terre snow o che producono {C}: "io posso avere le terre neve se voglio, gli avversari lo stesso ma non decido io per loro" | 1 | Break the Ice, Avalanche |
 | il prezzo è una tua terra: la sacrifichi o la scarti | 1 | Raze, Scorched Earth |
 
@@ -32,6 +35,8 @@ Togliere le terre agli avversari: una sola, tutte, o quelle di un tipo. Cosa ent
 | carte | voto | esempi |
 |---|---|---|
 | 4 mana, distruggi tutte le terre | 5 | Armageddon, Ravages of War |
+| 6 mana, distruggi tutte le terre, con una metà che costa poco | 4 | Boom // Bust |
+| 6 mana, distruggi tutte le terre, ma ognuno ne riprende quattro | 1 | Fall of the Thran |
 | 6 mana, distruggi una terra e tutte le altre con lo stesso nome, di ogni giocatore | 5 | Wake of Destruction |
 | {W}, incantesimo: ognuno tiene 5 terre e nessuno gioca terre con 10 o più in campo; tocca anche te, ma come Armageddon è un reset che l'aggro bianco sfrutta | 5 | Limited Resources |
 | 5 mana, istantaneo: tutte le terre tornano in mano; solo terre | 4 | Sunder |

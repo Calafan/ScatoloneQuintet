@@ -93,6 +93,14 @@
       ],
       "reviewedAt": "2026-12-23T13:14:36.8241033+00:00"
     },
+    "1c747fe2-289e-492a-a846-aa77707e2dc3": {
+      "name": "Abrupt Decay",
+      "rating": 4,
+      "scryfallId": "3b1e92b4-6e53-4dba-a572-c67e01965ac5",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2": {
       "name": "Absorb",
       "rating": 3,
@@ -935,6 +943,14 @@
       ],
       "reviewedAt": "2026-09-12T10:32:02.8228763+00:00"
     },
+    "02520741-d7f0-46e6-acbe-010b65fc24c0": {
+      "name": "Angel of Despair",
+      "rating": 3,
+      "scryfallId": "9ae71424-df9c-481c-9305-a0c30adcfda2",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "fcfcac6b-6d26-4ffe-ae9e-b0ee7fa49787": {
       "name": "Angel of Grace",
       "rating": 3,
@@ -951,6 +967,14 @@
         "Burn"
       ],
       "reviewedAt": "2026-10-26T21:12:10.9439575+00:00"
+    },
+    "3c49e98d-d33b-47fa-8b07-b38b367de2c7": {
+      "name": "Angel of Sanctions",
+      "rating": 3,
+      "scryfallId": "66b1cbf0-1273-406a-bc99-ce20ce53e5aa",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "f4ce6078-8c7b-4f68-b324-13130c63a983": {
       "name": "Angel of Serenity",
@@ -989,6 +1013,14 @@
         "Discard",
         "Burn",
         "Steal"
+      ]
+    },
+    "ad09b3c3-c8e7-481c-8c45-e7f234935117": {
+      "name": "Anguished Unmaking",
+      "rating": 4,
+      "scryfallId": "90ced4fa-6509-4f7a-9da7-efc70de6f90c",
+      "effects": [
+        "RemovePermanent"
       ]
     },
     "05551d91-50c6-46d1-86a4-cd3d177d0923": {
@@ -1460,6 +1492,14 @@
       "effects": [],
       "reviewedAt": "2026-11-28T09:07:39.0073371+00:00"
     },
+    "d551931d-4ebe-4acc-9e87-6c628897071a": {
+      "name": "Archon of Justice",
+      "rating": 3,
+      "scryfallId": "ab707e7f-8ab5-43f1-9428-6a17c1b672fa",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "180efbd4-0f77-41cc-8ae2-2e6ccf853d10": {
       "name": "Archon of the Wild Rose",
       "rating": 3,
@@ -1750,6 +1790,14 @@
         "Removal"
       ],
       "reviewedAt": "2026-10-10T19:33:25.6905502+00:00"
+    },
+    "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5": {
+      "name": "Assassin's Trophy",
+      "rating": 4,
+      "scryfallId": "906b6e99-128f-4c11-8daf-16099d35b0d4",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "fcdeb83f-531c-4087-9254-7f19eb065f00": {
       "name": "Assault // Battery",
@@ -2157,6 +2205,15 @@
         "Sacrifice"
       ],
       "reviewedAt": "2026-10-09T08:43:26.9753436+00:00"
+    },
+    "e6a35729-edee-4a8c-9aa1-041114d66c69": {
+      "name": "Ayli, Eternal Pilgrim",
+      "rating": 3,
+      "scryfallId": "e7b5893d-6df6-4cae-ae70-d02d443d1740",
+      "effects": [
+        "RemovePermanent",
+        "Sacrifice"
+      ]
     },
     "189fc8f4-17ac-4f1d-82c8-8401445bdaf4": {
       "name": "Azorius Chancery",
@@ -2743,6 +2800,14 @@
         "Ramp"
       ],
       "reviewedAt": "2026-11-11T19:25:31.3538403+00:00"
+    },
+    "7735eeba-693b-47e2-bd51-414379cf1016": {
+      "name": "Beast Within",
+      "rating": 3,
+      "scryfallId": "ce5b6d19-22e3-4f57-8f4d-a17e982286c7",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "a08b0a07-6da2-4ff6-88e5-88355dd84589": {
       "name": "Bebop & Rocksteady",
@@ -3808,6 +3873,14 @@
       ],
       "reviewedAt": "2026-09-25T08:54:07.6243759+00:00"
     },
+    "514fdac0-95f4-4034-b891-283fe0fb6da6": {
+      "name": "Boom // Bust",
+      "rating": 4,
+      "scryfallId": "7ce986a4-5f82-4e7e-bef5-b49f05bf96a6",
+      "effects": [
+        "LandDestruction"
+      ]
+    },
     "dc4a4996-108a-4aac-850f-2d9f76403446": {
       "name": "Boomerang",
       "rating": 4,
@@ -4089,6 +4162,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-09-23T10:46:19.1489388+00:00"
+    },
+    "367282d6-956b-470d-a131-d22beff610b0": {
+      "name": "Bramblecrush",
+      "rating": 3,
+      "scryfallId": "60fa219e-5dba-4d49-9cae-40d254f140e4",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "bc9c7e1a-5155-431a-be21-fcbd18718980": {
       "name": "Brambleguard Veteran",
@@ -5160,6 +5241,14 @@
       ],
       "reviewedAt": "2026-12-06T19:50:36.20595+00:00"
     },
+    "f90b00f6-36e0-4988-9409-57297483a952": {
+      "name": "Cast Out",
+      "rating": 4,
+      "scryfallId": "76ff0dd0-489e-4773-93f6-b77fc3b8ef2e",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "b24ed296-e17d-4e36-8a86-a370868b0136": {
       "name": "Cast into the Fire",
       "rating": 3,
@@ -5360,6 +5449,14 @@
         "RemovePermanent"
       ],
       "reviewedAt": "2026-12-20T11:31:30.1674745+00:00"
+    },
+    "ec1f6188-2516-46ac-8a03-7b7285b23a62": {
+      "name": "Celestial Purge",
+      "rating": 4,
+      "scryfallId": "31c404e8-1241-4675-b259-fbbf1dba15c4",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "85e9a43e-5676-4d12-ac27-e8cf57307d5e": {
       "name": "Cemetery Desecrator",
@@ -5647,6 +5744,14 @@
       "scryfallId": "27aee582-0d32-428c-8ffa-4122e92a810d",
       "effects": [],
       "reviewedAt": "2026-11-11T20:25:24.2374316+00:00"
+    },
+    "07a0cba9-8768-4fd9-a3d5-b0f83b4bf8e8": {
+      "name": "Chaos Warp",
+      "rating": 3,
+      "scryfallId": "042431bc-0b21-4920-802f-6dd02e4c8721",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "e57d90ad-2f54-46ca-8237-aa383353a0de": {
       "name": "Char",
@@ -6522,6 +6627,14 @@
         "Disenchant"
       ]
     },
+    "e938ee4c-d5df-4d93-bd61-9e518fb1dc30": {
+      "name": "Conclave Tribunal",
+      "rating": 3,
+      "scryfallId": "9d9fda5d-df8f-45d6-b8f0-33f903c4bf83",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "377d31b5-0a48-4d5b-91bd-b5a62d4f7899": {
       "name": "Condemn",
       "rating": 4,
@@ -7299,6 +7412,14 @@
         "Wipe"
       ],
       "reviewedAt": "2026-11-28T13:25:21.4855037+00:00"
+    },
+    "77c14618-ced1-4a46-a7fd-06cb2f7f38ff": {
+      "name": "Cryoclasm",
+      "rating": 3,
+      "scryfallId": "6a892711-a1a4-4402-957f-92077d00320d",
+      "effects": [
+        "LandDestruction"
+      ]
     },
     "106e9c0d-67a2-4db7-97d9-03e1ea1b40b5": {
       "name": "Cryogen Relic",
@@ -8664,6 +8785,14 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-23T13:10:29.7537853+00:00"
+    },
+    "0a0b376d-7824-4ba5-8bc9-bc0be12800c5": {
+      "name": "Detention Sphere",
+      "rating": 3,
+      "scryfallId": "afee5464-83b7-4d7a-b407-9ee7de21535b",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "07bfb7d2-f171-4ce1-876a-f9fb5c7cd11a": {
       "name": "Devastating Mastery",
@@ -10407,6 +10536,14 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-09-25T09:18:37.8428544+00:00"
+    },
+    "0cdc86c4-8c68-4ba6-8165-511f32156a4c": {
+      "name": "Ember Swallower",
+      "rating": 3,
+      "scryfallId": "e2715851-9def-42a0-bed4-0923e599e19a",
+      "effects": [
+        "LandDestruction"
+      ]
     },
     "4d6120d6-fcce-40bc-9fc6-e1f5beb6c728": {
       "name": "Embercleave",
@@ -13121,6 +13258,14 @@
       ],
       "reviewedAt": "2026-11-06T15:45:21.891036+00:00"
     },
+    "1515b0c2-1b55-4cd4-ad81-fb6b1f3e8188": {
+      "name": "Fractured Identity",
+      "rating": 3,
+      "scryfallId": "b2f73f5d-1aad-48c2-9e74-5f7bdd87900f",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "af4f192a-9565-4377-b359-835fe4396e85": {
       "name": "Fractured Powerstone",
       "rating": 4,
@@ -13486,6 +13631,14 @@
         "Ramp"
       ],
       "reviewedAt": "2026-09-11T15:02:54.3445708+00:00"
+    },
+    "4232995b-68c0-4514-8cde-bc62b9d1cbaa": {
+      "name": "Galactus, Devourer of Worlds",
+      "rating": 3,
+      "scryfallId": "3a9df9dd-a480-406c-ba28-94895fbfb574",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "e46d0b57-5eec-4ab6-b9a7-a5c5cc01cc34": {
       "name": "Galadriel's Dismissal",
@@ -14597,6 +14750,14 @@
         "RemovePermanent"
       ]
     },
+    "d99fa026-6347-450a-9011-1fd79070a55c": {
+      "name": "Goblin Ruinblaster",
+      "rating": 3,
+      "scryfallId": "0d95d1f3-7ec1-4279-ade7-3f339f2f33da",
+      "effects": [
+        "LandDestruction"
+      ]
+    },
     "04dd449f-ff3a-4ed7-8241-244d58b371dc": {
       "name": "Goblin Settler",
       "rating": 3,
@@ -14854,6 +15015,14 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-23T13:15:54.3105944+00:00"
+    },
+    "1b26a54f-6c27-4940-b77e-2a66175c5eff": {
+      "name": "Grasp of Fate",
+      "rating": 4,
+      "scryfallId": "42e1e595-4000-4c89-a2cd-dbaec25baa71",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "dac76b28-23e8-4138-8442-51579a590f16": {
       "name": "Grasping Tentacles",
@@ -17434,6 +17603,15 @@
       ],
       "reviewedAt": "2026-09-29T14:28:06.2595196+00:00"
     },
+    "fe4c0dc1-f6a9-4828-9c19-4239c4f955a7": {
+      "name": "Invader Parasite",
+      "rating": 3,
+      "scryfallId": "89a8c53f-2cb0-41ea-8391-c32667f17c30",
+      "effects": [
+        "Burn",
+        "LandDestruction"
+      ]
+    },
     "fd9b8889-a78a-4cda-9a6b-39f5536c3a0b": {
       "name": "Invasion of Amonkhet // Lazotep Convert",
       "rating": 3,
@@ -18278,6 +18456,15 @@
       "scryfallId": "775480ed-f574-40cb-bd9b-21102eaaff63",
       "effects": [],
       "reviewedAt": "2026-10-16T14:56:00.1561978+00:00"
+    },
+    "0ca233f4-1b7f-4807-ab6e-2b1f5439b3db": {
+      "name": "Karn Liberated",
+      "rating": 4,
+      "scryfallId": "f9287151-95df-4f5a-b32a-4b0aea825452",
+      "effects": [
+        "RemovePermanent",
+        "Discard"
+      ]
     },
     "5afbd367-19c7-418f-994d-a7958fb1c4ae": {
       "name": "Karn's Temporal Sundering",
@@ -20348,6 +20535,22 @@
       ],
       "reviewedAt": "2026-11-06T15:48:48.8208228+00:00"
     },
+    "03931270-504a-4b0b-af3f-918bf124ea07": {
+      "name": "Maelstrom Artisan // Rocket Volley",
+      "rating": 3,
+      "scryfallId": "5c88391d-271f-4021-a5d9-158ebc1e6357",
+      "effects": [
+        "LandDestruction"
+      ]
+    },
+    "95ce305f-34bc-4d6d-b7ba-ffd4b2a25336": {
+      "name": "Maelstrom Pulse",
+      "rating": 4,
+      "scryfallId": "eb651c3a-cb27-4b73-8eb6-b87d65211097",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "e7e41303-69a8-4617-b418-142cf41edb9b": {
       "name": "Maester Seymour",
       "rating": 3,
@@ -20775,6 +20978,14 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-09T21:44:56.6324344+00:00"
+    },
+    "be109ed5-9e3e-40b3-9bf0-7caf7cdbb958": {
+      "name": "Marshdrinker Giant",
+      "rating": 3,
+      "scryfallId": "04d1fbb7-aa02-4f56-8be7-88a3ba55f7d2",
+      "effects": [
+        "LandDestruction"
+      ]
     },
     "eb03f6c1-c94f-4f09-b2e9-a55ce5533653": {
       "name": "Marwyn, the Preserver",
@@ -22095,6 +22306,15 @@
       ],
       "reviewedAt": "2026-09-11T15:04:52.1842314+00:00"
     },
+    "53fb8118-f332-407b-add8-1b329e420226": {
+      "name": "Mwonvuli Acid-Moss",
+      "rating": 3,
+      "scryfallId": "6841dbf6-5023-4612-bbd7-182fd35b05c8",
+      "effects": [
+        "Ramp",
+        "LandDestruction"
+      ]
+    },
     "adf59918-a021-4b4e-b672-d82be960726e": {
       "name": "Myconid Spore Tender",
       "rating": 3,
@@ -23150,6 +23370,14 @@
         "Removal"
       ],
       "reviewedAt": "2026-11-03T18:45:40.8946841+00:00"
+    },
+    "bd9b9772-f5f9-4c6b-913e-7193bea5d0a7": {
+      "name": "Oblivion Ring",
+      "rating": 3,
+      "scryfallId": "1c7fffe8-709c-4cb4-bbad-e4a0c35b616a",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "6985c8a9-9299-461b-8bef-bd2b2c739c11": {
       "name": "Obosh, the Preypiercer",
@@ -26084,6 +26312,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-09-11T15:05:15.4420018+00:00"
+    },
+    "f8b07b1a-f9fb-427d-a5c8-b65a01f7b079": {
+      "name": "Quarantine Field",
+      "rating": 3,
+      "scryfallId": "30c525ab-08d5-4d29-aef1-01b0c75ee8d9",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "61703e94-cb57-44d8-b37b-7b14b3cfd86d": {
       "name": "Quark, Humble Proprietor",
@@ -29038,6 +29274,14 @@
       ],
       "reviewedAt": "2026-10-09T08:28:41.3452184+00:00"
     },
+    "9da65d66-71f0-4e17-a1f9-6da6cd1cfa8a": {
+      "name": "Scalelord Reckoner",
+      "rating": 3,
+      "scryfallId": "c91c3606-d037-4b97-a7b6-ab1ed09bc976",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "63c8f510-eba8-4f00-9f80-fbbc74801a4a": {
       "name": "Scampering Surveyor",
       "rating": 3,
@@ -31185,6 +31429,15 @@
       "scryfallId": "3a925370-58ac-4181-9acc-db7b0e0abf17",
       "effects": [],
       "reviewedAt": "2026-12-20T14:55:55.99751+00:00"
+    },
+    "7bd22c98-0782-447f-a5fa-4281585a3eab": {
+      "name": "Smallpox",
+      "rating": 3,
+      "scryfallId": "175d5a88-2597-4e85-aed6-7a65c0595fb4",
+      "effects": [
+        "Discard",
+        "LandDestruction"
+      ]
     },
     "1602f8c7-fe00-4bc9-b4fc-b26b7223ac75": {
       "name": "Smash",
@@ -33928,6 +34181,15 @@
       ],
       "reviewedAt": "2026-09-29T08:56:00.9914033+00:00"
     },
+    "52b88034-bf0f-4d29-b776-40ce421f1107": {
+      "name": "Sylvan Primordial",
+      "rating": 3,
+      "scryfallId": "0483c869-38dc-4b0b-82f3-dd08a1ab985f",
+      "effects": [
+        "RemovePermanent",
+        "Ramp"
+      ]
+    },
     "aeec8e85-6571-4da6-8a48-f5d3985ca10b": {
       "name": "Sylvan Reclamation",
       "rating": 3,
@@ -34424,6 +34686,14 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-10-23T11:48:08.2942185+00:00"
+    },
+    "4927150d-7ff6-4232-b20e-d2ea245ac710": {
+      "name": "Tectonic Edge",
+      "rating": 3,
+      "scryfallId": "fdcf5c0f-9d18-406d-a930-c179a781264f",
+      "effects": [
+        "LandDestruction"
+      ]
     },
     "0e5e46e3-f9af-47cc-a740-bf808d5cb4b1": {
       "name": "Tectonic Giant",
@@ -34970,6 +35240,17 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-12-20T11:13:17.7223591+00:00"
+    },
+    "e05f23ba-f2b2-4c40-83fa-8defce3cb978": {
+      "name": "The Coming of Galactus",
+      "rating": 3,
+      "scryfallId": "04a38b92-619e-4fe8-b0cb-6fa31f0824ff",
+      "effects": [
+        "Tokens",
+        "RemovePermanent",
+        "Burn",
+        "LandDestruction"
+      ]
     },
     "2b5c62af-af5f-4beb-9688-19604ca46918": {
       "name": "The Cruelty of Gix",
@@ -37400,6 +37681,15 @@
       ],
       "reviewedAt": "2026-09-08T12:27:41.9296919+00:00"
     },
+    "0bfa4512-e35a-4c93-b324-80ec659f5a97": {
+      "name": "Ulamog, the Ceaseless Hunger",
+      "rating": 3,
+      "scryfallId": "1192f7a9-102e-4b3a-b154-18c8eb332217",
+      "effects": [
+        "RemovePermanent",
+        "Mill"
+      ]
+    },
     "97836c48-8777-4b4e-98fb-e99204f38bdd": {
       "name": "Ulamog, the Defiler",
       "rating": 4,
@@ -37408,6 +37698,14 @@
         "Mill"
       ],
       "reviewedAt": "2026-09-12T09:20:16.2674353+00:00"
+    },
+    "b817bc56-9b4d-4c50-bafa-3c652b99578f": {
+      "name": "Ulamog, the Infinite Gyre",
+      "rating": 3,
+      "scryfallId": "225e3cc6-34d0-4f81-9f49-162d97e2ea59",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "4a9e73b7-8c8b-4489-b670-ce49c2c8a46a": {
       "name": "Ulcerate",
@@ -37909,6 +38207,15 @@
       ],
       "reviewedAt": "2026-10-09T12:24:09.4997298+00:00"
     },
+    "060ae1bb-956a-4264-b405-a33151f31493": {
+      "name": "Unstable Obelisk",
+      "rating": 3,
+      "scryfallId": "b331b231-f31f-479f-80a9-f32c64d35096",
+      "effects": [
+        "RemovePermanent",
+        "Ramp"
+      ]
+    },
     "6662968e-ca9e-454c-be44-24ad10e43d3e": {
       "name": "Unstoppable Slasher",
       "rating": 4,
@@ -38173,6 +38480,14 @@
         "Tokens"
       ],
       "reviewedAt": "2026-11-06T16:08:46.5432362+00:00"
+    },
+    "cba94732-1f1f-4ffd-9aba-45db990043fa": {
+      "name": "Utter End",
+      "rating": 3,
+      "scryfallId": "39643107-8873-42f6-9b4d-b546a0a976ba",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "63c4915f-5ad9-468f-95c5-d44f1b71631e": {
       "name": "Uvilda, Dean of Perfection // Nassari, Dean of Expression",
@@ -38764,6 +39079,14 @@
       ],
       "reviewedAt": "2026-12-17T13:54:53.5697329+00:00"
     },
+    "a04cfcc5-7bb4-4352-ad8d-9d625585e656": {
+      "name": "Violent Ultimatum",
+      "rating": 3,
+      "scryfallId": "7e6ac9ce-e163-426f-8fbd-5ee1ec177dc1",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "5aa6d553-a144-4c5b-83fa-65e931903899": {
       "name": "Viridian Shaman",
       "rating": 3,
@@ -39133,6 +39456,14 @@
       ],
       "reviewedAt": "2026-12-23T13:17:40.5215733+00:00"
     },
+    "b1c56e23-eae6-47a1-a1cd-3a2d01621768": {
+      "name": "Vona, Butcher of Magan",
+      "rating": 3,
+      "scryfallId": "c1fd4101-d531-43aa-9cb6-79e36a8121d8",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "1b8be000-e2fd-4157-ace2-7b8603c03fba": {
       "name": "Voq, Torchbearer",
       "rating": 3,
@@ -39185,6 +39516,15 @@
       "scryfallId": "92613468-205e-488b-930d-11908477e9f8",
       "effects": [],
       "reviewedAt": "2026-11-05T10:15:10.711109+00:00"
+    },
+    "0d2bbce0-8c27-4b82-ab62-51a0c3cfc9b0": {
+      "name": "Vraska the Unseen",
+      "rating": 3,
+      "scryfallId": "8971938c-cd26-4b83-96d7-1408cd0b0de6",
+      "effects": [
+        "Tokens",
+        "RemovePermanent"
+      ]
     },
     "33fd9192-3e9b-4d3a-92aa-06de29d449df": {
       "name": "Vraska's Fall",
@@ -39983,6 +40323,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-12-06T20:52:45.8449201+00:00"
+    },
+    "de1ca6ed-b275-4f62-ba05-f31b3659b352": {
+      "name": "Windgrace's Judgment",
+      "rating": 4,
+      "scryfallId": "d8b8f56c-091f-4932-9216-af58f7ea4bd7",
+      "effects": [
+        "RemovePermanent"
+      ]
     },
     "499a4715-6776-461b-bee4-22ed172d455e": {
       "name": "Winds of Abandon",
