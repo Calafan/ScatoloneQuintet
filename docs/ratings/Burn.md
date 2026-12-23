@@ -58,10 +58,14 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 
 | carte | voto | esempi |
 |---|---|---|
-| 4 danni, istantaneo | 3 | Lightning Blast |
+| 4 danni, istantaneo, che si paga anche tappando le tue creature | 4 | Stoke the Flames |
+| 4 danni, istantaneo, anche oro con un po' di vita | 3 | Lightning Blast, Warleader's Helix |
 | 3 danni, istantaneo, con un bonus vero (il ciclo con un danno) | 3 | Solar Blast |
-| 3 danni, istantaneo, senza bonus vero | 1 | Provoke the Trolls |
-| stregoneria | 1 | Bee Sting |
+| 3 danni, istantaneo, senza bonus vero | 1 | Provoke the Trolls, Cackling Flames |
+| 4 danni, stregoneria: l'istantaneo meno 1 | 2 | Rekindled Flame |
+| danni divisi: 2 a due bersagli in stregoneria, o 4 in istantaneo con RRR | 2 | Furious Reprisal, Violent Eruption |
+| fino a 3 danni a un bersaglio, stregoneria | 1 | Bee Sting, Lightning Javelin |
+| la stessa, con un flashback in altri colori | 2 | Smiting Helix |
 
 ### 5 mana e più
 
@@ -76,7 +80,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | carte | voto | esempi |
 |---|---|---|
 | 2 danni, solo danni | 1 | Road Rage, Vertigo |
-| 2 danni, con qualcos'altro (bargain, kicker, snow) | 3 | Torch the Tower, Shivan Fire |
+| 2 danni, con qualcos'altro (bargain, kicker, snow, un rimbalzo) | 3 | Torch the Tower, Shivan Fire, Dead // Gone |
 | 2 danni, con il solo esilio in più | 1 | Flame-Blessed Bolt, Magma Spray |
 
 ### 2 mana, istantaneo
@@ -100,6 +104,8 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | carte | voto | esempi |
 |---|---|---|
 | solo danni | 1 | Judgment Bolt, Crash and Burn |
+| 4 danni, istantaneo, più 2 danni al giocatore | 3 | Chandra's Outrage |
+| 4 o 5 danni divisi, stregoneria | 2 | Forked Lightning, Mythos of Vadrok |
 | con un costo alternativo (sacrificare una Montagna nel tuo turno) | 4 | Mine Collapse |
 
 ### 5 mana e più

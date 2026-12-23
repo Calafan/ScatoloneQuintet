@@ -171,15 +171,6 @@
       ],
       "reviewedAt": "2026-09-11T21:53:55.6156047+00:00"
     },
-    "41681a1f-0777-4b96-8c7e-d6a5d1b1c8fc": {
-      "name": "Agonizing Demise",
-      "rating": 2,
-      "scryfallId": "539ac5e1-4bad-4f70-abac-e70c406bebec",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-12-10T13:22:09.8818612+00:00"
-    },
     "acb0084d-3b09-4d2a-a4c1-848c92588845": {
       "name": "Aid the Fallen",
       "rating": 2,
@@ -4489,6 +4480,15 @@
       ],
       "reviewedAt": "2026-11-28T13:56:28.2667483+00:00"
     },
+    "38e1ab26-95f9-43dd-9bda-13c7d8ba47ea": {
+      "name": "Furious Reprisal",
+      "rating": 2,
+      "scryfallId": "e3eeeecd-1d62-49f3-82b0-60f1f5e57d97",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "606af824-e711-4957-99c0-d02b0f6c729d": {
       "name": "Furnace Punisher",
       "rating": 2,
@@ -7889,6 +7889,16 @@
       ],
       "reviewedAt": "2026-11-15T21:01:29.2137282+00:00"
     },
+    "0b72fdeb-80b2-4691-93b9-8df5307b4641": {
+      "name": "Mythos of Vadrok",
+      "rating": 2,
+      "scryfallId": "2bbe99a7-3b58-4f23-bf86-e1e35b0bec2e",
+      "effects": [
+        "Removal",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-11-15T20:41:24.8449369+00:00"
+    },
     "171a0a09-4aee-466c-aebd-3b0d4c1f51b4": {
       "name": "Namor, Atlantean King",
       "rating": 2,
@@ -9049,6 +9059,16 @@
       ],
       "reviewedAt": "2026-11-10T17:49:23.9406339+00:00"
     },
+    "186efd85-83d4-40cc-b617-76f32dbe99ce": {
+      "name": "Radiant Strike",
+      "rating": 2,
+      "scryfallId": "8c38e4cb-918b-4493-872b-66c90dcfd339",
+      "effects": [
+        "Removal",
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-09-11T22:00:08.0273857+00:00"
+    },
     "f15bd5c0-99ff-42c6-8eed-48de6df81b61": {
       "name": "Radioactive Spider",
       "rating": 2,
@@ -9347,6 +9367,15 @@
       ],
       "reviewedAt": "2026-11-12T07:11:07.4467997+00:00"
     },
+    "dd99061d-510d-4935-b44e-54721505515f": {
+      "name": "Rekindled Flame",
+      "rating": 2,
+      "scryfallId": "131c6377-4ed4-4a76-a9cb-be7ad17d76fd",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "3ae456e4-cb35-47be-b654-051e288622fe": {
       "name": "Release to Memory",
       "rating": 2,
@@ -9525,6 +9554,15 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-10-06T14:08:12.8790844+00:00"
+    },
+    "722f2965-a1ec-4b97-a4bd-b99364f58b1e": {
+      "name": "Return to the Earth",
+      "rating": 2,
+      "scryfallId": "95a53144-2ef3-47d9-a176-73d620202df6",
+      "effects": [
+        "Removal",
+        "Disenchant"
+      ]
     },
     "a3ee8565-f34c-4073-bc94-3fe9ec6bbe8a": {
       "name": "Return to the Sewers",
@@ -10642,6 +10680,16 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-11T22:15:22.8683593+00:00"
+    },
+    "19d19e32-af13-4bb3-925f-8ed54cce2fcb": {
+      "name": "Smiting Helix",
+      "rating": 2,
+      "scryfallId": "5fa3e132-125a-492f-aab7-c560ea36b779",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-10-20T20:02:29.9411526+00:00"
     },
     "8aa97d25-cd51-4ceb-b7eb-af64f0914a8c": {
       "name": "Smoke",
@@ -12789,6 +12837,16 @@
       ],
       "reviewedAt": "2026-12-06T20:58:40.829271+00:00"
     },
+    "842578ca-0a86-4e96-bfd5-45931488f7c1": {
+      "name": "Violent Eruption",
+      "rating": 2,
+      "scryfallId": "ff19c870-331d-4703-a92d-c5b1d4289338",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-12-13T11:57:12.8493821+00:00"
+    },
     "6824a6ed-37d0-4db5-b2d4-9c737d0c49f9": {
       "name": "Viper, Cruel Conspirator",
       "rating": 2,
@@ -13320,6 +13378,15 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-10-09T08:14:18.7283118+00:00"
+    },
+    "0a1b0910-3b0c-4aa3-b47f-8eb069122743": {
+      "name": "Wrecking Ball",
+      "rating": 2,
+      "scryfallId": "1182e0cf-475e-4cb9-a00a-c9a4032f51e4",
+      "effects": [
+        "Removal",
+        "LandDestruction"
+      ]
     },
     "d25e8f54-1915-4d0b-b4b1-93ee40da2cfa": {
       "name": "Wriggling Grub",

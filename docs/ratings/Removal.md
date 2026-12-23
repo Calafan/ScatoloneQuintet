@@ -74,7 +74,10 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | carte | voto | esempi |
 |---|---|---|
 | 4 mana con un bonus vero (anche BB) | 3 | Eat to Extinction, Deadly Derision, Lethal Protection |
-| 4 mana senza bonus vero | 1 | Extinguish the Light, Chastise, Eviscerate |
+| 4 mana che valgono due carte, anche in stregoneria | 3 | Seize the Soul, Consuming Vapors, Sever the Bloodline |
+| 4 mana senza bonus vero, anche se prendono i planeswalker | 1 | Extinguish the Light, Vraska's Contempt, Chastise, Eviscerate |
+| 4 mana, stregoneria con un Treasure o un Gold | 1 | Grim Bounty, Gild |
+| 4 mana, una creatura con un limite oppure un artefatto o un incantesimo | 2 | Repel the Vile, Shoot Down, Radiant Strike |
 | 5 mana e più: le uccisioni piene del rosso e le mini-spazzate | 3 | Cinder Cloud, Fissure, Blight Grenade |
 | 5 mana e più, il resto | 1 | Annihilate |
 
