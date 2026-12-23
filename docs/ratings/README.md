@@ -116,6 +116,21 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - "Macinarsi non piace" e "qui niente Entomb": riempirsi il cimitero vale poco. La macina degli avversari invece è un
   piano: "si gioca anche a 40 carte".
 
+## Charm e Command
+
+Magie che fanno scegliere uno o due modi. Si votano come famiglia: contano i modi che servono davvero, non quanti sono.
+
+| carte | voto | esempi |
+|---|---|---|
+| Charm e Command di due colori a 2 mana, con modi che servono spesso | 3 | Izzet Charm, Boros Charm, Dimir Charm, Atarka's Command, Dromoka's Command |
+| la stessa, con modi che servono solo in certe situazioni | 2 / 1 | Rakdos Charm 2; Gruul Charm 1 |
+| Charm di tre colori | 1 | Esper Charm, Mardu Charm, Crosis's Charm, Brokers Charm |
+| Command di due colori a 3 mana, scegli due modi | 4 | Kolaghan's Command, Prismari Command, Quandrix Command |
+| Command a 4 e 5 mana: valgono due carte, ma costano o hanno un colore pesante | 3 | Cryptic Command, Ojutai's Command, Primal Command, Lorehold Command |
+| Command a 5-6 mana in cui un modo da solo vale quasi la carta: spazzata, oppure ogni avversario sacrifica la creatura più forte | 4 | Gix's Command, Austere Command |
+| Command a 4 mana con solo modi piccoli | 1 | Urza's Command |
+| Command con un modo legato a un tipo di creatura | 1 | Brigid's Command, Sygg's Command, Grub's Command |
+
 ## Ban della casa
 
 - Iniziativa, "The Ring tempts you" e velocità massima (Start your engines!): le carte che li usano valgono 1.
