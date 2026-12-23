@@ -96,6 +96,14 @@
       ],
       "reviewedAt": "2026-10-06T14:59:12.4241898+00:00"
     },
+    "ae4fe5e0-408d-4398-84d7-a901b836df2a": {
+      "name": "Admiral's Order",
+      "rating": 2,
+      "scryfallId": "80dc0310-afd9-49b4-b58f-a0e91120c38c",
+      "effects": [
+        "Counter"
+      ]
+    },
     "0c97aea7-c997-45b4-a044-84fb5c07a021": {
       "name": "Aerie Auxiliary",
       "rating": 2,
@@ -828,6 +836,15 @@
         "Ramp"
       ],
       "reviewedAt": "2026-12-09T21:41:33.8111251+00:00"
+    },
+    "16f61f69-cdde-4b6c-b855-c74db9038ceb": {
+      "name": "Azorius Guildmage",
+      "rating": 2,
+      "scryfallId": "81f0f0ce-7c23-444c-9d9f-bfa9c8705fd5",
+      "effects": [
+        "Counter",
+        "Pacify"
+      ]
     },
     "c905227d-b5fe-42e6-a11d-5008b7a7922f": {
       "name": "B'Elanna Torres, Scrapper",
@@ -1587,6 +1604,22 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-12T10:33:21.8393851+00:00"
+    },
+    "4a3fba0c-50b1-4139-834e-c8fc8e1315bb": {
+      "name": "Broken Ambitions",
+      "rating": 2,
+      "scryfallId": "8052d90b-bc49-4a9e-9211-159a54aa2bcd",
+      "effects": [
+        "Counter"
+      ]
+    },
+    "7b0fa80e-6b16-4a4a-9776-6a91f145fc63": {
+      "name": "Broken Concentration",
+      "rating": 2,
+      "scryfallId": "252eef1f-0a62-420d-aad8-e3d7f1e07c1b",
+      "effects": [
+        "Counter"
+      ]
     },
     "ad50214c-4d0e-4f95-9098-fd7d64dbf7f4": {
       "name": "Broodspinner",
@@ -2906,6 +2939,14 @@
       ],
       "reviewedAt": "2026-12-20T11:22:44.0449663+00:00"
     },
+    "983caa3f-7089-4e66-825d-4086a5adb9bb": {
+      "name": "Delay",
+      "rating": 2,
+      "scryfallId": "e821d337-4bc5-4401-ac9b-34adf4012b73",
+      "effects": [
+        "Counter"
+      ]
+    },
     "362fc643-ab76-4160-a73e-73397464db40": {
       "name": "Deliberate",
       "rating": 2,
@@ -3135,6 +3176,15 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-11-05T15:04:03.3638606+00:00"
+    },
+    "1feeb881-ebe6-4afb-ba31-3d116d8ab7a1": {
+      "name": "Dismal Failure",
+      "rating": 2,
+      "scryfallId": "35786a7a-faa6-457d-9b92-da560b93a43a",
+      "effects": [
+        "Counter",
+        "Discard"
+      ]
     },
     "5c828a5e-10ae-4f63-86fd-2f160af43cc3": {
       "name": "Dismiss",
@@ -3820,6 +3870,15 @@
       "effects": [],
       "reviewedAt": "2026-09-04T23:18:37.5838844+00:00"
     },
+    "0f730bd9-2060-46b1-9208-0ac6562e8b2a": {
+      "name": "Essence Capture",
+      "rating": 2,
+      "scryfallId": "ce137910-0f0e-4f94-9b95-6e0eeeba164e",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-11-11T19:41:08.6669837+00:00"
+    },
     "6ccca5c2-66c3-495a-8d9e-1a9805569e52": {
       "name": "Etched Cornfield",
       "rating": 2,
@@ -4463,6 +4522,14 @@
       ],
       "reviewedAt": "2026-09-04T14:50:48.0269712+00:00"
     },
+    "86bf58f2-7f25-4e10-b797-25e0e8e67769": {
+      "name": "Flusterstorm",
+      "rating": 2,
+      "scryfallId": "1e2e09bf-e7c8-4f13-bcee-f9c8cbc57993",
+      "effects": [
+        "Counter"
+      ]
+    },
     "e7dd3e2c-34a5-4097-b6d1-2ccd097fe57f": {
       "name": "Foe-Razer Regent",
       "rating": 2,
@@ -4647,6 +4714,15 @@
       ],
       "reviewedAt": "2026-09-05T08:10:33.8236842+00:00"
     },
+    "13ca3ede-a4c8-463d-b160-99b4071034b0": {
+      "name": "Frightful Delusion",
+      "rating": 2,
+      "scryfallId": "38c9ba98-90b4-4c28-9eef-a4fe0913b921",
+      "effects": [
+        "Counter",
+        "Discard"
+      ]
+    },
     "ae50be07-c8bc-45db-b47d-701c5d9ee633": {
       "name": "Frodo, Determined Hero",
       "rating": 2,
@@ -4670,6 +4746,14 @@
       "effects": [
         "Removal",
         "Ramp"
+      ]
+    },
+    "36a3c910-95b8-45a2-9f84-5681336d868c": {
+      "name": "Frontline Medic",
+      "rating": 2,
+      "scryfallId": "711a5eca-531d-4b07-b7df-9b06bad491be",
+      "effects": [
+        "Counter"
       ]
     },
     "c04d4fd4-e5aa-431d-824b-8bc94245f103": {
@@ -5267,6 +5351,16 @@
       "effects": [],
       "reviewedAt": "2026-10-10T19:37:32.8467156+00:00"
     },
+    "a067233b-cff0-45ae-89d9-377e94fcf3b3": {
+      "name": "Grimoire Thief",
+      "rating": 2,
+      "scryfallId": "59c4dceb-6889-4a79-87c2-98952f3478bb",
+      "effects": [
+        "Counter",
+        "CardAdvantage",
+        "Mill"
+      ]
+    },
     "97560adc-814e-450c-9ca7-f9364e910a0b": {
       "name": "Grindstone",
       "rating": 2,
@@ -5629,6 +5723,14 @@
         "Sacrifice"
       ],
       "reviewedAt": "2026-09-23T21:43:41.58116+00:00"
+    },
+    "945ac15c-780b-44a9-8a8e-011cf1c30876": {
+      "name": "Hindering Light",
+      "rating": 2,
+      "scryfallId": "98e43870-4bed-4d76-a633-a6326c736d22",
+      "effects": [
+        "Counter"
+      ]
     },
     "c3780529-d47e-48dc-86f6-c1a282c3b656": {
       "name": "Hiveheart Shaman",
@@ -6615,6 +6717,14 @@
       ],
       "reviewedAt": "2026-11-13T22:53:41.1443775+00:00"
     },
+    "c01411e0-77b2-4e65-a369-5dbe13745769": {
+      "name": "Kheru Spellsnatcher",
+      "rating": 2,
+      "scryfallId": "0e15117f-f05e-4c5d-9ef5-98f21f4d7529",
+      "effects": [
+        "Counter"
+      ]
+    },
     "3246eff5-8739-469f-a401-e5de927dd6bb": {
       "name": "Khârn the Betrayer",
       "rating": 2,
@@ -6898,6 +7008,14 @@
         "Buff"
       ],
       "reviewedAt": "2026-10-09T13:24:39.5302364+00:00"
+    },
+    "33d6a17a-0112-4d4f-a24a-0769360408a8": {
+      "name": "Last Word",
+      "rating": 2,
+      "scryfallId": "139d2ece-f656-4cac-8d77-b0f083f76c70",
+      "effects": [
+        "Counter"
+      ]
     },
     "31bf199b-dfb1-428e-96a5-eb25104e2b43": {
       "name": "Late to Dinner",
@@ -7708,6 +7826,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-12-17T10:23:22.5400267+00:00"
+    },
+    "48712d36-5c13-4ded-87a4-68106da4a5cd": {
+      "name": "Mindbreak Trap",
+      "rating": 2,
+      "scryfallId": "4f51140b-6254-431a-8810-94307bfdfbbe",
+      "effects": [
+        "Counter"
+      ]
     },
     "a806f4ee-f48a-46c3-8772-5aaabebe4c7e": {
       "name": "Mindslaver",
@@ -8728,6 +8854,14 @@
       ],
       "reviewedAt": "2026-12-17T10:26:14.9171416+00:00"
     },
+    "45aa8bdb-54da-4069-bd6c-c63396154464": {
+      "name": "Overwhelming Denial",
+      "rating": 2,
+      "scryfallId": "33ff1000-1a4e-43f6-aa02-1dbe9fac6901",
+      "effects": [
+        "Counter"
+      ]
+    },
     "20d94561-7526-4305-8d2d-7daf62729ff4": {
       "name": "Overwhelming Victory",
       "rating": 2,
@@ -9029,6 +9163,15 @@
       ],
       "reviewedAt": "2026-10-29T19:05:25.5320454+00:00"
     },
+    "3673219d-d2b5-43ad-b0c8-58b583491158": {
+      "name": "Plasm Capture",
+      "rating": 2,
+      "scryfallId": "0ffe8485-d5fb-47cc-af53-6e0fd062b7a2",
+      "effects": [
+        "Counter",
+        "ManaFixing"
+      ]
+    },
     "b3ff8da4-f2cc-41c3-8950-9cc531854b78": {
       "name": "Plasmancer",
       "rating": 2,
@@ -9232,6 +9375,14 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-10-10T19:45:11.0643577+00:00"
+    },
+    "2e712090-2284-4325-8ee8-38cd0e2bedd8": {
+      "name": "Psychic Barrier",
+      "rating": 2,
+      "scryfallId": "1cba7d67-5c6c-4738-8907-7cce503e3180",
+      "effects": [
+        "Counter"
+      ]
     },
     "3df4eb80-e8dd-4a9e-bd8a-b4b23fb9de6c": {
       "name": "Psychic Whorl",
@@ -10118,6 +10269,14 @@
         "Filter"
       ],
       "reviewedAt": "2026-09-25T10:32:24.5130881+00:00"
+    },
+    "22000392-99e9-4927-a488-1bcb576f6275": {
+      "name": "Runeboggle",
+      "rating": 2,
+      "scryfallId": "37b2fb23-f8b5-4f83-9b29-b18507acaa1a",
+      "effects": [
+        "Counter"
+      ]
     },
     "ab655810-f67e-4576-9174-35b16f5e3235": {
       "name": "Saheeli, Sublime Artificer",
@@ -11376,6 +11535,14 @@
       "effects": [],
       "reviewedAt": "2026-12-09T19:21:54.0534001+00:00"
     },
+    "b8fe20ee-d52d-4494-acf4-202808a2a22d": {
+      "name": "Squelch",
+      "rating": 2,
+      "scryfallId": "29421dd2-70a7-4623-afe0-ca4cb415ec87",
+      "effects": [
+        "Counter"
+      ]
+    },
     "48d9f488-4ebb-4fdb-a568-6930fc2f5416": {
       "name": "Staff of Nin",
       "rating": 2,
@@ -11443,6 +11610,15 @@
       ],
       "reviewedAt": "2026-12-06T20:49:14.729756+00:00"
     },
+    "0e71fc56-0332-4e5e-8658-9257cc0d8a1d": {
+      "name": "Steel Sabotage",
+      "rating": 2,
+      "scryfallId": "bb40de7c-1905-4615-844b-4abc231fb01e",
+      "effects": [
+        "Counter",
+        "Bounce"
+      ]
+    },
     "d1f3d5ca-cb17-400f-8ed9-3b9a4f151b62": {
       "name": "Steelburr Champion",
       "rating": 2,
@@ -11470,6 +11646,14 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-11-05T15:03:54.5328793+00:00"
+    },
+    "6dd5782d-2d1a-4d6b-8381-e15d0d5be24f": {
+      "name": "Stoic Rebuttal",
+      "rating": 2,
+      "scryfallId": "f2805239-f30a-4eca-a10b-41673daaa287",
+      "effects": [
+        "Counter"
+      ]
     },
     "dc17836d-8edf-44bd-a9ee-346d6af25dbf": {
       "name": "Stolen Grain",
@@ -11618,6 +11802,14 @@
         "Ramp"
       ],
       "reviewedAt": "2026-12-09T21:40:02.9395001+00:00"
+    },
+    "f69d65e0-4d8a-4e27-b4dd-dd8c50acb8eb": {
+      "name": "Summary Dismissal",
+      "rating": 2,
+      "scryfallId": "0b75794d-3334-4b4d-9446-0a251dd3bd15",
+      "effects": [
+        "Counter"
+      ]
     },
     "b6b22bac-853a-45a8-a74d-9904ec2b34fd": {
       "name": "Summon: G.F. Cerberus",
@@ -13363,6 +13555,14 @@
         "Tutor"
       ],
       "reviewedAt": "2026-10-20T19:38:34.2584019+00:00"
+    },
+    "cdb1f944-a5ac-4683-a4eb-eebb82feea8d": {
+      "name": "Voidmage Husher",
+      "rating": 2,
+      "scryfallId": "c9765c83-fe52-43c5-9466-7318809bbfe0",
+      "effects": [
+        "Counter"
+      ]
     },
     "bd785a7e-df65-48e6-843b-7831f3c1e5d3": {
       "name": "Voracious Varmint",
