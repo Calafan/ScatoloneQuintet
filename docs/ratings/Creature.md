@@ -55,6 +55,14 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 6/6 che costa 2 vite a turno | 3 | Grinning Demon |
 | 4 mana, scarto scelto: "il costo non è lineare", molto più debole dello scarto a caso un turno prima | 1 | Abyssal Specter |
 | 4 mana, rimozione temporanea su un corpo scarso | 1 | Faceless Butcher |
+| 3 mana, ognuno sacrifica una creatura: 3 se vale anche un planeswalker ("può essere un vantaggio"), altrimenti 2 | 3 / 2 | Demon's Disciple 3, Plaguecrafter 3, Fleshbag Marauder 2, Merciless Executioner 2 |
+| 3 mana, distrugge una creatura grande quando entra | 3 | Big Game Hunter |
+| 3 mana, un -1/-1 all'ingresso, oppure una condizione per uccidere | 1 | Eyeblight Assassin, Vengeful Rebel, Hooded Assassin |
+| 3 mana, distrugge solo chi ha un segnalino -1/-1: "non ci sono comunemente segnalini -1/-1 in giro, l'unico sarebbe il suo" | 1 | Banewhip Punisher |
+| 4 mana, distrugge qualsiasi creatura avversaria quando entra | 4 | Ravenous Chupacabra |
+| 4 mana, tre segnalini -1/-1 su un corpo 3/3 | 3 | Skinrender |
+| 4 mana, un -2/-2 all'ingresso o un -1/-1 per ogni tua creatura che entra | 1 | Keening Banshee, Orc Sureshot |
+| 4 mana, quando muore colpisce tutti e due gli avversari | 4 | Vindictive Lich |
 
 ### 5 mana e più
 
@@ -63,12 +71,24 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, potere vero | 4 / 5 | Junji, the Midnight Sky 4, Harvester of Misery 4, Great Unclean One 4, Fandaniel, Telophoroi Ascian 5 |
 | 5 mana, si gioca solo in una coppia di colori, ma "vince da sola" | 4 | Desolation Angel |
 | 5 mana, spazzata o rimozione su un corpo | 3 | Massacre Girl |
-| 6 mana, finisher senza effetto all'ingresso | 2 | Silent Specter, Infernal Sovereign, Blight Titan, Visara the Dreadful |
+| 5 mana, uccide quando entra, e si può giocare a 2 mana come sola rimozione | 4 | Shriekmaw |
+| 5 mana, ti dà il monarca, e ogni volta che lo prendi un giocatore sacrifica una creatura | 4 | Custodi Lich |
+| 5 mana, volante grande con un vantaggio a ogni turno o una rimozione pagando | 3 | Indulgent Tormentor, Drana, Kalastria Bloodchief |
+| 5 mana, distrugge quasi ogni creatura quando entra, su un 4/3 con minacciare | 3 | Gilt-Leaf Winnower |
+| 5 mana, a ogni tuo turno ognuno sacrifica una creatura non Vampiro, e lui è un Vampiro | 3 | Anowon, the Ruin Sage |
+| 5 mana, 5/6 volante che uccide, ma poi sacrifichi una creatura a ogni turno | 1 | Shadowborn Demon |
+| 5 mana, -1/-1 o -2/-2, oppure una condizione per uccidere | 1 | Pith Driller, Farbog Boneflinger, Morkrut Banshee, Throat Slitter |
+| 6 mana, finisher senza effetto all'ingresso | 2 | Silent Specter, Infernal Sovereign, Blight Titan, Visara the Dreadful, Reaper from the Abyss, Nefarox, Overlord of Grixis |
 | 6 mana, edict a ogni avversario su un volante | 3 | Voracious Fell Beast |
 | 7 mana, senza effetto all'ingresso | 1 | Shard of the Void Dragon, Demon of Loathing |
 | 7 mana, motore che parte prima che tu stappi: "fortissimo" | 4 | Thieving Amalgam |
 | 8 mana, Armaggon sopra Reiver Demon: lampo e "più facile da giocare" (Reiver chiede {B}{B}{B}{B} e di essere lanciato dalla mano) | 3 / 1 | Armaggon, Future Shark 3, Reiver Demon 1 |
 | 9 mana, "la quasi invincibilità è un potere" (ward: sacrificare tre permanenti) | 3 | Valgavoth, Terror Eater |
+| 6 mana, distrugge una creatura quando entra, dà vita, su un 5/4 con minacciare | 4 | Noxious Gearhulk |
+| 6 o 7 mana, volante che distrugge una creatura quando entra | 3 | Patron of the Vein, Overseer of the Damned |
+| 7 mana, ogni avversario sacrifica a ogni suo turno e tu riprendi creature | 5 | Sheoldred, Whispering One |
+| 7 mana, volante: ogni avversario scarta a ogni tuo turno | 3 | Herald of Anguish |
+| 6 o 7 mana, uccide solo quando muoiono creature | 1 | Vengeant Vampire, Noxious Dragon, Butcher of Malakir |
 
 ## Bianco
 
@@ -102,6 +122,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/4 con un motore che chiede sinergia | 2 | Emiel the Blessed, Mondrak, Glory Dominus |
 | 4 mana, secondo corpo solo alla morte | 1 | Syndicate Messenger, Museum Nightwatch, Wanted Griffin |
 | 4 mana, kicker bicolore che vale una rimozione su un 3/4 volante con legame vitale | 4 | Archangel of Wrath |
+| 3 mana, 3/3 che esilia un attaccante senza pagare | 4 | Stalking Leonin |
+| 3 mana, esilia una creatura finché resta in campo | 3 / 2 | Banisher Priest 3, Fairgrounds Warden 3, Fiend Hunter 2 |
+| 4 mana, esilia una creatura e ti dà il monarca | 5 | Palace Jailer |
+| 4 mana, esilia una creatura finché resta in campo, su un 1/1 | 1 | Bishop of Binding |
 
 ### 5 mana e più
 
@@ -115,6 +139,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, finisher senza ingresso | 2 | Guardian Archon, Valkyrie Harbinger, Eagle of Deliverance |
 | 6 mana, rimozione con un vincolo su un corpo grande | 3 | Atraxi Warden |
 | 7 mana, un bel corpo che ritorna | 3 | Eternal Dragon |
+| 7 mana, 6/6 volante che esilia una creatura quando entra e a ogni attacco | 5 | Captain Marvel, Shooting Star |
+| 7 mana, esilia una creatura di ogni avversario | 4 | Luminate Primordial |
 
 ## Blu
 
@@ -159,6 +185,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 o 7 mana, volante grosso che pesca all'ingresso | 3 | All-Seeing Arbiter, Lord of Change |
 | 7 mana, il mill "serve ai mazzi che macinano" | 3 | Sphinx Mindbreaker |
 | 7 mana, 8/8 anti-malocchio: lo stesso voto del Wurm verde | 3 | The Terror of Serpent's Pass |
+| 7 mana, esilia una creatura quando entra e ne prende le statistiche | 3 | Phyrexian Ingester |
 
 ## Rosso
 
@@ -197,6 +224,13 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/4 volante bivincolato {R}{R} senza poteri veri | 2 | Everquill Phoenix, Hulkling, Young Avenger |
 | 4 mana, amplificatore che funziona anche sul socio | 4 | Sawhorn Nemesis |
 | 4 mana, 2 danni istantanei: come il burn a 2 mana | 3 | Twinshot Sniper |
+| 3 mana, 1 danno a qualsiasi bersaglio a ogni turno: con rapidità 3, senza 2 | 3 / 2 | Cunning Sparkmage 3, Vulshok Sorcerer 3, Prodigal Pyromancer 2, Vithian Stinger 2 |
+| la stessa a 4 mana, anche su un 3/3: "il tempo è importante, più delle stats, visto che deve tapparsi per sparare" | 1 | Viashino Fangtail, Frostwielder |
+| 3 mana, 3 danni a ogni turno scartando una carta | 3 | Jaya Ballard, Task Mage |
+| 3 mana, 3/3 che rimanda i danni che riceve; a 4 mana 2 | 3 / 2 | Boros Reckoner 3, Spitemare 2 |
+| 3 mana, 2 o 4 danni solo a una creatura, pagando ancora | 1 | Crater Elemental, Ghost-Lit Raider, Torch Slinger |
+| 4 mana, tre corpi, due volanti, che poi si sacrificano per 2 danni | 4 | Pia and Kiran Nalaar |
+| 4 mana, 4 danni a una creatura quando entra, pagando 2 vite | 3 | Elektra, Femme Fatale |
 
 ### 5 mana e più
 
@@ -207,11 +241,20 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, danno subito e statistiche migliori a parità di rapidità | 4 / 3 | Nova Hellkite 4, Skarrgan Hellkite 3 |
 | 5 mana, rimozione ripetibile su un 4/4: "troppo piccolo per il costo" | 1 | Tahngarth, Talruum Hero, Karplusan Yeti |
 | 5 mana, pinger: "già i pinger a costo 3 sono scarsi" | 2 | Syr Carah, the Bold |
+| 5 mana, 4/4 volante con rapidità che attaccando fa 4 danni a una creatura | 4 | Glorybringer |
+| 5 mana, 5/5 volante che rigioca una magia e poi fa danno con le magie | 4 | Thor, God of Thunder |
+| 5 mana, 5/5 volante: 5 danni, oppure l'avversario sacrifica una creatura | 3 | Demanding Dragon |
+| 5 mana, volante 3/3 o 4/4 con un danno solo, o con danni che vogliono altro | 1 | Fire-Omen Crane, Hellkite Whelp, Scourge of Valkas, Voracious Dragon |
 | 6 mana, discover 5, 7/6 e rimozione dalla mano | 4 | Trumpeting Carnosaur |
 | 6 mana, wipe su un corpo con eco: "invecchiato male" | 2 | Crater Hellion |
 | 6 mana, 4 danni all'ingresso: su un volante 4/5 e su un 4/4 di terra | 3 / 1 | Tyrant of Kher Ridges 3, Skoa, Embermage 1 |
 | 7 mana, wipe dei non volanti su un 5/5 volante: "un mana in più, un danno in meno: troppo lento" | 1 | Thunder Dragon |
 | 7 mana o più senza ingresso, ma con un corpo da far entrare senza pagarlo | 2 | Drakuseth, Maw of Flames |
+| 6 mana, 6/6 con 3 danni divisi quando entra e a ogni attacco | 5 | Inferno Titan |
+| 8 mana, 3 danni nel mantenimento di ogni giocatore | 4 | Magmatic Force |
+| 6 mana, 6/6 con 3 danni all'avversario e 3 a una creatura; 6 danni a una creatura per 3 mana | 3 | Burning Sun's Avatar, Spitebellows |
+| 8 mana, 5/5 volante con lampo e 5 danni divisi | 3 | Bogardan Hellkite |
+| 6 mana, fa danno solo attaccando o pagando ogni volta: corpo grande 2, altrimenti 1 | 2 / 1 | Flameblast Dragon 2, Soul of Shandalar 2, Forgestoker Dragon 1, Akoum Hellkite 1 |
 
 ## Verde
 
@@ -251,6 +294,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/4 travolgere {G}{G} con Cibo | 1 | Fierce Witchstalker |
 | 4 mana, bicolore che spesso non prende la terra | 2 | Hiveheart Shaman |
 | cheat alla Elvish Piper: una creatura dalla mano in campo senza pagarla | 3 | Oviya, Automech Artisan, Elvish Piper, Howlpack Piper // Wildsong Howler |
+| 3 mana, colpisce i volanti a ripetizione | 2 | Trophy Hunter, Daybreak Ranger // Nightfall Predator |
+| 4 mana, 5/5 che più avanti fa danno a più creature | 4 | Polukranos, World Eater |
+| 4 mana, 5/5 che a 7 mana lotta; un 2/2 a ogni mantenimento che poi uccide | 3 | Territorial Allosaurus, Master of the Wild Hunt |
+| 3 mana, 1/4 che lotta quando entra | 1 | Atzocan Archer |
 
 ### 5 mana e più
 
@@ -261,10 +308,15 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, motore di corpi che crescono | 4 | Biogenic Ooze |
 | 5 mana, "torna sempre ed è un potere su un 5/3" | 3 | Weatherseed Treefolk |
 | 5 mana, corpo da 5 che il confronto con il bianco non alza | 1 | Owlbear, Blossom Prancer, Germinating Wurm |
+| 5 mana, 6/6 {G}{G}{G} che più avanti distrugge un volante | 3 | Arbor Colossus |
+| 5 mana, 5/5 che colpisce i volanti a ripetizione | 2 | Arashi, the Sky Asunder |
+| 5 mana, 4/3 che lotta quando entra (Hivespine Wolverine "ha 3 per il disenchant, non per il fight"); oppure solo contro i volanti | 1 | Somberwald Stag, Stingerfling Spider, Aerie Ouphes |
 | 6 mana, finisher senza ingresso con un potere vero: "pompa tutte le tue, può tornare" | 4 | Quilled Greatwurm, Fin-Clade Fugitives |
 | 6 mana, statistiche più rimozione se bersagliano una tua creatura | 3 | Gargos, Vicious Watcher |
 | 7 mana, 8/8 anti-malocchio | 3 | Plated Slagwurm |
 | 7 mana, i draghi antichi: "gli diamo una possibilità quest'anno, il prossimo vediamo" | 3 | Ancient Bronze Dragon |
+| 6 mana, un 12/12 oppure un 6/6 che lotta, a scelta dell'avversario | 3 | Nessian Wilds Ravager |
+| 6 o 7 mana, lotta quando entra: su un volante 2, su un 4/4 1 | 2 / 1 | Foe-Razer Regent 2, Affectionate Indrik 1 |
 
 ## Oro
 
@@ -283,6 +335,9 @@ bicolore, da valutare però caso per caso".
 | 3 mana, volante 3/3 con un potere vero | 3 | Linvala, Shield of Sea Gate |
 | 3 mana, "piccolo e non evasivo" | 1 | Mistmeadow Vanisher |
 | 3 mana, tricolore: funziona anche sul socio | 3 | Squall, Gunblade Duelist |
+| 3 mana, sacrifica creature per danni e carte | 3 | Lyzolda, the Blood Witch |
+| 3 mana, tricolore: rimozione temporanea o a segnalini | 1 | Lagrella, the Magpie, Marath, Will of the Wild |
+| 3 mana, 1 danno a turno solo alle creature | 1 | Rakdos Ickspitter, Izzet Staticaster |
 
 ### 4 e 5 mana
 
@@ -293,9 +348,22 @@ bicolore, da valutare però caso per caso".
 | 4 mana, rapidità: "è un vantaggio vero perché funziona subito" | 3 | Blazing Specter |
 | 4 mana, nebbia sicura su di te nel 2v2: "non posso attaccare tutti e due" | 3 | Suppressor Skyguard |
 | 4 mana, {B}{B}{R}{R}: "super vincolato" | 2 | Rakdos Firewheeler |
+| 4 mana, esilia una creatura o un artefatto e la lanci tu | 4 | Hostage Taker |
+| 4 mana, due corpi e 2 vite, che poi si gira | 4 | Huntmaster of the Fells // Ravager of the Fells |
+| 4 mana, 2 danni a turno a ogni avversario | 4 | Mogis, God of Slaughter |
+| 4 mana, tricolore: 4/4 volante, ogni avversario scarta | 4 | Nicol Bolas, the Ravager // Nicol Bolas, the Arisen |
+| 4 mana, un potere che si ripete pagando | 3 | Aryel, Knight of Windgrace, Olivia Voldaren |
+| 4 mana, copia una creatura e può distruggere l'originale | 3 | Evil Twin |
+| 4 mana, 2 danni all'ingresso, e torna una volta | 2 | Murderous Redcap |
+| 4 mana, serve attaccare, avere la mano vuota o un mazzo apposta | 1 | Raging Regisaur, Firemane Avenger, Bloodhall Priest |
 | 5 mana, "fa vantaggio senza costi" | 4 | Captain N'ghathrod |
 | 5 mana, "il legame vitale da solo non è poco" | 3 | Adult Gold Dragon |
 | 5 mana, pentacolore: "carte champagne" | 3 | Heroes in a Half Shell, Omnath, Locus of All |
+| 5 mana, a ogni turno una carta in più o 3 danni, e non si distrugge | 4 | Keranos, God of Storms |
+| 5 mana, due carte a ogni turno, su un 2/3 | 3 | Mercurial Chemister |
+| 5 mana, corpo grande con una rimozione che si ripete | 3 | The Scorpion God, Wasitora, Nekoru Queen, Ulrich of the Krallenhorde // Ulrich, Uncontested Alpha |
+| 5 mana, ibrida, potenzia la squadra di due colori | 3 | Deathbringer Liege |
+| 5 mana, vuole creature da sacrificare o segnalini | 1 | Brood Butcher, Grimgrin, Corpse-Born, Korozda Gorgon |
 
 ### 6 mana e più
 
@@ -309,6 +377,13 @@ bicolore, da valutare però caso per caso".
 | 7 mana, "a rischio ban con danni e spell gratis" | 5 | Kefka, Dancing Mad, Koma, Cosmos Serpent |
 | 8 mana, wipe a senso unico all'ingresso su un 10/10 volante | 4 | Ureni, the Song Unending |
 | 7 mana, "i token sono un problema anche se togli lui" | 4 | Bladewing, Deathless Tyrant |
+| 7 mana, 8/8 volante con 5 danni divisi quando entra | 4 | Dragonlord Atarka |
+| 7 mana, ogni magia degli avversari diventa danno | 4 | Kaervek the Merciless |
+| 6 mana, 5/5 volante che pesca e fa danni | 3 | Niv-Mizzet, Parun, Niv-Mizzet, Dracogenius |
+| 6 mana, ibrida, che si gioca anche a 2 come sola rimozione | 3 | Emptiness |
+| 7 mana, un 5/5 per ogni terra; 9 mana, un 9/9 che stappa le terre | 3 | Omnath, Locus of Rage, Zacama, Primal Calamity |
+| 6 o 7 mana, il potere arriva dal turno dopo o attaccando | 2 | Niv-Mizzet, the Firemind, Thraximundar |
+| 6 o 7 mana, scarti la mano per far sacrificare; lotta quando entrano creature | 1 | Malfegor, Gruul Ragebeast |
 
 ## Incolore
 
@@ -339,3 +414,4 @@ bicolore, da valutare però caso per caso".
 | 7 mana, "difficile trovare di meglio a 7 senza un motore" | 4 | Sire of Seven Deaths |
 | 8 mana, rimozione al lancio e a ogni attacco | 3 | Cityscape Leveler |
 | da 9 a 12 mana, i titani Eldrazi: "servono per mazzi che rampano molto" | 4 | Emrakul, the World Anew, Kozilek, the Broken Reality, Ulamog, the Defiler |
+| 6 mana, un danno nel turno di ognuno, ma vuole mana incolore {C} | 1 | Endbringer |

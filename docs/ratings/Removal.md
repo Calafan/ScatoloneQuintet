@@ -16,10 +16,11 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 
 ## Distruggere
 
-### 1 mana, istantaneo
+### 0 e 1 mana, istantaneo
 
 | carte | voto | esempi |
 |---|---|---|
+| 0 mana, non nera, ma la paghi 3 al tuo mantenimento dopo o perdi la partita | 4 | Slaughter Pact |
 | solo le piccole (forza più costituzione 5 o meno) | 5 | Cut Down |
 | senza limite o con un limite largo, ma con un prezzo | 4 | Unwanted Remake, Vendetta |
 | solo creature in combattimento | 1 | Smite, Fatal Blow |
