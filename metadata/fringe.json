@@ -34655,7 +34655,9 @@
       "name": "Earthlink",
       "rating": 1,
       "scryfallId": "a83cb1c4-7c5b-4a5e-b15e-138d644f5cdb",
-      "effects": [],
+      "effects": [
+        "LandDestruction"
+      ],
       "reviewedAt": "2026-09-05T10:33:49.2169587+00:00"
     },
     "91fbffd1-0886-45fa-bf3e-4c9864458431": {
@@ -89648,7 +89650,9 @@
       "name": "Power Fist",
       "rating": 1,
       "scryfallId": "9e8f7fbc-bf2a-43c1-a88d-807c1e7dab69",
-      "effects": [],
+      "effects": [
+        "Buff"
+      ],
       "reviewedAt": "2026-09-23T21:37:46.9291386+00:00"
     },
     "dc2f0000-870b-487f-9623-618fc8eb9765": {
@@ -97090,7 +97094,9 @@
       "name": "Rex, Cyber-Hound",
       "rating": 1,
       "scryfallId": "dae95822-d4a9-4698-bd11-c504414fc160",
-      "effects": [],
+      "effects": [
+        "Mill"
+      ],
       "reviewedAt": "2026-10-26T21:17:11.1179614+00:00"
     },
     "08d1a5d1-141d-48e3-ac22-c2529191cb13": {
@@ -99664,8 +99670,7 @@
       "rating": 1,
       "scryfallId": "789e690b-e4f3-499e-aa58-97c3b63b8d32",
       "effects": [
-        "Wipe",
-        "Redirect"
+        "Wipe"
       ],
       "reviewedAt": "2026-12-18T16:56:20.7300786+00:00"
     },
@@ -125114,7 +125119,9 @@
       "name": "Thresher Beast",
       "rating": 1,
       "scryfallId": "57996732-c9e4-4271-9d5f-2a8c77f8d177",
-      "effects": [],
+      "effects": [
+        "LandDestruction"
+      ],
       "reviewedAt": "2026-12-17T10:37:53.7485269+00:00"
     },
     "c5f5a234-c751-4976-a3e1-fbd52b3255c9": {
