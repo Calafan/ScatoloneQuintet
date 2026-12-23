@@ -58,6 +58,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | oro senza limite: un punto meno del monocolore | 3 | Mortify, Putrefy, Unlicensed Disintegration |
 | ogni avversario sacrifica una creatura scelta da lui | 4 | Vraska's Fall, Vona's Hunger |
 | un solo avversario sacrifica una creatura scelta da lui, con al massimo un po' di vita per te | 2 | Undercity's Embrace, Tribute to Hunger |
+| la stessa, anche un artefatto, con danni pari al suo costo | 3 | Hit // Run |
 | solo creature attaccanti: come Immolating Glare, un mana in più | 1 | Rebuke, Kill Shot |
 | terra con canalizza: scarti la terra e fai danno a una creatura; si vota anche come la magia che fa | 4 | Eiganjo, Seat of the Empire |
 
@@ -68,6 +69,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | l'istantaneo meno 1: un solo simbolo colorato, senza limite | 3 | Come Back Wrong |
 | non uccide le creature nere: "sono sorcery e non uccidono le nere" | 2 | Ghostly Visit, Hand of Death |
 | due simboli colorati, oppure solo volanti | 1 | Claim the Precious, Aerial Assault |
+| due simboli colorati, anche i planeswalker, con una seconda metà dal cimitero | 4 | Never // Return |
 
 ### 4 mana e più
 
@@ -78,7 +80,13 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | 4 mana senza bonus vero, anche se prendono i planeswalker | 1 | Extinguish the Light, Vraska's Contempt, Chastise, Eviscerate |
 | 4 mana, stregoneria con un Treasure o un Gold | 1 | Grim Bounty, Gild |
 | 4 mana, una creatura con un limite oppure un artefatto o un incantesimo | 2 | Repel the Vile, Shoot Down, Radiant Strike |
+| 5 mana e più: due uccisioni a 4 mana nel 2 contro 2, oppure ogni avversario perde creature e carte in mano | 4 | Curtains' Call, Capital Punishment, Dark Intimations |
 | 5 mana e più: le uccisioni piene del rosso e le mini-spazzate | 3 | Cinder Cloud, Fissure, Blight Grenade |
+| 5 mana e più, che si possono sospendere a poco e uccidono qualsiasi creatura | 3 | Shivan Meteor, Phthisis |
+| 5 mana e più, che il cimitero può pagare: senza limite 3, con un limite 2 | 3 / 2 | Murderous Cut 3; Death Rattle 2 |
+| 6 mana, una creatura e una terra: istantaneo 3, stregoneria 2 | 3 / 2 | Grip of Desolation 3; Spiteful Blow, Into the Maw of Hell 2 |
+| 5 mana, rubi una creatura, attacchi e la sacrifichi | 3 | Slave of Bolas |
+| 5 mana, ogni avversario sacrifica una creatura | 2 | Perilous Predicament, Szat's Will |
 | 5 mana e più, il resto | 1 | Annihilate |
 
 ## Esiliare

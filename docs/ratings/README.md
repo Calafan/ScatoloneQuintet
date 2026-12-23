@@ -9,7 +9,7 @@ come sono state dette.
 
 Una versione breve è in [In breve](In-breve.md).
 
-Aggiornato al 19 dicembre 2026.
+Aggiornato al 23 dicembre 2026.
 
 ## La scala
 
@@ -59,7 +59,8 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 
 - "La rapidità è un vantaggio vero perché funziona subito", "più forte del volo". Su un effetto debole porta un
   punto: due pedine 1/1 in stregoneria valgono 1, con rapidità 2 (Rally at the Hornburg).
-- Sospendi: "buono solo se arriva al primo turno, altrimenti troppo lento e non serve più".
+- Sospendi: "buono solo se arriva al primo turno, altrimenti troppo lento e non serve più". Fa eccezione la
+  rimozione: sospesa a poco prezzo vale 3 (Phthisis, Shivan Meteor, Arc Blade).
 
 ## Colore e vincolo
 

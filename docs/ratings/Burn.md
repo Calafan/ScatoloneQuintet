@@ -48,6 +48,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | 3 danni, istantaneo | 4 | Slaying Fire, Carbonize |
 | 4 danni, anche in stregoneria o con 2 danni a te | 4 | Char, Exquisite Firecraft |
 | 2 danni due volte (rebound) | 4 | Staggershock |
+| 4 danni, istantaneo, con tre simboli rossi | 3 | Flame Javelin |
 | 3 danni, stregoneria, anche con sospendi | 3 | Hammer of Bogardan, Rift Bolt |
 | 2 danni, stregoneria | 1 | Searing Barb |
 | 2 danni e peschi, ma ne prendi 3 | 1 | Orcish Cannonade |
@@ -71,7 +72,14 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 
 | carte | voto | esempi |
 |---|---|---|
-| fino a 7 mana | 3 | Cone of Flame, Cinder Storm, Prophetic Bolt |
+| 5 danni o più, fino a 7 mana | 3 | Beacon of Destruction, Sarkhan's Rage, Bottle-Cap Blast, Cinder Storm |
+| 5 danni a 6 mana, senza altro | 2 | Explosive Impact |
+| 4 danni con un bonus vero | 3 | Prophetic Bolt, Lightning Surge |
+| 4 danni in istantaneo, oppure in stregoneria con un quinto danno | 2 | Unfriendly Fire, Arrow Storm |
+| 4 danni in stregoneria, senza altro | 1 | Cleansing Screech |
+| danni a tre bersagli | 3 | Cone of Flame |
+| 2 danni che tornano ogni tre turni | 3 | Arc Blade |
+| danni a caso, o che contano le Montagne o le carte in mano | 1 | Riddle of Lightning, Jaws of Stone, Master the Way |
 
 ## Solo creature o planeswalker
 
@@ -97,6 +105,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | 4 o 5 danni, istantaneo | 3 | Fiery Annihilation, Rending Flame |
 | 4 o 5 danni, istantaneo, con foretell | 4 | Demon Bolt |
 | 4 o 5 danni, stregoneria, solo danni | 1 | Bathe in Dragonfire |
+| danni pari alle tue terre, stregoneria, metà di una carta doppia | 3 | Struggle // Survive, Road // Ruin |
 | 3 danni, solo danni | 1 | Thunderclap, Welding Sparks |
 
 ### 4 mana
@@ -112,8 +121,9 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 
 | carte | voto | esempi |
 |---|---|---|
-| quelle vagamente interessanti (la riserva) | 2 | Heated Argument, Burn the Accursed |
-| le altre | 1 | Narset's Rebuke |
+| 5 danni, istantaneo, con una carta scelta tra due | 3 | Stress Dream |
+| quelle vagamente interessanti (la riserva) | 2 | Heated Argument, Light of Judgment |
+| le altre, anche con qualche danno al giocatore | 1 | Narset's Rebuke, Burn the Accursed, Unleash Shell, Punish the Enemy |
 
 ## Solo alla faccia
 
