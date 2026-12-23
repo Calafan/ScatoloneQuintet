@@ -9,8 +9,9 @@ valgono per tutte le carte sono nel [README](README.md).
 - Ai costi alti il corpo non basta: "a questo costo la creatura deve fare qualcosa quando entra", e "più sale il
   costo meno funziona bene guardare solo le statistiche". Un effetto all'ingresso e un potere proporzionato al costo
   tengono il voto.
-- Un volante a 2 o 3 mana, in ogni colore, vale 3 con un bonus piccolo o condizionato e 4 se aggiunge un effetto che
-  vale una carta o un motore.
+- Un volante con un bonus piccolo o condizionato vale 3 solo a 2 mana e con almeno 2 di forza, in ogni colore. Con 1 di
+  forza, o a 3 mana, vale 1, e per il 3 gli serve un effetto vero. Vale 4 se aggiunge un effetto che vale una carta o un
+  motore.
 
 | carte | voto | esempi |
 |---|---|---|
@@ -76,7 +77,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, tapper con rimozione in avventura | 4 | Giant Killer // Chop Down |
 | 1 mana, vita dalle creature di tutti i giocatori | 3 | Soul Warden |
 | 1 mana, vita solo dalle tue creature | 1 | Hinterland Sanctifier |
-| 2 mana, volante con bonus piccolo o condizionato | 3 | Giada, Font of Hope, Senu, Keen-Eyed Protector, Dawnwing Marshal |
+| 2 mana, volante con almeno 2 di forza e un bonus piccolo o condizionato | 3 | Giada, Font of Hope, Senu, Keen-Eyed Protector, Dawnwing Marshal |
 | 2 mana, "scambia sempre senza morire" | 4 | Seasoned Hallowblade |
 | 2 mana, con un'avventura di un altro colore: "opzione bicolore" | 4 | Hildibrand Manderville // Gentleman's Rise, Heartflame Duelist // Heartflame Slash |
 | 2 mana, protezione da un colore, bivincolo {W}{W} | 2 | White Knight, Silver Knight |

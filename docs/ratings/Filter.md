@@ -7,8 +7,9 @@ Le regole che valgono per tutte le carte sono nel [README](README.md).
 ## Principi
 
 - "Alla fine guardano solo 3 carte": guardare tre carte e prenderne una vale 2 (Accumulate Wisdom, Deliberate).
-- "Lo stesso effetto vale 3 in istantaneo e 1 in stregoneria": Impulse 3 e Shimmer of Possibility 1; lo stesso vale
-  per chi scarta una carta e ne pesca due (Thrill of Possibility 3, Romantic Rendezvous 1).
+- "Lo stesso effetto vale 3 in istantaneo e 1 in stregoneria": Impulse 3 e Shimmer of Possibility 1.
+- Chi scarta una carta e ne pesca due vale 1, anche in istantaneo: sono troppe, e si tengono a 3 "solo quelle belle",
+  che danno qualcosa in più.
 - Un'abilità che quasi sempre prende due carte invece di una vale di più: "prende quasi sempre 2 carte" (Flow State 4).
 - Una magia gratis solo come prima magia della partita vale come la stessa magia pagata (Once Upon a Time come Impulse).
 - Gli artefatti nel mazzo "sono pochi ma forti": una Classe che li sconta e li cerca vale 2 (Artificer Class).
@@ -38,7 +39,9 @@ Le regole che valgono per tutte le carte sono nel [README](README.md).
 
 | carte | voto | esempi |
 |---|---|---|
-| scarta una carta e pesca due, a 2 mana: istantaneo 3, stregoneria 1 | 3 / 1 | Thrill of Possibility 3, Romantic Rendezvous 1 |
+| scarta una carta e pesca due, senza altro | 1 | Thrill of Possibility, Romantic Rendezvous |
+| la stessa con flashback, o che accetta un artefatto al posto dello scarto | 3 | Electric Revelation, Laughing Mad, Demand Answers, Vision of Love |
+| la stessa in due colori: "la teniamo perché è anche blu" | 3 | Abandon Attachments |
 
 ## Artefatti e permanenti
 

@@ -48,7 +48,9 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 
 | carte | voto | esempi |
 |---|---|---|
-| un solo simbolo colorato: la scala dei 2 mana meno 1. Limite largo o solo le grandi | 4 | Dark Banishing, Defenestrate, Guiding Bolt |
+| un solo simbolo colorato, senza limite: "un gradino sopra perché non ha vincoli" | 4 | Withering Torment, Foolish Fate, Nocturnal Hunger |
+| un solo simbolo colorato, con un limite largo o solo le grandi | 3 | Dark Banishing, Defenestrate, Guiding Bolt |
+| la stessa, con un bonus vero | 4 | Radiant's Judgment, Make Your Move, Your Fate Ends Here |
 | un prezzo all'avversario, oppure solo le piccole | 3 | Afterlife, Feed the Cauldron |
 | solo un colore con una pescata, oppure solo volanti | 1 | Execute, Slay, Sagittars' Volley |
 | due simboli colorati (BB) | 1 | Murder |
@@ -59,7 +61,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 
 | carte | voto | esempi |
 |---|---|---|
-| l'istantaneo meno 1: un solo simbolo colorato, limite largo | 3 | Come Back Wrong |
+| l'istantaneo meno 1: un solo simbolo colorato, senza limite | 3 | Come Back Wrong |
 | non uccide le creature nere: "sono sorcery e non uccidono le nere" | 2 | Ghostly Visit, Hand of Death |
 | due simboli colorati, oppure solo volanti | 1 | Claim the Precious, Aerial Assault |
 
