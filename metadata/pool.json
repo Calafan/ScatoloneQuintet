@@ -83,6 +83,15 @@
       ],
       "reviewedAt": "2026-10-20T19:41:31.6565149+00:00"
     },
+    "f9db72dc-9a5b-48a4-a86e-7464d9a2166a": {
+      "name": "Abrade",
+      "rating": 5,
+      "scryfallId": "84319dfb-eaf7-4b98-8c4f-30f5e779591b",
+      "effects": [
+        "Removal",
+        "Disenchant"
+      ]
+    },
     "132ca99a-a3c7-4ed6-b4d0-0edcd7140ca2": {
       "name": "Absorb",
       "rating": 3,
@@ -5792,6 +5801,16 @@
       ],
       "reviewedAt": "2026-09-23T10:52:00.4294432+00:00"
     },
+    "56fd8895-3be2-4591-86fa-87567d9cdc14": {
+      "name": "Commit // Memory",
+      "rating": 3,
+      "scryfallId": "06c9e2e8-2b4c-4087-9141-6aa25a506626",
+      "effects": [
+        "Bounce",
+        "Discard",
+        "CardAdvantage"
+      ]
+    },
     "3a9059ac-c595-4e71-b704-b04d2d47db70": {
       "name": "Compel Brutality",
       "rating": 3,
@@ -5856,6 +5875,14 @@
         "Tokens"
       ],
       "reviewedAt": "2026-09-23T21:43:16.5212883+00:00"
+    },
+    "377d31b5-0a48-4d5b-91bd-b5a62d4f7899": {
+      "name": "Condemn",
+      "rating": 4,
+      "scryfallId": "58d4f5a0-b2d0-4a60-b1e1-bb2140abfd6d",
+      "effects": [
+        "Removal"
+      ]
     },
     "62879f3d-ed6d-4004-8196-f3fd7f614695": {
       "name": "Cone of Flame",
@@ -14443,6 +14470,14 @@
       ],
       "reviewedAt": "2026-12-09T20:53:24.563738+00:00"
     },
+    "60e59923-ecd9-457e-b772-693138e05ab2": {
+      "name": "Hide // Seek",
+      "rating": 3,
+      "scryfallId": "ac347ec8-4537-4cdf-aeff-44da1f7be01b",
+      "effects": [
+        "Disenchant"
+      ]
+    },
     "376fa374-ead1-4728-ab8b-aca230b72031": {
       "name": "Hide on the Ceiling",
       "rating": 3,
@@ -15128,6 +15163,14 @@
       ],
       "reviewedAt": "2026-11-13T13:52:38.752826+00:00"
     },
+    "8f66317c-06fe-4320-9d98-eaedaef67c85": {
+      "name": "Ignite Disorder",
+      "rating": 3,
+      "scryfallId": "e38419d9-e321-4642-aad4-99c5489f8fa8",
+      "effects": [
+        "Removal"
+      ]
+    },
     "c8de43a3-ebd3-4000-b343-a6ffed11d34d": {
       "name": "Ignoble Hierarch",
       "rating": 4,
@@ -15283,6 +15326,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-10-16T14:33:04.5125047+00:00"
+    },
+    "91b2ffe8-155d-4b9f-82dd-868cc895856b": {
+      "name": "Incendiary Flow",
+      "rating": 3,
+      "scryfallId": "cf464f61-8a7f-493b-a80f-2f2b0ebd8bf6",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "d8fd7a34-8418-4e98-b79b-119c4348c667": {
       "name": "Incinerate",
@@ -17641,6 +17693,15 @@
       "effects": [],
       "reviewedAt": "2026-12-13T11:40:51.4883425+00:00"
     },
+    "800c258a-cfc4-4a54-a667-065ea8dea69e": {
+      "name": "Lightning Helix",
+      "rating": 4,
+      "scryfallId": "1b2ecf55-c1cc-4b28-b7ce-e1b25305155e",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
     "e4e0e23b-f172-4e1c-99d0-bb6f66afbc1c": {
       "name": "Lightning Phoenix",
       "rating": 4,
@@ -17664,6 +17725,15 @@
       "scryfallId": "43c6db4e-cc37-4473-b0f5-48d8a0b82f33",
       "effects": [],
       "reviewedAt": "2026-10-20T19:28:26.7908236+00:00"
+    },
+    "f34b9bc4-7bfe-47fd-ba23-4eeeb46026eb": {
+      "name": "Lightning Strike",
+      "rating": 4,
+      "scryfallId": "bbb03f2e-2b92-4aa1-afae-301ed5d151d3",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "dc55e69e-e1b8-4129-902c-c71bcb952418": {
       "name": "Lightning Surge",
@@ -21475,6 +21545,14 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-11T15:05:11.7459608+00:00"
+    },
+    "efc12fda-054b-466a-a863-06cf54878172": {
+      "name": "Oust",
+      "rating": 3,
+      "scryfallId": "07313dd3-d0dc-40ca-98a3-fa4d39e5bcae",
+      "effects": [
+        "Bounce"
+      ]
     },
     "2d16d51b-47e0-4cdc-83dd-a805ba50bd83": {
       "name": "Out Cold",
@@ -25598,6 +25676,14 @@
       ],
       "reviewedAt": "2026-11-14T19:47:39.4083543+00:00"
     },
+    "6ef9bf18-6b09-4398-a502-6867d999ab0c": {
+      "name": "Run Aground",
+      "rating": 3,
+      "scryfallId": "9ed573c6-2b95-4052-8b43-106cbaacb721",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "290faa28-450e-4797-9a8f-642d8af3f82a": {
       "name": "Run Away Together",
       "rating": 3,
@@ -26498,6 +26584,32 @@
       "scryfallId": "cb9006c1-2e6f-4bca-a1c4-3cf2a8b6e964",
       "effects": [],
       "reviewedAt": "2026-11-13T13:48:21.5702011+00:00"
+    },
+    "74b08a70-b0bb-4340-98a0-b1d5b7c9d2cc": {
+      "name": "Searing Blaze",
+      "rating": 3,
+      "scryfallId": "301f13dd-39b8-4a93-9c05-3dc4fa1f1c75",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
+    },
+    "902b82fd-bb18-4833-b427-af8c9751f870": {
+      "name": "Searing Blood",
+      "rating": 3,
+      "scryfallId": "bb43fd07-d281-447d-88bf-c53498c2cf20",
+      "effects": [
+        "Removal"
+      ]
+    },
+    "aafd44c1-74a9-4aa7-a4a2-67eb39a07478": {
+      "name": "Searing Spear",
+      "rating": 4,
+      "scryfallId": "11a94b7c-0216-473c-87a6-71e5a64d7799",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "86ec0b56-497f-481c-a03a-c4e64e8e7404": {
       "name": "Searslicer Goblin",
@@ -28021,6 +28133,14 @@
       ],
       "reviewedAt": "2026-10-22T12:22:48.5409105+00:00"
     },
+    "e0583f29-c344-4b56-b0dc-bef1089a95c7": {
+      "name": "Smash to Smithereens",
+      "rating": 3,
+      "scryfallId": "7eda1524-44dd-4f70-ac21-bac51578860e",
+      "effects": [
+        "Disenchant"
+      ]
+    },
     "ce2fc562-7a71-4846-bfef-0a7c5f6c1ff3": {
       "name": "Smaug the Impenetrable",
       "rating": 4,
@@ -28747,6 +28867,14 @@
       "scryfallId": "bc9b2a76-3cce-4fd0-a4ef-932747cb11b2",
       "effects": [],
       "reviewedAt": "2026-09-10T14:29:18.6660677+00:00"
+    },
+    "4a4cf6e2-8673-45b8-bc21-cd030f312cd1": {
+      "name": "Spin into Myth",
+      "rating": 3,
+      "scryfallId": "0808b800-9f5f-42ef-8cd0-c04e64945adf",
+      "effects": [
+        "Bounce"
+      ]
     },
     "e35d4c62-5211-4785-b683-a83719195d87": {
       "name": "Spinerock Tyrant",
@@ -33939,6 +34067,14 @@
       ],
       "reviewedAt": "2026-09-10T13:22:51.342207+00:00"
     },
+    "e8d78a83-c932-4b55-8f75-7094c672c3a9": {
+      "name": "Unexpectedly Absent",
+      "rating": 4,
+      "scryfallId": "6dff437b-ef68-48f7-afd3-3b72d3c56187",
+      "effects": [
+        "Bounce"
+      ]
+    },
     "71faaee5-70ff-449c-85c8-560eb189a0a7": {
       "name": "Unexplained Absence",
       "rating": 3,
@@ -34499,6 +34635,14 @@
         "RemovePermanent"
       ],
       "reviewedAt": "2026-11-11T20:48:21.181527+00:00"
+    },
+    "a2ae1a1b-5c4f-46ed-90da-bd50ca914e7c": {
+      "name": "Vanishment",
+      "rating": 3,
+      "scryfallId": "dece40c1-790c-4471-a790-1d356b345603",
+      "effects": [
+        "Bounce"
+      ]
     },
     "a332e80a-dc51-4dc6-bc85-e114a1c6fdb8": {
       "name": "Vanquish the Horde",
