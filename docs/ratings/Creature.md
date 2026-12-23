@@ -39,6 +39,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, drenare ogni avversario ogni turno senza condizioni | 4 | Creeping Bloodsucker |
 | 2 mana, valore alla morte: un Tesoro o una pedina 1/1 | 1 | Crooked Custodian, Tenacious Drone |
 | 2 mana, il lander che prende terra "è buono"; il 3/1 con valore alla morte "tiene il 3" | 3 | Beamsaw Prospector, Mintstrosity |
+| 1 mana, che crescendo di livello dà -2/-2 a ogni turno | 3 | Guul Draz Assassin |
+| 2 mana, che più avanti distrugge una creatura con forza 3 o meno | 3 | Silumgar Assassin |
+| 2 mana {B}{B}, che pagando 3 fa sacrificare una creatura a un solo giocatore | 1 | Gatekeeper of Malakir |
+| 1 mana, un solo -1/-1 all'ingresso, alla morte o sacrificandola | 1 | Fourth Bridge Prowler, Festering Mummy, Fume Spitter |
 
 ### 3 e 4 mana
 
@@ -74,13 +78,14 @@ valgono per tutte le carte sono nel [README](README.md).
 |---|---|---|
 | 1 mana, "il 5 esiste a un mana": "a costo 1 c'è poco di meglio nello scatolone" | 5 | Lightstall Inquisitor, Descendant of Storms |
 | 1 mana, flessibilità: pezzo a 3, 5 o 7 mana | 4 | Progenitor Exarch |
-| 1 mana, tapper con rimozione in avventura | 4 | Giant Killer // Chop Down |
+| 1 mana, tapper con rimozione in avventura | 3 | Giant Killer // Chop Down |
 | 1 mana, vita dalle creature di tutti i giocatori | 3 | Soul Warden |
 | 1 mana, vita solo dalle tue creature | 1 | Hinterland Sanctifier |
 | 2 mana, volante con almeno 2 di forza e un bonus piccolo o condizionato | 3 | Giada, Font of Hope, Senu, Keen-Eyed Protector, Dawnwing Marshal |
 | 2 mana, "scambia sempre senza morire" | 4 | Seasoned Hallowblade |
 | 2 mana, con un'avventura di un altro colore: "opzione bicolore" | 4 | Hildibrand Manderville // Gentleman's Rise, Heartflame Duelist // Heartflame Slash |
 | 2 mana, protezione da un colore, bivincolo {W}{W} | 2 | White Knight, Silver Knight |
+| 2 mana, legame vitale, che più avanti distrugge una creatura grande | 3 | Hidden Dragonslayer |
 
 ### 3 e 4 mana
 
@@ -171,6 +176,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, 2/2 con rapidità e un effetto che "conta quasi sempre" | 3 | Cunning Coyote |
 | 2 mana, doppio attacco che pesca due carte | 3 | Moria Marauder |
 | 2 mana, "non blocca e la magia ha un effetto trascurabile" | 1 | Rimrock Knight // Boulder Rush |
+| 2 mana, si sacrifica per 2 danni a una creatura o per distruggere un permanente incolore | 3 | Goblin Cratermaker |
+| la stessa, {R}{R} e solo danni | 1 | Ember Hauler |
+| 2 mana, cambia una carta a ogni turno e poi si sacrifica per 4 danni | 2 | Dismissive Pyromancer |
+| 2 mana, attacco improvviso, con un Lightning Bolt alla terza magia del turno | 3 | Emeritus of Conflict // Lightning Bolt |
+| 1 o 2 mana, un danno solo, oppure un danno alla volta pagando ogni volta | 1 | Forge Devil, Sparkmage Apprentice, Fanatical Firebrand, Spikeshot Elder |
 
 ### 3 e 4 mana
 
@@ -222,6 +232,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, 3/3 {G}{G} che pesca attaccando | 4 | Werewolf Pack Leader |
 | 2 mana, 3/1 con sorveglia 1 all'ingresso e alla morte | 3 | Wary Thespian, Wary Watchdog, Lys Alana Informant |
 | 2 mana, "blocca e basta, il verde deve picchiare" | 1 | Bamboo Grove Archer |
+| 1 mana, lotta a ogni turno con una tua creatura, pagando 2 | 1 | Ulvenwald Tracker |
 | 2 mana, X con {G}{G}: "il doppio vincolato pesa" | 1 | Voracious Hydra |
 
 ### 3 e 4 mana
@@ -266,6 +277,7 @@ bicolore, da valutare però caso per caso".
 |---|---|---|
 | 2 mana, monovincolato con un potere valido in due colori | 4 | Spider-Woman, Stunning Savior |
 | 2 mana, vincolo "non prima del turno 4": "è un vincolo pesante" | 2 | Spider-Man 2099 |
+| costo X, che spara i suoi segnalini pagando | 3 | Apocalypse Hydra |
 | 2 mana, il corpo conta nei motori: "quasi un 3/3" | 3 | Black Panther, Wakandan King |
 | 3 mana, monovincolato e indistruttibile: "quasi sempre meglio di hexproof" | 4 | Spider-Man, To the Rescue |
 | 3 mana, volante 3/3 con un potere vero | 3 | Linvala, Shield of Sea Gate |
@@ -305,6 +317,8 @@ bicolore, da valutare però caso per caso".
 | carte | voto | esempi |
 |---|---|---|
 | costo X, artefatto: "non andrei oltre il 3" | 3 | Stonecoil Serpent |
+| costo X, artefatto che spara i suoi segnalini gratis | 4 | Walking Ballista |
+| 2 mana, 2 danni a qualsiasi bersaglio quando muore | 3 | Perilous Myr |
 | 1 mana, "l'incolore rende più forte il corpo semplice" | 4 | Icehide Golem |
 | 2 mana, "valido sempre e non è artefatto" | 4 | Troop of Ponies |
 | 3 mana, "i fixer incolori tengono il 3" | 3 | Farfinder, Changeling Wayfinder |
