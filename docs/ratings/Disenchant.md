@@ -24,6 +24,7 @@ sono nel [README](README.md).
 | modale con un terzo modo che pesca: "= Return to Nature 4" | 4 | Heritage Reclamation |
 | solo un incantesimo, 1 mana: esiliare vale più che distruggere | 2 / 1 | Erase 2, Demystify 1 |
 | lo stesso con il flashback verde | 1 | Ray of Revelation |
+| 1 mana: senza limiti 4, solo i permanenti piccoli 1 | 4 / 1 | Nature's Claim 4, Natural State 1, Fragmentize 1 |
 | terra con canalizza: scarti la terra e distruggi un artefatto, un incantesimo o una terra non base; si vota anche come la magia che fa | 4 | Boseiju, Who Endures |
 
 ## Solo artefatti
@@ -33,6 +34,8 @@ Su una carta situazionale il ciclo o la pescata la rendono mai morta, e valgono 
 | carte | voto | esempi |
 |---|---|---|
 | 2 mana, istantaneo | 2 | Shatter |
+| 1 mana; se più avanti spazza gli artefatti avversari 4 | 3 / 4 | Smelt 3, Oxidize 3, Vandalblast 4 |
+| a X, un artefatto per ogni X | 3 | By Force, Release the Gremlins |
 | 3 mana, istantaneo, con il ciclo o una pescata | 3 | Scrap, Smash, Skycrash |
 | 3 mana, istantaneo, senza bonus vero: un punto sotto Shatter | 1 | Verdigris |
 | 2-3 mana, con un costo alternativo | 2 | Mogg Salvage |
@@ -49,12 +52,23 @@ Su una carta situazionale il ciclo o la pescata la rendono mai morta, e valgono 
 
 | carte | voto | esempi |
 |---|---|---|
+| istantaneo a 3 mana: con un bonus piccolo 3, senza 2, con un bonus vero (ciclo, più bersagli, non si può rispondere) 4 | 3 / 2 / 4 | Natural End 3, Decommission 2, Forsake the Worldly 4, Krosan Grip 4 |
+| stregoneria a 3 mana; con un indizio 3 | 2 / 3 | Crack Open 2, Solemn Offering 2, Root Out 3 |
 | un artefatto o una terra a 4 mana: "abbassiamo quelli sorcery a 2" | 2 | Demolish, Fire of Orthanc, Smashing Success |
 | un artefatto, un incantesimo o una terra a 4 mana: "prendono anche gli incantesimi" | 3 | Creeping Mold, Reclaiming Vines |
 | istantaneo a 4 mana, esilia un artefatto o un incantesimo | 3 | Altar's Light, Expose to Daylight |
 | istantaneo modale a 4 mana: le tue creature +2/+1, oppure distruggi e guadagni 2 vite | 3 | Thorin's Last Stand |
 | istantanei a costo alto o a ciclo: "i costi devono abbassarsi" | 2 / 1 | Ray of Distortion 2, Bash to Bits 1 |
 | artefatto a 5 mana che esilia un artefatto o una terra | 2 | Territory Forge |
+
+## Creature
+
+| carte | voto | esempi |
+|---|---|---|
+| 3-5 mana, distrugge entrando un artefatto o un incantesimo; con un bonus vero 4 | 3 / 4 | Reclamation Sage 3, Indrik Stomphowler 3, Loran of the Third Path 4 |
+| 3-4 mana, solo un artefatto; a 5 mana o in due colori 2 | 3 / 2 | Viridian Shaman 3, Oxidda Scrapmelter 3, Batterhorn 2, Vithian Renegades 2 |
+| 2 mana, un 2/1 o 2/2 che si sacrifica, o che prende solo un incantesimo | 2 | Reckless Reveler, Felidar Cub, War Priest of Thune |
+| l'esilio finisce con la creatura, o distrugge solo quando colpisce | 1 | Leonin Relic-Warder, Trygon Predator |
 
 ## Due bersagli obbligatori
 
