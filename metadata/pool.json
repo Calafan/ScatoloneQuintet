@@ -6837,7 +6837,7 @@
     },
     "0df450be-9bd2-45be-ae59-fa8d19f6a391": {
       "name": "Dark Banishing",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "f7dc2716-ed62-4797-ad2b-227eca5408d0",
       "effects": [
         "Removal"
@@ -7337,7 +7337,7 @@
     },
     "caf840e8-c1d3-4570-8542-432a765c09ff": {
       "name": "Defenestrate",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "df3abdcc-83a8-45c3-9bfd-23f929705018",
       "effects": [
         "Removal"
@@ -7439,6 +7439,16 @@
         "Pacify"
       ],
       "reviewedAt": "2026-12-09T20:36:21.1590847+00:00"
+    },
+    "c11e84a1-dbda-429b-8cd6-fd0deaefc689": {
+      "name": "Demand Answers",
+      "rating": 3,
+      "scryfallId": "eca092fc-7c67-4a73-989e-5297bbaaea76",
+      "effects": [
+        "CardAdvantage",
+        "Filter"
+      ],
+      "reviewedAt": "2026-09-23T13:32:26.2456546+00:00"
     },
     "6e786f0b-e2cb-40ee-96bc-81945a0b35a3": {
       "name": "Demon Bolt",
@@ -7598,6 +7608,15 @@
         "LandDestruction"
       ],
       "reviewedAt": "2026-12-15T11:14:45.2952144+00:00"
+    },
+    "c9634afc-4a5b-4cf6-b63d-0ff9909dd5a7": {
+      "name": "Desolation of Smaug",
+      "rating": 3,
+      "scryfallId": "2462358b-52c8-49b2-8d97-d65a9188f8f7",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-12-20T13:19:30.320472+00:00"
     },
     "bd16434d-55ea-4c5a-a9ef-752971a4af16": {
       "name": "Despark",
@@ -11513,6 +11532,15 @@
       "effects": [],
       "reviewedAt": "2026-10-20T16:18:15.3739686+00:00"
     },
+    "9c51893f-9118-4d95-b88a-e264f4cbd7a8": {
+      "name": "Foolish Fate",
+      "rating": 4,
+      "scryfallId": "d278f4c9-d20b-4a76-8c5c-4d3e985948b9",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-12-20T13:08:20.6131395+00:00"
+    },
     "6e26a525-2584-490d-b106-621c1a30e1fd": {
       "name": "Forbid",
       "rating": 4,
@@ -13706,7 +13734,7 @@
     },
     "b433cf1f-a7f3-4b68-8bfb-e4196f6e3a12": {
       "name": "Guiding Bolt",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "cd552f81-1947-47e0-beee-f04e73551055",
       "effects": [
         "Removal"
@@ -20513,6 +20541,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-11-03T18:30:12.4119262+00:00"
+    },
+    "ed7f64d1-69ba-40f5-9863-3edba10e23c7": {
+      "name": "Nocturnal Hunger",
+      "rating": 4,
+      "scryfallId": "742c0409-9abd-4559-b52e-932cc90c531a",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-25T09:22:48.2915104+00:00"
     },
     "5a8ae1c0-1935-4d03-aa94-9e9088650821": {
       "name": "Nog, Ambitious Cadet",
@@ -28938,6 +28975,15 @@
       ],
       "reviewedAt": "2026-09-23T10:51:51.2370833+00:00"
     },
+    "00e94b75-ad31-4e1f-b3be-eed7cd3e4d76": {
+      "name": "Stand Up for Yourself",
+      "rating": 3,
+      "scryfallId": "b756ca13-b904-4510-9bbb-5bc2864abfbd",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-12-20T10:16:15.3241113+00:00"
+    },
     "1d6e9716-8c3c-443d-afd8-68d0d6c469a5": {
       "name": "Standard Bearer",
       "rating": 3,
@@ -29830,7 +29876,7 @@
     },
     "2a33d0ea-9b19-4fde-8e7a-2a9d17f716ea": {
       "name": "Sungold Barrage",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "ee507688-9890-47c4-bb04-43c51eb48e22",
       "effects": [
         "Removal"
@@ -32215,15 +32261,6 @@
         "Ramp"
       ],
       "reviewedAt": "2026-12-09T21:57:13.0165718+00:00"
-    },
-    "1cb0610b-a731-42c2-b93f-0a29f63cebf4": {
-      "name": "Thrill of Possibility",
-      "rating": 3,
-      "scryfallId": "c9021f85-7ab4-4a78-a398-1611fe09cd14",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-11-11T19:38:42.8587507+00:00"
     },
     "7273118b-08af-41cd-a316-6bf61dc45b6c": {
       "name": "Thrill-Kill Disciple",
@@ -35565,6 +35602,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-13T11:59:05.493569+00:00"
+    },
+    "2e1bf860-22b6-4d08-9b9f-88038cd1dd3f": {
+      "name": "West Coast Expansion",
+      "rating": 3,
+      "scryfallId": "41533f78-4a4e-424a-9612-a8bdb2a14b4b",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-12-20T10:58:57.9944188+00:00"
     },
     "17d35b8f-2189-4587-9c57-425e93d883c6": {
       "name": "Westfold Rider",
