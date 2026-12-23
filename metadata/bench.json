@@ -1830,17 +1830,6 @@
       ],
       "reviewedAt": "2026-11-03T15:20:42.8009901+00:00"
     },
-    "a8b93d4d-bb67-4063-ac6d-7775be1b1f10": {
-      "name": "Captain's Maneuver",
-      "rating": 2,
-      "scryfallId": "fb50813c-72df-49e7-bac5-e6e247649241",
-      "effects": [
-        "Removal",
-        "Protection",
-        "Burn"
-      ],
-      "reviewedAt": "2026-12-15T11:14:43.8395434+00:00"
-    },
     "89aa65d9-2502-40b0-90b6-b25a8e9f6155": {
       "name": "Capture of Jingzhou",
       "rating": 2,
@@ -1887,6 +1876,14 @@
         "Cheat"
       ],
       "reviewedAt": "2026-12-17T11:12:27.4837546+00:00"
+    },
+    "efdaa3eb-e5d1-4438-b21d-2ec0fff44721": {
+      "name": "Celestial Flare",
+      "rating": 2,
+      "scryfallId": "6c8d1320-0f1a-4c66-86c9-9f8da0f1d9ef",
+      "effects": [
+        "Removal"
+      ]
     },
     "1ea71ea2-65ca-4907-b857-dbd1ba8efacd": {
       "name": "Cerebral Confiscation",
@@ -2954,6 +2951,14 @@
         "Burn"
       ],
       "reviewedAt": "2026-09-11T22:14:35.451044+00:00"
+    },
+    "9086d8ff-e375-4149-996d-2a88a7596c1c": {
+      "name": "Devour in Shadow",
+      "rating": 2,
+      "scryfallId": "98c80584-b7b5-4dcd-8a00-812b9dd9b1b9",
+      "effects": [
+        "Removal"
+      ]
     },
     "83647f5b-2b0f-4f9d-83c5-75c52460f35b": {
       "name": "Devout Witness",
@@ -5053,6 +5058,14 @@
       ],
       "reviewedAt": "2026-11-10T18:04:32.675654+00:00"
     },
+    "13613f6e-a6e4-4493-b029-8ec11610c29f": {
+      "name": "Ground Assault",
+      "rating": 2,
+      "scryfallId": "a4220348-f030-4639-b1a9-6f61ac6bb6a8",
+      "effects": [
+        "Removal"
+      ]
+    },
     "34bcc217-dd91-45a0-90d7-a94d02f1f317": {
       "name": "Growth Spiral",
       "rating": 2,
@@ -6599,15 +6612,6 @@
         "Ramp"
       ],
       "reviewedAt": "2026-09-11T15:04:16.3110586+00:00"
-    },
-    "a82c3860-4dd6-4ffd-aa8f-ab8df687db6c": {
-      "name": "Last Gasp",
-      "rating": 2,
-      "scryfallId": "34e035b3-bd83-43a4-8f31-d2393d29cd94",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-12-09T21:51:25.0520974+00:00"
     },
     "0ad48edf-49e2-4f3a-b50e-11231a616752": {
       "name": "Last Night Together",
@@ -9903,15 +9907,6 @@
       "effects": [],
       "reviewedAt": "2026-12-20T09:26:53.9280364+00:00"
     },
-    "7f5e5aa8-3f15-45c9-bfc8-1f4b98d2be38": {
-      "name": "Scorpion's Sting",
-      "rating": 2,
-      "scryfallId": "0fb03437-32cf-4c97-bf91-ea8b2ad3f964",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-09-11T22:13:31.5155919+00:00"
-    },
     "422aca0b-8e8f-4774-9a20-6f7a1cae967e": {
       "name": "Scout the Wilderness",
       "rating": 2,
@@ -10176,6 +10171,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-11-13T11:39:42.1151352+00:00"
+    },
+    "3d19ab38-fb32-4f2b-b68c-28db4a6864c6": {
+      "name": "Shard Volley",
+      "rating": 2,
+      "scryfallId": "43db4810-078e-487a-afef-57cbc1db0cc7",
+      "effects": [
+        "Removal",
+        "Burn"
+      ]
     },
     "84d32e68-72b9-432d-a023-7bc6a26b8ad0": {
       "name": "Shatter",
@@ -11224,6 +11228,14 @@
         "Wipe"
       ],
       "reviewedAt": "2026-12-09T21:09:16.2226619+00:00"
+    },
+    "82b0c006-bf58-4f05-8801-e5d2857a6fd6": {
+      "name": "Swift Reckoning",
+      "rating": 2,
+      "scryfallId": "904cb2f5-eb62-4416-8236-d2fbeadf1dc4",
+      "effects": [
+        "Removal"
+      ]
     },
     "398afdf2-4a12-430e-85c9-c68847230939": {
       "name": "Sylvan Scavenging",
@@ -12828,6 +12840,14 @@
       "scryfallId": "aa5341b9-06e4-4360-a75d-f405d468276e",
       "effects": [],
       "reviewedAt": "2026-10-29T18:59:20.4928217+00:00"
+    },
+    "d9c1c4d5-cc60-4762-9fc1-c768a1f61539": {
+      "name": "Warren Weirding",
+      "rating": 2,
+      "scryfallId": "b0c1288b-5515-497f-b15d-520a29322f5b",
+      "effects": [
+        "Removal"
+      ]
     },
     "002cd9b4-efce-429f-82cd-d37352d2e932": {
       "name": "Wasp, Shrinking Savior",

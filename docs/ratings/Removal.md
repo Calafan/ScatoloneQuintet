@@ -30,7 +30,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 |---|---|---|
 | un solo simbolo colorato, senza limite o con un limite largo: "il Bury forte costa 2 mono vincolato, ed è instant" | 5 | Doom Blade, Go for the Throat, Terror, Get Lost |
 | solo le grandi | 5 | Reprisal, Repel Calamity |
-| solo le piccole: "metti solo le grandi a 5 e queste a 4" | 4 | Smother, Eliminate, Easy Prey |
+| solo le piccole, anche quando prende i planeswalker | 3 | Smother, Eliminate, Easy Prey |
 | oro senza limite | 4 | Terminate |
 | solo due colori | 4 | Noxious Grasp |
 | solo un colore, con una pescata | 3 | Soul Rend |
@@ -42,7 +42,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | carte | voto | esempi |
 |---|---|---|
 | l'istantaneo meno 1 | 4 | Feed the Swarm, Fell, Damn |
-| solo creature tappate | 1 | Death Stroke, Foul Play |
+| solo creature tappate | 1 | Death Stroke, Take Vengeance |
 
 ### 3 mana, istantaneo
 
@@ -81,7 +81,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | 1 mana, istantaneo, senza limite (anche se l'avversario prende una terra) | 5 | Swords to Plowshares, Path to Exile |
 | 1 mana, esilio temporaneo | 4 | Suspend |
 | 1 mana, stregoneria con una condizione | 1 | Lay Down Arms, Excise |
-| 2 mana, istantaneo, solo le piccole | 4 | Anoint with Affliction |
+| 2 mana, istantaneo, solo le piccole | 3 | Anoint with Affliction, Death in the Family |
 | 2 mana, istantaneo, con un prezzo (vita all'avversario, una pedina per lui, solo attaccanti, oro) | 3 | Last Breath, Not on My Watch, Angelic Ascension |
 | 2 mana, stregoneria: l'istantaneo meno 1 | 4 / 3 / 1 | Epic Downfall, Winds of Abandon 4; Devout Decree, Piercing Rays 3; Legion's End 1 |
 | 3 mana, istantaneo, solo tappate; oppure stregoneria BB su creatura o planeswalker | 3 | Expel, Flay Essence |

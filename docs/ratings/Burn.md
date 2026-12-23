@@ -73,7 +73,8 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | carte | voto | esempi |
 |---|---|---|
 | 2 danni, solo danni | 1 | Road Rage, Vertigo |
-| 2 danni, con qualcos'altro (bargain, esilio, kicker, snow) | 3 | Torch the Tower |
+| 2 danni, con qualcos'altro (bargain, kicker, snow) | 3 | Torch the Tower, Shivan Fire |
+| 2 danni, con il solo esilio in più | 1 | Flame-Blessed Bolt, Magma Spray |
 
 ### 2 mana, istantaneo
 
