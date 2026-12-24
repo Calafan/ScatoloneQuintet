@@ -1179,6 +1179,14 @@
       "effects": [],
       "reviewedAt": "2026-11-12T08:16:15.9321415+00:00"
     },
+    "fc80380c-7d75-4556-aaf2-bf7b2c757e75": {
+      "name": "Besmirch",
+      "rating": 2,
+      "scryfallId": "534c652a-2345-48d5-bd78-33f91ed914b4",
+      "effects": [
+        "Steal"
+      ]
+    },
     "a5cbd257-c836-493e-bb1a-76242619dea2": {
       "name": "Big Score",
       "rating": 2,
@@ -1823,15 +1831,6 @@
         "Burn"
       ],
       "reviewedAt": "2026-09-11T22:16:12.5871517+00:00"
-    },
-    "6d650eef-1156-4e3b-8fa8-90a6ee04d9a8": {
-      "name": "Call for Aid",
-      "rating": 2,
-      "scryfallId": "7072b75a-64ab-4894-943e-fc0b779ca60e",
-      "effects": [
-        "Steal"
-      ],
-      "reviewedAt": "2026-10-06T18:29:36.5609993+00:00"
     },
     "73d8c33d-916a-4220-96ae-9622aad36210": {
       "name": "Call the Coppercoats",
@@ -3405,6 +3404,14 @@
       ],
       "reviewedAt": "2026-09-12T10:05:29.0902815+00:00"
     },
+    "f5e18b27-c5cc-4f5e-b767-4b1b43e00fd0": {
+      "name": "Dominus of Fealty",
+      "rating": 2,
+      "scryfallId": "4ff447e1-bbcc-4ada-87c0-04b6b144c2cd",
+      "effects": [
+        "Steal"
+      ]
+    },
     "671209d5-8b56-4ce7-94a0-d770d698c0df": {
       "name": "Donatello, Rad Scientist",
       "rating": 2,
@@ -3974,6 +3981,14 @@
         "Burn"
       ],
       "reviewedAt": "2026-12-20T15:01:04.2033718+00:00"
+    },
+    "879ba7c4-4557-4166-adb0-b52454816e5a": {
+      "name": "Enslave",
+      "rating": 2,
+      "scryfallId": "6c6283e1-e4f1-4ff6-be01-b66ab623e0ac",
+      "effects": [
+        "Steal"
+      ]
     },
     "cbc052e7-817f-43b0-b8e3-96b1644d798b": {
       "name": "Equilibrium",
@@ -5984,6 +5999,14 @@
       ],
       "reviewedAt": "2026-09-23T21:43:41.58116+00:00"
     },
+    "fd5651f7-52f8-4845-8a1b-32e5d2e9b00e": {
+      "name": "Hijack",
+      "rating": 2,
+      "scryfallId": "0e925954-faa3-4d16-8442-e34af1f85fb6",
+      "effects": [
+        "Steal"
+      ]
+    },
     "945ac15c-780b-44a9-8a8e-011cf1c30876": {
       "name": "Hindering Light",
       "rating": 2,
@@ -6141,6 +6164,14 @@
         "Protection"
       ],
       "reviewedAt": "2026-12-09T21:12:22.0062783+00:00"
+    },
+    "54aede54-4f7d-40f5-bad0-2448293e2cf0": {
+      "name": "Hypnotic Siren",
+      "rating": 2,
+      "scryfallId": "3b2f562f-00d1-41da-a6ac-bc019cce7fe7",
+      "effects": [
+        "Steal"
+      ]
     },
     "1f9efad1-9f51-47aa-a5a7-9c8103435a01": {
       "name": "Hypnotic Sprite // Mesmeric Glare",
@@ -8139,6 +8170,15 @@
         "Discard"
       ],
       "reviewedAt": "2026-11-14T20:17:29.6934904+00:00"
+    },
+    "8dd473c7-afd9-40f1-bb8e-0a00f4687318": {
+      "name": "Mind Flayer",
+      "rating": 2,
+      "scryfallId": "c29ac797-a186-4224-94e1-9bb9dca4b029",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-11-10T18:06:39.2114666+00:00"
     },
     "bba30360-c54a-4906-8b2e-84bb1209c43d": {
       "name": "Mind Harness",
@@ -11893,6 +11933,14 @@
       ],
       "reviewedAt": "2026-09-23T21:41:51.2571155+00:00"
     },
+    "5881aac2-4f31-45cb-bdb5-64a29ec23316": {
+      "name": "Sower of Temptation",
+      "rating": 2,
+      "scryfallId": "2f5320da-7214-4348-84d8-74bf951c9f2f",
+      "effects": [
+        "Steal"
+      ]
+    },
     "8dcb35e5-ae44-455f-86e3-4a77d496ff34": {
       "name": "Spark Double",
       "rating": 2,
@@ -13468,6 +13516,14 @@
       ],
       "reviewedAt": "2026-09-12T10:08:52.278569+00:00"
     },
+    "7f1a9248-8e7b-46a8-942b-ca18c7da8c4a": {
+      "name": "Traitorous Blood",
+      "rating": 2,
+      "scryfallId": "8220f18a-f23f-4fe6-bb58-58b6c5f36c79",
+      "effects": [
+        "Steal"
+      ]
+    },
     "55746bf4-86e0-489b-b9dc-eba5f5b401dd": {
       "name": "Trapped in the Tower",
       "rating": 2,
@@ -14768,6 +14824,14 @@
         "Burn"
       ],
       "reviewedAt": "2026-09-12T10:07:58.7991828+00:00"
+    },
+    "face0a43-6604-4508-b511-81ab0bef7b18": {
+      "name": "Worst Fears",
+      "rating": 2,
+      "scryfallId": "8f4e21ac-4f3e-4a3e-83c0-0a59a1b84020",
+      "effects": [
+        "Steal"
+      ]
     },
     "1ba92b64-d821-4c24-aed6-fc90d0c63c10": {
       "name": "Wrathful Raptors",
