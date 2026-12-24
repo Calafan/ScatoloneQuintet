@@ -18,7 +18,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 
 | carte | voto | esempi |
 |---|---|---|
-| {R}{R}: copia un istantaneo o una stregoneria e scegli nuovi bersagli | 4 | Fork, Reverberate, Twincast |
+| {R}{R} o {U}{U}: copia un istantaneo o una stregoneria e scegli nuovi bersagli | 4 | Fork, Reverberate, Twincast |
 | come Fork, con un bonus vero: copia quante ne vuoi, o un costo alternativo, o un secondo modo che cambia il bersaglio | 4 | Display of Power, Flare of Duplication, Return the Favor, Reiterate |
 | la stessa a 3 mana, su un 2/2 con lampo | 4 | Dualcaster Mage |
 | 4 mana, istantaneo: scegli nuovi bersagli per una magia, poi la copi | 5 | Wild Ricochet |
