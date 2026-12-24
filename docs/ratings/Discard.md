@@ -17,7 +17,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | 1 mana, qualunque carta non terra | 5 | Thoughtseize |
 | 1 mana, con un limite sul costo o sul tipo | 3 | Inquisition of Kozilek, Despise, Divest, Appetite for Brains |
 | 1 mana, solo creature o solo artefatti | 1 | Harsh Scrutiny, Shattered Dreams |
-| 2 mana, quasi qualunque carta | 3 | Thought Erasure, Lay Bare the Heart, Transgress the Mind |
+| 2 mana, quasi qualunque carta | 3 | Thought Erasure, Lay Bare the Heart, Transgress the Mind, Distress |
 | la stessa a 3 mana | 1 | Dark Inquiry, Night Terrors, Never Happened |
 | nomini una carta e la cerchi ovunque | 1 | Dispossess, Infinite Obliteration, Lost Legacy, Unmoored Ego |
 | due modi utili | 3 | Dread Fugue |

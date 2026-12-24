@@ -23,9 +23,10 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | due modi forti, ma UUU toglie un punto | 3 | Archmage's Charm |
 | nel rosso, che di solito non le ha: "il colore conta" | 3 | Tibalt's Trickery |
 | Cancel senza niente | 2 | Cancel |
-| 4 mana e più, con un bonus vero; con tre modi utili 4 | 3 / 4 | Spellgyre 3, Spelljack 3, Insidious Will 4, Mystic Confluence 4 |
+| 4 mana e più: "i counter a 4 devono avere dei bei poteri per essere ok"; con tre modi utili 4 | 3 / 4 | Spelljack 3, Insidious Will 4, Mystic Confluence 4 |
+| 4 mana, due modi utili, ma non un bel potere | 2 | Spellgyre |
 | un costo alternativo: "il pavimento conta", senza Isole è una contromagia a 4 mana | 3 | Thwart |
-| 4 mana senza bonus | 1 | Out of Air |
+| 4 mana senza bonus, o con uno piccolo | 1 | Out of Air, Failed Inspection |
 | secca e cara, anche se non si può annullare: "incontrollabile, 5 mana per un counter secco è brutto" | 1 | Forceful Denial |
 
 ## Ristrette (solo creature, solo non creature...), istantaneo

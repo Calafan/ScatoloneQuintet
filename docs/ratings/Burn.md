@@ -31,6 +31,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | 2 danni, stregoneria con flashback | 3 | Tome Blast |
 | 1 danno e pesca una carta | 1 | Playful Shove |
 | 3 danni, istantaneo | 4 | Incinerate |
+| 3 danni, istantaneo, ma l'avversario può copiarla scartando una carta: "si copia sempre perché è un effetto super generico" | 1 | Chain of Plasma |
 | 3 danni, stregoneria | 3 | Volcanic Hammer, Fire Ambush |
 
 ### Danni a X
@@ -50,6 +51,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | 2 danni due volte (rebound) | 4 | Staggershock |
 | 4 danni, istantaneo, con tre simboli rossi | 3 | Flame Javelin |
 | 3 danni, stregoneria, anche con sospendi | 3 | Hammer of Bogardan, Rift Bolt |
+| 3 danni divisi tra uno, due o tre bersagli, stregoneria | 3 | Arc Lightning, Flames of the Firebrand, Magic Missile |
 | 2 danni, stregoneria | 1 | Searing Barb |
 | 2 danni e peschi, ma ne prendi 3 | 1 | Orcish Cannonade |
 | fino a 2 danni, istantaneo: "il Treasure non basta" | 1 | Flick a Coin |
@@ -104,7 +106,8 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 |---|---|---|
 | 4 o 5 danni, istantaneo | 3 | Fiery Annihilation, Rending Flame |
 | 4 o 5 danni, istantaneo, con foretell | 4 | Demon Bolt |
-| 4 o 5 danni, stregoneria, solo danni | 1 | Bathe in Dragonfire |
+| 5 danni a {2}{R}, stregoneria | 3 | Direct Hit |
+| 4 danni in stregoneria, o 5 con {R}{R} o a 4 mana | 1 | Bathe in Dragonfire, Engulfing Eruption, Concentrated Fire |
 | danni pari alle tue terre, stregoneria, metà di una carta doppia | 3 | Struggle // Survive, Road // Ruin |
 | 3 danni, solo danni | 1 | Thunderclap, Welding Sparks |
 
@@ -144,8 +147,9 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | 5 mana, 5 danni a ogni avversario in istantaneo: oro | 3 | Breath of Malfegor |
 | 4 mana, istantaneo: 10 danni a chi ha esattamente 10 vite | 4 | Hidetsugu's Second Rite |
 | 7 mana, 10 danni e guadagni 10 vite | 3 | Sorin's Vengeance |
+| 6 mana, 6 danni in stregoneria, e per {2} si cicla | 3 | Inferno Jet |
 | danni e una terra base: la metti in campo a 4 mana, o scarti la carta per cercarla | 3 | Exploding Borders, Treacherous Terrain |
-| 4-7 mana, da 3 a 7 danni in stregoneria, senza un bonus vero | 1 | Quenchable Fire, Inferno Jet, Searing Flesh, Blood Tithe, Giant's Ire |
+| 4-7 mana, da 3 a 7 danni in stregoneria, senza un bonus vero | 1 | Quenchable Fire, Searing Flesh, Blood Tithe, Giant's Ire |
 | conta le carte in mano, gli artefatti o i colori dell'avversario | 1 | Sudden Impact, Gaze of Adamaro, Burden of Greed, Chaotic Backlash |
 | i danni li decide una carta a caso, o da indovinare | 1 | Cerebral Eruption, Friendly Fire, Ignite Memories, Mindblaze |
 

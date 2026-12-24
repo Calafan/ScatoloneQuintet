@@ -9764,6 +9764,14 @@
         "Discard"
       ]
     },
+    "7bb1b48b-aa6b-4064-9355-c43b0f509388": {
+      "name": "Distress",
+      "rating": 3,
+      "scryfallId": "8130a902-3a03-4473-a64f-84cf3590f4c6",
+      "effects": [
+        "Discard"
+      ]
+    },
     "84681f12-2978-4f62-ab89-b579033c5192": {
       "name": "Divergent Equation",
       "rating": 3,
@@ -18333,6 +18341,14 @@
       ],
       "reviewedAt": "2026-09-25T12:17:21.7290777+00:00"
     },
+    "50c13b38-9865-4c60-b2df-3fd6e3a9c6a2": {
+      "name": "Inferno Jet",
+      "rating": 3,
+      "scryfallId": "0c6a43fe-369d-4943-a825-570eb3cceba4",
+      "effects": [
+        "Burn"
+      ]
+    },
     "0ce47c8b-1e1f-463f-94f0-35ca00be89e6": {
       "name": "Inferno Titan",
       "rating": 5,
@@ -21984,6 +22000,16 @@
       "scryfallId": "0cce08e8-340b-4a67-9884-4cbf01d63790",
       "effects": [],
       "reviewedAt": "2026-10-10T19:18:53.0874685+00:00"
+    },
+    "e48b8d78-3f8b-4bf8-853a-76c435bc31f0": {
+      "name": "Magic Missile",
+      "rating": 3,
+      "scryfallId": "c814ac58-8826-48cd-8209-4af6803866e3",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-11-13T11:42:53.2266675+00:00"
     },
     "0429d146-332f-4fb0-8273-c73679ca6d47": {
       "name": "Magister of Worth",
@@ -34180,16 +34206,6 @@
       ],
       "reviewedAt": "2026-10-09T14:05:37.4436768+00:00"
     },
-    "7db31623-5dea-4165-8593-fbac568bf5b4": {
-      "name": "Spellgyre",
-      "rating": 3,
-      "scryfallId": "f6f6620a-1d40-429d-9a0c-aaeb62adaa71",
-      "effects": [
-        "Counter",
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-29T09:31:37.8470538+00:00"
-    },
     "7687b2a7-816d-4416-979b-675e35e235fc": {
       "name": "Spelljack",
       "rating": 3,
@@ -35964,7 +35980,7 @@
     },
     "2d1bbeda-2e81-4aaa-9494-094ec3dd6c3b": {
       "name": "Suplex",
-      "rating": 5,
+      "rating": 4,
       "scryfallId": "f61693a2-7042-44e0-85ba-9bf12ab94e7e",
       "effects": [
         "Removal",

@@ -9,6 +9,7 @@ valgono per tutte le carte sono nel [README](README.md).
 - Unsummon (5) è l'ancora: rimbalza una creatura a {U} in istantaneo. Ogni altro rimbalzo si misura contro di lui.
 - "Il rimbalzo in stregoneria sta basso", anche quando costa meno: Boomerang Basics, a {U}, vale 1 contro i 4 di
   Geistwave, che costa {1}{U} ed è istantaneo.
+- Un rimbalzo di sole creature "deve costare 1 o avere altri poteri": Drown in Shapelessness, a {1}{U}, vale 1.
 
 ## Rimbalzo a {U} e a {1}{U}
 

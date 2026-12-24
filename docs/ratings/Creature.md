@@ -253,6 +253,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, amplificatore che funziona anche sul socio | 4 | Sawhorn Nemesis |
 | 4 mana, 2 danni istantanei: come il burn a 2 mana | 3 | Twinshot Sniper |
 | 3 mana, 1 danno a qualsiasi bersaglio a ogni turno: con rapidità 3, senza 2 | 3 / 2 | Cunning Sparkmage 3, Vulshok Sorcerer 3, Prodigal Pyromancer 2, Vithian Stinger 2 |
+| la stessa senza rapidità, con due simboli colorati: "volare qui non serve" | 1 | Thornwind Faeries, Suq'Ata Firewalker |
 | la stessa a 4 mana, anche su un 3/3: "il tempo è importante, più delle stats, visto che deve tapparsi per sparare" | 1 | Viashino Fangtail, Frostwielder |
 | 3 mana, 3 danni a ogni turno scartando una carta | 3 | Jaya Ballard, Task Mage |
 | 3 mana, 3/3 che rimanda i danni che riceve; a 4 mana 2 | 3 / 2 | Boros Reckoner 3, Spitemare 2 |

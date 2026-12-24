@@ -23,6 +23,7 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | carte | voto | esempi |
 |---|---|---|
 | scudo istantaneo da 1 mana: indistruttibile più un piccolo extra (+1/+0, anti-bersaglio, scry, vita) | 3 | Armor of Shadows, Loran's Escape, Tamiyo's Safekeeping |
+| lo stesso scudo, ma solo su una tua creatura, non su quella del socio | 1 | Masterful Flourish |
 | anti-bersaglio da 1 mana, senza indistruttibile | 1 | Snakeskin Veil, Royal Treatment |
 
 ### 2 mana
@@ -60,6 +61,7 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 |---|---|---|
 | 1 mana, istantaneo: quando la creatura muore torna tappata con un segnalino +1/+1 | 4 | Feign Death, Undying Malice |
 | 2 mana, +2/+0: quando la creatura muore torna in campo, stappata o con un Tesoro | 3 | Demonic Gifts, Fake Your Own Death |
+| la stessa, ma la creatura che torna non può bloccare: "è un problema" | 1 | Presumed Dead |
 
 ## Prevenire e fare blink
 
