@@ -144,6 +144,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, O-Ring su un corpo: "il cubo ha un corpo migliore con un costo minore" | 1 | Driftgloom Coyote |
 | 6 mana, finisher senza ingresso | 2 | Guardian Archon, Valkyrie Harbinger, Eagle of Deliverance |
 | 6 mana, rimozione con un vincolo su un corpo grande | 3 | Atraxi Warden |
+| 6 mana, 4/6 che tappa una creatura nel turno di ogni avversario | 3 | Sentinel of the Eternal Watch |
+| 6 mana, 5/5 volante che, se muore, toglie lo stappo a un avversario | 3 | Yosei, the Morning Star |
 | 7 mana, un bel corpo che ritorna | 3 | Eternal Dragon |
 | 7 mana, 6/6 volante che esilia una creatura quando entra e a ogni attacco | 5 | Captain Marvel, Shooting Star |
 | 7 mana, esilia una creatura di ogni avversario | 4 | Luminate Primordial |
@@ -191,6 +193,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | 5 mana, 5/5 volante ward 2 con un bonus | 3 | Hraesvelgr of the First Brood |
+| 5 mana, 4/3 volante che ferma una creatura finché resta in campo | 4 | Icefall Regent |
+| 5 mana, volante che tappa le creature solo giocando terre o attaccando | 1 | Guardian of Tazeem, Torrent Elemental |
+| 6 mana, 6/6 che ferma un permanente quando entra e a ogni attacco | 4 | Frost Titan |
+| 8 o 9 mana, che ferma tanti permanenti | 1 | Lorthos, the Tidemaker, Stormtide Leviathan, Breaching Leviathan |
 | 5 mana, rimbalzo su un corpo; 3/3 lampo volante; clone con bonus piccolo | 1 | Sun Ce, Young Conquerer, Research Thief, Pirated Copy |
 | 5 mana, motore che pesca sempre di più: "rischia di esploderti nelle mani" | 1 | Kes, Evolving Telepath |
 | 5 mana, magia gratis all'ingresso su un corpo non minaccioso: "le magie restano piccole" | 1 | Victor Timely, Wily Tycoon, Heralds of Tzeentch |
@@ -379,6 +385,7 @@ bicolore, da valutare però caso per caso".
 | 5 mana, due carte a ogni turno, su un 2/3 | 3 | Mercurial Chemister |
 | 5 mana, corpo grande con una rimozione che si ripete | 3 | The Scorpion God, Wasitora, Nekoru Queen, Ulrich of the Krallenhorde // Ulrich, Uncontested Alpha |
 | 5 mana, ibrida, potenzia la squadra di due colori | 3 | Deathbringer Liege |
+| 5 mana, 4/4 che ferma per un turno i permanenti piccoli di tutti gli avversari | 3 | Lavinia of the Tenth |
 | 5 mana, vuole creature da sacrificare o segnalini | 1 | Brood Butcher, Grimgrin, Corpse-Born, Korozda Gorgon |
 
 ### 6 mana e più
