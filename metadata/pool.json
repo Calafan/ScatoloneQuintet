@@ -3965,6 +3965,15 @@
       ],
       "reviewedAt": "2026-09-25T08:54:07.6243759+00:00"
     },
+    "c010d833-1873-4132-b4ff-8d78b3d7c2d7": {
+      "name": "Bontu's Last Reckoning",
+      "rating": 3,
+      "scryfallId": "1b4d0102-c0d6-4d50-941a-dd1c3575a3a8",
+      "effects": [
+        "Wipe",
+        "Pacify"
+      ]
+    },
     "514fdac0-95f4-4034-b891-283fe0fb6da6": {
       "name": "Boom // Bust",
       "rating": 4,
@@ -4033,6 +4042,15 @@
         "Buff",
         "Protection",
         "Burn"
+      ]
+    },
+    "20eff2ce-f26d-48a2-8a1f-435a7e2968c8": {
+      "name": "Boros Fury-Shield",
+      "rating": 3,
+      "scryfallId": "c46b2f5c-3c7a-4421-9d6f-81197e93d8d0",
+      "effects": [
+        "Burn",
+        "Pacify"
       ]
     },
     "8fa3ac81-3dfe-4565-be99-5554f7597b4b": {
@@ -6466,6 +6484,15 @@
       ],
       "reviewedAt": "2026-11-06T15:34:05.4461619+00:00"
     },
+    "e42b6bd7-8fdf-4452-85cc-9aed790ff682": {
+      "name": "Coastal Breach",
+      "rating": 3,
+      "scryfallId": "bf8b550a-c86f-4684-a4f6-14e75172324f",
+      "effects": [
+        "Wipe",
+        "Bounce"
+      ]
+    },
     "0e25faa2-efb0-4ca5-b280-18c38faa860c": {
       "name": "Coastal Peak",
       "rating": 4,
@@ -8224,6 +8251,15 @@
       ],
       "reviewedAt": "2026-09-29T14:20:45.7162717+00:00"
     },
+    "a8f5cfa7-4956-4182-8e44-acf3493239f0": {
+      "name": "Dawn Charm",
+      "rating": 3,
+      "scryfallId": "a4c9667b-1d94-42eb-ae8e-1ae4755e200a",
+      "effects": [
+        "Counter",
+        "Protection"
+      ]
+    },
     "37c06f89-db36-4937-9404-2b07cd22e1a6": {
       "name": "Dawn's Truce",
       "rating": 4,
@@ -9043,15 +9079,6 @@
         "Disenchant"
       ]
     },
-    "d59488b5-1118-4276-b862-11e860c7c32a": {
-      "name": "Detained by Legionnaires",
-      "rating": 3,
-      "scryfallId": "fe06e87f-8915-4fc2-81fd-168a371dc407",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-09-12T09:34:19.19016+00:00"
-    },
     "52c3fe55-74ee-44cb-b62b-dc6c5dfdc33e": {
       "name": "Detective's Phoenix",
       "rating": 4,
@@ -9067,6 +9094,14 @@
       "scryfallId": "afee5464-83b7-4d7a-b407-9ee7de21535b",
       "effects": [
         "RemovePermanent"
+      ]
+    },
+    "f263f9d0-2ca9-4d3f-9b41-c67bdc73281a": {
+      "name": "Deus of Calamity",
+      "rating": 3,
+      "scryfallId": "92eaac2e-51ff-45cb-a554-fdb724ddbb91",
+      "effects": [
+        "LandDestruction"
       ]
     },
     "07bfb7d2-f171-4ce1-876a-f9fb5c7cd11a": {
@@ -11533,6 +11568,14 @@
       ],
       "reviewedAt": "2026-12-06T20:55:55.2048574+00:00"
     },
+    "23a60803-6b0f-48ee-aa3b-12a3c5fc62cf": {
+      "name": "Evangelize",
+      "rating": 3,
+      "scryfallId": "0f58e1aa-587c-4f89-9552-1128c8c2da1a",
+      "effects": [
+        "Steal"
+      ]
+    },
     "4ab6f615-1f04-4ed2-88b2-49faa8356dd0": {
       "name": "Evelyn, the Covetous",
       "rating": 3,
@@ -13721,15 +13764,6 @@
       "effects": [],
       "reviewedAt": "2026-10-20T18:37:29.3650242+00:00"
     },
-    "77f1734d-ea0b-4344-8a9e-9d1a34eb6164": {
-      "name": "Fresh Start",
-      "rating": 3,
-      "scryfallId": "96f7af08-ac05-45d0-979f-282943130c61",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-09-10T07:24:45.305217+00:00"
-    },
     "659dfdbf-5e9d-4828-a967-348cb3bcf05a": {
       "name": "Freyalise, Llanowar's Fury",
       "rating": 4,
@@ -14685,6 +14719,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-11-11T19:33:52.7900309+00:00"
+    },
+    "5843bf12-27db-4e7d-81ee-98874bea72c7": {
+      "name": "Gideon, Champion of Justice",
+      "rating": 3,
+      "scryfallId": "93d0509a-a863-4d9c-b39f-625a8cc1a547",
+      "effects": [
+        "Wipe",
+        "LandDestruction"
+      ]
     },
     "1bd70be6-752c-4ecb-a3e8-2bacec4b94fc": {
       "name": "Gift of Estates",
@@ -15726,6 +15769,14 @@
         "LandDestruction"
       ],
       "reviewedAt": "2026-12-23T13:12:55.551013+00:00"
+    },
+    "c3c87292-2fc8-4759-b7b6-18a8b539b5d1": {
+      "name": "Grip of the Roil",
+      "rating": 3,
+      "scryfallId": "6cf33069-013f-43ab-9a31-e67bb6dc996d",
+      "effects": [
+        "Pacify"
+      ]
     },
     "5a6bbc45-6cb8-40ff-9f7c-7b2c5713dd78": {
       "name": "Griptide",
@@ -16817,15 +16868,6 @@
       ],
       "reviewedAt": "2026-12-13T12:49:04.0938289+00:00"
     },
-    "0c9336c0-c0ec-4fb4-af7c-a7766265e927": {
-      "name": "Hold for Ransom",
-      "rating": 3,
-      "scryfallId": "53e74a99-11d9-40b8-b1d6-8f68a3f490fa",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-16T14:59:35.2370961+00:00"
-    },
     "1a4075f3-6c18-4cbe-99e0-f403dd78a7b0": {
       "name": "Hollow Marauder",
       "rating": 3,
@@ -17586,6 +17628,14 @@
         "Buff"
       ],
       "reviewedAt": "2026-10-16T14:33:04.5125047+00:00"
+    },
+    "6f6bb2dd-c888-43bd-b9ef-8bd451ab669b": {
+      "name": "Inaction Injunction",
+      "rating": 3,
+      "scryfallId": "5342ec3c-9d26-474a-9df5-c21ac90bb233",
+      "effects": [
+        "Pacify"
+      ]
     },
     "d45a4924-daa0-4ac3-afd7-b66f636ce870": {
       "name": "Incendiary Command",
@@ -20700,6 +20750,16 @@
         "Counter"
       ],
       "reviewedAt": "2026-09-25T08:32:53.9003571+00:00"
+    },
+    "a8f53018-c496-41f3-bc3f-3c4703b9e4e1": {
+      "name": "Long Road Home",
+      "rating": 4,
+      "scryfallId": "d568323c-b631-48b6-b6da-4dc29d330a12",
+      "effects": [
+        "Removal",
+        "Protection",
+        "Pacify"
+      ]
     },
     "6f83da19-fd89-44ec-88f3-0c3fddfbd1b2": {
       "name": "Long-Bodied Grey Dog",
@@ -24732,6 +24792,16 @@
       ],
       "reviewedAt": "2026-09-23T10:50:55.6505114+00:00"
     },
+    "4a080242-412d-4968-ad57-2667dab977f5": {
+      "name": "Otherworldly Journey",
+      "rating": 4,
+      "scryfallId": "a293db52-49f2-4a9c-8ee0-054d994b7299",
+      "effects": [
+        "Removal",
+        "Protection",
+        "Pacify"
+      ]
+    },
     "50d6fd91-23d3-4d32-804f-6233e4386904": {
       "name": "Ouroboroid",
       "rating": 4,
@@ -25001,14 +25071,13 @@
       ],
       "reviewedAt": "2026-09-25T10:48:30.0871206+00:00"
     },
-    "5f5e0b10-c8cf-450c-bfd3-bcb0528ec330": {
-      "name": "Pacifism",
+    "b2c14195-2747-490e-99ef-5b71048ff51a": {
+      "name": "Pacification Array",
       "rating": 3,
-      "scryfallId": "c891df1b-bae6-4d6d-85ee-42901c149f98",
+      "scryfallId": "8bed742a-a12a-4728-a771-07e3d1417419",
       "effects": [
         "Pacify"
-      ],
-      "reviewedAt": "2026-09-08T07:24:40.3559174+00:00"
+      ]
     },
     "5b7abe71-0be3-4dd4-880e-88b65b47ea4d": {
       "name": "Pack's Betrayal",
@@ -25186,17 +25255,6 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-09T21:44:53.6355185+00:00"
-    },
-    "ac94860b-70b8-4624-9758-4bb024a56f60": {
-      "name": "Path to Redemption",
-      "rating": 3,
-      "scryfallId": "f936d64a-0db4-49c1-8a57-6d99e012a555",
-      "effects": [
-        "Tokens",
-        "Removal",
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
     "e54d4ecf-ebcc-4374-98e7-c682f83c82a9": {
       "name": "Path to the Festival",
@@ -26094,6 +26152,14 @@
         "Discard"
       ],
       "reviewedAt": "2026-09-11T19:56:02.1243348+00:00"
+    },
+    "1f64d70d-ea38-4419-be91-8b68aab3401e": {
+      "name": "Pollen Lullaby",
+      "rating": 3,
+      "scryfallId": "deb2156a-8a77-4954-b557-1bdaf3ba171a",
+      "effects": [
+        "Pacify"
+      ]
     },
     "ef86989d-ce80-4e55-aece-7d11710eeffa": {
       "name": "Polluted Delta",
@@ -30060,6 +30126,14 @@
       ],
       "reviewedAt": "2026-09-10T15:30:12.0065173+00:00"
     },
+    "60bf80f9-78b1-4869-afd9-e769b1b0f5ea": {
+      "name": "Scepter of Dominance",
+      "rating": 3,
+      "scryfallId": "888bc7ca-f9fa-4da4-b466-b9dc273d5319",
+      "effects": [
+        "Pacify"
+      ]
+    },
     "44443716-8356-40cd-a879-35264b29108c": {
       "name": "Scheming Silvertongue // Sign in Blood",
       "rating": 3,
@@ -30715,6 +30789,14 @@
         "Discard"
       ],
       "reviewedAt": "2026-12-18T20:17:11.8148368+00:00"
+    },
+    "9e3fd1e9-7db6-40de-b1de-cd8cc9f60590": {
+      "name": "Send to Sleep",
+      "rating": 3,
+      "scryfallId": "aa34d648-da0a-4615-8dd8-d2c8b1a1a574",
+      "effects": [
+        "Pacify"
+      ]
     },
     "8c489e39-b9ff-400f-a855-3cddf7e112e6": {
       "name": "Sensational Spider-Man",
@@ -33109,7 +33191,7 @@
     },
     "d8599f06-f030-4575-8497-307a4d7ec182": {
       "name": "Spiral into Solitude",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "e7a12664-a930-4159-8311-19862488fb05",
       "effects": [
         "Removal",
@@ -37243,15 +37325,6 @@
       ],
       "reviewedAt": "2026-09-25T11:03:41.8991048+00:00"
     },
-    "43de944b-e630-45f0-bce4-c66803e8b5c1": {
-      "name": "Thunderwave",
-      "rating": 3,
-      "scryfallId": "e9531098-63ea-4568-81e9-80e00a5f8995",
-      "effects": [
-        "Wipe"
-      ],
-      "reviewedAt": "2026-10-22T14:42:45.6886741+00:00"
-    },
     "615a149a-2869-4b18-bbbe-9ec1825049d7": {
       "name": "Thwart",
       "rating": 3,
@@ -38284,6 +38357,15 @@
       ],
       "reviewedAt": "2026-11-11T18:57:06.29855+00:00"
     },
+    "631f04d6-5693-4414-a378-fd839c3b6f6d": {
+      "name": "Turn to Mist",
+      "rating": 3,
+      "scryfallId": "75a62b31-986c-4722-97da-d984272f0f05",
+      "effects": [
+        "Protection",
+        "Pacify"
+      ]
+    },
     "0f35cf85-6783-4d69-b5e6-a81f7c1f21e7": {
       "name": "Turncoat Kunoichi",
       "rating": 3,
@@ -38857,17 +38939,6 @@
       ],
       "reviewedAt": "2026-12-06T21:07:01.790246+00:00"
     },
-    "989b93fe-cad0-4890-a228-8a20ca666f10": {
-      "name": "Uneasy Alliance",
-      "rating": 4,
-      "scryfallId": "5d9a4f9a-1e3a-4de8-a7c0-7158c6703b4e",
-      "effects": [
-        "Tokens",
-        "Removal",
-        "Pacify"
-      ],
-      "reviewedAt": "2026-12-13T12:50:36.3654055+00:00"
-    },
     "15211eaa-d906-4b95-8942-2f49d3cb4b81": {
       "name": "Uneasy Partings",
       "rating": 3,
@@ -39364,6 +39435,16 @@
       "effects": [
         "RemovePermanent"
       ]
+    },
+    "44074791-da32-498b-879f-22192b94a9b0": {
+      "name": "Utter Insignificance",
+      "rating": 3,
+      "scryfallId": "3050ac06-4c16-4155-a97f-f6bc92709ee4",
+      "effects": [
+        "Removal",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-09-23T10:59:44.4636981+00:00"
     },
     "63c4915f-5ad9-468f-95c5-d44f1b71631e": {
       "name": "Uvilda, Dean of Perfection // Nassari, Dean of Expression",
@@ -40426,6 +40507,16 @@
       "effects": [],
       "reviewedAt": "2026-11-05T10:15:10.711109+00:00"
     },
+    "4573f044-7011-412e-81bd-ae8d0c21283b": {
+      "name": "Voyager Staff",
+      "rating": 3,
+      "scryfallId": "76554c65-edea-48b0-b3a5-483dfe80eaac",
+      "effects": [
+        "Removal",
+        "Protection",
+        "Pacify"
+      ]
+    },
     "0d2bbce0-8c27-4b82-ab62-51a0c3cfc9b0": {
       "name": "Vraska the Unseen",
       "rating": 3,
@@ -41070,15 +41161,6 @@
       ],
       "reviewedAt": "2026-09-08T09:56:55.0259278+00:00"
     },
-    "5b27b794-580c-472d-b63e-99b271eb115d": {
-      "name": "Wicked Slumber",
-      "rating": 3,
-      "scryfallId": "140cd8bd-b74d-4cb1-b78f-8de3cbd878ff",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-09T14:54:00.7787969+00:00"
-    },
     "3d794629-9014-460a-8d3b-785eadc1cdb5": {
       "name": "Wickerbough Elder",
       "rating": 3,
@@ -41325,15 +41407,6 @@
         "LandDestruction"
       ],
       "reviewedAt": "2026-09-08T12:23:02.0398982+00:00"
-    },
-    "9df37d14-89fa-4a28-98ee-426062b5740d": {
-      "name": "Winter's Rest",
-      "rating": 3,
-      "scryfallId": "1fdaf6b6-aca7-49e5-a4da-bf8c08b4a055",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-11-11T19:02:18.9069439+00:00"
     },
     "d64687e4-ec37-4db2-9e60-4626c7a3b011": {
       "name": "Winternight Stories",

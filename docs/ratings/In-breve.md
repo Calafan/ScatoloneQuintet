@@ -45,7 +45,7 @@ Il 2 è raro: "quelle vagamente interessanti a 2, le altre a 1". La massa delle 
 | [Rimozione di permanenti](RemovePermanent.md) | Stroke of Midnight 4, Banishing Light 3; un O-ring da 3 mana vale 3, da 5 mana 1 |
 | [Artefatti e incantesimi](Disenchant.md) | Disenchant 4; il metro è a 2 mana in istantaneo, la stregoneria vale un punto meno |
 | [Rimbalzo](Bounce.md) | Unsummon 5, Geistwave 4, Boomerang Basics 1; il rimbalzo in stregoneria sta basso |
-| [Neutralizzare creature](Pacify.md) | Pacifism 3, Stasis 4; il metro è Pacifism a 2 mana, a 3 mana le stesse aure valgono 1 |
+| [Neutralizzare creature](Pacify.md) | Pacifism 1, Petrify 3, Stasis 4; un'aura che ferma la creatura e basta vale 1, sale a 3 con un bonus vero |
 | [Furto](Steal.md) | Threaten 3, Control Magic 4; le magie temporanee si misurano su Threaten, le aure su Control Magic |
 | [Distruzione di terre](LandDestruction.md) | Strip Mine 5, Stone Rain 4; Stone Rain a 3 mana è il metro |
 | [Danni ai giocatori](Burn.md) | Lightning Bolt 5, Incinerate 4; il mana in più non toglie un punto |

@@ -57,6 +57,7 @@ rarità dell'effetto: i reset che prendono anche le terre sono pochi e restano a
 | 3 mana, decidi tu quanto togliere pagando vite | 5 | Toxic Deluge |
 | 3 mana, si salva una creatura a caso | 3 | Last One Standing |
 | 3 mana, prende solo le creature grandi | 2 / 1 | Citywide Bust 2, Slaughter the Strong 1 |
+| 3 mana, distrugge tutte le creature, ma le tue terre saltano un turno | 3 | Bontu's Last Reckoning |
 | 4-5 mana, prende solo le creature con valore di mana 3 o meno | 1 | Ritual of Soot, Consume the Meek, Culling Sun |
 | 4-5 mana, ognuno salva qualcosa: 3 se scegli tu per tutti | 3 / 1 | Tragic Arrogance 3, Divine Reckoning 1, Fortunate Few 1 |
 | 4-5 mana, con una condizione di cui ci si può fidare | 4 | Expel the Interlopers, What Must Be Done |
@@ -81,7 +82,9 @@ o che resta. Senza, vale 1.
 | 2 danni a tutte a 2 mana, risparmiando gli artefatti | 4 | Whipflare |
 | 2 danni a tutte a 3 mana: istantaneo 3, stregoneria 2, stregoneria che non prende i volanti 1 | 3 / 2 / 1 | Volcanic Fallout 3, Radiant Flames 2, Seismic Rupture 1 |
 | un danno a tutte; se pesca una carta 2 | 1 / 2 | Yamabushi's Storm, Rain of Embers; Shake the Foundations 2 |
-| danno fisso, magia da 4 o più mana: il minimo garantito (3 a tutte a 4 mana), o un effetto in più | 3 / 4 | Thunderwave 3, Wildfire 3, Megaton's Fate 3, Sulfurous Blast 3, Burn Down the House 4, Hour of Devastation 4, Fiery Confluence 4 |
+| danno fisso, magia da 4 o più mana: il minimo garantito (3 a tutte a 4 mana), o un effetto in più | 3 / 4 | Wildfire 3, Megaton's Fate 3, Sulfurous Blast 3, Burn Down the House 4, Hour of Devastation 4, Fiery Confluence 4 |
+| 3 danni a 4 mana, con un bonus che decide il dado | 2 | Thunderwave |
+| il danno dipende da quante creature ci sono, oppure Wildfire a 7 mana | 1 | Chain Reaction, Destructive Force |
 
 ## Meno N/meno N a tutte
 
@@ -128,7 +131,7 @@ pedine, e vale più di uno che parte da 1. Tra i permanenti, l'odio di un tipo o
 | artefatto che spazza, ma è lento, caro o a caso | 1 | Perilous Vault, Plague Boiler, Boompile |
 | artefatto che pesca ogni turno e può spazzare | 3 | Coercive Portal |
 | Saga che spazza solo dal secondo capitolo in poi | 2 / 1 | Phyrexian Scriptures 2, Time of Ice 1 |
-| planeswalker che spazza | 5 / 4 / 3 | Elspeth, Sun's Champion 5, Chandra, Flamecaller 4, Nicol Bolas, God-Pharaoh 4, Elspeth Tirel 3 |
+| planeswalker che spazza | 5 / 4 / 3 | Elspeth, Sun's Champion 5, Chandra, Flamecaller 4, Nicol Bolas, God-Pharaoh 4, Elspeth Tirel 3, Gideon, Champion of Justice 3 |
 
 ## Edict e rimbalzo di massa
 
@@ -140,7 +143,7 @@ rimozione).
 | edict di massa con il numero a scelta; Tergrid's Shadow è istantaneo e col foretell costa 4 | 4 | Barter in Blood, Tergrid's Shadow |
 | edict di massa come un Wrath da 4-5 mana | 3 | Blasphemous Edict, Taste of Death |
 | lo stesso edict a 6 mana | 1 | Abyssal Gorestalker |
-| rimbalzo di massa che si decide da solo | 4 / 3 | Upheaval 4, Evacuation 3 |
+| rimbalzo di massa che si decide da solo | 4 / 3 | Upheaval 4, Evacuation 3, Coastal Breach 3 |
 | rimbalzo singolo a 2 mana che a 7 diventa di massa | 5 | Cyclonic Rift |
 | rimbalzo di massa che prende tempo senza risolvere | 2 | Perplexing Test |
 | rimbalzo di massa modale o situazionale: "vuole certezze" | 1 | Consuming Tide, Flood of Tears, Crush of Tentacles |

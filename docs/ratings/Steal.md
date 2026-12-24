@@ -55,6 +55,8 @@ e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/
 | "trivincolata e prende solo i piccoli" | 1 | Tempted by the Oriq |
 | prende solo i piccoli, o ti ferma le terre per un turno | 1 | Connive // Concoct, Kefnet's Last Word |
 | a 9 mana, ma vince la partita | 4 | Expropriate |
+| sceglie l'avversario, ma si può ricomprare | 3 | Evangelize |
+| a 6 mana, vuole una creatura di un colore solo | 1 | Govern the Guildless |
 
 ## Creature, scambi e altro
 

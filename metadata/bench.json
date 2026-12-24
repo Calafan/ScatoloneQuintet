@@ -2147,6 +2147,14 @@
       ],
       "reviewedAt": "2026-11-05T13:16:12.9000248+00:00"
     },
+    "45c517d4-944c-43f6-8ead-a47965377575": {
+      "name": "Chilling Grasp",
+      "rating": 2,
+      "scryfallId": "60d85d58-eae3-4f9d-8f54-440fa6ded95b",
+      "effects": [
+        "Pacify"
+      ]
+    },
     "119d9671-61ba-4629-89b1-f94bdec5cb74": {
       "name": "Chimil, the Inner Sun",
       "rating": 2,
@@ -4925,15 +4933,6 @@
       "effects": [],
       "reviewedAt": "2026-09-29T14:32:20.196645+00:00"
     },
-    "32249228-e300-4865-b977-5e1f285d02f2": {
-      "name": "Frogify",
-      "rating": 2,
-      "scryfallId": "b69cbb20-3c4e-480b-a330-9c6d6b39d12f",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-29T19:00:33.4049814+00:00"
-    },
     "4cfaa5cf-cc3d-49a7-9544-38a8bb7e9ec1": {
       "name": "Frontier Siege",
       "rating": 2,
@@ -4949,6 +4948,14 @@
       "scryfallId": "711a5eca-531d-4b07-b7df-9b06bad491be",
       "effects": [
         "Counter"
+      ]
+    },
+    "382097b3-f753-493c-bde4-101c0538feb4": {
+      "name": "Frost Breath",
+      "rating": 2,
+      "scryfallId": "1724ec5b-5437-4688-aa10-b327a0ae2654",
+      "effects": [
+        "Pacify"
       ]
     },
     "c04d4fd4-e5aa-431d-824b-8bc94245f103": {
@@ -5181,6 +5188,14 @@
       "scryfallId": "893eb7e4-5d8d-477b-aaa7-fb85ef2a54fc",
       "effects": [
         "LandDestruction"
+      ]
+    },
+    "e828b189-0e8f-43b8-b909-4c23e742e028": {
+      "name": "Ghostly Prison",
+      "rating": 2,
+      "scryfallId": "82d7de2b-c909-48dc-9ab7-c4a8328e37bb",
+      "effects": [
+        "Pacify"
       ]
     },
     "73b6694a-47d4-417a-af9b-470da14b5b0e": {
@@ -6926,15 +6941,6 @@
         "Tutor"
       ],
       "reviewedAt": "2026-11-11T19:08:43.508381+00:00"
-    },
-    "a9be16d1-5e53-4b85-8921-c6fe9473f923": {
-      "name": "Kasmina's Transmutation",
-      "rating": 2,
-      "scryfallId": "a9771412-695a-4e89-b146-0e3a7336d319",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-11-11T19:58:57.5964195+00:00"
     },
     "06425cb9-d157-4155-a727-78656df12458": {
       "name": "Kasmina, Enigma Sage",
@@ -9295,6 +9301,14 @@
       ],
       "reviewedAt": "2026-09-11T14:58:06.8091326+00:00"
     },
+    "98799336-a61e-4e35-ac30-51edb81301f6": {
+      "name": "Ovinize",
+      "rating": 2,
+      "scryfallId": "a985cfb0-6bae-4b1c-902e-d9d7a1aeec61",
+      "effects": [
+        "Pacify"
+      ]
+    },
     "0c92432d-ac76-47d2-af7a-fdffd4b546a2": {
       "name": "Owlbear Cub",
       "rating": 2,
@@ -9412,6 +9426,17 @@
         "Ramp"
       ],
       "reviewedAt": "2026-10-06T14:40:17.7586063+00:00"
+    },
+    "ac94860b-70b8-4624-9758-4bb024a56f60": {
+      "name": "Path to Redemption",
+      "rating": 2,
+      "scryfallId": "f936d64a-0db4-49c1-8a57-6d99e012a555",
+      "effects": [
+        "Tokens",
+        "Removal",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
     "d55f7e20-11c6-44e2-8a21-dca67d3dbc68": {
       "name": "Peculiar Lighthouse",
@@ -9671,6 +9696,14 @@
       ],
       "reviewedAt": "2026-12-06T20:37:16.9544224+00:00"
     },
+    "4960c3a0-77ca-48d8-b565-6c5f1e6522cf": {
+      "name": "Press for Answers",
+      "rating": 2,
+      "scryfallId": "5ec8b8bf-7b02-4f5e-bbd3-9560f9888192",
+      "effects": [
+        "Pacify"
+      ]
+    },
     "347a3622-4425-4ba4-821d-ef3d00beb058": {
       "name": "Press the Enemy",
       "rating": 2,
@@ -9680,6 +9713,14 @@
         "Bounce"
       ],
       "reviewedAt": "2026-10-09T14:36:17.7670019+00:00"
+    },
+    "d4bbdd0c-e578-49ed-b2f7-b1decb04ee87": {
+      "name": "Pressure Point",
+      "rating": 2,
+      "scryfallId": "d0027360-736c-4b3e-b2cd-0d821cca587a",
+      "effects": [
+        "Pacify"
+      ]
     },
     "fefef024-3a05-4221-bb74-419ee08716e5": {
       "name": "Pretending Poxbearers",
@@ -9734,6 +9775,14 @@
         "Redirect"
       ],
       "reviewedAt": "2026-12-09T21:28:53.1817296+00:00"
+    },
+    "31caa417-12f7-468b-9f3a-ccfb80e5bc2f": {
+      "name": "Prison Term",
+      "rating": 2,
+      "scryfallId": "c5ceb21d-6b51-4634-a2cf-13ef8f559287",
+      "effects": [
+        "Pacify"
+      ]
     },
     "29b3cb3e-aeb1-43eb-8095-9f7881aa34bd": {
       "name": "Prodigal Pyromancer",
@@ -10443,15 +10492,6 @@
         "Removal"
       ],
       "reviewedAt": "2026-09-08T10:52:40.3268214+00:00"
-    },
-    "445dfef5-358e-49b1-880c-b30fc45f0a9a": {
-      "name": "Reprobation",
-      "rating": 2,
-      "scryfallId": "b1349c3d-39ad-40ba-897e-59e5b76de853",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-20T19:59:15.4529934+00:00"
     },
     "facc26d5-bb53-4f91-9b8c-73bf4dd44fcd": {
       "name": "Repulsor Bots",
@@ -11825,6 +11865,14 @@
       "effects": [],
       "reviewedAt": "2026-09-04T14:14:34.4234337+00:00"
     },
+    "76ae07ce-ca0c-4308-b8bd-d999eea0a65f": {
+      "name": "Snakeform",
+      "rating": 2,
+      "scryfallId": "7d96d4f2-7f19-4687-927a-5b840254a4f9",
+      "effects": [
+        "Pacify"
+      ]
+    },
     "62d18d2b-fa68-49cd-b62d-803728ddfa8b": {
       "name": "Soaring Stoneglider",
       "rating": 2,
@@ -12016,15 +12064,6 @@
       ],
       "reviewedAt": "2026-10-16T09:52:23.4163019+00:00"
     },
-    "163f1fce-70c8-44e3-a679-f97d52cd1e9a": {
-      "name": "Spider-Man No More",
-      "rating": 2,
-      "scryfallId": "72dbab11-96ed-43db-8b59-ceca47c8cd22",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-09-10T07:22:38.1890007+00:00"
-    },
     "d21d7557-9702-46c1-8277-42a3442084c2": {
       "name": "Spiders-Man, Heroic Horde",
       "rating": 2,
@@ -12191,6 +12230,15 @@
         "Counter"
       ]
     },
+    "d7888719-647d-4022-a211-822fa09f0791": {
+      "name": "Staff of Domination",
+      "rating": 2,
+      "scryfallId": "7980fc3b-71d5-427d-bd42-087256fd2059",
+      "effects": [
+        "CardAdvantage",
+        "Pacify"
+      ]
+    },
     "48d9f488-4ebb-4fdb-a568-6930fc2f5416": {
       "name": "Staff of Nin",
       "rating": 2,
@@ -12230,15 +12278,6 @@
         "Burn"
       ],
       "reviewedAt": "2026-10-06T18:47:55.4269747+00:00"
-    },
-    "83633ea1-a8d5-4351-9047-625d6905386d": {
-      "name": "Stasis Field",
-      "rating": 2,
-      "scryfallId": "38211d78-ebac-4150-ac11-7613a0e9e1bc",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-10-06T18:14:20.9495839+00:00"
     },
     "3f285781-ee03-4a58-a85e-a33f5efffc9d": {
       "name": "Static Net",
@@ -12459,6 +12498,14 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-10T15:37:17.9798484+00:00"
+    },
+    "32e915fb-3836-4bed-93b1-61c9c3951ad1": {
+      "name": "Sudden Storm",
+      "rating": 2,
+      "scryfallId": "6beffc33-58fd-4364-b87b-d4573ecaf4bd",
+      "effects": [
+        "Pacify"
+      ]
     },
     "93b139a5-2678-46a5-b8eb-45344ee3290a": {
       "name": "Sultai Banner",
@@ -13320,6 +13367,15 @@
       ],
       "reviewedAt": "2026-09-11T21:53:12.5458626+00:00"
     },
+    "43de944b-e630-45f0-bce4-c66803e8b5c1": {
+      "name": "Thunderwave",
+      "rating": 2,
+      "scryfallId": "e9531098-63ea-4568-81e9-80e00a5f8995",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-10-22T14:42:45.6886741+00:00"
+    },
     "30cc8f7b-3c28-40f5-8f8f-157e8212280b": {
       "name": "Time Ebb",
       "rating": 2,
@@ -13524,15 +13580,6 @@
         "Steal"
       ]
     },
-    "55746bf4-86e0-489b-b9dc-eba5f5b401dd": {
-      "name": "Trapped in the Tower",
-      "rating": 2,
-      "scryfallId": "974e84ce-5b51-4bd7-9a4d-b64d8f8f62d4",
-      "effects": [
-        "Pacify"
-      ],
-      "reviewedAt": "2026-11-11T19:09:51.9141823+00:00"
-    },
     "b47f7f1e-2d81-4b1b-870d-4c1a4f020505": {
       "name": "Trash the Town",
       "rating": 2,
@@ -13635,6 +13682,14 @@
       ],
       "reviewedAt": "2026-12-20T11:04:29.6418216+00:00"
     },
+    "456f2991-ab64-41bc-9bd1-a1b1e7993ed6": {
+      "name": "Trip Noose",
+      "rating": 2,
+      "scryfallId": "1b2b3dd8-cedb-4577-8897-967952dd3c13",
+      "effects": [
+        "Pacify"
+      ]
+    },
     "ef238ba8-acf0-4e62-9abd-5291886a32e8": {
       "name": "Triskaidekaphile",
       "rating": 2,
@@ -13682,6 +13737,14 @@
         "Discard"
       ],
       "reviewedAt": "2026-12-13T11:45:32.9228162+00:00"
+    },
+    "74c4c1e2-c50d-4c8f-889a-0d5674dc6d67": {
+      "name": "Turn to Frog",
+      "rating": 2,
+      "scryfallId": "b43d9a1e-0767-4a9b-81b4-4ff2f3dde1d5",
+      "effects": [
+        "Pacify"
+      ]
     },
     "715d0777-4d36-463b-9102-6bb6bb00b7e9": {
       "name": "Turnabout",
@@ -13807,6 +13870,17 @@
       "scryfallId": "a04eef82-fd53-41f4-9c7e-28b9ac039032",
       "effects": [],
       "reviewedAt": "2026-11-15T21:00:26.9059905+00:00"
+    },
+    "989b93fe-cad0-4890-a228-8a20ca666f10": {
+      "name": "Uneasy Alliance",
+      "rating": 2,
+      "scryfallId": "5d9a4f9a-1e3a-4de8-a7c0-7158c6703b4e",
+      "effects": [
+        "Tokens",
+        "Removal",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-13T12:50:36.3654055+00:00"
     },
     "dfa8415d-2474-46ca-b92f-6e12e3268cf5": {
       "name": "Unexpected Fangs",
@@ -13973,16 +14047,6 @@
         "Ramp"
       ],
       "reviewedAt": "2026-10-16T14:35:11.9305855+00:00"
-    },
-    "44074791-da32-498b-879f-22192b94a9b0": {
-      "name": "Utter Insignificance",
-      "rating": 2,
-      "scryfallId": "3050ac06-4c16-4155-a97f-f6bc92709ee4",
-      "effects": [
-        "Removal",
-        "Pacify"
-      ],
-      "reviewedAt": "2026-09-23T10:59:44.4636981+00:00"
     },
     "24fd1f47-bb15-45c6-a7b1-ba8eb3bb8b1d": {
       "name": "Vaan, Street Thief",
@@ -14590,6 +14654,15 @@
       "scryfallId": "50abfba8-c9f9-4ebf-965a-4b425fe83129",
       "effects": [],
       "reviewedAt": "2026-09-04T14:13:42.9999328+00:00"
+    },
+    "5b27b794-580c-472d-b63e-99b271eb115d": {
+      "name": "Wicked Slumber",
+      "rating": 2,
+      "scryfallId": "140cd8bd-b74d-4cb1-b78f-8de3cbd878ff",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-10-09T14:54:00.7787969+00:00"
     },
     "695661ac-6f50-4a0e-9831-a0e285bab4bf": {
       "name": "Wild Celebrants",

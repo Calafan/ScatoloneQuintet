@@ -66,5 +66,7 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | carte | voto | esempi |
 |---|---|---|
 | blink immediato di un permanente | 3 | Flicker of Fate, Planar Incision, Blur |
+| la creatura esce e rientra a fine turno, con un segnalino +1/+1 | 4 | Otherworldly Journey, Long Road Home |
+| la stessa senza segnalino | 3 | Turn to Mist, Voyager Staff |
 | previene danni divisi come vuoi: Embolden costa un mana in più ma ha il flashback, "al massimo un punto sopra Remedy" | 3 / 2 | Embolden 3, Remedy 2 |
 | previene i danni di una fonte a scelta: Pay No Heed "contiene Honorable Passage a un mana in meno" | 3 | Pay No Heed, Honorable Passage |
