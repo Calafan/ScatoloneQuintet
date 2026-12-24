@@ -266,6 +266,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, 5/5 volante: 5 danni, oppure l'avversario sacrifica una creatura | 3 | Demanding Dragon |
 | 5 mana, volante 3/3 o 4/4 con un danno solo, o con danni che vogliono altro | 1 | Fire-Omen Crane, Hellkite Whelp, Scourge of Valkas, Voracious Dragon |
 | 6 mana, discover 5, 7/6 e rimozione dalla mano | 4 | Trumpeting Carnosaur |
+| 6 mana, 6/5 volante con rapidità, che una volta rimanda indietro una magia | 4 | Emissary of Grudges |
 | 6 mana, wipe su un corpo con eco: "invecchiato male" | 2 | Crater Hellion |
 | 6 mana, 4 danni all'ingresso: su un volante 4/5 e su un 4/4 di terra | 3 / 1 | Tyrant of Kher Ridges 3, Skoa, Embermage 1 |
 | 7 mana, wipe dei non volanti su un 5/5 volante: "un mana in più, un danno in meno: troppo lento" | 1 | Thunder Dragon |

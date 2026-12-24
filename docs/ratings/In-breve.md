@@ -52,7 +52,7 @@ Il 2 è raro: "quelle vagamente interessanti a 2, le altre a 1". La massa delle 
 | [Scarto](Discard.md) | Hymn to Tourach 5, Mind Twist 5; "lo scarto a caso è forte" |
 | [Macina](Mill.md) | Teferi's Tutelage 4; "Macina che parte subito e scala = 4" |
 | [Contromagie](Counter.md) | Counterspell 5, Mana Leak 4, Cancel 2; il metro è Cancel, ogni extra vero alza il voto |
-| [Deviare e copiare magie](Redirect.md) | Fork 4; copiare solo le tue magie vale 1, nessuna carta vale 5 |
+| [Deviare e copiare magie](Redirect.md) | Fork 4; copiare solo le tue magie vale 1; l'unico 5 è Wild Ricochet |
 | [Protezione](Protection.md) | Feign Death 4, Collective Resistance 4; "Gli scudi da 1 mana a 3" |
 | [Pescate](CardAdvantage.md) | Library of Alexandria 5, Lórien Revealed 4, Tidings 3; cercare terre a poco prezzo vale più di una pescata |
 | [Filtro](Filter.md) | Impulse 3, Flow State 4; "Lo stesso effetto vale 3 in istantaneo e 1 in stregoneria" |
