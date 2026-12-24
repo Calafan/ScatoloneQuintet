@@ -50,7 +50,7 @@ Il 2 è raro: "quelle vagamente interessanti a 2, le altre a 1". La massa delle 
 | [Distruzione di terre](LandDestruction.md) | Strip Mine 5, Stone Rain 4; Stone Rain a 3 mana è il metro |
 | [Danni ai giocatori](Burn.md) | Lightning Bolt 5, Incinerate 4; il mana in più non toglie un punto |
 | [Scarto](Discard.md) | Hymn to Tourach 5, Mind Twist 5; "lo scarto a caso è forte" |
-| [Macina](Mill.md) | Teferi's Tutelage 4; "Macina che parte subito e scala = 4" |
+| [Macina](Mill.md) | Increasing Confusion 5, Teferi's Tutelage 4; "Macina che parte subito e scala = 4" |
 | [Contromagie](Counter.md) | Counterspell 5, Mana Leak 4, Cancel 2; il metro è Cancel, ogni extra vero alza il voto |
 | [Deviare e copiare magie](Redirect.md) | Fork 4; copiare solo le tue magie vale 1; l'unico 5 è Wild Ricochet |
 | [Protezione](Protection.md) | Feign Death 4, Collective Resistance 4; "Gli scudi da 1 mana a 3" |

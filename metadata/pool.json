@@ -776,6 +776,14 @@
       ],
       "reviewedAt": "2026-09-08T13:03:34.9634911+00:00"
     },
+    "c3aafcdd-c890-4971-b8a9-5bfcad794c0b": {
+      "name": "Altar of the Brood",
+      "rating": 3,
+      "scryfallId": "8d59d264-87ee-4305-bffb-110549331a82",
+      "effects": [
+        "Mill"
+      ]
+    },
     "fa9b6be2-b88c-4302-b7e2-faf25a60bcb9": {
       "name": "Altar's Light",
       "rating": 3,
@@ -1525,6 +1533,14 @@
       ],
       "reviewedAt": "2026-10-26T21:24:46.9819391+00:00"
     },
+    "d412b175-2365-4b2c-a8f5-3e4e9d06280d": {
+      "name": "Archive Trap",
+      "rating": 3,
+      "scryfallId": "67bb2ca9-32b8-442d-b6a0-d624a87f5af8",
+      "effects": [
+        "Mill"
+      ]
+    },
     "08b13e1f-27ca-40a8-b5ed-88ac933d24bf": {
       "name": "Archivist of Oghma",
       "rating": 3,
@@ -1853,6 +1869,16 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-27T12:01:26.3261086+00:00"
+    },
+    "b6f52260-9ad5-4024-acf9-d77f3c08c872": {
+      "name": "Ashiok, Nightmare Weaver",
+      "rating": 4,
+      "scryfallId": "599c3c9f-dfb7-4357-9d9c-9a1a4616b103",
+      "effects": [
+        "CardAdvantage",
+        "Reanimate",
+        "Mill"
+      ]
     },
     "bc92f0ba-2cf0-453c-a0d3-98a8784fe55b": {
       "name": "Ashling the Pilgrim",
@@ -4438,6 +4464,15 @@
       ],
       "reviewedAt": "2026-12-09T20:37:36.2412473+00:00"
     },
+    "043370fd-9cfe-47ce-8019-e915cee1ae95": {
+      "name": "Breaking // Entering",
+      "rating": 3,
+      "scryfallId": "66724f4e-59dd-4c70-b09b-49947320e6d1",
+      "effects": [
+        "Reanimate",
+        "Mill"
+      ]
+    },
     "f3dd1f6d-f7d7-4358-8139-7495404f29c7": {
       "name": "Breath Weapon",
       "rating": 3,
@@ -5755,6 +5790,14 @@
       ],
       "reviewedAt": "2026-10-08T11:09:07.0320424+00:00"
     },
+    "e766a7ec-2761-453b-bfba-956de7b5e125": {
+      "name": "Chancellor of the Spires",
+      "rating": 3,
+      "scryfallId": "b1e06e16-96fa-4611-b4a9-512eeeeddd3c",
+      "effects": [
+        "Mill"
+      ]
+    },
     "47437865-0032-4f47-b0ab-034cc841bb84": {
       "name": "Chandra's Outrage",
       "rating": 3,
@@ -7059,6 +7102,14 @@
       ],
       "reviewedAt": "2026-09-23T14:47:45.8582719+00:00"
     },
+    "9b55fb72-237d-4935-b645-8ebc6eb4140e": {
+      "name": "Consuming Aberration",
+      "rating": 3,
+      "scryfallId": "6354de66-f7f8-4e33-98d0-52624d3d7828",
+      "effects": [
+        "Mill"
+      ]
+    },
     "818292cc-6261-47e4-b573-d92f03da6ded": {
       "name": "Consuming Blob",
       "rating": 3,
@@ -7920,6 +7971,14 @@
         "Mill"
       ],
       "reviewedAt": "2026-11-05T10:23:04.0966913+00:00"
+    },
+    "5480f855-80b7-45c7-94a9-071c7b5d5ccf": {
+      "name": "Curse of the Bloody Tome",
+      "rating": 3,
+      "scryfallId": "c7865e11-263b-4d61-af54-907c1acbb54f",
+      "effects": [
+        "Mill"
+      ]
     },
     "5669ea7c-c4fc-494c-896b-4bce9b494817": {
       "name": "Curse of the Swine",
@@ -9305,6 +9364,14 @@
       ],
       "reviewedAt": "2026-12-13T13:23:56.4465763+00:00"
     },
+    "b93732e4-7aeb-4c37-a415-2b0ff46e2056": {
+      "name": "Dimensional Infiltrator",
+      "rating": 3,
+      "scryfallId": "0ea28dd5-57b0-4255-a3d9-1c190c446f20",
+      "effects": [
+        "Mill"
+      ]
+    },
     "378a1d57-e2f1-4b84-9692-1564602e9e99": {
       "name": "Dimir Aqueduct",
       "rating": 3,
@@ -10114,6 +10181,15 @@
       ],
       "reviewedAt": "2026-10-20T19:21:30.7321341+00:00"
     },
+    "642fa01d-025e-44dd-8360-5325e5a28282": {
+      "name": "Dread Summons",
+      "rating": 3,
+      "scryfallId": "b2c20cb1-3e3d-4fea-b617-bd6d796c8d10",
+      "effects": [
+        "Tokens",
+        "Mill"
+      ]
+    },
     "d685799f-cc1a-40d6-9df6-d05b8b1f5b13": {
       "name": "Dreadbore",
       "rating": 4,
@@ -10191,6 +10267,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-28T09:29:43.9444377+00:00"
+    },
+    "d569d969-ce39-4314-b5f0-76b45f5c4c7f": {
+      "name": "Dream Twist",
+      "rating": 3,
+      "scryfallId": "d5dd8790-bfdf-427d-8e8d-a5c3a64a3063",
+      "effects": [
+        "Mill"
+      ]
     },
     "3c958b5f-680b-45fc-8c3d-27b23677436e": {
       "name": "Dream-Thief's Bandana",
@@ -12643,6 +12727,15 @@
       "effects": [],
       "reviewedAt": "2026-12-15T11:12:37.1549812+00:00"
     },
+    "0767fb65-a621-494b-97a4-f23a4c8b4bec": {
+      "name": "Fathom Feeder",
+      "rating": 3,
+      "scryfallId": "b080ed31-db68-4e3c-8bf6-48b53d3ba622",
+      "effects": [
+        "CardAdvantage",
+        "Mill"
+      ]
+    },
     "ed743b88-0866-4f88-9f30-d49d2cf36b99": {
       "name": "Fault Line",
       "rating": 5,
@@ -14638,6 +14731,14 @@
       ],
       "reviewedAt": "2026-10-23T11:55:57.6551437+00:00"
     },
+    "e8fa9455-92ac-46e0-bb34-4175c3c66fee": {
+      "name": "Geralf's Mindcrusher",
+      "rating": 4,
+      "scryfallId": "68ac8b5f-4d95-43fc-bf23-10247986a746",
+      "effects": [
+        "Mill"
+      ]
+    },
     "670b5dfb-ffdf-43ed-acc3-855006e352fc": {
       "name": "Gerrard's Verdict",
       "rating": 3,
@@ -14685,6 +14786,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-23T13:19:44.9373718+00:00"
+    },
+    "d2310103-ec84-49df-bb12-0f0f175ee801": {
+      "name": "Geth, Lord of the Vault",
+      "rating": 3,
+      "scryfallId": "fed31f2f-370d-4bbe-aa57-82249ed1b4d4",
+      "effects": [
+        "Reanimate",
+        "Mill"
+      ]
     },
     "77b832a8-a3af-44fe-bc67-72510d292667": {
       "name": "Gev, Scaled Scorch",
@@ -15179,6 +15289,14 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-10-08T22:32:18.5701556+00:00"
+    },
+    "552f0163-a19d-4671-888f-044fc0354875": {
+      "name": "Glimpse the Unthinkable",
+      "rating": 4,
+      "scryfallId": "48058253-54b8-403b-8d95-94d8da986e69",
+      "effects": [
+        "Mill"
+      ]
     },
     "64ad5657-78e9-4f34-8877-18c4f51fff9a": {
       "name": "Glint-Horn Buccaneer",
@@ -15950,6 +16068,14 @@
       "effects": [],
       "reviewedAt": "2026-11-27T12:00:25.4455776+00:00"
     },
+    "6b7de1c0-4b97-47e1-8ea7-ba55a8d16a9b": {
+      "name": "Grindclock",
+      "rating": 3,
+      "scryfallId": "a6df2e7f-e46e-4808-8125-42a3aa66377c",
+      "effects": [
+        "Mill"
+      ]
+    },
     "3db0207d-d80b-4915-b157-6a3e5b3a154e": {
       "name": "Grinning Demon",
       "rating": 3,
@@ -16702,6 +16828,14 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-23T21:23:17.0144449+00:00"
+    },
+    "7216f974-3c84-40ef-b904-82019900c204": {
+      "name": "Hedron Crab",
+      "rating": 4,
+      "scryfallId": "f0fa1946-4f97-4c52-b5f2-b80571230616",
+      "effects": [
+        "Mill"
+      ]
     },
     "58ac4cce-506e-4d6e-a19c-0e875fbfcd81": {
       "name": "Heidar, Rimewind Master",
@@ -17898,6 +18032,14 @@
       ],
       "reviewedAt": "2026-09-05T08:08:59.806951+00:00"
     },
+    "11293f96-3263-45e5-89fc-850df6b25a63": {
+      "name": "Increasing Confusion",
+      "rating": 5,
+      "scryfallId": "13f5bcdc-70bb-4d67-99e1-282f166ee4bf",
+      "effects": [
+        "Mill"
+      ]
+    },
     "34428f42-03ac-4795-8286-6cbea796df2b": {
       "name": "Incubation Druid",
       "rating": 3,
@@ -18657,6 +18799,32 @@
       "status": "Token",
       "effects": [],
       "reviewedAt": "2026-12-13T14:01:31.684069+00:00"
+    },
+    "cc2b6e58-2d6f-495e-95f3-9496105c4cba": {
+      "name": "Jace Beleren",
+      "rating": 4,
+      "scryfallId": "cdffb058-1af0-41bb-956a-ae10e092c389",
+      "effects": [
+        "CardAdvantage",
+        "Mill"
+      ]
+    },
+    "bb7c069b-8d3f-4ba2-874b-8ec575fd6dd4": {
+      "name": "Jace's Erasure",
+      "rating": 3,
+      "scryfallId": "3662d1cc-1279-409f-9f0a-9c15c3407103",
+      "effects": [
+        "Mill"
+      ]
+    },
+    "4a4dc133-541f-456b-a95f-3d707e1c95e9": {
+      "name": "Jace, Memory Adept",
+      "rating": 5,
+      "scryfallId": "f3f2a5b6-c26c-4355-b760-d87f074a4921",
+      "effects": [
+        "CardAdvantage",
+        "Mill"
+      ]
     },
     "bf0e9e00-fba5-448a-9052-ae730aea4bf8": {
       "name": "Jace, Reality Sculptor",
@@ -22198,6 +22366,14 @@
       ],
       "reviewedAt": "2026-11-10T17:59:48.7419145+00:00"
     },
+    "f4a96881-586d-44ad-b427-5cdf8988f9a1": {
+      "name": "Memory Erosion",
+      "rating": 3,
+      "scryfallId": "26fcee4c-58f4-43c6-832b-ca04ded704c7",
+      "effects": [
+        "Mill"
+      ]
+    },
     "eb9c9a34-88a8-4afe-a053-806f6b29834f": {
       "name": "Memory Jar",
       "rating": 3,
@@ -22466,6 +22642,30 @@
         "Steal"
       ]
     },
+    "cf5103c1-2590-4aed-b3ae-8a570f797738": {
+      "name": "Mind Funeral",
+      "rating": 3,
+      "scryfallId": "335168b9-bc12-4459-9b7e-56f568a8887a",
+      "effects": [
+        "Mill"
+      ]
+    },
+    "8965ca34-5ea2-4797-9093-5a8ee02bfa43": {
+      "name": "Mind Grind",
+      "rating": 4,
+      "scryfallId": "671eb9e8-1a69-4570-8972-2e7de371cef4",
+      "effects": [
+        "Mill"
+      ]
+    },
+    "4d8592d7-2e36-4a7a-be9e-7c8f512d5f62": {
+      "name": "Mind Sculpt",
+      "rating": 3,
+      "scryfallId": "5870d18e-0303-4722-b7f2-a751f8e372be",
+      "effects": [
+        "Mill"
+      ]
+    },
     "26809033-a823-4251-887e-0410a545f993": {
       "name": "Mind Shatter",
       "rating": 4,
@@ -22502,6 +22702,14 @@
         "Discard"
       ],
       "reviewedAt": "2026-09-04T14:15:28.7533635+00:00"
+    },
+    "f638ceaf-6b44-4d99-95f3-0aa97b1738fe": {
+      "name": "Mindshrieker",
+      "rating": 3,
+      "scryfallId": "ab1e52af-6746-4ec6-afbf-008594c874f8",
+      "effects": [
+        "Mill"
+      ]
     },
     "338c06ec-47b5-47e7-9fe1-39ff381b36a5": {
       "name": "Mindstab",
@@ -23845,6 +24053,14 @@
       ],
       "reviewedAt": "2026-09-08T09:58:28.5543931+00:00"
     },
+    "b1d70845-869b-45f7-b4bf-1549bac51d58": {
+      "name": "Nemesis of Reason",
+      "rating": 3,
+      "scryfallId": "105176cc-26b0-42a8-8913-5540f54656f7",
+      "effects": [
+        "Mill"
+      ]
+    },
     "fa1a5797-3076-48a4-b64b-ce3dfe2a3e7b": {
       "name": "Nessian Wilds Ravager",
       "rating": 3,
@@ -24536,6 +24752,15 @@
         "RemovePermanent"
       ]
     },
+    "d39b9f64-dc9b-413f-8d05-e21ef46d6756": {
+      "name": "Oblivion Sower",
+      "rating": 3,
+      "scryfallId": "22e07a4d-8096-4532-bb00-e6e66f1c6843",
+      "effects": [
+        "Ramp",
+        "Mill"
+      ]
+    },
     "6985c8a9-9299-461b-8bef-bd2b2c739c11": {
       "name": "Obosh, the Preypiercer",
       "rating": 3,
@@ -24912,6 +25137,15 @@
         "Filter"
       ],
       "reviewedAt": "2026-11-11T19:50:48.0617213+00:00"
+    },
+    "6052822d-47a2-4d69-a32d-40cdd600d7a9": {
+      "name": "Oona, Queen of the Fae",
+      "rating": 3,
+      "scryfallId": "24ae75f6-fb74-422c-93f6-a0be7f919e47",
+      "effects": [
+        "Tokens",
+        "Mill"
+      ]
     },
     "c1c5f9da-1396-4406-b803-b64f66b8e49d": {
       "name": "Ooze Spill",
@@ -25705,6 +25939,15 @@
       ],
       "reviewedAt": "2026-11-12T08:46:19.367904+00:00"
     },
+    "df9fe645-6f7b-44a0-ab69-b68cb7e525cd": {
+      "name": "Patient Rebuilding",
+      "rating": 3,
+      "scryfallId": "2256e07f-a35a-4393-9744-045564d5770b",
+      "effects": [
+        "CardAdvantage",
+        "Mill"
+      ]
+    },
     "47f8df80-abc9-4d46-8078-8fbc23430259": {
       "name": "Patron of the Arts",
       "rating": 3,
@@ -26045,6 +26288,14 @@
         "Protection"
       ],
       "reviewedAt": "2026-10-16T12:51:47.3494035+00:00"
+    },
+    "046ccc8a-ec0d-4dc5-b41d-5e8a6d86812a": {
+      "name": "Phenax, God of Deception",
+      "rating": 3,
+      "scryfallId": "8dfcb129-4665-40e4-b5cb-a79f3f40ae5c",
+      "effects": [
+        "Mill"
+      ]
     },
     "08f17ebc-c0fd-493f-84b3-e9250694543e": {
       "name": "Phial of Galadriel",
@@ -27202,6 +27453,14 @@
       ],
       "reviewedAt": "2026-09-04T14:15:42.5760267+00:00"
     },
+    "328b42f1-d679-4f9c-80e3-38fe3b965d10": {
+      "name": "Psychic Corrosion",
+      "rating": 4,
+      "scryfallId": "285d22fa-1623-463a-83c0-a9aa7c969ce2",
+      "effects": [
+        "Mill"
+      ]
+    },
     "e157ad1e-be35-47f3-92db-01799f8fb6a5": {
       "name": "Psychic Frog",
       "rating": 4,
@@ -27217,6 +27476,14 @@
       "scryfallId": "2b6e1d03-ad24-4bde-ab3c-28f94e776a4e",
       "effects": [
         "Discard"
+      ]
+    },
+    "5f928e54-3027-4f2f-9fef-d63b9ca416aa": {
+      "name": "Psychic Spiral",
+      "rating": 3,
+      "scryfallId": "59b09c16-f611-4c90-a990-e22bf46bd0e2",
+      "effects": [
+        "Mill"
       ]
     },
     "de5b995c-9691-4555-9070-66bcbc29f955": {
@@ -30348,6 +30615,14 @@
       "scryfallId": "609ac18c-ec58-4fa7-bbee-3912a69d0ec6",
       "effects": [],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
+    },
+    "c2cc67bf-59c5-4e06-93a3-dcaa1bf276ba": {
+      "name": "Sands of Delirium",
+      "rating": 4,
+      "scryfallId": "78c9d3bf-c858-42f4-bb61-3292f9a7141b",
+      "effects": [
+        "Mill"
+      ]
     },
     "f2a6dc8d-3c98-44ae-aff0-b838d7aee0b7": {
       "name": "Sandstalker Moloch",
@@ -33582,6 +33857,15 @@
       ],
       "reviewedAt": "2026-09-23T10:53:47.2976701+00:00"
     },
+    "158db438-52ba-4c30-b7bf-d1c4f76da917": {
+      "name": "Sphinx's Tutelage",
+      "rating": 4,
+      "scryfallId": "4d90c3b0-f958-4a15-94a1-9bf1b0a9ac2a",
+      "effects": [
+        "Filter",
+        "Mill"
+      ]
+    },
     "38eabfea-5ea5-4baa-8ad6-7a7cb00e1fed": {
       "name": "Spider Food",
       "rating": 3,
@@ -34114,6 +34398,14 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-11T19:58:57.3255944+00:00"
+    },
+    "99d42ae8-8cee-449b-812b-98a81a593077": {
+      "name": "Startled Awake // Persistent Nightmare",
+      "rating": 3,
+      "scryfallId": "e630fc56-a96f-4abf-be8d-f0f40d5a9edf",
+      "effects": [
+        "Mill"
+      ]
     },
     "5d46e85f-4a04-48b1-afe9-3a47678041d4": {
       "name": "Startled Relic Sloth",
@@ -35506,6 +35798,16 @@
       ],
       "reviewedAt": "2026-11-03T15:34:09.1483753+00:00"
     },
+    "fac42229-4f5f-4d04-85dd-5031d4e435aa": {
+      "name": "Sword of Body and Mind",
+      "rating": 5,
+      "scryfallId": "03cc5caf-b2d7-4211-a1a4-f0ad6e70e3f4",
+      "effects": [
+        "Tokens",
+        "Buff",
+        "Mill"
+      ]
+    },
     "d0901053-6de0-46d0-9ee3-8d40510236c1": {
       "name": "Sword of Feast and Famine",
       "rating": 4,
@@ -35840,6 +36142,14 @@
         "Counter"
       ],
       "reviewedAt": "2026-10-20T19:36:20.0555595+00:00"
+    },
+    "a3a26df4-a9d5-48f5-942f-76862bdcd146": {
+      "name": "Talent of the Telepath",
+      "rating": 4,
+      "scryfallId": "c5da13a1-8be2-4312-a660-f3e102c552b6",
+      "effects": [
+        "Mill"
+      ]
     },
     "a019e34d-00c4-4687-9d41-fe550bf1dbdc": {
       "name": "Talion, the Kindly Lord",
@@ -37439,6 +37749,15 @@
       ],
       "reviewedAt": "2026-09-23T13:37:05.1527822+00:00"
     },
+    "68b51d58-7566-4a26-8c31-8da32799bea7": {
+      "name": "Thief of Sanity",
+      "rating": 4,
+      "scryfallId": "307543ca-8e17-433f-9758-4c77da6c0870",
+      "effects": [
+        "CardAdvantage",
+        "Mill"
+      ]
+    },
     "84c0db59-255d-41af-a3d4-3f3548f1195f": {
       "name": "Thieves' Guild Enforcer",
       "rating": 3,
@@ -37594,6 +37913,14 @@
         "Mill"
       ],
       "reviewedAt": "2026-11-28T12:47:41.7068973+00:00"
+    },
+    "6702fcdb-0b06-4b17-966a-3c5e033c3341": {
+      "name": "Thought Dissector",
+      "rating": 3,
+      "scryfallId": "eba0e921-b81a-4803-8e1b-f7ae556c1e6f",
+      "effects": [
+        "Mill"
+      ]
     },
     "4bae4e34-fcf4-4aee-8da2-5b3ee41a595a": {
       "name": "Thought Erasure",
