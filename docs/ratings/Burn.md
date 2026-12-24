@@ -129,4 +129,60 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 
 | carte | voto | esempi |
 |---|---|---|
-| 5 mana, 5 danni a un avversario, stregoneria | 3 | Lava Axe, Burning Fields |
+| 5 mana, 5 danni a un avversario, anche in stregoneria | 3 | Lava Axe, Burning Fields, Unstable Footing |
+| danni a X a ogni avversario, e riprendi la vita che togli | 4 | Exsanguinate |
+| danni a X a un avversario, che scarta altrettante carte: oro | 4 | Rakdos's Return |
+| 1 mana, 3 danni, stregoneria; in nero, con un flashback da 6 mana, vale 1 | 3 / 1 | Lava Spike 3, Bump in the Night 1 |
+| 3 mana, 4 danni in istantaneo, con un bonus vero: torna in mano, oppure peschi tre carte e la rigiochi | 3 | Pulse of the Forge, Risk Factor |
+| 3 mana, 3 danni e due carte scartate: oro | 3 | Blightning |
+| 2 mana, istantaneo: previene un danno e lo rimanda a chi lo fa | 3 | Deflecting Palm |
+| 3 mana, 4 danni in istantaneo, senza un bonus vero | 1 | Flames of the Blood Hand |
+| 1-3 mana, fino a 3 danni o vite, e guadagni vita | 1 | Sovereign's Bite, Alms of the Vein, Taste of Blood |
+| conta le tue creature, o la loro forza, o quante ne macini | 1 | Essence Harvest, Gruesome Fate, Rite of Consumption, Liliana's Indignation |
+| ogni creatura si salva pagando vita, anche le tue | 1 | Killing Wave |
+| 5 mana, 2 danni a ogni avversario, che scarta due carte a caso: oro | 4 | Skull Rend |
+| 5 mana, 5 danni a ogni avversario in istantaneo: oro | 3 | Breath of Malfegor |
+| 4 mana, istantaneo: 10 danni a chi ha esattamente 10 vite | 4 | Hidetsugu's Second Rite |
+| 7 mana, 10 danni e guadagni 10 vite | 3 | Sorin's Vengeance |
+| danni e una terra base: la metti in campo a 4 mana, o scarti la carta per cercarla | 3 | Exploding Borders, Treacherous Terrain |
+| 4-7 mana, da 3 a 7 danni in stregoneria, senza un bonus vero | 1 | Quenchable Fire, Inferno Jet, Searing Flesh, Blood Tithe, Giant's Ire |
+| conta le carte in mano, gli artefatti o i colori dell'avversario | 1 | Sudden Impact, Gaze of Adamaro, Burden of Greed, Chaotic Backlash |
+| i danni li decide una carta a caso, o da indovinare | 1 | Cerebral Eruption, Friendly Fire, Ignite Memories, Mindblaze |
+
+## Creature per un turno solo
+
+| carte | voto | esempi |
+|---|---|---|
+| 3 mana: copia qualsiasi creatura, o ne prende una dal cimitero di un avversario, con rapidità | 3 | Heat Shimmer, Gruesome Encore |
+| 5 mana, istantaneo: una creatura dalla tua mano, con rapidità | 3 | Through the Breach |
+| copia solo le tue creature | 1 | Twinflame, Electroduplicate, Molten Duplication |
+| solo pedine per un attacco | 1 | Giantbaiting, Thatcher Revolt, Elemental Appeal, Feral Lightning |
+| dal tuo cimitero, solo leggendarie o pagando tutto il costo | 1 | Goryo's Vengeance, Postmortem Lunge |
+
+## Permanenti che fanno danni
+
+| carte | voto | esempi |
+|---|---|---|
+| 2 mana: gli avversari mettono in campo creature e artefatti tappati, e le tue magie possono togliere una vita | 4 | Blind Obedience |
+| 3 mana, oro: tutti pescano una carta in più, ma gli avversari prendono danni | 4 | Fevered Visions |
+| 1-2 mana, danni ripetuti agli avversari senza altro mana da pagare | 3 | Bloodchief Ascension, Impact Tremors, The Rack |
+| equipaggiamento da 3 mana: +2/+2, due protezioni, e danni per ogni carta in mano all'avversario | 3 | Sword of War and Peace |
+| 3 mana: una copia a turno di una creatura morta, pagando 3 | 3 | Mimic Vat |
+| 3 mana a livelli: una vita per ogni tua creatura che se ne va, poi potenzia la squadra e rigioca le creature dal cimitero | 3 | Ninja Teen |
+| 4 mana: ti dà il monarca, e chi ti attacca perde una vita per creatura | 3 | Marchesa's Decree |
+| 5 mana: a ogni turno 2 punti a ogni avversario, o una creatura dal cimitero in mano | 3 | Palace Siege |
+| planeswalker da 5 mana che fa un Demone 5/5 volante e resta in campo | 3 | Ob Nixilis of the Black Oath |
+| 7 mana: a ogni turno un avversario sacrifica una creatura o perde 5 vite | 3 | Cruel Reality |
+| artefatto da 4 mana, danni a ogni turno: 2 a chi non ha tre o quattro carte in mano, oppure 2, un segnalino veleno e sei carte macinate pagando 4 | 3 | Skullcage, Decimator Web |
+| 4 mana: legame vitale alla squadra, e pagando altri 4 una creatura dal cimitero per un turno | 2 | Whip of Erebos |
+| planeswalker da 3-5 mana, che vuole un certo mazzo o fa poco a ogni turno; quasi tutti in due colori | 1 | Saheeli Rai, Saheeli, the Gifted, Tezzeret, Agent of Bolas, Sarkhan the Mad, Liliana, the Necromancer |
+| vuole un mazzo di scarto, o avversari con la mano quasi vuota | 1 | Liliana's Caress, Shrieking Affliction |
+| da solo non fa niente: conta le creature tappate, o quelle che lanci | 1 | Throne of the God-Pharaoh, Bontu's Monument |
+| un danno a turno a un giocatore, anche pagando | 1 | Curse of the Pierced Heart, Scepter of Empires, Razortip Whip |
+| terra con uno o due danni | 1 | Leechridden Swamp, Ramunap Ruins, Stensia Bloodhall, Sunscorched Desert |
+| aura che toglie vita ogni turno, o quando la creatura muore | 1 | Soul Bleed, Lust for War, Dying Wish |
+| equipaggiamento che costa 3 o più da equipaggiare | 1 | Quietus Spike, Mage Slayer, Surestrike Trident |
+| fa danni anche a te e al socio | 1 | Burning Earth, Spiteful Visions, Havoc Festival, Curse of Wizardry |
+| da 4 mana in su, un danno alla volta o solo quando succede altro | 1 | Curse of Thirst, Polluted Bonds, Sanguine Bond, Blood Reckoning |
+| 6-7 mana: scambia le vite, o danni che non sai prima quanti saranno | 1 | Soul Conduit, Axis of Mortality, Baneful Omen, Price of Knowledge |
+| copia creature per un turno, ma vuole già quelle giuste | 1 | Splinter Twin, Flameshadow Conjuring |

@@ -43,6 +43,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, che più avanti distrugge una creatura con forza 3 o meno | 3 | Silumgar Assassin |
 | 2 mana {B}{B}, che pagando 3 fa sacrificare una creatura a un solo giocatore | 1 | Gatekeeper of Malakir |
 | 1 mana, un solo -1/-1 all'ingresso, alla morte o sacrificandola | 1 | Fourth Bridge Prowler, Festering Mummy, Fume Spitter |
+| 1 mana ibrido, {B/G}: mana dalle terre nei cimiteri, o 2 vite a ogni avversario | 4 | Deathrite Shaman |
+| 1 mana, ogni tua magia può togliere una vita a ogni avversario pagando un mana | 3 | Thrull Parasite |
+| 1 mana, toglie una vita quando attacca, sacrificandola o pagando | 1 | Pulse Tracker, Vicious Conquistador, Mardu Shadowspear, Vampire Neonate, Bile Urchin |
+| 1 mana, tocco letale; più avanti girarla toglie 2 vite | 1 | Ruthless Ripper |
 
 ### 3 e 4 mana
 
@@ -216,6 +220,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, 1/2 con attacco improvviso e rapidità che si scambia in carta e Tesoro | 3 | Reckless Lackey, Masked Meower |
 | 1 mana, rimozione ripetibile dal cimitero | 3 | Grim Lavamancer |
 | 1 mana, solo gli avversari, 2 danni a turno per {1} | 3 | Blisterspit Gremlin |
+| 1 mana, 4/3, a meno che un avversario scelga di prendere 4 danni | 3 | Vexing Devil |
+| 1 mana, 2/2 che più avanti attacca subito e torna in mano | 3 | Zurgo Bellstriker |
+| costo X, travolgente con rapidità, per un attacco solo | 3 | Lightning Serpent |
+| 1 mana, un danno a turno a un giocatore, o un 1/1 che cresce pagando | 1 | Goblin Fireslinger, Glitterfang, Lightning Berserker |
 | 1 mana, "ogni giocatore" colpisce anche la tua squadra | 1 | Spear Spewer |
 | 1 mana, 2/1 senza abilità | 1 | Defense Force Aggressor, Warship Scout |
 | 2 mana, 2/2 con rapidità senza altro o con un bonus raro | 1 | Prompto Argentum, Reckless Pyrosurfer |
