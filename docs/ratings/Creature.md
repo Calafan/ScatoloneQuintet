@@ -120,11 +120,16 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, trivincolo {W}{W}{W}: "troppo pesante" | 1 | Healer's Flock |
 | 4 mana, 4/4 con un bel potere: "essere un 4/5 più un 2/2" | 4 | Basri's Lieutenant |
 | 4 mana, 4/4 volante senza altro | 3 | Archon of the Wild Rose |
+| 4 mana, 3/5 volante che fa pagare chi attacca, trivincolo {W}{W}{W} | 3 | Archangel of Tithes |
+| 4 mana, 3/3 volante: che cresce e tappa attaccando 3, che esilia una creatura pagando 2 | 3 / 2 | Aetherstorm Roc 3, Angel of Condemnation 2 |
+| 4 mana, ferma due creature per un turno quando entra | 3 | Azorius Justiciar |
+| 4 mana, 3/6 indistruttibile che si muove solo con tre compagne, e le crea pagando | 4 | Oketra the True |
 | 4 mana, 4/4 con un motore che chiede sinergia | 2 | Emiel the Blessed, Mondrak, Glory Dominus |
 | 4 mana, secondo corpo solo alla morte | 1 | Syndicate Messenger, Museum Nightwatch, Wanted Griffin |
 | 4 mana, kicker bicolore che vale una rimozione su un 3/4 volante con legame vitale | 4 | Archangel of Wrath |
 | 3 mana, 3/3 che esilia un attaccante senza pagare | 4 | Stalking Leonin |
 | 3 mana, esilia una creatura finché resta in campo | 3 / 2 | Banisher Priest 3, Fairgrounds Warden 3, Fiend Hunter 2 |
+| 3 mana, quando entra ferma una creatura per un turno intero | 3 | Kor Hookmaster |
 | 4 mana, esilia una creatura e ti dà il monarca | 5 | Palace Jailer |
 | 4 mana, esilia una creatura finché resta in campo, su un 1/1 | 1 | Bishop of Binding |
 
@@ -171,10 +176,15 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 3/5 lampo che congela se stesso: "un 3/5 lampo tiene il 4" | 4 | Dragon Turtle |
 | 3 mana, tassa di {1}: "spesso quel mana non c'è" | 3 | Rishadan Cutpurse |
 | 3 mana, pescata solo alla morte | 1 | Ithilien Kingfisher, Exultant Cultist, Trove Tracker |
+| 3 mana, quando entra ferma una creatura per un turno intero | 3 | Rowdy Snowballers, Frost Lynx, Watertrap Weaver |
+| la stessa che tappa soltanto, su un corpo piccolo, o che entra tappata | 1 | Pestermite, Deceiver Exarch, Stitched Mangler |
+| 3 mana, 5/5 volante indistruttibile che si muove solo con sette carte in mano, e pesca pagando | 3 | Kefnet the Mindful |
 | 4 mana, Clone con un bonus piccolo | 3 | Undercover Operative |
 | 4 mana, clone con disturb o lampo, con volare | 4 | Mirrorhall Mimic // Ghastly Mimicry, Malleable Impostor |
 | 4 mana, copia con blocco dell'originale | 4 | Wall of Stolen Identity |
 | 4 mana, 3/5 e 3/4 volanti: "sono peggio" di un 4/4 volante | 1 | Tekuthal, Inquiry Dominus, Zephyr Singer |
+| 4 mana, 3/3 volante che ferma una creatura finché resta in campo | 4 | Dungeon Geists |
+| 4 mana, 3/3 volante che ferma una creatura solo con le tue magie, o se hai altri Pirati | 1 | Niblis of Frost, Dreamcaller Siren |
 
 ### 5 mana e più
 
@@ -224,6 +234,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, artillery con costo elevato | 1 | Goblin Artillery, Orcish Artillery |
 | 4 mana, "essere monovincolato è un potere" | 4 | Thundermane Dragon, Manaform Hellkite |
 | 4 mana, 4/4 con rapidità, monovincolato senza altro | 3 | Wartime Protestors |
+| 4 mana, 5/4 con rapidità, indistruttibile, che si muove solo con al massimo una carta in mano | 4 | Hazoret the Fervent |
 | 4 mana, 4/4 volante bivincolato {R}{R} senza poteri veri | 2 | Everquill Phoenix, Hulkling, Young Avenger |
 | 4 mana, amplificatore che funziona anche sul socio | 4 | Sawhorn Nemesis |
 | 4 mana, 2 danni istantanei: come il burn a 2 mana | 3 | Twinshot Sniper |
@@ -336,6 +347,8 @@ bicolore, da valutare però caso per caso".
 | 2 mana, il corpo conta nei motori: "quasi un 3/3" | 3 | Black Panther, Wakandan King |
 | 3 mana, monovincolato e indistruttibile: "quasi sempre meglio di hexproof" | 4 | Spider-Man, To the Rescue |
 | 3 mana, volante 3/3 con un potere vero | 3 | Linvala, Shield of Sea Gate |
+| 3 mana, volante che ferma un permanente quando entra | 3 | Lyev Skyknight |
+| 3 mana, tappa o stappa una creatura, anche con lampo o a ogni colpo | 1 | Bounding Krasis, Derevi, Empyrial Tactician |
 | 3 mana, "piccolo e non evasivo" | 1 | Mistmeadow Vanisher |
 | 3 mana, tricolore: funziona anche sul socio | 3 | Squall, Gunblade Duelist |
 | 3 mana, sacrifica creature per danni e carte | 3 | Lyzolda, the Blood Witch |
