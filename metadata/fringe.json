@@ -14843,6 +14843,7 @@
       "rating": 1,
       "scryfallId": "cdaab44c-4ce1-43fb-915c-c687fe8559ce",
       "effects": [
+        "Tokens",
         "Wipe"
       ]
     },
@@ -26573,8 +26574,7 @@
       "rating": 1,
       "scryfallId": "bee9b696-5203-4235-9bdd-f2a389d69813",
       "effects": [
-        "Buff",
-        "Steal"
+        "Buff"
       ]
     },
     "be9bee08-ac04-42bc-93be-5a77482a7690": {
@@ -66436,9 +66436,7 @@
       "name": "Identity Thief",
       "rating": 1,
       "scryfallId": "9865100f-dddc-407e-a379-2c285475ec89",
-      "effects": [
-        "Removal"
-      ]
+      "effects": []
     },
     "6b946317-8a66-41b7-b902-308784d69b90": {
       "name": "Idol of Endurance",
@@ -83070,9 +83068,7 @@
       "name": "Mana Skimmer",
       "rating": 1,
       "scryfallId": "8a39ed44-bc0c-40e2-ba53-cd586c2d5877",
-      "effects": [
-        "Pacify"
-      ]
+      "effects": []
     },
     "8e082c95-cdc4-4f29-9915-05f83298f14d": {
       "name": "Mana Vapors",
@@ -90383,7 +90379,8 @@
       "rating": 1,
       "scryfallId": "10482209-19b1-4941-9133-f2764eeba092",
       "effects": [
-        "Discard"
+        "Discard",
+        "CardAdvantage"
       ]
     },
     "0b65dc8d-a8bf-4fa1-a44e-6a3782d18c0f": {
@@ -90955,8 +90952,6 @@
       "rating": 1,
       "scryfallId": "16e92409-d301-49f5-a8a9-acd531a928d4",
       "effects": [
-        "Removal",
-        "Protection",
         "Pacify"
       ]
     },
@@ -96492,6 +96487,7 @@
       "scryfallId": "efb74ccc-5ae5-4437-a0b4-c621ab4c2257",
       "effects": [
         "Removal",
+        "Buff",
         "Burn"
       ]
     },
@@ -111658,6 +111654,7 @@
       "rating": 1,
       "scryfallId": "4f9a8e87-3b8b-4dbf-9c1e-0a3290a33a0b",
       "effects": [
+        "Tokens",
         "Wipe"
       ]
     },
@@ -114267,6 +114264,7 @@
       "rating": 1,
       "scryfallId": "f9ae6f63-d1b2-4bf9-a423-ed6fbb540d4b",
       "effects": [
+        "Tokens",
         "Pacify"
       ]
     },

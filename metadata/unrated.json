@@ -7245,6 +7245,7 @@
       "rating": 0,
       "scryfallId": "c1df2411-0b0d-4b93-bf30-a22487b3c6ef",
       "effects": [
+        "Tokens",
         "CardAdvantage"
       ]
     },
@@ -8666,7 +8667,9 @@
       "name": "Curse of Opulence",
       "rating": 0,
       "scryfallId": "e23db9d3-d11f-4b2c-8349-687bc0e9d4c2",
-      "effects": []
+      "effects": [
+        "ManaFixing"
+      ]
     },
     "69ea4ce2-f749-4d5b-a392-efcfdce14a30": {
       "name": "Curse of Predation",
@@ -11630,6 +11633,7 @@
       "rating": 0,
       "scryfallId": "dadc77d8-ef1c-431d-8716-9583f4fad33f",
       "effects": [
+        "Tokens",
         "Buff"
       ]
     },
@@ -12358,7 +12362,9 @@
       "name": "Encircling Fissure",
       "rating": 0,
       "scryfallId": "575da7cb-6715-43df-a7b4-a4ca00216a1d",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "bc0fc535-357a-4d83-8d64-34337222cc4b": {
       "name": "Enclave Cryptologist",
@@ -13956,7 +13962,10 @@
       "name": "Fiend of the Shadows",
       "rating": 0,
       "scryfallId": "38167118-f5b3-4e07-8060-b170b49cff9e",
-      "effects": []
+      "effects": [
+        "Discard",
+        "CardAdvantage"
+      ]
     },
     "3eb02993-b2fc-4185-aa67-08c8f133ce42": {
       "name": "Fiendslayer Paladin",
@@ -29550,7 +29559,9 @@
       "name": "Ondu Rising",
       "rating": 0,
       "scryfallId": "07cb9f87-7ba4-408c-952d-fc9a7611df42",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "9203bee0-718a-4ede-9556-5521417c4080": {
       "name": "One With the Wind",
@@ -29831,14 +29842,17 @@
       "name": "Ordeal of Heliod",
       "rating": 0,
       "scryfallId": "77e85180-f3c9-4b03-9c25-223599b937ad",
-      "effects": []
+      "effects": [
+        "Buff"
+      ]
     },
     "5fff2bf4-9e26-4815-9bf6-672ed7e55b96": {
       "name": "Ordeal of Nylea",
       "rating": 0,
       "scryfallId": "e5c48950-c246-47ad-94e1-bf42a62c2fe7",
       "effects": [
-        "Ramp"
+        "Ramp",
+        "Buff"
       ]
     },
     "38e7be61-944e-46f2-be76-fde8b0c19905": {
@@ -29846,7 +29860,8 @@
       "rating": 0,
       "scryfallId": "fa764244-c5d5-4f27-9c56-866566a1404a",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "Buff"
       ]
     },
     "02abe85a-c603-4963-aba4-524cc80847ea": {
@@ -30499,7 +30514,9 @@
       "name": "Part the Waterveil",
       "rating": 0,
       "scryfallId": "83fe992f-0441-42be-89f9-2387b4bc24ce",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "9a2bc266-4076-4923-b201-5898b18cbad9": {
       "name": "Passwall Adept",
@@ -42098,7 +42115,9 @@
       "name": "Tariel, Reckoner of Souls",
       "rating": 0,
       "scryfallId": "c09448cf-70c9-494d-90e2-63a958b49bcd",
-      "effects": []
+      "effects": [
+        "Reanimate"
+      ]
     },
     "45900b2f-f6a9-4c42-9642-008f3c1cf6dd": {
       "name": "Tarmogoyf",

@@ -2422,9 +2422,7 @@
       "name": "Azra Bladeseeker",
       "rating": 3,
       "scryfallId": "dc5ade73-12bc-46da-8dd4-3d4468858934",
-      "effects": [
-        "Discard"
-      ]
+      "effects": []
     },
     "7c9e351d-2e6c-4050-9c3d-b15bb9255a4d": {
       "name": "Azula, Cunning Usurper",
@@ -21594,7 +21592,6 @@
       "rating": 4,
       "scryfallId": "d568323c-b631-48b6-b6da-4dc29d330a12",
       "effects": [
-        "Removal",
         "Protection",
         "Pacify"
       ]
@@ -26431,7 +26428,8 @@
       "rating": 3,
       "scryfallId": "e4e6ca71-ba17-4a16-a331-b787363874e2",
       "effects": [
-        "Bounce"
+        "Bounce",
+        "Protection"
       ]
     },
     "88600bd4-4dcc-4788-bba4-78b6cf5ad8f8": {
@@ -27070,6 +27068,7 @@
       "rating": 3,
       "scryfallId": "5f34f930-a7c6-400d-b6e8-b9908e0f0404",
       "effects": [
+        "Tokens",
         "Wipe"
       ]
     },
@@ -31339,6 +31338,7 @@
       "rating": 3,
       "scryfallId": "d73ad49f-fe15-4fe5-9731-fd71d31c1e7f",
       "effects": [
+        "Tokens",
         "Counter"
       ]
     },
@@ -42093,7 +42093,6 @@
       "rating": 3,
       "scryfallId": "76554c65-edea-48b0-b3a5-483dfe80eaac",
       "effects": [
-        "Removal",
         "Protection",
         "Pacify"
       ]
