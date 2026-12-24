@@ -14,8 +14,15 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 
 | carte | voto | esempi |
 |---|---|---|
+| 1 mana, qualunque carta non terra | 5 | Thoughtseize |
+| 1 mana, con un limite sul costo o sul tipo | 3 | Inquisition of Kozilek, Despise, Divest, Appetite for Brains |
+| 1 mana, solo creature o solo artefatti | 1 | Harsh Scrutiny, Shattered Dreams |
+| 2 mana, quasi qualunque carta | 3 | Thought Erasure, Lay Bare the Heart, Transgress the Mind |
+| la stessa a 3 mana | 1 | Dark Inquiry, Night Terrors, Never Happened |
+| nomini una carta e la cerchi ovunque | 1 | Dispossess, Infinite Obliteration, Lost Legacy, Unmoored Ego |
 | due modi utili | 3 | Dread Fugue |
 | bonus vero, ma quattro simboli {U/B} sono difficili da pagare | 2 | Covetous Urge |
+| 5 mana, esili una carta dalla mano o dal cimitero e la lanci tu | 3 | Psychic Intrusion |
 | due carte a un giocatore, e le scegli tu: meglio di Tourach's Canticle | 3 | Extortion |
 
 ## Magie a caso o cieche (sceglie lui)
@@ -23,27 +30,57 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | carte | voto | esempi |
 |---|---|---|
 | a 1-2 mana, a caso o tutta la mano: "lo scarto a caso è forte" | 5 | Hymn to Tourach, Mind Twist |
+| X carte a caso, come Mind Twist ma con {B}{B} | 4 | Mind Shatter |
+| X volte, ogni avversario perde 3 vite, sacrifica o scarta | 5 | Torment of Hailfire |
+| ogni avversario scarta una carta, a 1 mana, con un danno a testa | 4 | Vicious Rumors |
+| una carta cieca a 1 mana, che si rigioca dal cimitero scartando una terra | 2 | Raven's Crime |
 | una carta a 1-2 mana, cieca: "non vale anche se instant" | 1 | Funeral Charm, Ruthless Negotiation |
-| due carte a 3 mana, anche con un bonus piccolo | 2 | Mind Rot, Deception, Mind Rake, Go Blank |
+| due carte a 3 mana, anche con un bonus piccolo | 2 | Mind Rot, Deception, Mind Rake, Go Blank, Waking Nightmare, Consult the Necrosages |
 | due carte a un giocatore a 4 mana, ma una a caso | 2 | Tourach's Canticle |
 
 ## Magie a 4 o più mana
 
 | carte | voto | esempi |
 |---|---|---|
-| 2-3 carte a un giocatore a 4-5 mana | 2 | Persecute, Skull Raid |
+| tre carte a un giocatore: a 5 mana, o a 1 mana con quattro turni di attesa | 3 | Three Tragedies, Mindstab |
+| due carte a ogni avversario, con uno sconto dal cimitero | 3 | Tasigur's Cruelty |
+| 5 mana, due volte: due carte, una creatura o 5 vite | 3 | Remorseless Punishment |
+| due carte a un giocatore, e l'altra metà riprende una carta dal cimitero | 3 | Down // Dirty |
+| 2-3 carte a un giocatore a 4-5 mana | 2 | Persecute, Skull Raid, Noggin Whack |
+| quattro carte o tutta la mano, a 6 mana | 2 | Haunting Hymn, Identity Crisis |
+| due carte a un giocatore a 4 mana, con un bonus piccolo | 1 | Mental Agony, Fill with Fright, Purge the Profane |
+| nomini una carta e la cerchi ovunque | 1 | Cranial Extraction, Memoricide, Slaughter Games |
 
 ## Wheel: ognuno scarta la mano e ne pesca una nuova
 
 | carte | voto | esempi |
 |---|---|---|
 | il wheel classico | 5 | Timetwister, Wheel of Fortune |
-| wheel più caro o con uno svantaggio | 3 | Windfall, Echo of Eons, Diminishing Returns |
+| wheel più caro o con uno svantaggio | 3 | Windfall, Echo of Eons, Day's Undoing |
+| wheel a 6 mana, che il socio può pagare quasi tutto | 3 | Game Plan |
+| wheel a 5 mana | 2 | Reforge the Soul, Time Reversal |
+| wheel che arriva quattro turni dopo, o che ti ridà solo le carte che avevi | 1 | Wheel of Fate, Dark Deal, Molten Psyche |
+| wheel che esilia dieci carte del tuo mazzo: "macina 10 è un problema su di te" | 1 | Diminishing Returns |
 
 ## Creature
 
 | carte | voto | esempi |
 |---|---|---|
+| quando entra, ogni avversario scarta una carta | 4 | Burglar Rat, Liliana's Specter |
+| 2 mana, tiene in esilio una carta della mano finché resta in campo: su un volante 4, su un corpo di terra 3 | 4 / 3 | Kitesail Freebooter 4, Mesmeric Fiend 3, Brain Maggot 3, Tidehollow Sculler 3 |
+| 3 mana, esilia dalla mano solo certe carte: su un 3/1 difficile da bloccare 3, su un 2/1 in due colori 1 | 3 / 1 | Lifebane Zombie 3, Sin Collector 1 |
+| una carta rimessa in cima al mazzo | 2 | Chittering Rats |
+| uno scarto a turno pagando, su un corpo da 2 mana | 3 | Nezumi Shortfang |
+| 3 mana, fa scartare quando colpisce, con un bonus: peschi, giochi la sua carta, o torna più grande | 3 | Dimir Cutpurse, Kheru Mind-Eater, Dreamstealer |
+| fa scartare quando colpisce, senza altro | 2 / 1 | Riptide Pilferer 2, Needle Specter 1 |
+| una carta cieca a un avversario solo, quando entra | 1 | Shrieking Grotesque, Thieving Sprite, Bloodhusk Ritualist |
+| un wheel su un corpo, dal turno dopo: si ripete 2, si sacrifica 1 | 2 / 1 | Jace's Archivist 2, Magus of the Wheel 1 |
+| 6 mana, 6/4: alla fine di ogni turno tutti scartano la mano | 4 | Sire of Insanity |
+| 4-5 mana, corpo da 4 di forza che toglie una carta a ogni turno o a ogni colpo, e lascia una pedina o non si blocca | 3 | Nath of the Gilt-Leaf, Liliana's Reaver, Ghastlord of Fugue |
+| quando arriva scegli tu la carta, con un secondo modo o una seconda carta | 3 | Entomber Exarch, Distended Mindbender |
+| 6 mana, volante grosso: scarto solo se colpisce, o un wheel dal cimitero | 2 | Scythe Specter, Runehorn Hellkite |
+| 4-5 mana che vuole mana incolore | 1 | Thought-Knot Seer, Reality Smasher |
+| 4-5 mana, uno o due scarti ciechi su un corpo piccolo | 1 | Fell Specter, Blizzard Specter, Okiba-Gang Shinobi |
 | creatura costosa che fa scartare: "costa troppo, l'altro può costare meno" | 1 | Dream Seizer |
 
 ## Permanenti non creatura
@@ -52,5 +89,10 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 |---|---|---|
 | fa scartare a ogni avversario, almeno quanto la creatura Burglar Rat | 4 | Hopeless Nightmare |
 | fa scartare a ogni avversario, almeno quanto la magia Toll of the Invasion | 3 | Elspeth's Nightmare |
+| equipaggiamento: a ogni colpo una carta in meno a lui e tutte le tue terre stappate | 4 | Sword of Feast and Famine |
+| planeswalker che fa scartare e in più pesca o cerca una carta | 3 | Kaya, Ghost Assassin, Liliana Vess |
+| 4 mana, colpisce un avversario a ogni turno senza pagare altro | 3 | Honden of Night's Reach, Torment of Scarabs |
+| 3 mana e due colori, peschi e ogni avversario scarta; 5 mana, tassa su ogni magia degli avversari | 2 | Disinformation Campaign, Painful Quandary |
+| uno scarto a turno pagando, colpendo o attaccando, o che tocca anche te | 1 | Scepter of Fugue, Specter's Shroud, Raiders' Wake, Creeping Dread |
 | "each opponent" a 1 mana senza altri effetti: "non ha altri effetti" | 1 | Tinybones Joins Up |
 | aura da mettere su una creatura avversaria: "ci dev'essere anche un target" | 1 | Cracked Skull |
