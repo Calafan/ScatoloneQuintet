@@ -20529,9 +20529,7 @@
       "name": "Cathedral Membrane",
       "rating": 1,
       "scryfallId": "07592731-68be-4218-bb2c-c2523c5a27f1",
-      "effects": [
-        "Removal"
-      ],
+      "effects": [],
       "reviewedAt": "2026-12-24T11:29:10.7405972+00:00"
     },
     "1050f029-60d4-4769-b39f-9100c949a822": {
@@ -21835,7 +21833,6 @@
       "rating": 1,
       "scryfallId": "5f13b6a7-fa62-4d94-a56c-f2e64c8c1666",
       "effects": [
-        "Removal",
         "Wipe",
         "Burn",
         "Tutor"
@@ -74527,7 +74524,8 @@
       "rating": 1,
       "scryfallId": "ff5987ab-570a-426c-ae4a-a270fac6b346",
       "effects": [
-        "Removal"
+        "Removal",
+        "ManaFixing"
       ],
       "reviewedAt": "2026-12-24T11:25:06.7957234+00:00"
     },
@@ -111747,7 +111745,8 @@
       "rating": 1,
       "scryfallId": "20afe614-a367-461a-a67b-02d5ed634cc5",
       "effects": [
-        "Bounce"
+        "Bounce",
+        "Protection"
       ],
       "reviewedAt": "2026-12-24T11:18:09.0888551+00:00"
     },
@@ -131501,9 +131500,7 @@
       "name": "Stensia Innkeeper",
       "rating": 1,
       "scryfallId": "ee40c471-70c8-4171-a214-ce932c4c7e2e",
-      "effects": [
-        "Pacify"
-      ],
+      "effects": [],
       "reviewedAt": "2026-12-24T11:16:52.1629634+00:00"
     },
     "48b43d53-9a8a-47a2-8610-a54d276d7be7": {
