@@ -114,7 +114,7 @@ Rimozioni attaccate a un permanente che resta in campo o che si sacrifica.
 | gli equipaggiamenti di riferimento | 5 | Umezawa's Jitte, Sword of Fire and Ice |
 | 5 mana, 3 danni subito e a ogni attacco, su un veicolo 6/5 volante | 4 | Skysovereign, Consul Flagship |
 | esilia qualsiasi creatura, senza colore, 5 mana divisi in due volte | 3 | Brittle Effigy |
-| cresce da sola e poi colpisce qualsiasi bersaglio | 3 | Shrine of Burning Rage |
+| cresce da sola e poi colpisce qualsiasi bersaglio | 1 | Shrine of Burning Rage |
 | 1 danno ogni turno per {1}, e chi lo riceve crea una pedina 1/1 | 3 | Acorn Catapult |
 | 3 mana, un effetto continuo o più usi a scelta, con la rimozione in più | 3 | Bow of Nylea, Spear of Heliod |
 | 3 mana in tutto, distrugge una creatura non nera, ma si vede arrivare | 2 | Executioner's Capsule, Seal of Doom |

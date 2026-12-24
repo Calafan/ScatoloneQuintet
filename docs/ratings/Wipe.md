@@ -116,7 +116,7 @@ pedine, e vale più di uno che parte da 1. Tra i permanenti, l'odio di un tipo o
 | permanente che toglie solo le pedine | 1 | Illness in the Ranks, Virulent Plague |
 | creatura che spazza entrando o morendo: "l'entrata di una creatura non vale un istantaneo" | 3 / 2 / 1 | Zenos yae Galvus 3, Night Incarnate 3, Bane of the Living 2, Night Clubber 1 |
 | creatura forte già da sola, e la spazzata è un di più | 5 / 4 | Archangel Avacyn 5, Thundermaw Hellkite 4 |
-| creatura da 2-4 mana che cresce, e più avanti spazza | 3 | Ashling the Pilgrim, Thing in the Ice, Lord of Shatterskull Pass |
+| creatura da 2-4 mana che cresce, e più avanti spazza | 3 | Ashling the Pilgrim, Thing in the Ice |
 | creatura che spazza pagando ancora, con una condizione, o anche le vostre creature | 1 | Magus of the Balance, Harbinger of the Hunt, Kagemaro, First to Suffer, Cataclysmic Gearhulk |
 | creatura da 6 o più mana che spazza un lato solo | 5 / 4 | Massacre Wurm 5, Elesh Norn, Grand Cenobite 4 |
 | creatura da 6 o più mana che toglie qualcosa entrando, o a ogni turno | 3 | Demon of Dark Schemes, Sunblast Angel, Cloudthresher, Defiler of Souls, Silumgar, the Drifting Death |
