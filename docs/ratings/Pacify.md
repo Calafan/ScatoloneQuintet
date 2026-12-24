@@ -51,6 +51,7 @@ per tutte le carte sono nel [README](README.md).
 | le aure "Arrest" a 3 mana | 1 | Arrest, Intercessor's Arrest, Nahiri's Binding, Prison Sentence |
 | la stessa, ma si sposta su ogni nuova creatura avversaria | 2 | Prison Term |
 | Pacifism, o non stappa, a 3 mana | 1 | Bound in Silence, Pillory of the Sleepless, Encrust |
+| qualunque aura che ferma, a 4 o più mana, anche con un bonus | 1 | Faith's Fetters, Suppression Bonds, Capture Sphere, Eternity Snare |
 | entra tappando e non stappa, 3 mana con UU | 1 | Claustrophobia |
 
 ## Altri permanenti
@@ -58,7 +59,10 @@ per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | tappa una creatura ogni turno: "Icy è versatile, Ring of Gix costa troppo, Icebind Pillar non tappa terre e costa mana colorato" | 4 / 3 / 2 / 1 | Icy Manipulator 4, Icebind Pillar 3, Pacification Array 3, Scepter of Dominance 3, Trip Noose 2, Staff of Domination 2, Ring of Gix 1, Edifice of Authority 1 |
-| chi ti attacca deve pagare | 2 | Propaganda, Ghostly Prison |
+| ferma una creatura a ogni turno senza pagare | 4 / 3 | Citadel Siege 4, Martial Law 3 |
+| tappa usando le tue creature | 3 / 2 | Opposition 3, Glare of Subdual 2 |
+| chi ti attacca deve pagare | 2 / 1 | Propaganda 2, Ghostly Prison 2, Sphere of Safety 1 |
+| planeswalker che ferma una o due creature a turno, e dà carte | 4 / 3 | Will Kenrith 4, Dovin Baan 3, Kiora, the Crashing Wave 3, Tamiyo, the Moon Sage 3 |
 | blocca tutti i giocatori: i simmetrici valgono 1 | 1 | Sands of Time, Mudslide |
 | l'eccezione: "bomba, permette di recuperare o in casi particolari con incantesimi o planeswalker ti permette di vincere" | 4 | Stasis |
 | protezione da un colore scelto: "non avere vincolo di colore è un potere" | 2 / 1 | Forcefield 2, Circle of Protection: Red 1 |

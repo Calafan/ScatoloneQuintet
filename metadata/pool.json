@@ -6186,6 +6186,15 @@
       ],
       "reviewedAt": "2026-10-10T19:04:11.8763212+00:00"
     },
+    "40f66e21-5b60-4e42-927d-65397e7ad544": {
+      "name": "Citadel Siege",
+      "rating": 4,
+      "scryfallId": "239c373a-465c-4cda-9895-624871d8606e",
+      "effects": [
+        "Buff",
+        "Pacify"
+      ]
+    },
     "f25351e3-539b-4bbc-b92d-6480acf4d722": {
       "name": "City of Brass",
       "rating": 4,
@@ -9770,6 +9779,15 @@
         "Redirect"
       ],
       "reviewedAt": "2026-12-20T17:43:19.1017058+00:00"
+    },
+    "5b33bfbf-e4e1-43de-9c96-ccdc2916510a": {
+      "name": "Dovin Baan",
+      "rating": 3,
+      "scryfallId": "2344e710-4570-41b6-af84-a3e7d784003a",
+      "effects": [
+        "CardAdvantage",
+        "Pacify"
+      ]
     },
     "1b388371-f9ef-45b4-82a3-ca20a8cd7807": {
       "name": "Dovin's Veto",
@@ -18438,6 +18456,18 @@
         "CardAdvantage"
       ]
     },
+    "594f6881-c059-46f8-aa4e-7151d502de73": {
+      "name": "Jace, Vryn's Prodigy // Jace, Telepath Unbound",
+      "rating": 4,
+      "scryfallId": "02d6d693-f1f3-4317-bcc0-c21fa8490d38",
+      "effects": [
+        "CardAdvantage",
+        "Filter",
+        "Pacify",
+        "Mill",
+        "Regrowth"
+      ]
+    },
     "5277a68e-1ceb-4b40-8e10-3d0564f5d7be": {
       "name": "Jace, Wielder of Mysteries",
       "rating": 3,
@@ -19358,6 +19388,17 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-11T20:15:27.5748885+00:00"
+    },
+    "58cc2097-f4b4-4695-9076-78666050cdb6": {
+      "name": "Kiora, the Crashing Wave",
+      "rating": 3,
+      "scryfallId": "f77ac7fa-718d-425f-a0aa-2f8e2bfc0950",
+      "effects": [
+        "Tokens",
+        "Ramp",
+        "CardAdvantage",
+        "Pacify"
+      ]
     },
     "5d748bce-dff8-46fa-a3d1-633863b7bbff": {
       "name": "Kiora, the Rising Tide",
@@ -21617,6 +21658,14 @@
         "Wipe"
       ]
     },
+    "dfcf9f38-eb26-4033-b7c0-45ed29417aa5": {
+      "name": "Martial Law",
+      "rating": 3,
+      "scryfallId": "21078b6f-a39d-4ec8-879e-ad10d97c3ff6",
+      "effects": [
+        "Pacify"
+      ]
+    },
     "eb03f6c1-c94f-4f09-b2e9-a55ce5533653": {
       "name": "Marwyn, the Preserver",
       "rating": 3,
@@ -21862,6 +21911,14 @@
         "Redirect"
       ],
       "reviewedAt": "2026-10-08T11:10:11.0255944+00:00"
+    },
+    "f712aed5-d6e0-45d3-ae20-518b765ce9da": {
+      "name": "Merfolk Trickster",
+      "rating": 3,
+      "scryfallId": "359b2f2b-7b58-47b6-b00c-8616f981e3a3",
+      "effects": [
+        "Pacify"
+      ]
     },
     "be8b9bef-a98d-40a8-bedd-d78f1f08f93b": {
       "name": "Merfolk Windrobber",
@@ -35439,6 +35496,16 @@
       ],
       "reviewedAt": "2026-10-23T09:20:05.9197795+00:00"
     },
+    "9cf99129-f51a-4418-a8cc-8ca2992b17fa": {
+      "name": "Tamiyo, Field Researcher",
+      "rating": 3,
+      "scryfallId": "9f9aced7-9ae9-432f-b8c0-caac9cad098b",
+      "effects": [
+        "CardAdvantage",
+        "Pacify",
+        "Cheat"
+      ]
+    },
     "1ed9e351-0000-4b75-8ecb-d15bd88df68a": {
       "name": "Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar",
       "rating": 5,
@@ -35458,6 +35525,15 @@
         "Pacify"
       ],
       "reviewedAt": "2026-12-13T12:06:24.4480172+00:00"
+    },
+    "f88be051-36ae-407e-bd5a-2b029c26414e": {
+      "name": "Tamiyo, the Moon Sage",
+      "rating": 3,
+      "scryfallId": "b9398926-13b9-47b8-b66b-1ab9d06bb704",
+      "effects": [
+        "CardAdvantage",
+        "Pacify"
+      ]
     },
     "f627e125-15af-4e53-b34e-82b60e4ec87b": {
       "name": "Tangle",
@@ -37359,6 +37435,14 @@
       "scryfallId": "2ff414bc-6736-428b-bb60-9d62793a5ae5",
       "effects": [],
       "reviewedAt": "2026-11-11T21:02:59.9495725+00:00"
+    },
+    "f881378b-b539-4ea8-981d-e01ee82af105": {
+      "name": "Tidebinder Mage",
+      "rating": 3,
+      "scryfallId": "e032d1dd-6efc-4f6c-ad3b-30fe74845edf",
+      "effects": [
+        "Pacify"
+      ]
     },
     "72897780-094d-4a21-8b1c-419a9defd2fb": {
       "name": "Tidings",
@@ -41258,6 +41342,17 @@
       "scryfallId": "7c7fbc6e-09c6-4f0e-92e2-766aae950b3d",
       "effects": [],
       "reviewedAt": "2026-09-12T09:38:58.1665126+00:00"
+    },
+    "20dbfc9a-172e-4065-bfde-d40de3131787": {
+      "name": "Will Kenrith",
+      "rating": 4,
+      "scryfallId": "be8061c6-21b8-4146-8917-c73a82060ffe",
+      "effects": [
+        "Ramp",
+        "CardAdvantage",
+        "Pacify",
+        "Redirect"
+      ]
     },
     "1ae29791-aa7c-4050-bf72-dd0f739b11b8": {
       "name": "Will of the Abzan",

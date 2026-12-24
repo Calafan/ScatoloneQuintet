@@ -99,6 +99,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, "il 5 esiste a un mana": "a costo 1 c'è poco di meglio nello scatolone" | 5 | Lightstall Inquisitor, Descendant of Storms |
 | 1 mana, flessibilità: pezzo a 3, 5 o 7 mana | 4 | Progenitor Exarch |
 | 1 mana, tapper con rimozione in avventura | 3 | Giant Killer // Chop Down |
+| 1 o 2 mana, tappa una creatura a turno e basta | 1 | Benalish Trapper, Gideon's Lawkeeper, Avacynian Priest |
 | 1 mana, vita dalle creature di tutti i giocatori | 3 | Soul Warden |
 | 1 mana, vita solo dalle tue creature | 1 | Hinterland Sanctifier |
 | 2 mana, volante con almeno 2 di forza e un bonus piccolo o condizionato | 3 | Giada, Font of Hope, Senu, Keen-Eyed Protector, Dawnwing Marshal |
@@ -156,9 +157,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, corpo che "diventa enorme in frettissima" | 4 | Piper Wright, Publick Reporter |
 | 2 mana, volante che fa danno e macina coi rad | 4 | Vexing Radgull |
 | 2 mana, looter "imbloccabile" che scarta e pesca col danno | 3 | Norman Osborn // Green Goblin, Shoreline Looter |
+| 2 mana, looter gratis che diventa un planeswalker | 4 | Jace, Vryn's Prodigy |
 | 2 mana, looter gratis con altri poteri | 3 | Kitsa, Otterball Elite |
 | 2 mana, looter gratis senza altri poteri | 2 | Merfolk Looter, Thought Courier |
 | 2 mana, looter a pagamento: "costa tanto per quel che fa" | 1 | Strix Lookout |
+| 2 mana, ferma una creatura quando entra | 3 | Merfolk Trickster, Tidebinder Mage |
 
 ### 3 e 4 mana
 
