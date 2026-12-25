@@ -23464,9 +23464,7 @@
       "name": "Lamplighter of Selhoff",
       "rating": 0,
       "scryfallId": "80dadecc-f1f1-44a2-8829-6c94aade73a0",
-      "effects": [
-        "Filter"
-      ]
+      "effects": []
     },
     "63500b81-8fac-4208-91d3-0fe642899d87": {
       "name": "Landbind Ritual",
@@ -34514,7 +34512,9 @@
       "name": "Ronin Cliffrider",
       "rating": 0,
       "scryfallId": "f9f12b75-af29-49ea-a23d-915052db9fef",
-      "effects": []
+      "effects": [
+        "Wipe"
+      ]
     },
     "69a3de91-bb18-4e37-975e-0f4becafa34f": {
       "name": "Ronin Houndmaster",
@@ -37368,9 +37368,7 @@
       "name": "Shipwreck Looter",
       "rating": 0,
       "scryfallId": "891cbde7-0dff-4877-b373-03f9f4332002",
-      "effects": [
-        "Filter"
-      ]
+      "effects": []
     },
     "6c0b07c4-bb7c-4100-81e5-b0ee95d18625": {
       "name": "Shipwreck Moray",
@@ -47371,7 +47369,9 @@
       "name": "Whims of the Fates",
       "rating": 0,
       "scryfallId": "a7ef2fc3-0072-450b-acab-7d19c4903128",
-      "effects": []
+      "effects": [
+        "Wipe"
+      ]
     },
     "21d9ce2c-eb6a-4f43-a79b-0b99b3dc4a00": {
       "name": "Whimwader",
