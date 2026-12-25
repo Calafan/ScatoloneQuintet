@@ -10529,7 +10529,8 @@
       "rating": 3,
       "scryfallId": "26e090d4-e7fe-403c-9aca-05c1b45ed238",
       "effects": [
-        "Removal"
+        "Removal",
+        "Wipe"
       ],
       "reviewedAt": "2026-09-02T16:26:32.6835376+00:00"
     },
@@ -15239,6 +15240,7 @@
       "rating": 4,
       "scryfallId": "39d51c5e-26cb-4276-a676-fabfef866248",
       "effects": [
+        "Tokens",
         "RemovePermanent"
       ],
       "reviewedAt": "2026-11-11T19:44:42.132188+00:00"
@@ -19632,6 +19634,7 @@
       "rating": 4,
       "scryfallId": "55a14f30-4ff9-4472-90a6-c3139f1c18e5",
       "effects": [
+        "Tokens",
         "CardAdvantage",
         "Pacify"
       ],
@@ -23023,6 +23026,7 @@
       "scryfallId": "8e4e0f81-f92b-4a3a-bb29-adcc3de211b4",
       "effects": [
         "Removal",
+        "CardAdvantage",
         "Filter",
         "Reanimate",
         "Burn"
