@@ -15877,7 +15877,9 @@
       "name": "Gideon of the Trials",
       "rating": 0,
       "scryfallId": "959ce13f-519f-4472-bbd1-f26a972723d7",
-      "effects": []
+      "effects": [
+        "Tokens"
+      ]
     },
     "5ca79852-d90d-47b0-8427-4da90779e205": {
       "name": "Gideon's Avenger",
@@ -23364,6 +23366,7 @@
       "rating": 0,
       "scryfallId": "58c39df6-b237-40d1-bdcb-2fe5d05392a9",
       "effects": [
+        "Tokens",
         "Protection"
       ]
     },
@@ -33606,7 +33609,9 @@
       "name": "Repay in Kind",
       "rating": 0,
       "scryfallId": "90d1db4c-1e79-410a-92ab-c9d58c5e58a6",
-      "effects": []
+      "effects": [
+        "Burn"
+      ]
     },
     "ed198c68-c219-469f-b133-737b060cfbfc": {
       "name": "Repel the Abominable",
@@ -42755,6 +42760,7 @@
       "rating": 0,
       "scryfallId": "b1d0eb3b-00b9-42ca-9f7d-5543bffc3480",
       "effects": [
+        "Wipe",
         "Ramp"
       ]
     },

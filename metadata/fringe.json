@@ -54189,9 +54189,7 @@
       "name": "Ghostly Touch",
       "rating": 1,
       "scryfallId": "3ebae54a-47e0-4e82-8a29-b5d9354a748b",
-      "effects": [
-        "Pacify"
-      ]
+      "effects": []
     },
     "b07d8095-c5e2-4bf8-b055-af97ce5df4a4": {
       "name": "Ghostly Wings",
@@ -54606,8 +54604,8 @@
       "rating": 1,
       "scryfallId": "2c057ca8-9811-4dc3-9b0e-f9f69f752d1d",
       "effects": [
-        "Buff",
-        "Pacify"
+        "Tokens",
+        "Buff"
       ]
     },
     "19a81aa7-823b-43fa-abc2-b2700a122bc1": {
@@ -90086,8 +90084,7 @@
       "rating": 1,
       "scryfallId": "a2ee3c3c-768b-434b-a121-6d897b2ae345",
       "effects": [
-        "CardAdvantage",
-        "Pacify"
+        "CardAdvantage"
       ]
     },
     "5f39accf-62fd-407a-a147-781210569d33": {
@@ -116436,6 +116433,7 @@
       "rating": 1,
       "scryfallId": "c58064fd-4d8b-4f54-812f-0bb1d7e2ddc2",
       "effects": [
+        "Tokens",
         "Removal",
         "CardAdvantage"
       ]
@@ -159144,6 +159142,7 @@
       "scryfallId": "2ef3d4b5-0453-4bf0-b018-23b0c3b9ae11",
       "effects": [
         "Wipe",
+        "Burn",
         "LandDestruction"
       ]
     },
