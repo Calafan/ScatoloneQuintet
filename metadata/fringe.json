@@ -36328,7 +36328,8 @@
       "rating": 1,
       "scryfallId": "542c89b6-48c6-4fcb-8a4c-b5ed2fa1d384",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "Mill"
       ],
       "reviewedAt": "2026-09-23T21:49:04.8626698+00:00"
     },
@@ -60348,6 +60349,7 @@
       "rating": 1,
       "scryfallId": "91585912-038d-4d26-b552-0e7c48ba1e4f",
       "effects": [
+        "Tokens",
         "Reanimate"
       ],
       "reviewedAt": "2026-12-25T11:22:47.5512011+00:00"
@@ -122758,7 +122760,9 @@
       "name": "Siege Dragon",
       "rating": 1,
       "scryfallId": "12dc18f7-f4d4-421e-869e-c2e7598a9c77",
-      "effects": [],
+      "effects": [
+        "Wipe"
+      ],
       "reviewedAt": "2026-12-25T11:27:24.3384992+00:00"
     },
     "12dd664c-a279-4adc-b6cb-bec22eedca5c": {

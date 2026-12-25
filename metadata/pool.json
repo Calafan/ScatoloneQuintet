@@ -2436,9 +2436,7 @@
       "name": "Azra Bladeseeker",
       "rating": 3,
       "scryfallId": "dc5ade73-12bc-46da-8dd4-3d4468858934",
-      "effects": [
-        "Filter"
-      ],
+      "effects": [],
       "reviewedAt": "2026-12-25T11:25:11.4660681+00:00"
     },
     "7c9e351d-2e6c-4050-9c3d-b15bb9255a4d": {
@@ -19202,7 +19200,8 @@
       "rating": 3,
       "scryfallId": "74087795-0b38-4fd2-9841-147583baca41",
       "effects": [
-        "Filter"
+        "Filter",
+        "Mill"
       ],
       "reviewedAt": "2026-12-20T14:59:09.1882798+00:00"
     },
@@ -23494,7 +23493,8 @@
       "rating": 3,
       "scryfallId": "e9cb8ac9-64a0-455d-a8dd-1579ee321bbd",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Filter"
       ],
       "reviewedAt": "2026-09-25T12:20:48.8192388+00:00"
     },
