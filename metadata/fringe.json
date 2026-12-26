@@ -12721,8 +12721,7 @@
       "rating": 1,
       "scryfallId": "aaadceb3-8a57-45de-b3f1-aca94f20de18",
       "effects": [
-        "Removal",
-        "Buff"
+        "Removal"
       ]
     },
     "05058594-608f-4046-bf44-b736a7072f0a": {
@@ -14669,7 +14668,8 @@
       "rating": 1,
       "scryfallId": "ae027b38-a6cc-41f7-8f0d-9d1402b46517",
       "effects": [
-        "Removal"
+        "Removal",
+        "DeathAffinity"
       ]
     },
     "1d00e54a-5897-43dc-9c38-a0e2ce6a7433": {
@@ -15543,7 +15543,8 @@
         "Filter",
         "Burn",
         "Sacrifice",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "940ba435-7abc-40f8-a5af-c1c653b3284e": {
@@ -18504,7 +18505,8 @@
       "rating": 1,
       "scryfallId": "73131341-0fde-4eca-aefa-ce69c933af07",
       "effects": [
-        "Removal"
+        "Removal",
+        "DeathAffinity"
       ]
     },
     "ec136f6f-015b-4200-97b6-a2c1bf39e135": {
@@ -32473,7 +32475,8 @@
       "rating": 1,
       "scryfallId": "92096311-a3fa-41fc-b7a9-71ac2310f7fe",
       "effects": [
-        "Wipe"
+        "Wipe",
+        "DeathAffinity"
       ]
     },
     "aeec05f1-43ea-4012-82d8-cded5494535d": {
@@ -32806,7 +32809,8 @@
       "scryfallId": "bd836fe0-932c-4d5c-9a52-94fc423c3d57",
       "effects": [
         "Buff",
-        "Cheat"
+        "Cheat",
+        "DeathAffinity"
       ]
     },
     "3a2a6904-219a-4d16-b11a-1e0e2826814e": {
@@ -49924,7 +49928,8 @@
       "rating": 1,
       "scryfallId": "4b9eaf90-2a9e-44a7-bdae-03c26f9d21e7",
       "effects": [
-        "Mill"
+        "Mill",
+        "DeathAffinity"
       ]
     },
     "c915f815-77d7-4e08-b178-82b29a58bb03": {
@@ -53600,9 +53605,7 @@
       "name": "Gallows at Willow Hill",
       "rating": 1,
       "scryfallId": "8a840ee7-5728-4b1b-92ac-54612e5397b3",
-      "effects": [
-        "Removal"
-      ]
+      "effects": []
     },
     "9268d369-173e-4325-98f6-348beeb8ba62": {
       "name": "Galuf's Final Act",
@@ -60254,7 +60257,8 @@
       "rating": 1,
       "scryfallId": "15b69f74-3b54-4db4-abf3-b71db8cc9562",
       "effects": [
-        "Reanimate"
+        "Reanimate",
+        "DeathAffinity"
       ]
     },
     "1adcc4a8-b2dd-4d9a-bded-188b81c84a10": {
@@ -75106,8 +75110,7 @@
       "rating": 1,
       "scryfallId": "4d7e5103-ee7d-40d7-bcd4-c5d1a48e9821",
       "effects": [
-        "Steal",
-        "Pacify"
+        "Steal"
       ]
     },
     "b6294891-79e6-4f2a-a82d-6cffce968356": {
@@ -75853,7 +75856,8 @@
       "scryfallId": "3e7dc7f0-ba05-4a13-b8e0-7f536fbf0f34",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "Clone"
       ]
     },
     "005ee549-1bf5-478f-bc3f-3e791bd7eecf": {
@@ -83941,7 +83945,8 @@
       "rating": 1,
       "scryfallId": "5ed2f7dc-3ada-4490-8c1f-1d03bd4840f5",
       "effects": [
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ]
     },
     "5c28fc22-7da6-4f15-b02b-6ff10981466c": {
@@ -91750,7 +91755,8 @@
       "rating": 1,
       "scryfallId": "a2ee3c3c-768b-434b-a121-6d897b2ae345",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "ExtraTurn"
       ]
     },
     "5f39accf-62fd-407a-a147-781210569d33": {
@@ -112804,8 +112810,7 @@
       "rating": 1,
       "scryfallId": "e991d1eb-70ab-4e2c-862d-fb8bfcefc542",
       "effects": [
-        "Tokens",
-        "Pacify"
+        "Tokens"
       ]
     },
     "f6f4c684-2915-4a58-9c4b-487387f7cf73": {
@@ -113277,7 +113282,8 @@
       "scryfallId": "716d0b3b-bac9-4fb8-882e-bd6171864043",
       "effects": [
         "Tokens",
-        "Redirect"
+        "Redirect",
+        "Clone"
       ]
     },
     "0c4e0e46-77f1-4ff6-afbc-1a67feceedfb": {
@@ -116687,7 +116693,8 @@
       "rating": 1,
       "scryfallId": "93d99f0d-f5d4-4480-ac5e-fe9ff808416e",
       "effects": [
-        "Removal"
+        "Removal",
+        "DeathAffinity"
       ]
     },
     "dcd12cb6-6920-4bff-af73-104ad32f7d59": {
@@ -117414,7 +117421,8 @@
       "effects": [
         "Tokens",
         "Ramp",
-        "Burn"
+        "Burn",
+        "Clone"
       ]
     },
     "e1a8f5cf-9b59-46c6-8e41-6e44225ec0f4": {
@@ -117616,7 +117624,8 @@
       "rating": 1,
       "scryfallId": "f0336e07-8eaf-4b90-af54-4764e5ba50f2",
       "effects": [
-        "Reanimate"
+        "Reanimate",
+        "DeathAffinity"
       ]
     },
     "8b5c6754-36bd-44ac-b0c0-5a3cd2d9f2c3": {
@@ -118199,7 +118208,8 @@
       "rating": 1,
       "scryfallId": "445d6a68-ed53-4c96-973a-c29282514f41",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGainAffinity"
       ]
     },
     "d86cc093-5db9-437a-a5bd-77d6faf97ca0": {
@@ -121749,7 +121759,8 @@
       "rating": 1,
       "scryfallId": "aeac4885-bd04-42bd-8e10-06c3efbce108",
       "effects": [
-        "Mill"
+        "Mill",
+        "DeathAffinity"
       ]
     },
     "1f1c369a-3209-405b-9880-0e10b86e5698": {
@@ -123164,7 +123175,8 @@
       "rating": 1,
       "scryfallId": "48cb3fa8-555f-4df6-994e-cf01896f7470",
       "effects": [
-        "Mill"
+        "Mill",
+        "Clone"
       ]
     },
     "c736935a-e006-4a67-b942-e8ccf1cd9abb": {
@@ -125118,9 +125130,7 @@
       "name": "Sigil Tracer",
       "rating": 1,
       "scryfallId": "7c9341e6-b899-418d-916f-550775af419f",
-      "effects": [
-        "Redirect"
-      ]
+      "effects": []
     },
     "ae7e14cf-a275-4260-8d78-324429a042b7": {
       "name": "Sigil of Myrkul",
@@ -143330,7 +143340,8 @@
       "rating": 1,
       "scryfallId": "209855ee-d531-4b58-926b-8da171d46619",
       "effects": [
-        "Removal"
+        "Removal",
+        "DeathAffinity"
       ]
     },
     "43e1b053-2cb9-4b1d-9e38-100cfa7267b6": {
@@ -145107,7 +145118,8 @@
       "rating": 1,
       "scryfallId": "20b4d2f6-c49c-45d7-b172-2628d336e843",
       "effects": [
-        "Reanimate"
+        "Reanimate",
+        "DeathAffinity"
       ]
     },
     "19ed8616-5d27-4f21-88a9-2af7cf5034ca": {
@@ -149891,7 +149903,8 @@
       "scryfallId": "207128b3-2de3-495a-bf29-eec50c3bd752",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "Clone"
       ]
     },
     "341cf69a-246c-4eb5-910c-18c13a4c3dce": {
@@ -154548,7 +154561,8 @@
       "rating": 1,
       "scryfallId": "d040791e-eee4-4eef-ace1-507216a5d268",
       "effects": [
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ]
     },
     "606a83ae-c774-4abc-ba30-c113cbd1c05b": {

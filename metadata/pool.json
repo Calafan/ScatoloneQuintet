@@ -1554,7 +1554,8 @@
       "effects": [
         "Wipe",
         "Protection",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ]
     },
     "0b2481d6-97a0-4f92-b7e5-3451863fd7fb": {
@@ -2438,7 +2439,8 @@
       "effects": [
         "RemovePermanent",
         "Sacrifice",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "189fc8f4-17ac-4f1d-82c8-8401445bdaf4": {
@@ -7105,8 +7107,7 @@
       "rating": 3,
       "scryfallId": "c0b728f4-d209-4334-9501-4f69b1196739",
       "effects": [
-        "Bounce",
-        "Discard"
+        "Bounce"
       ]
     },
     "4bb1863e-50f3-4e08-884e-1f58ee55817f": {
@@ -9350,7 +9351,8 @@
       "scryfallId": "99c99736-5c9c-4d2f-946d-05606fcdd039",
       "effects": [
         "Wipe",
-        "Reanimate"
+        "Reanimate",
+        "DeathAffinity"
       ]
     },
     "d5a33091-a348-4b13-8dbd-79ab0ad99afe": {
@@ -16170,7 +16172,8 @@
       "scryfallId": "b2e85a9e-4c37-4721-b7ea-de3413ec39df",
       "effects": [
         "Tokens",
-        "Reanimate"
+        "Reanimate",
+        "Clone"
       ]
     },
     "73864fcc-1bde-4bc0-831e-2b93e546e417": {
@@ -21842,7 +21845,8 @@
         "Tokens",
         "Discard",
         "Reanimate",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "e0df8e2a-96d2-4e4d-b065-aa2e162abbfe": {
@@ -23136,7 +23140,8 @@
       "scryfallId": "cdd32ec2-02a8-41fc-bf45-c9585bb2b3ee",
       "effects": [
         "Wipe",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ]
     },
     "3a16bdda-8499-47e4-b870-b9576f4c1a83": {
@@ -23560,7 +23565,9 @@
       "scryfallId": "736fff86-2417-4a77-b8eb-be2d1d142a9f",
       "effects": [
         "Burn",
-        "GraveyardHate"
+        "GraveyardHate",
+        "DeathAffinity",
+        "Clone"
       ]
     },
     "5912546a-acc2-448c-b042-64bdac5ec129": {
@@ -36954,7 +36961,8 @@
       "scryfallId": "3df927c0-9aa9-450b-ab2a-ae12c5489d57",
       "effects": [
         "Tokens",
-        "Bounce"
+        "Bounce",
+        "Clone"
       ]
     },
     "06c47664-2b4b-468e-a38d-04b62e6edd67": {

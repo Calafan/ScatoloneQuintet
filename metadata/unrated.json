@@ -113,7 +113,8 @@
       "scryfallId": "9af53a53-d30a-4289-a043-953cd81ee241",
       "effects": [
         "Tokens",
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ]
     },
     "1b44fe0a-4a99-4166-b0b3-102b36b54ffa": {
@@ -680,7 +681,9 @@
       "name": "Ageless Entity",
       "rating": 0,
       "scryfallId": "f2d9b77b-d775-4546-91c8-df438a1d8dbe",
-      "effects": []
+      "effects": [
+        "LifeGainAffinity"
+      ]
     },
     "19047c4b-0106-455d-ab71-68cabfae7404": {
       "name": "Agent of Acquisitions",
@@ -826,7 +829,8 @@
       "rating": 0,
       "scryfallId": "1aebbb57-31b3-4289-815e-4f529e29f3ea",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "2f47661e-a107-4d98-8773-0a068a63df49": {
@@ -849,7 +853,9 @@
       "name": "Ajani's Pridemate",
       "rating": 0,
       "scryfallId": "f70d1452-6b61-4c63-841f-4256ac498e9f",
-      "effects": []
+      "effects": [
+        "LifeGainAffinity"
+      ]
     },
     "4a782bf9-4051-4613-8852-33b0d85a0edd": {
       "name": "Ajani's Welcome",
@@ -918,7 +924,9 @@
       "name": "Akki Raider",
       "rating": 0,
       "scryfallId": "c8fb34ae-157c-4f4b-bb47-2a9dc394a20c",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "01cd52f9-7fac-4396-bec7-d06bf683e011": {
       "name": "Akki Rockspeaker",
@@ -942,9 +950,7 @@
       "name": "Akoum Battlesinger",
       "rating": 0,
       "scryfallId": "031950b6-110f-4e20-b31b-afe5ffdd6086",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "10ab3102-43a3-4c60-8641-2c5a7c1e29c2": {
       "name": "Akoum Firebird",
@@ -1049,14 +1055,17 @@
       "name": "Algae Gharial",
       "rating": 0,
       "scryfallId": "946e08b5-1c99-467c-abba-07ddede07a6c",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "d5c4d36c-54b3-4149-906b-a57a670260fc": {
       "name": "Alhammarret's Archive",
       "rating": 0,
       "scryfallId": "70afb856-6697-411b-b1aa-e9290a0bfd68",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "LifeGainAffinity"
       ]
     },
     "57ad3c3a-6ac7-4a35-bc07-00f6ea0988c5": {
@@ -1184,7 +1193,9 @@
       "name": "Altered Ego",
       "rating": 0,
       "scryfallId": "c05da08d-8fac-47bc-80d8-78a80d1463d2",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "c2153115-bc12-458d-baeb-538ec61e1242": {
       "name": "Always Watching",
@@ -1473,7 +1484,8 @@
       "rating": 0,
       "scryfallId": "03f26bc2-53d7-4448-8021-de35aa82fcc6",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "LifeGainAffinity"
       ]
     },
     "34dd789c-4d80-4ccc-a4f7-2e5388a9689d": {
@@ -1608,9 +1620,7 @@
       "name": "Anointed Deacon",
       "rating": 0,
       "scryfallId": "9bae5e75-0048-41fd-8bbb-89607ab96d6e",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "7246d45b-2185-4cdd-981b-5419b7d52bce": {
       "name": "Anointed Procession",
@@ -1801,9 +1811,7 @@
       "name": "Arashin Foremost",
       "rating": 0,
       "scryfallId": "1f88ecc5-df1d-47e6-8cf3-1d708e2389e4",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "cb58055f-8190-4bc7-ad32-844ca66fd2b0": {
       "name": "Arashin Sovereign",
@@ -1890,7 +1898,8 @@
       "rating": 0,
       "scryfallId": "6b2441e0-06f6-4455-8fa8-a34c3e241a56",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "Clone"
       ]
     },
     "d91ea728-2d69-42cb-bb5d-e2b058f0d7b1": {
@@ -2009,7 +2018,8 @@
       "scryfallId": "531cba81-afd7-4be4-adec-87edb77ba2a9",
       "effects": [
         "Buff",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "fc734a75-93bf-448b-b347-810ae835fe49": {
@@ -2337,7 +2347,9 @@
       "name": "Artisan of Forms",
       "rating": 0,
       "scryfallId": "a7f10198-1eef-4577-b375-b900b15060e1",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "d561dcff-0a19-46ac-9dee-f374c840d532": {
       "name": "Arvad the Cursed",
@@ -2437,7 +2449,8 @@
       "scryfallId": "4e8eb264-dadb-440c-af85-273e755f1db6",
       "effects": [
         "GraveyardHate",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "6437867b-a658-4a71-a8a5-0c5a782d1f84": {
@@ -2529,7 +2542,8 @@
       "rating": 0,
       "scryfallId": "7023889e-924f-495f-b189-82592989d659",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "087018b6-6355-4534-9a35-9336b4b7fccc": {
@@ -2579,7 +2593,9 @@
       "name": "Athreos, God of Passage",
       "rating": 0,
       "scryfallId": "52705c53-883e-4b6a-9c08-3fa35f6f17d5",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "7e6b9b59-cd68-4e3c-827b-38833c92d6eb": {
       "name": "Atraxa, Praetors' Voice",
@@ -2714,7 +2730,9 @@
       "name": "Aurelia, the Warleader",
       "rating": 0,
       "scryfallId": "4ec18e35-05e4-4bfc-b32b-c3e71c95a71d",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "633fd158-19d0-4d97-a076-2ad897bbed19": {
       "name": "Auriok Champion",
@@ -2820,7 +2838,6 @@
       "rating": 0,
       "scryfallId": "972e9a78-204b-4012-b394-b40fd0edac4c",
       "effects": [
-        "Tokens",
         "Buff"
       ]
     },
@@ -2845,7 +2862,8 @@
       "rating": 0,
       "scryfallId": "ff65f46b-0f82-49b8-93b9-7ac0243ce941",
       "effects": [
-        "Protection"
+        "Protection",
+        "DeathAffinity"
       ]
     },
     "6da0b6d2-3c5e-49ef-9264-076269c04744": {
@@ -2868,7 +2886,8 @@
       "scryfallId": "ec56727f-6280-4625-96b9-9b599af0dada",
       "effects": [
         "CardAdvantage",
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ]
     },
     "9be9d534-470d-463a-ba2f-9817a6723692": {
@@ -3626,7 +3645,9 @@
       "name": "Beacon of Tomorrows",
       "rating": 0,
       "scryfallId": "3ab166c9-af3e-4e65-88ed-9766b046c95b",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "44661108-d72f-4d02-9303-7e4b0ecf7e9c": {
       "name": "Bear Umbra",
@@ -4023,7 +4044,9 @@
       "name": "Bitter Ordeal",
       "rating": 0,
       "scryfallId": "2879e7a1-0256-4116-be22-7c9972e4ce0b",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "55b308b2-6e5b-438e-afee-d9b7d4960322": {
       "name": "Bitterblade Warrior",
@@ -4090,7 +4113,8 @@
       "rating": 0,
       "scryfallId": "6e8735b5-64ef-4782-8d8d-4477b409e52d",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "655847c6-7c5e-4659-870e-825d0cf5e90c": {
@@ -4388,7 +4412,8 @@
       "scryfallId": "2e1fb442-68ff-4249-8e44-87edf6fae211",
       "effects": [
         "Burn",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "33bea2f0-c5aa-44b5-8714-5f50f7f2bb05": {
@@ -4404,7 +4429,8 @@
       "rating": 0,
       "scryfallId": "e4edad09-bf7b-40e9-ac2a-100da8a43274",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "81dd22f7-f6c6-4cf2-9744-b1d918dbcf9a": {
@@ -4496,10 +4522,7 @@
       "name": "Blood-Chin Fanatic",
       "rating": 0,
       "scryfallId": "4eb00d55-de56-4bbb-9545-e8cfb25a4f23",
-      "effects": [
-        "Burn",
-        "LifeGain"
-      ]
+      "effects": []
     },
     "a7036d08-6ee4-49b1-bbbf-c96a937afa15": {
       "name": "Blood-Chin Rager",
@@ -4519,7 +4542,9 @@
       "name": "Bloodbond Vampire",
       "rating": 0,
       "scryfallId": "ca31ce70-24c5-4fb2-8d88-c9ffa8474c8f",
-      "effects": []
+      "effects": [
+        "LifeGainAffinity"
+      ]
     },
     "37c1de8d-30d6-4b08-9368-279cf66d3e85": {
       "name": "Bloodborn Scoundrels",
@@ -4539,7 +4564,9 @@
       "name": "Bloodbriar",
       "rating": 0,
       "scryfallId": "d9f1d82e-876f-48a6-8153-f02a44cf90a8",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "a10e5b31-c9c1-45ca-85cc-4a50ed8c4946": {
       "name": "Bloodcrazed Goblin",
@@ -4563,7 +4590,9 @@
       "name": "Bloodcrazed Paladin",
       "rating": 0,
       "scryfallId": "3e2160e9-14a0-4c75-b7b0-fb09051ddb32",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "5e4facd9-d416-4ade-ba71-6da32b12a891": {
       "name": "Bloodfire Enforcers",
@@ -4663,7 +4692,8 @@
       "rating": 0,
       "scryfallId": "4fcc913e-f736-460a-b24b-022fa2e861b9",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "826b83ba-0fe5-4f1d-91c8-799a1100d1e6": {
@@ -4837,7 +4867,9 @@
       "name": "Body Double",
       "rating": 0,
       "scryfallId": "d66895b2-07f9-46b1-80e6-2d573e532fc5",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "90d33e75-17bd-4fc9-82f5-eff254135df5": {
       "name": "Body of Jukai",
@@ -4876,9 +4908,7 @@
       "name": "Bog-Strider Ash",
       "rating": 0,
       "scryfallId": "310a1b54-56d9-496a-b910-90cc55996ad4",
-      "effects": [
-        "LifeGain"
-      ]
+      "effects": []
     },
     "67953edb-9681-4339-a5d2-917082925c24": {
       "name": "Bogardan Lancer",
@@ -5026,7 +5056,9 @@
       "name": "Bone Picker",
       "rating": 0,
       "scryfallId": "bdc6a825-43f7-40a4-95f0-335dc538b6cd",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "16e555f2-5aa8-4100-a036-eed48db0e84a": {
       "name": "Bone Saw",
@@ -5083,7 +5115,9 @@
       "name": "Boon Reflection",
       "rating": 0,
       "scryfallId": "1a27ba4d-53af-427d-9e51-be04db077fac",
-      "effects": []
+      "effects": [
+        "LifeGainAffinity"
+      ]
     },
     "aedcd2fb-813a-4915-b7b9-ac7479863462": {
       "name": "Boon Satyr",
@@ -5341,7 +5375,8 @@
       "rating": 0,
       "scryfallId": "cc2d644f-6fb9-406b-ba57-a9b3d1c9646b",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "be455184-c57d-4504-8c34-3be42bc3f04b": {
@@ -5476,7 +5511,8 @@
       "rating": 0,
       "scryfallId": "52c44610-6d4b-4c14-839f-2c085badec90",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "909ff4a8-8bdd-4478-bd43-ce5175a02d68": {
@@ -5654,9 +5690,7 @@
       "name": "Broodwarden",
       "rating": 0,
       "scryfallId": "d3a1ca42-0fb1-4962-8663-39fc07443aef",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "5c820811-1775-4ea4-b003-721750a4d90f": {
       "name": "Brothers Yamazaki",
@@ -5866,8 +5900,7 @@
       "rating": 0,
       "scryfallId": "e141fe62-515e-4fe4-b032-81f169ec58d6",
       "effects": [
-        "Buff",
-        "LifeGain"
+        "Buff"
       ]
     },
     "bd637245-52bc-4cc9-810d-253e69dc3394": {
@@ -5919,7 +5952,8 @@
       "rating": 0,
       "scryfallId": "8a2a2b93-94dc-4285-a6fd-455a796426bc",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "7265d768-b79f-44eb-9873-d834e55f6463": {
@@ -6086,7 +6120,8 @@
       "rating": 0,
       "scryfallId": "c62f25d9-7eb2-491e-ba7b-b71e49ee87b4",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "e446bfa6-54b8-4dfa-98d3-023d12b7543d": {
@@ -6156,7 +6191,8 @@
       "rating": 0,
       "scryfallId": "5ab86a8a-7a0a-473e-9a97-da2fe0ab866c",
       "effects": [
-        "ManaFixing"
+        "ManaFixing",
+        "DeathAffinity"
       ]
     },
     "9f2af06d-8fb7-4276-bb92-3559a6d1fa18": {
@@ -6209,7 +6245,8 @@
       "rating": 0,
       "scryfallId": "9a8dfb98-a975-41bf-8aac-c0001c9ddaa7",
       "effects": [
-        "ManaFixing"
+        "ManaFixing",
+        "DeathAffinity"
       ]
     },
     "7661484b-1faa-4ed7-b77b-fc1e625d23e3": {
@@ -6363,7 +6400,8 @@
       "rating": 0,
       "scryfallId": "6c3b220b-e699-45b0-8ec1-1022c1f50329",
       "effects": [
-        "Filter"
+        "Filter",
+        "DeathAffinity"
       ]
     },
     "ab3f4455-7329-4145-b9c4-93eef38bf327": {
@@ -6505,7 +6543,10 @@
       "name": "Cemetery Puca",
       "rating": 0,
       "scryfallId": "eec3b06b-d8c5-459c-aae5-3e51059cfdf1",
-      "effects": []
+      "effects": [
+        "DeathAffinity",
+        "Clone"
+      ]
     },
     "70fa209f-5e79-44de-81ce-1d8d0d8c1006": {
       "name": "Cemetery Reaper",
@@ -6687,7 +6728,8 @@
       "rating": 0,
       "scryfallId": "85edf6f9-b863-41e2-bb51-857ea2798090",
       "effects": [
-        "Protection"
+        "Protection",
+        "ExtraTurn"
       ]
     },
     "0aedf049-db6b-420e-80e7-591ed38d4fba": {
@@ -7036,7 +7078,8 @@
       "rating": 0,
       "scryfallId": "f2efcab5-3aad-4edd-87d1-289978e8855e",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "695ee4fe-356d-47fb-9442-d171b618151c": {
@@ -7230,7 +7273,9 @@
       "name": "Clever Impersonator",
       "rating": 0,
       "scryfallId": "cd8fffd3-81ad-47e3-a27b-d8059f2b506f",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "27882623-b5ad-49f2-b5ab-f0bdb93268a1": {
       "name": "Cliff Threader",
@@ -7243,7 +7288,8 @@
       "rating": 0,
       "scryfallId": "5544247d-1f8f-443f-a4c4-d8461db28a79",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGainAffinity"
       ]
     },
     "ea0dde32-1638-47f1-bef6-0813794ba35b": {
@@ -7285,7 +7331,8 @@
       "rating": 0,
       "scryfallId": "45c6a201-1d4d-4ae5-a84e-098e094eaf61",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "2ef481fa-ff20-426a-af16-fbf761ea5eaf": {
@@ -7485,7 +7532,9 @@
       "name": "Colfenor's Urn",
       "rating": 0,
       "scryfallId": "419fea28-3813-4e65-8b90-6d335fdf0a0b",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "0bbcb563-09b3-499d-a9cc-3a6d7501dd81": {
       "name": "Collected Company",
@@ -7547,7 +7596,9 @@
       "name": "Combat Celebrant",
       "rating": 0,
       "scryfallId": "28b63c3d-2e55-4343-b49a-11fa602ec473",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "3494a575-f68e-4e78-9f6b-142cd8a0edea": {
       "name": "Combustible Gearhulk",
@@ -8223,7 +8274,8 @@
       "rating": 0,
       "scryfallId": "c5e54ce5-b496-4669-af2b-04a41ba20423",
       "effects": [
-        "Buff"
+        "Buff",
+        "LifeGainAffinity"
       ]
     },
     "36d06c91-5080-4f97-8e4c-ca8ac390e808": {
@@ -8384,7 +8436,8 @@
       "rating": 0,
       "scryfallId": "732fa4c9-11da-4bdb-96af-aa37c74be25f",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "LifeGainAffinity"
       ]
     },
     "3e638aa1-31ff-4e57-9e4e-444211031eb5": {
@@ -8647,7 +8700,9 @@
       "name": "Cryptoplasm",
       "rating": 0,
       "scryfallId": "15a31710-c1d6-45e4-9dbe-a75453a74da0",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "bd85fe4d-1d62-416f-ac2d-e287911c84e3": {
       "name": "Crystal Ball",
@@ -8937,9 +8992,7 @@
       "name": "Curzon Dax, Bound by Blood",
       "rating": 0,
       "scryfallId": "cb369f4f-e20a-479d-8e35-8466b05375f7",
-      "effects": [
-        "Burn"
-      ]
+      "effects": []
     },
     "c7a8daff-9913-4970-8765-52ba9d9d01db": {
       "name": "Custodi Soulbinders",
@@ -9020,7 +9073,9 @@
       "name": "Cytoshape",
       "rating": 0,
       "scryfallId": "758023cb-548a-4a98-a355-f5c6e9eab5ff",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "514c6831-63ac-4fc0-8950-526813591710": {
       "name": "Cytospawn Shambler",
@@ -9040,7 +9095,9 @@
       "name": "Dack's Duplicate",
       "rating": 0,
       "scryfallId": "c5cd963b-08bd-40a3-be1c-01e20aa41424",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "ea4d30c7-7c39-46d5-9b71-a7ebc3e219a1": {
       "name": "Daggerback Basilisk",
@@ -9227,7 +9284,8 @@
       "rating": 0,
       "scryfallId": "ecf82c3b-7a35-43dd-8bf3-ebc68dc1b8fc",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "7191f765-6e66-4bc4-8aa8-85280ac61d1e": {
@@ -9395,7 +9453,8 @@
       "scryfallId": "cf2a9e82-8670-4b7f-b5f0-8e10f8aeff1c",
       "effects": [
         "Tokens",
-        "CardAdvantage"
+        "CardAdvantage",
+        "LifeGainAffinity"
       ]
     },
     "362b7838-3b70-4a00-8c26-1c8b8a3b6acf": {
@@ -9619,9 +9678,7 @@
       "name": "Death Baron",
       "rating": 0,
       "scryfallId": "4d59b5e5-fc16-4f1a-9f17-f42908473531",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "94f23a93-cd98-4ee7-9e62-9b7b49ace6fd": {
       "name": "Death Denied",
@@ -9650,7 +9707,8 @@
       "rating": 0,
       "scryfallId": "fa82c57d-4bb9-407c-b973-7abc793b6f47",
       "effects": [
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ]
     },
     "e08722b3-0f79-4c82-b298-603e04a37857": {
@@ -9733,7 +9791,8 @@
       "rating": 0,
       "scryfallId": "de74fa19-943e-4606-a793-ab5ccbe8db4a",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "4d324f8c-2139-4910-b3c3-731a2e820d6b": {
@@ -9773,7 +9832,8 @@
       "rating": 0,
       "scryfallId": "4ee2c16c-4985-478d-bf68-fdd1e33cdb7e",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "6130f22d-7901-4f9f-b777-27bb0dacc063": {
@@ -9788,7 +9848,9 @@
       "name": "Deceiver of Form",
       "rating": 0,
       "scryfallId": "a416d54b-ac84-48ac-92f8-eeb348f26016",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "7f522ded-09fd-457e-9efe-0a6324925e4c": {
       "name": "Decimator of the Provinces",
@@ -9912,7 +9974,8 @@
       "rating": 0,
       "scryfallId": "a4b5dd64-9e58-4f22-9d86-7a518d976037",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGainAffinity"
       ]
     },
     "f8c2d9c5-6fe6-4698-9972-83cdd625d94b": {
@@ -10399,7 +10462,8 @@
       "rating": 0,
       "scryfallId": "a48be841-d35c-4d99-aebc-3684b36760ac",
       "effects": [
-        "GraveyardHate"
+        "GraveyardHate",
+        "Clone"
       ]
     },
     "35c027cd-f754-4e41-9242-8a9d0481171c": {
@@ -10694,7 +10758,8 @@
       "rating": 0,
       "scryfallId": "cfb71651-7ede-4348-89a4-b441da72491b",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "7de04284-dcaa-4b63-a734-fcfe2698f83c": {
@@ -10922,7 +10987,8 @@
       "rating": 0,
       "scryfallId": "3bb8fb53-000a-4a04-afdf-38f2cd052c72",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "83f7e8e5-d485-4571-9fa6-47b5e962d221": {
@@ -11383,7 +11449,8 @@
       "scryfallId": "af2d9e0b-6433-40a2-9847-9fa4e3c008c4",
       "effects": [
         "CardAdvantage",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "470028cf-0b99-4dd1-bb9d-aba91c52ee28": {
@@ -11926,7 +11993,9 @@
       "name": "Echo Storm",
       "rating": 0,
       "scryfallId": "546da0df-db26-4f50-8b5e-eb09782dd1d1",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "9863a7da-6f51-4d3e-9ace-e8ff201faf13": {
       "name": "Echoes of the Kin Tree",
@@ -11974,7 +12043,8 @@
       "scryfallId": "7c619fed-2394-4efc-8cdc-6df5f51c1f57",
       "effects": [
         "Sacrifice",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "42d86827-6459-42fc-86b6-6eb055604c36": {
@@ -12222,7 +12292,8 @@
       "scryfallId": "a52af49b-cfeb-47a8-9ce5-5d35bfa9eb75",
       "effects": [
         "Tokens",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "519fccdb-fde4-42cb-b2ca-35fc36cf984a": {
@@ -12503,7 +12574,9 @@
       "name": "Emissary of the Sleepless",
       "rating": 0,
       "scryfallId": "cc5fa496-a830-4031-a19a-d6467d074ad1",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "88e936c3-cab9-430f-baa1-930ff557cbf6": {
       "name": "Emissary's Ploy",
@@ -12598,7 +12671,9 @@
       "name": "Emrakul, the Aeons Torn",
       "rating": 0,
       "scryfallId": "67600383-bbb8-411c-b8e6-2296650bc747",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "1cb3f27c-2670-43b8-9305-8adf2e7bd3ae": {
       "name": "Enatu Golem",
@@ -12702,7 +12777,9 @@
       "name": "Endless Whispers",
       "rating": 0,
       "scryfallId": "266323da-9528-462e-a0a8-6ef2dda5f1ee",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "47a0079f-3544-45bc-a32a-bd93844c8c43": {
       "name": "Endrek Sahr, Master Breeder",
@@ -13082,7 +13159,9 @@
       "name": "Estrid's Invocation",
       "rating": 0,
       "scryfallId": "04c01143-f7fc-4874-87fd-59d1432c2bbb",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "078def07-ae5d-4591-8db6-d156834aab97": {
       "name": "Etali, Primal Storm",
@@ -13604,7 +13683,8 @@
       "rating": 0,
       "scryfallId": "ff05c503-2536-48f5-a639-480614a2e5f8",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "a171a01c-43f7-488a-870d-b1a9bcc501d1": {
@@ -13652,7 +13732,8 @@
       "rating": 0,
       "scryfallId": "799ed076-4724-47bb-94a0-11b42a9826eb",
       "effects": [
-        "Protection"
+        "Protection",
+        "DeathAffinity"
       ]
     },
     "dd3cc9e5-b99a-429c-baeb-663a7af70081": {
@@ -13721,7 +13802,8 @@
       "scryfallId": "e2286f94-4cf9-4462-b5d7-cee7f6910018",
       "effects": [
         "Burn",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "f578a5e0-77e2-4c35-90b2-6628ed9b218e": {
@@ -13753,7 +13835,9 @@
       "name": "Famished Paladin",
       "rating": 0,
       "scryfallId": "d80e3bc9-7b67-4eab-916a-6d83da06f20a",
-      "effects": []
+      "effects": [
+        "LifeGainAffinity"
+      ]
     },
     "f19d06af-6caf-41d8-8d0a-d5d50bd67900": {
       "name": "Fanatic of Mogis",
@@ -13794,7 +13878,8 @@
       "rating": 0,
       "scryfallId": "f5cf62a2-d03a-495d-924a-bf79524175fa",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "36d1a3f4-7903-41aa-9fb7-401d8789b00c": {
@@ -13860,7 +13945,8 @@
       "rating": 0,
       "scryfallId": "9e5ba99d-d95d-4a3b-b6b6-a5e2589d538e",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "6f85342b-b55b-461b-a3dc-17815e02d04d": {
@@ -13889,9 +13975,7 @@
       "name": "Fathom Fleet Captain",
       "rating": 0,
       "scryfallId": "36cd7467-ff8c-4a92-ae55-6894213d6c0b",
-      "effects": [
-        "Tokens"
-      ]
+      "effects": []
     },
     "a297f9a2-3461-4138-8a3e-75027cbdbe12": {
       "name": "Fathom Fleet Firebrand",
@@ -14012,7 +14096,8 @@
       "scryfallId": "4c174e92-bc2a-42ba-9ce7-8c9fdf0a27f0",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "Clone"
       ]
     },
     "2ddd33e1-b48e-42e2-a60a-f09f151d3c1d": {
@@ -14027,7 +14112,8 @@
       "scryfallId": "bbbbe4ce-d6a6-428d-aeee-1c316f358777",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "Clone"
       ]
     },
     "33869ba6-13e5-4e48-8963-92f7965648fb": {
@@ -14041,7 +14127,8 @@
       "rating": 0,
       "scryfallId": "cc3c93e6-af75-4d7e-86b0-8a38425f51a1",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "278574f6-e083-461b-8bac-52ed51f0cf63": {
@@ -14213,7 +14300,9 @@
       "name": "Festerhide Boar",
       "rating": 0,
       "scryfallId": "31740fe9-27d2-416e-93de-509ac1a7b7cd",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "f8d1fbec-6ec1-47fa-ba02-fcee906db0d7": {
       "name": "Festival of the Guildpact",
@@ -14337,7 +14426,9 @@
       "name": "Finest Hour",
       "rating": 0,
       "scryfallId": "d3bb726e-e561-4a14-913d-afde1964c64a",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "dd1b4235-f053-4c46-8993-ae8d7860a0f3": {
       "name": "Fire Juggler",
@@ -14562,7 +14653,8 @@
       "scryfallId": "304107d6-d096-43a1-956f-5a3b6ed6dc60",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "Clone"
       ]
     },
     "9e43805d-3576-47d4-9331-524869ab99d0": {
@@ -14666,7 +14758,9 @@
       "name": "Fleshmad Steed",
       "rating": 0,
       "scryfallId": "378c5ba0-bf4f-43d5-b371-0991db5a2e32",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "49815e6d-b9c5-4e45-949e-34d34b3543e8": {
       "name": "Fleshwrither",
@@ -14814,7 +14908,8 @@
       "rating": 0,
       "scryfallId": "d00e2fcc-0fa2-451e-8c69-7a24ba533e0b",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "7fb6f960-38f6-45fa-bfec-d43fc174daa7": {
@@ -15116,7 +15211,8 @@
       "rating": 0,
       "scryfallId": "000ce65b-5347-4a88-81af-be9053e4d3f3",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "14319020-faf2-49c4-a808-c39650203383": {
@@ -15315,7 +15411,9 @@
       "name": "Fury of the Horde",
       "rating": 0,
       "scryfallId": "f3223ef9-787a-40ac-8ab2-79ac75664aa2",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "f8dbfc60-33e9-4068-a0dd-0d0ed5b9b42c": {
       "name": "Furyblade Vampire",
@@ -15399,7 +15497,9 @@
       "name": "Galvanic Juggernaut",
       "rating": 0,
       "scryfallId": "d14bc109-d5d5-4777-90e4-bef26d106571",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "0b4fa1ba-9597-4db1-a77c-975ed839f57f": {
       "name": "Galvanoth",
@@ -15434,7 +15534,8 @@
       "rating": 0,
       "scryfallId": "930b89c3-4433-48de-829f-20fc3dbfced9",
       "effects": [
-        "Ramp"
+        "Ramp",
+        "DeathAffinity"
       ]
     },
     "963f2848-15bd-441b-a55c-635f53b7b63f": {
@@ -15526,7 +15627,8 @@
       "scryfallId": "8b544a59-86b9-447d-b54d-b94a262b6866",
       "effects": [
         "Filter",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "0f539127-535f-4e0d-abaa-e884521098d2": {
@@ -15628,7 +15730,9 @@
       "name": "Gavony Unhallowed",
       "rating": 0,
       "scryfallId": "21f4c713-089b-497c-8c0f-826cab10aa87",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "ec62aed5-b59b-4ba0-b265-a9c2a798ffb3": {
       "name": "Gaze of the Gorgon",
@@ -15979,9 +16083,7 @@
       "name": "Ghitu Journeymage",
       "rating": 0,
       "scryfallId": "e4360bc9-76f0-4e82-8968-4c6c62a35ed1",
-      "effects": [
-        "Burn"
-      ]
+      "effects": []
     },
     "8e3f4987-6f31-4bc5-8bcd-6adb0440ee7c": {
       "name": "Ghitu Lavarunner",
@@ -16340,7 +16442,9 @@
       "name": "Gigantoplasm",
       "rating": 0,
       "scryfallId": "27163b43-61e2-495c-b544-55c349eba99c",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "e666bae7-dd51-4921-8b89-7e8d423caba0": {
       "name": "Gigantosaurus",
@@ -16414,9 +16518,7 @@
       "name": "Gishath, Sun's Avatar",
       "rating": 0,
       "scryfallId": "7335e500-342d-476d-975c-817512e6e3d6",
-      "effects": [
-        "CardAdvantage"
-      ]
+      "effects": []
     },
     "1d67f5ff-1fce-45e5-b6a1-416c569351e2": {
       "name": "Gitaxian Probe",
@@ -16478,7 +16580,8 @@
       "scryfallId": "28ffd3f4-a034-4cb2-9270-bdb5197f1bef",
       "effects": [
         "Buff",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "178a1b0b-30af-4afd-8976-4a0e2133007a": {
@@ -16571,7 +16674,9 @@
       "name": "Gleancrawler",
       "rating": 0,
       "scryfallId": "69ebb44b-bf3e-4b9e-b568-c20970bb969d",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "946bba74-0951-408c-b06f-167739b10934": {
       "name": "Glen Elendra Liege",
@@ -16672,7 +16777,8 @@
       "rating": 0,
       "scryfallId": "755e0fbf-4f00-4b05-a535-27e78e96d6b6",
       "effects": [
-        "Regrowth"
+        "Regrowth",
+        "DeathAffinity"
       ]
     },
     "9d95d173-5c7f-4e0c-bcdc-9b90fcd7339b": {
@@ -17068,7 +17174,8 @@
       "rating": 0,
       "scryfallId": "fcff0b92-edd0-4197-965b-3fd86bc884d8",
       "effects": [
-        "Tutor"
+        "Tutor",
+        "ExtraTurn"
       ]
     },
     "48e603a2-b965-4fbc-ad57-4388bce5ac8b": {
@@ -17214,7 +17321,8 @@
       "rating": 0,
       "scryfallId": "24a1db16-d936-4f92-9611-327a988ce04c",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "686f4a37-b5e4-46d4-9e0e-11794b2d12cd": {
@@ -17264,7 +17372,9 @@
       "name": "Gonti's Aether Heart",
       "rating": 0,
       "scryfallId": "9e4fc5ed-e90d-4965-985a-ed126a713506",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "d5be0ff6-39d9-4f9f-a028-e62dc38463f2": {
       "name": "Gonti, Lord of Luxury",
@@ -17360,7 +17470,8 @@
       "rating": 0,
       "scryfallId": "25a40334-65d8-46d2-9c56-389e9b32107c",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "852edc00-9d98-427c-9869-7d0c8c121118": {
@@ -17473,7 +17584,9 @@
       "name": "Grave Betrayal",
       "rating": 0,
       "scryfallId": "47b38c68-8e72-4afc-bb5e-0b40880fdda9",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "b25962ab-21b5-47f9-bdef-35b911b45671": {
       "name": "Grave Birthing",
@@ -17592,7 +17705,9 @@
       "name": "Gravetiller Wurm",
       "rating": 0,
       "scryfallId": "66d9fe36-2eac-49e3-8f89-810009ba8a4b",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "216c5a72-ef87-4ada-bf52-437e50874be5": {
       "name": "Graveyard Marshal",
@@ -17885,7 +18000,8 @@
       "rating": 0,
       "scryfallId": "cf1fe2bf-1640-4781-87b4-09a1f7d35831",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "231ca538-b277-4c12-979f-57640a0e87f0": {
@@ -17943,7 +18059,9 @@
       "name": "Gristle Grinner",
       "rating": 0,
       "scryfallId": "ff8b607d-56c5-4a18-88b5-d5d0f50ef403",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "36f4d359-f46c-4da4-a8c2-1fe1799ac3f7": {
       "name": "Gristleback",
@@ -18420,7 +18538,8 @@
       "rating": 0,
       "scryfallId": "a9d007a2-163d-4e09-a70b-280a6fa3203b",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "c6bdaf76-6a03-4695-9c4b-f040e73435af": {
@@ -18518,7 +18637,9 @@
       "name": "Hall of Echoes",
       "rating": 0,
       "scryfallId": "4a771010-b397-4849-ac9b-08e4dd5d6a72",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "32fe7ac4-86f5-44af-9f73-ee8f6a9ce2ba": {
       "name": "Hall of the Bandit Lord",
@@ -18838,7 +18959,8 @@
       "rating": 0,
       "scryfallId": "505c0d25-dc1f-402e-9183-01c273efe0e1",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "ad88bf37-bbb4-46f0-9994-1863c7c31a2a": {
@@ -19256,7 +19378,8 @@
       "rating": 0,
       "scryfallId": "aae598eb-871d-45af-b12c-346c344ae74b",
       "effects": [
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ]
     },
     "7149de06-d676-47bc-a50f-e1058d89c890": {
@@ -19353,7 +19476,9 @@
       "name": "Hellkite Charger",
       "rating": 0,
       "scryfallId": "e70c645d-d170-4a91-a6bb-0175ec900e93",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "17b1094f-be67-465c-a91e-4010113bb352": {
       "name": "Hellkite Hatchling",
@@ -19402,7 +19527,8 @@
       "rating": 0,
       "scryfallId": "1d65d20c-09e5-4139-838b-7e0e48eb2b2b",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "91b5688d-4dd6-477b-998f-bdc7612de37a": {
@@ -19502,9 +19628,7 @@
       "name": "Heritage Druid",
       "rating": 0,
       "scryfallId": "a726acbd-724e-46c5-a4cf-4aee7c2abb16",
-      "effects": [
-        "Ramp"
-      ]
+      "effects": []
     },
     "6d32f688-a854-4d82-b654-d720b93fb766": {
       "name": "Hermit of the Natterknolls // Lone Wolf of the Natterknolls",
@@ -19776,7 +19900,8 @@
       "rating": 0,
       "scryfallId": "4b8b8b90-cb6e-4910-bc40-d96b78b0d70c",
       "effects": [
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ]
     },
     "7fff5224-c002-4a32-86fe-9a4b18d78b50": {
@@ -20257,9 +20382,7 @@
       "name": "Howlpack Resurgence",
       "rating": 0,
       "scryfallId": "a0063470-3728-4d7e-8f77-5e9c9c7d6a6a",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "a2fb7d03-d6bf-4716-9ca4-bd7dbcf9ae66": {
       "name": "Howlpack Wolf",
@@ -20343,7 +20466,8 @@
       "rating": 0,
       "scryfallId": "b38a0dbc-3ebd-4f87-a5fb-bc2ee8a48a8d",
       "effects": [
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ]
     },
     "1af3c6ff-2884-4d8c-a01f-6f74d8ea10cc": {
@@ -20370,7 +20494,9 @@
       "name": "Hungry Lynx",
       "rating": 0,
       "scryfallId": "c0ad6f84-8ede-4411-9979-cefee255fa70",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "f80c8533-b29c-49ae-a241-ef4b73a9e327": {
       "name": "Hungry Spriggan",
@@ -20614,9 +20740,7 @@
       "name": "Iizuka the Ruthless",
       "rating": 0,
       "scryfallId": "9ce461f7-385d-4379-83de-49571247c30d",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "4c03e0db-ce26-41f6-a12c-861a919e52fb": {
       "name": "Ikiral Outrider",
@@ -20734,9 +20858,7 @@
       "name": "Immerwolf",
       "rating": 0,
       "scryfallId": "9326061f-ea76-4be7-a06f-aefb63454777",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "416f9656-9247-4ef2-971b-1515fc8e031b": {
       "name": "Immobilizer Eldrazi",
@@ -20904,9 +21026,7 @@
       "name": "Inalla, Archmage Ritualist",
       "rating": 0,
       "scryfallId": "7c6e803a-451c-4aa6-97a2-400077f32c47",
-      "effects": [
-        "Burn"
-      ]
+      "effects": []
     },
     "865e569b-6999-4a03-ad02-4bfd595d5820": {
       "name": "Iname as One",
@@ -21158,7 +21278,9 @@
       "name": "Infinite Reflection",
       "rating": 0,
       "scryfallId": "42506c54-e9bf-4d0f-8dd5-8b218668c925",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "beea5db2-1771-417f-9a31-028b3d31aa66": {
       "name": "Infuse with the Elements",
@@ -21662,7 +21784,9 @@
       "name": "It That Betrays",
       "rating": 0,
       "scryfallId": "34d790ad-3559-4c32-9057-e2e326740bdc",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "f4ad190a-6c82-4923-af54-b4cce8d6465f": {
       "name": "It of the Horrid Swarm",
@@ -21901,7 +22025,8 @@
       "rating": 0,
       "scryfallId": "72825270-d5c1-4ab1-903a-e2868ade17f2",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "93036f4e-f553-4cc7-a747-6cd087b0994c": {
@@ -22368,7 +22493,9 @@
       "name": "Kalastria Nightwatch",
       "rating": 0,
       "scryfallId": "13989bf2-fd02-4702-9170-4b066837de65",
-      "effects": []
+      "effects": [
+        "LifeGainAffinity"
+      ]
     },
     "e100f9fc-b6fb-42ab-b9b3-796bede6804d": {
       "name": "Kalemne, Disciple of Iroas",
@@ -22895,7 +23022,8 @@
       "effects": [
         "Burn",
         "Sacrifice",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "8c8c9f16-a3d0-49f2-a95b-dfef756de0b3": {
@@ -22925,7 +23053,8 @@
       "scryfallId": "162018eb-5483-4fa2-9c5a-abb639eecf91",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "Clone"
       ]
     },
     "ca868ac4-6144-402e-ae23-629628d02883": {
@@ -23558,7 +23687,8 @@
       "rating": 0,
       "scryfallId": "036e696a-b2aa-40ba-9ed6-3a859c4288a0",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "e7cd87d4-028c-49d9-9416-69f57e7dfec5": {
@@ -23613,9 +23743,7 @@
       "name": "Kragma Warcaller",
       "rating": 0,
       "scryfallId": "78791fc6-054f-45eb-b8b0-28f2512d72b6",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "c282581f-3d77-47ce-ac92-ed6217754e38": {
       "name": "Kraken of the Straits",
@@ -23795,9 +23923,7 @@
       "name": "Kumena, Tyrant of Orazca",
       "rating": 0,
       "scryfallId": "a3aef818-c896-46e6-aaff-56aee52a066c",
-      "effects": [
-        "CardAdvantage"
-      ]
+      "effects": []
     },
     "8b787ba5-0b87-449f-98cd-9454445e2f48": {
       "name": "Kuro's Taken",
@@ -24044,13 +24170,17 @@
       "name": "Lazav, Dimir Mastermind",
       "rating": 0,
       "scryfallId": "69c8fcdb-4798-4961-995a-e128a3ff431a",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "c14bcef2-6d49-4430-86d0-e5a87ba442d9": {
       "name": "Lazav, the Multifarious",
       "rating": 0,
       "scryfallId": "24c1e710-f61c-4dd6-b620-6d2e1ecab689",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "9a50418c-3cdc-4e3e-b02c-6da646093120": {
       "name": "Lead by Example",
@@ -24165,7 +24295,8 @@
       "rating": 0,
       "scryfallId": "c715fe4c-c0e7-4342-811f-b74687851097",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGainAffinity"
       ]
     },
     "f104b361-8000-4eda-b530-1502528e09f9": {
@@ -24343,7 +24474,8 @@
       "rating": 0,
       "scryfallId": "77f4c9cb-f364-4556-8673-4b19d52a2cff",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "LifeGainAffinity"
       ]
     },
     "e81da4a7-4b03-4107-b7d9-4b635faa615d": {
@@ -24365,7 +24497,8 @@
       "rating": 0,
       "scryfallId": "64eab2ba-ed5e-4757-b42d-c0fc71a96c4c",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "a85b845c-a196-43db-b740-6ce191345097": {
@@ -24389,7 +24522,8 @@
       "rating": 0,
       "scryfallId": "5f39c264-a9a5-46f3-bd67-01d93d69e457",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "d0d7250b-70d2-43f9-ae15-837227061ccb": {
@@ -24474,9 +24608,7 @@
       "name": "Lifespinner",
       "rating": 0,
       "scryfallId": "c6a83083-f7c6-4ddf-aee9-538a1778697d",
-      "effects": [
-        "Tutor"
-      ]
+      "effects": []
     },
     "ef742509-4474-42d0-8bca-71ec2be3d4f1": {
       "name": "Lifted by Clouds",
@@ -24521,7 +24653,9 @@
       "name": "Lighthouse Chronologist",
       "rating": 0,
       "scryfallId": "3087f7e7-9163-45b5-907d-7667c1075a74",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "7f31aa43-cf75-4488-b47f-e16e923a2d01": {
       "name": "Lightkeeper of Emeria",
@@ -24561,7 +24695,9 @@
       "name": "Lightning Runner",
       "rating": 0,
       "scryfallId": "e5d9c7eb-dca4-4471-a91f-a5aad3a69c2f",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "a5196310-f449-4d5e-8ea8-901a83bad6ff": {
       "name": "Lightning Shrieker",
@@ -24619,7 +24755,9 @@
       "name": "Lim-Dûl the Necromancer",
       "rating": 0,
       "scryfallId": "b8a3cdfe-0289-474b-b9c4-07e8c6588ec5",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "76164af1-275e-4d68-9df5-9801768512ef": {
       "name": "Lingering Phantom",
@@ -24838,7 +24976,8 @@
       "rating": 0,
       "scryfallId": "9a55b60a-5d90-4f73-984e-53fdcc0366e4",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "a8287efd-23ca-498b-90f1-c76099919fa4": {
@@ -24991,9 +25130,7 @@
       "name": "Lovisa Coldeyes",
       "rating": 0,
       "scryfallId": "b11bdd7d-0b85-4b63-89c9-9e865c680bd4",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "c70dded8-658b-4250-8057-54894350455c": {
       "name": "Loxodon Anchorite",
@@ -25135,7 +25272,9 @@
       "name": "Lumberknot",
       "rating": 0,
       "scryfallId": "6c86c84e-9bab-4a2c-b594-7f7b4b6bba88",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "90076bf5-aa9a-4a6e-9035-9aa97fd5561e": {
       "name": "Luminarch Ascension",
@@ -25453,7 +25592,9 @@
       "name": "Magosi, the Waterveil",
       "rating": 0,
       "scryfallId": "3c84cf70-4164-47ea-8da1-c0ca1ac132e1",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "e08d264d-5731-4e2a-ae6d-5a74ef648575": {
       "name": "Magus of the Bazaar",
@@ -25608,13 +25749,17 @@
       "name": "Malakir Cullblade",
       "rating": 0,
       "scryfallId": "70861692-1eb2-4cb1-8d7f-b881386c37d1",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "12eeabe1-a02c-42a3-aa87-6774c4de7093": {
       "name": "Malakir Familiar",
       "rating": 0,
       "scryfallId": "4f03b00a-f6d0-419a-abfd-fa8bc63226db",
-      "effects": []
+      "effects": [
+        "LifeGainAffinity"
+      ]
     },
     "6ebfce76-82a2-4168-bd64-99cf16882dee": {
       "name": "Malakir Soothsayer",
@@ -25881,7 +26026,9 @@
       "name": "Marchesa, the Black Rose",
       "rating": 0,
       "scryfallId": "e568fd9d-5800-4eeb-87c6-7c33dc14f81d",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "aa1de5ce-ddd4-4c1f-8c52-0311f4419e7b": {
       "name": "Mardu Ascendancy",
@@ -25956,7 +26103,8 @@
       "scryfallId": "358a87a3-c76e-4c7d-ac84-464894ed9a31",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ]
     },
     "1fa3839a-127e-4740-bd2e-97b18fdddedc": {
@@ -26130,7 +26278,9 @@
       "name": "Martyr's Bond",
       "rating": 0,
       "scryfallId": "2ff99e85-bfb7-4c8c-a8e1-3b0618ffe479",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "aff4e43d-cafa-47de-8e39-011f9254a26a": {
       "name": "Marwyn, the Clearcutter",
@@ -26298,7 +26448,9 @@
       "name": "Masterwork of Ingenuity",
       "rating": 0,
       "scryfallId": "09686fb3-ae0f-481a-aee6-3fd75fa43557",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "ae0701c1-7a99-46fe-bcb1-ea33ad2a0fc9": {
       "name": "Mastery of the Unseen",
@@ -26381,7 +26533,9 @@
       "name": "Mausoleum Harpy",
       "rating": 0,
       "scryfallId": "54b40f3c-d75e-483f-b978-8b3bf30cc7ce",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "30c4914e-4d9f-453d-bf5b-48ab8e0f2ba3": {
       "name": "Mausoleum Secrets",
@@ -26450,8 +26604,7 @@
       "rating": 0,
       "scryfallId": "dd8ca448-f734-4cb9-b1d5-790eed9a4b2d",
       "effects": [
-        "Tokens",
-        "Buff"
+        "Tokens"
       ]
     },
     "eaa72823-413e-474e-a926-aebb0a78ff31": {
@@ -26491,7 +26644,8 @@
       "rating": 0,
       "scryfallId": "5c3ac233-29f7-4ed7-9363-85022d72f633",
       "effects": [
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ]
     },
     "708bf989-dd8d-4066-a463-96cc5eadbb06": {
@@ -26526,7 +26680,9 @@
       "name": "Mechanized Production",
       "rating": 0,
       "scryfallId": "235dd8f1-215a-4b0a-9e94-0d0d5a3c730b",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "9c0a8412-af9f-4a22-b462-e9b2d9bd04c6": {
       "name": "Medicine Runner",
@@ -26538,7 +26694,9 @@
       "name": "Medomai the Ageless",
       "rating": 0,
       "scryfallId": "b5f4b3cf-2c78-42c9-9873-3758c7f7bb7d",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "52e8ec03-23ed-43a0-bce2-ad0cd5c4d737": {
       "name": "Megantic Sliver",
@@ -26702,7 +26860,9 @@
       "name": "Mercurial Pretender",
       "rating": 0,
       "scryfallId": "b3160d28-230d-4bce-9050-6ab5895302ee",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "4d80bac5-ce62-4c5c-873a-ce81d2697842": {
       "name": "Mercy Killing",
@@ -26717,7 +26877,8 @@
       "rating": 0,
       "scryfallId": "f43bf91d-bc08-417f-a549-64919c24052a",
       "effects": [
-        "Regrowth"
+        "Regrowth",
+        "DeathAffinity"
       ]
     },
     "24b5dbe3-578a-4897-8215-e723f00a8f1a": {
@@ -26947,7 +27108,8 @@
       "rating": 0,
       "scryfallId": "5e122fe0-51c5-404d-a7b9-3d161a426c35",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "7904025c-7120-4362-abe9-a9f5fb64447f": {
@@ -27036,7 +27198,8 @@
       "scryfallId": "801b124d-3546-4882-a6e1-c9c353628a18",
       "effects": [
         "Buff",
-        "Protection"
+        "Protection",
+        "DeathAffinity"
       ]
     },
     "a4580a1d-141e-449b-9018-e0258130634b": {
@@ -27231,7 +27394,8 @@
       "rating": 0,
       "scryfallId": "5d2a48f9-4f14-4d19-b3dc-3bf3fafac32d",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "7576bfba-eb4f-4d3e-aec5-52daee84d1d6": {
@@ -27257,14 +27421,17 @@
       "rating": 0,
       "scryfallId": "7a40c996-7b64-4d56-a21f-b68ac64c1e99",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "6a84eda1-7e72-4b5a-849f-b6e177565aeb": {
       "name": "Mirage Mirror",
       "rating": 0,
       "scryfallId": "29148d7e-b398-4e19-a29e-d9a660ad5016",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "fcfbe3b8-a955-45d8-9329-3af565a3b53c": {
       "name": "Mire Blight",
@@ -27337,14 +27504,17 @@
       "name": "Mirror Image",
       "rating": 0,
       "scryfallId": "5b3ffc69-f21b-410e-8993-8c1b4669fc19",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "1f0883f8-89c9-4620-9837-72a2909e0599": {
       "name": "Mirror Match",
       "rating": 0,
       "scryfallId": "0e0b8b4c-75ce-4b1d-8943-c54555e9f015",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "6a802318-9123-4058-8554-5023eace33f4": {
@@ -27352,7 +27522,8 @@
       "rating": 0,
       "scryfallId": "f837b050-70a6-46f0-963d-4badb37a42a1",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "38ffe614-e8f7-4625-b921-9409e7e7ee5b": {
@@ -27365,7 +27536,9 @@
       "name": "Mirror of the Forebears",
       "rating": 0,
       "scryfallId": "82e96f29-ce98-4e2d-8035-da3994ab66db",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "fd26127d-6807-41e3-9dcf-20ef257d71d3": {
       "name": "Mirror-Mad Phantasm",
@@ -27385,7 +27558,9 @@
       "name": "Mirrorweave",
       "rating": 0,
       "scryfallId": "dea002c6-d15f-4536-9349-92c77ae5021a",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "9ea14a03-c6a2-49ec-953d-4249a2c27e1d": {
       "name": "Mirrorwing Dragon",
@@ -27397,7 +27572,9 @@
       "name": "Mirrorworks",
       "rating": 0,
       "scryfallId": "cade6dde-1edf-44b8-a37e-a22f9207db51",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "831273d4-ced3-4659-b1f6-d5a0aeed3421": {
       "name": "Mischief and Mayhem",
@@ -27551,7 +27728,9 @@
       "name": "Mizzium Transreliquat",
       "rating": 0,
       "scryfallId": "d29c3bf9-d37c-4e0a-ac44-15d47770ed44",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "f787c6cf-a4ff-487b-a7b0-0f516e68510a": {
       "name": "Mizzix of the Izmagnus",
@@ -27929,7 +28108,9 @@
       "name": "Moriok Rigger",
       "rating": 0,
       "scryfallId": "47ffdeb8-52d2-4059-b9c6-0ad71b96516a",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "ed3990cd-fa67-427b-bbe4-a2b1942e9be2": {
       "name": "Morkrut Necropod",
@@ -27973,7 +28154,9 @@
       "name": "Mortician Beetle",
       "rating": 0,
       "scryfallId": "a19ee3e4-5f76-4c28-bee6-f1c063ec0cb3",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "a5122d52-cebc-435b-a077-cc64376d7a86": {
       "name": "Mortipede",
@@ -28161,7 +28344,8 @@
       "rating": 0,
       "scryfallId": "f914f7e4-06fc-4943-8597-b7f834938c00",
       "effects": [
-        "Filter"
+        "Filter",
+        "DeathAffinity"
       ]
     },
     "f0ea953a-10c3-4ec7-8f03-f7aed75dbb94": {
@@ -28252,7 +28436,8 @@
       "rating": 0,
       "scryfallId": "8331079e-0193-4243-9db9-ec7762a27633",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "af0bf083-0624-4ccd-b282-a35937e925fe": {
@@ -28498,7 +28683,9 @@
       "name": "Najeela, the Blade-Blossom",
       "rating": 0,
       "scryfallId": "2cb1d1da-6077-46b5-8c63-39882b8016f2",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "3da1412e-a72c-4da1-8848-37145ca6614a": {
       "name": "Narcolepsy",
@@ -28722,7 +28909,9 @@
       "name": "Necroskitter",
       "rating": 0,
       "scryfallId": "02907b62-5456-4605-a8cd-321487928761",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "2fdeb920-2e48-4308-9517-743eec219c04": {
       "name": "Necrotic Ooze",
@@ -28855,7 +29044,9 @@
       "name": "Nether Traitor",
       "rating": 0,
       "scryfallId": "911d2271-8998-4193-9d1a-1768c5dfaaad",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "1a6ed882-ea6c-4dc2-8614-541e4a56b43c": {
       "name": "Netherborn Phalanx",
@@ -28956,7 +29147,9 @@
       "name": "Nexus of Fate",
       "rating": 0,
       "scryfallId": "f163cfbf-6df6-4af5-9fe4-23b0d511586a",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "c45e96cb-2539-4e00-9fff-782a182c2f4b": {
       "name": "Nezahal, Primal Tide",
@@ -29123,7 +29316,8 @@
       "rating": 0,
       "scryfallId": "f638bd96-8424-461f-87bf-4b7a7153fd35",
       "effects": [
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ]
     },
     "ed4d4084-739b-43ac-bd2b-a86d1ecd7bbd": {
@@ -29204,7 +29398,9 @@
       "name": "Nirkana Assassin",
       "rating": 0,
       "scryfallId": "2ca43ea1-ba7b-4dc7-b6f6-a0c92321ebe1",
-      "effects": []
+      "effects": [
+        "LifeGainAffinity"
+      ]
     },
     "759774d2-abcf-4fc6-8433-5f251e80c70e": {
       "name": "Nirkana Cutthroat",
@@ -29478,7 +29674,8 @@
       "rating": 0,
       "scryfallId": "6f4b5890-21d3-4eb9-a959-645dd389dde6",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "ExtraTurn"
       ]
     },
     "9d5e82d3-79ac-4dbe-80e8-1db6dd6c8767": {
@@ -29785,14 +29982,17 @@
       "name": "Oathsworn Vampire",
       "rating": 0,
       "scryfallId": "405f82d6-2991-4958-a563-572f0d298346",
-      "effects": []
+      "effects": [
+        "LifeGainAffinity"
+      ]
     },
     "73021bd2-3b60-4fe4-8858-6eb525be1422": {
       "name": "Ob Nixilis, Unshackled",
       "rating": 0,
       "scryfallId": "109b28dc-c0d1-4b88-b18e-074ac0464e03",
       "effects": [
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ]
     },
     "154104b7-4125-4276-8bc7-9a6edfe48cb9": {
@@ -29993,7 +30193,8 @@
       "rating": 0,
       "scryfallId": "29727bd1-9415-408a-99de-dd992e26e767",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "e32c2ed2-be8b-497c-8b94-9c104f203b49": {
@@ -30100,7 +30301,8 @@
       "effects": [
         "CardAdvantage",
         "Burn",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "dbf05c40-7274-4aaa-94d7-1f28cbe15e09": {
@@ -30331,7 +30533,8 @@
       "rating": 0,
       "scryfallId": "9ced1022-abd9-4e22-a4f2-fef738295224",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "c8ed45e6-ae4f-4c44-9f73-45793f30acd6": {
@@ -30463,9 +30666,7 @@
       "name": "Orchard Warden",
       "rating": 0,
       "scryfallId": "7a4e2c5c-26ad-4b13-934b-e545038b6729",
-      "effects": [
-        "LifeGain"
-      ]
+      "effects": []
     },
     "a6861402-4819-4d85-8b60-677471f40d7d": {
       "name": "Ordeal of Heliod",
@@ -30757,7 +30958,9 @@
       "name": "Own the Day",
       "rating": 0,
       "scryfallId": "558edfb8-eaf1-4d8e-927c-85a43d2a01d7",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "4be254e7-d082-4c10-8495-1ef8b80721e1": {
       "name": "Oxidda Daredevil",
@@ -30987,8 +31190,7 @@
       "rating": 0,
       "scryfallId": "3a11b639-a5a3-424d-80c6-42d7252472a1",
       "effects": [
-        "Tokens",
-        "Buff"
+        "Tokens"
       ]
     },
     "49d4aef7-d2d1-4f66-bc2a-79ec8cc96565": {
@@ -31153,7 +31355,8 @@
       "rating": 0,
       "scryfallId": "83fe992f-0441-42be-89f9-2387b4bc24ce",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "ExtraTurn"
       ]
     },
     "9a2bc266-4076-4923-b201-5898b18cbad9": {
@@ -31200,7 +31403,8 @@
       "scryfallId": "5222e200-df1b-46c6-a194-c341e8c1d516",
       "effects": [
         "Buff",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "52714c3c-6821-44dd-88ba-813554df9914": {
@@ -31298,7 +31502,8 @@
       "rating": 0,
       "scryfallId": "85f4d77d-e0de-48fe-899b-5718cee779e2",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "b0e96742-77c0-4de5-84b0-0d59a8bee3e0": {
@@ -31357,7 +31562,9 @@
       "name": "Pelt Collector",
       "rating": 0,
       "scryfallId": "bee125cb-12b9-4f78-8e1d-6018d9c52275",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "992075d5-f413-4896-b75e-7bb2d589c50e": {
       "name": "Pendulum of Patterns",
@@ -31549,7 +31756,9 @@
       "name": "Phantasmal Image",
       "rating": 0,
       "scryfallId": "98e7bf8f-dba7-4005-8cee-634c9153931d",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "13ca7c14-5db2-4d17-912a-fdeabcdcd9f8": {
       "name": "Phantom Beast",
@@ -31697,7 +31906,9 @@
       "name": "Phyrexian Metamorph",
       "rating": 0,
       "scryfallId": "d2e27911-87cb-49a0-a34f-6afe4bddd592",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "41820f91-27cf-41c0-bb5e-9adf6845a6a4": {
       "name": "Phyrexian Obliterator",
@@ -31825,7 +32036,8 @@
       "scryfallId": "7ac2a5aa-71c3-482b-9431-5f0b228cf64d",
       "effects": [
         "Burn",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "58c33104-2406-4849-88f3-d629e433aca0": {
@@ -31934,7 +32146,8 @@
       "rating": 0,
       "scryfallId": "c87ebffe-5907-427b-9f9b-7c36a12b4a03",
       "effects": [
-        "ManaFixing"
+        "ManaFixing",
+        "DeathAffinity"
       ]
     },
     "340e1078-5158-4199-ab43-976741780b2b": {
@@ -32044,7 +32257,8 @@
       "rating": 0,
       "scryfallId": "4f7e9c34-2434-4aac-83d8-af57e4f54aee",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "ExtraTurn"
       ]
     },
     "e04f151a-66bb-4bc3-a625-91cd23cb1b18": {
@@ -32095,7 +32309,9 @@
       "name": "Polymorphous Rush",
       "rating": 0,
       "scryfallId": "2ff5f703-339f-430c-b342-77bcc2c63222",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "e47e3a40-f51f-41ed-8e7c-06200a2abc22": {
       "name": "Polyraptor",
@@ -32288,7 +32504,8 @@
       "rating": 0,
       "scryfallId": "cae61a9d-39fc-4c25-adec-d578d57c2903",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "7121b877-d262-4627-acd8-a159f8a779b1": {
@@ -32638,7 +32855,8 @@
       "rating": 0,
       "scryfallId": "3ad76314-b5d5-4353-86aa-e899e0d757a5",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "2d7e00b6-12f0-4b03-82a6-50e3d1b5395e": {
@@ -32660,7 +32878,8 @@
       "rating": 0,
       "scryfallId": "1250735d-d43b-488f-bddf-ed10261a6382",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "b92bd85f-20c4-410e-af19-77d987d7dc02": {
@@ -32680,7 +32899,8 @@
       "rating": 0,
       "scryfallId": "ae8a4756-d82b-4c6d-b652-5c3722d3edec",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "6bc82093-0246-4c60-bf30-0b605bef01cd": {
@@ -32743,7 +32963,9 @@
       "name": "Protean Raider",
       "rating": 0,
       "scryfallId": "41ed9247-16c0-4ca4-9b46-d3da5a375e4c",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "c5f611c9-9e6e-4719-ad71-8686327a8564": {
       "name": "Protection of the Hekma",
@@ -32770,7 +32992,8 @@
       "rating": 0,
       "scryfallId": "10b264aa-303b-4982-a653-9573d39c28de",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "24ce3dbe-2b61-43a6-ab16-32b37e385127": {
@@ -33106,7 +33329,8 @@
       "rating": 0,
       "scryfallId": "f069646c-fae2-40bd-92bc-35459a84d847",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "d7ac4be1-dcca-49b6-8ddb-d1b0e6cf2dcf": {
@@ -33188,7 +33412,9 @@
       "name": "Quicksilver Gargantuan",
       "rating": 0,
       "scryfallId": "b83f5aea-80f2-4f3d-8508-9619413e0087",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "bca0c136-3845-4cb9-8d80-f504a01ad50a": {
       "name": "Quicksmith Genius",
@@ -33304,7 +33530,8 @@
       "rating": 0,
       "scryfallId": "f16db004-3e0c-491b-b8b6-0ae046d11761",
       "effects": [
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ]
     },
     "2608f905-a678-4e40-9e73-cf1c42ec880d": {
@@ -33342,7 +33569,6 @@
       "rating": 0,
       "scryfallId": "cd3e423e-cb62-43e1-9d0c-e702f823c8e1",
       "effects": [
-        "CardAdvantage",
         "Buff"
       ]
     },
@@ -33909,7 +34135,8 @@
       "rating": 0,
       "scryfallId": "34d6c78f-b868-4171-b231-4dee45cfa6e0",
       "effects": [
-        "Filter"
+        "Filter",
+        "DeathAffinity"
       ]
     },
     "e2b152ea-82d5-465e-8e13-3d62aacd6692": {
@@ -34060,7 +34287,8 @@
       "rating": 0,
       "scryfallId": "65a75d3a-58cb-4ee0-88d3-52099cb57ac3",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "LifeGainAffinity"
       ]
     },
     "aa571676-b390-4b8a-baea-4c4cd60c01f6": {
@@ -34114,7 +34342,8 @@
       "rating": 0,
       "scryfallId": "0c2bf475-9845-40ed-9f55-669325fb6183",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "LifeGainAffinity"
       ]
     },
     "ea871b01-ebaf-4987-a2bf-949cdd367ad1": {
@@ -34239,7 +34468,9 @@
       "name": "Renegade Doppelganger",
       "rating": 0,
       "scryfallId": "f6453040-38a3-4d3a-8e4b-51b72aa80186",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "5e73c8d2-5cad-4201-b9ef-32be82797e3b": {
       "name": "Renegade Freighter",
@@ -34326,7 +34557,8 @@
       "rating": 0,
       "scryfallId": "5385925d-05ad-4f2e-bd2c-8de6c088ed05",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "7217ea53-3685-48d6-9df1-58a551f8c979": {
@@ -34431,7 +34663,8 @@
       "rating": 0,
       "scryfallId": "586854d1-edfd-4c66-873d-df459324dbfd",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "LifeGainAffinity"
       ]
     },
     "5b60a257-e4f8-412e-b146-b7983a384753": {
@@ -34564,7 +34797,8 @@
       "rating": 0,
       "scryfallId": "79b0e035-8716-469d-99ae-a530cd96ef09",
       "effects": [
-        "ManaFixing"
+        "ManaFixing",
+        "DeathAffinity"
       ]
     },
     "5d46b8dd-2a4a-4d9f-b4c6-2b45f05081c2": {
@@ -34642,7 +34876,8 @@
       "rating": 0,
       "scryfallId": "564e116b-4ef0-40a7-bd05-59a667373e43",
       "effects": [
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ]
     },
     "4853bb11-2994-4caf-9981-8a480d472004": {
@@ -34697,7 +34932,8 @@
       "rating": 0,
       "scryfallId": "85ea185a-7b38-49f3-be73-be8180fb6295",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "832c6834-2cc7-41d5-b881-37c24c13ab8a": {
@@ -35028,7 +35264,8 @@
       "rating": 0,
       "scryfallId": "4530fe45-8a3d-48e9-a7a5-abf8fb1485e3",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "d0dd0586-d89e-40e9-863d-9c390bee117a": {
@@ -35181,7 +35418,9 @@
       "name": "Rockslide Elemental",
       "rating": 0,
       "scryfallId": "d4f26025-8777-41a2-a871-ea8d1af164ae",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "b2f09e41-0a91-4fb6-8804-874b3a5166b0": {
       "name": "Rogue Refiner",
@@ -35306,7 +35545,9 @@
       "name": "Rot Shambler",
       "rating": 0,
       "scryfallId": "1a403b28-f91a-4637-af72-d6fc86c3bb9a",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "67d0df0f-37d1-46da-b1c3-4fc9d1e3cc05": {
       "name": "Rotfeaster Maggot",
@@ -35490,7 +35731,8 @@
       "rating": 0,
       "scryfallId": "42ba0e13-d20f-47f9-9c86-2b0b13c39ada",
       "effects": [
-        "Protection"
+        "Protection",
+        "LifeGainAffinity"
       ]
     },
     "2efea460-c3e1-4578-a587-134e13bdf264": {
@@ -35765,7 +36007,9 @@
       "name": "Sage of Hours",
       "rating": 0,
       "scryfallId": "8cb55caf-fc95-40dc-80af-5144f94333ee",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "a0b413cc-b16f-4112-8061-2ccded7f481d": {
       "name": "Sage of Shaila's Claim",
@@ -35813,7 +36057,8 @@
       "rating": 0,
       "scryfallId": "42237c1d-5579-4c15-b97b-bcaaaf0b1ab2",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "1aee3a93-d064-4d10-9fe6-879a1f342c1f": {
@@ -35854,13 +36099,17 @@
       "name": "Sakashima the Impostor",
       "rating": 0,
       "scryfallId": "61dc2f54-3637-4caa-9741-36ff14dc5527",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "afcc68e2-3634-43ce-ae99-dd2ec735d146": {
       "name": "Sakashima's Student",
       "rating": 0,
       "scryfallId": "8c3d4d71-c750-4146-80fb-7cfd2427c62f",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "e4021e30-16bf-4178-9a3b-565bfdce4384": {
       "name": "Sakiko, Mother of Summer",
@@ -36122,7 +36371,8 @@
       "rating": 0,
       "scryfallId": "9c374193-4ebb-4f33-a24d-e567aea57b01",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "5d03e6a7-81ea-47d3-add7-8dfdbbfec6d3": {
@@ -36306,7 +36556,8 @@
       "rating": 0,
       "scryfallId": "c3739d37-7865-46bf-abbc-7a5678709508",
       "effects": [
-        "Buff"
+        "Buff",
+        "ExtraTurn"
       ]
     },
     "494050f4-0a55-415d-9ae9-feb17e61c4e1": {
@@ -36376,7 +36627,9 @@
       "name": "Savor the Moment",
       "rating": 0,
       "scryfallId": "93a0d9ad-31bf-4561-a5b2-f44a12a2c2c2",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "3a8f382e-0bc6-4e79-87e2-9f99d907d234": {
       "name": "Sawtooth Thresher",
@@ -36669,7 +36922,9 @@
       "name": "Scourge of the Throne",
       "rating": 0,
       "scryfallId": "a01f829b-22aa-4988-9698-5e1ebceb1dd8",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "66efb37f-9eab-4ff4-a1d4-65fe9ca7332b": {
       "name": "Scourgemark",
@@ -36799,9 +37054,7 @@
       "name": "Scroll of Avacyn",
       "rating": 0,
       "scryfallId": "871e6e2a-7e45-446b-b964-94377eb6ca92",
-      "effects": [
-        "LifeGain"
-      ]
+      "effects": []
     },
     "6974c433-a522-40bb-8791-375fcc242234": {
       "name": "Scroll of Origins",
@@ -36968,7 +37221,9 @@
       "name": "Search the City",
       "rating": 0,
       "scryfallId": "9cd77575-fedc-45b1-a53b-dfed0f34c875",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "f9366a4a-54d0-4c65-920b-d8ddd475db3c": {
       "name": "Searchlight Geist",
@@ -37455,9 +37710,7 @@
       "name": "Seraph Sanctuary",
       "rating": 0,
       "scryfallId": "f903b04a-2733-4ce7-9d83-9db8d5e1e10d",
-      "effects": [
-        "LifeGain"
-      ]
+      "effects": []
     },
     "38c588ae-7254-4fae-aa9a-03e2a5524492": {
       "name": "Seraph of Dawn",
@@ -37504,7 +37757,8 @@
       "rating": 0,
       "scryfallId": "702f5dd4-4dc7-4e2c-a30b-9286499433d8",
       "effects": [
-        "Buff"
+        "Buff",
+        "LifeGainAffinity"
       ]
     },
     "2ea95e03-b95d-4ccf-afc6-1a26ac6cf354": {
@@ -37539,7 +37793,8 @@
       "rating": 0,
       "scryfallId": "1ee65b44-eeb6-418b-b022-a0aef587c738",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ]
     },
     "b91b65b3-b35c-460e-a49b-333000a9a519": {
@@ -37877,7 +38132,9 @@
       "name": "Shapesharer",
       "rating": 0,
       "scryfallId": "e148481d-a969-40d9-9335-d0e06ad8245b",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "c51fc4f2-76a6-4337-ab8f-1b3e84f82019": {
       "name": "Shard Convergence",
@@ -37921,9 +38178,7 @@
       "name": "Sharpened Pitchfork",
       "rating": 0,
       "scryfallId": "4ce20f19-a159-40e6-bb67-6108872ac1e0",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "e339c6cb-c75d-4dd4-8c1a-78f844983242": {
       "name": "Shattered Angel",
@@ -38178,7 +38433,9 @@
       "name": "Shirei, Shizo's Caretaker",
       "rating": 0,
       "scryfallId": "7db7ced3-08b8-4599-9f44-3c6c8f905c9b",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "8658cd14-6826-4308-b6ce-fcfd8f2e17ed": {
       "name": "Shisato, Whispering Hunter",
@@ -38230,7 +38487,9 @@
       "name": "Shore Leave Planet",
       "rating": 0,
       "scryfallId": "54cbe3ca-9a18-4297-aff4-9d13670fefb0",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "c5e2ed91-edd2-47ec-809e-3e4a4245e2ce": {
       "name": "Shore Snapper",
@@ -38504,7 +38763,8 @@
       "rating": 0,
       "scryfallId": "be57a5aa-44f1-483f-9274-aa68f5a2bf1f",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "4f5f2792-0cc4-4caa-b798-2ee9597f2524": {
@@ -39030,7 +39290,8 @@
       "rating": 0,
       "scryfallId": "09aa6b66-f69b-4f89-b802-e30c247f90e3",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "c7d97311-6e34-4679-a678-e107022c785c": {
@@ -39124,7 +39385,8 @@
       "scryfallId": "55318397-de3c-47ea-a088-72a24df5c8fa",
       "effects": [
         "CardAdvantage",
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ]
     },
     "b6864a26-9c13-4c6d-b0e0-d5b5ed9864e8": {
@@ -39388,7 +39650,6 @@
       "rating": 0,
       "scryfallId": "c0810651-0301-46d4-b9d7-c2283ef4031a",
       "effects": [
-        "Tokens",
         "Buff"
       ]
     },
@@ -39415,7 +39676,8 @@
       "effects": [
         "Tokens",
         "Burn",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "6d86dcaa-2295-4f4d-ada7-216f96138d81": {
@@ -39540,7 +39802,8 @@
       "rating": 0,
       "scryfallId": "c2d05324-6d85-40da-a087-b5822bc8f42e",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "ee25680a-d01a-4ddb-908b-27a9bea0ceae": {
@@ -39587,7 +39850,8 @@
       "scryfallId": "cd81d0de-01a3-4f28-8a2b-c2e6f36a03c4",
       "effects": [
         "CardAdvantage",
-        "Sacrifice"
+        "Sacrifice",
+        "DeathAffinity"
       ]
     },
     "dc90b4aa-ba5e-4188-939d-b3920bd9ab0d": {
@@ -39769,7 +40033,9 @@
       "name": "Somberwald Spider",
       "rating": 0,
       "scryfallId": "43003ad7-2f42-4c85-8b00-77cbf3f50a7b",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "31c77036-8627-476a-996b-2a6b005c9e12": {
       "name": "Somberwald Vigilante",
@@ -40625,7 +40891,9 @@
       "name": "Spirit of Resilience",
       "rating": 0,
       "scryfallId": "60584e5b-4138-405b-bd02-612cf175184e",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "30cd69a8-7893-4075-94ca-04450ff821d3": {
       "name": "Spirit of the Hearth",
@@ -40637,9 +40905,7 @@
       "name": "Spirit of the Hunt",
       "rating": 0,
       "scryfallId": "5c5f7b11-49ac-4078-aab7-efe3aff746b2",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "1463795b-ec0c-44d6-ae1a-55f78d9843ec": {
       "name": "Spirit of the Labyrinth",
@@ -40671,7 +40937,8 @@
       "rating": 0,
       "scryfallId": "a3d60c0c-1bc8-4962-9205-4645db7fb26e",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "8415a482-3957-4c00-9015-99defc049877": {
@@ -40723,7 +40990,8 @@
       "rating": 0,
       "scryfallId": "d9df391c-eb76-45b1-a58d-8211538a22ac",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "c0602911-7d44-4a7a-a04c-837036ed3b82": {
@@ -40959,7 +41227,8 @@
       "rating": 0,
       "scryfallId": "b3585709-db2b-4f0a-98a4-4a07c6467ca3",
       "effects": [
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ]
     },
     "09cc2cda-14d1-424e-a688-1b49b1b4c392": {
@@ -41256,7 +41525,9 @@
       "name": "Stitch in Time",
       "rating": 0,
       "scryfallId": "80ee9c0d-c0ac-4c75-b254-77329dc42366",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "10fd868f-45b3-4e2f-89d9-5c0b8a92f9fe": {
       "name": "Stitched Drake",
@@ -41328,7 +41599,8 @@
       "rating": 0,
       "scryfallId": "4e058447-7cee-4670-b86b-c95bd6b68144",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "6807167a-e290-4259-940e-3cbbfa75d0a1": {
@@ -41353,7 +41625,8 @@
       "scryfallId": "e1b98e63-f23d-432a-86ae-f88bdad2f648",
       "effects": [
         "CardAdvantage",
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ]
     },
     "47cd98e2-0eaf-4292-a840-c5e8d035c83c": {
@@ -41871,7 +42144,9 @@
       "name": "Stunt Double",
       "rating": 0,
       "scryfallId": "3344c1ea-e8b2-481e-b9eb-604c87e34925",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "b3045ee5-232b-4e63-8ea8-b5e46b49e71a": {
       "name": "Sturmgeist",
@@ -41936,7 +42211,8 @@
       "rating": 0,
       "scryfallId": "7f3b2ef3-551d-4782-8dce-a923c0e2965e",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "59410454-93ff-41f0-ab62-cdaf156163d0": {
@@ -42010,7 +42286,8 @@
       "rating": 0,
       "scryfallId": "c8072944-268a-41e0-a1d8-9fe33e964bff",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "2faa8dc1-0370-458c-9aef-44f81a9b5cd5": {
@@ -42419,7 +42696,9 @@
       "name": "Swarm of Bloodflies",
       "rating": 0,
       "scryfallId": "cbd36319-e05d-4a9e-a6d4-48fba9111648",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "9d09697f-8c5c-4bf9-811f-2f847ee374f0": {
       "name": "Swarmborn Giant",
@@ -42658,7 +42937,8 @@
       "scryfallId": "abbc5ae5-8e8b-4106-844f-2d49d2a51ed9",
       "effects": [
         "Buff",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "59d9070c-dc60-420e-aa0e-32cfb97dfe88": {
@@ -42865,9 +43145,7 @@
       "name": "Takeno, Samurai General",
       "rating": 0,
       "scryfallId": "d038df46-4a30-4125-be0e-8781b16b523e",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "08c7a6f5-7e25-4f8d-9e4a-aec7248e45fa": {
       "name": "Talara's Battalion",
@@ -43160,7 +43438,8 @@
       "rating": 0,
       "scryfallId": "eb2b7388-ac6b-45c0-a5cc-da6450724b59",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "ExtraTurn"
       ]
     },
     "73c7d938-5cec-4f96-b649-3f67bef29407": {
@@ -43264,20 +43543,25 @@
       "rating": 0,
       "scryfallId": "883a1afb-423d-4f12-93e1-75cc336553b8",
       "effects": [
-        "Burn"
+        "Burn",
+        "ExtraTurn"
       ]
     },
     "5c58b8e6-c572-461e-893e-a8c05f20ba17": {
       "name": "Temporal Mastery",
       "rating": 0,
       "scryfallId": "266e5267-2288-4bb0-8c54-0c556521cec3",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "c216b924-88ac-4853-9e95-0c345c09eeb6": {
       "name": "Temporal Trespass",
       "rating": 0,
       "scryfallId": "a08b7a1e-b404-41ea-875f-b3468501cb4b",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "4baa6145-216e-476b-b178-aaaa1e633701": {
       "name": "Tempt with Discovery",
@@ -43293,7 +43577,8 @@
       "rating": 0,
       "scryfallId": "ebb0070f-8686-4127-91c3-4f1488e2d995",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "8e356df5-ca92-4be2-871e-8965c2510fbe": {
@@ -43711,7 +43996,8 @@
       "scryfallId": "20ffedd2-0575-4050-b687-fa1212966c46",
       "effects": [
         "Buff",
-        "GraveyardHate"
+        "GraveyardHate",
+        "Clone"
       ]
     },
     "c75e55f2-fd6c-4816-9d96-21eeb8369aff": {
@@ -43723,7 +44009,8 @@
         "Filter",
         "Reanimate",
         "Burn",
-        "GraveyardHate"
+        "GraveyardHate",
+        "Clone"
       ]
     },
     "e58e94dc-9602-48db-9dd9-9d3051c33a76": {
@@ -43747,7 +44034,6 @@
       "rating": 0,
       "scryfallId": "92b0be6d-9183-4938-b7a1-ae7f04ba78a0",
       "effects": [
-        "Buff",
         "GraveyardHate"
       ]
     },
@@ -43794,7 +44080,9 @@
       "name": "Thespian's Stage",
       "rating": 0,
       "scryfallId": "b6f27909-e5cd-44c0-91c4-21624f692fd9",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "e7436973-9ac8-45b2-9d79-769bfacef4b9": {
       "name": "Thick-Skinned Goblin",
@@ -44051,7 +44339,9 @@
       "name": "Thraben Sentry // Thraben Militia",
       "rating": 0,
       "scryfallId": "58ae9cbc-d88d-42df-ab76-63ab5d05c023",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "0dd0e91a-d16b-4718-8d11-1a3fcf8e0753": {
       "name": "Thragtusk",
@@ -44301,7 +44591,9 @@
       "name": "Tide of War",
       "rating": 0,
       "scryfallId": "43b5bd60-87ed-41d2-bbcb-bd4a40a772c9",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "bda87ca2-91d0-48fa-bb82-a3396f0438ac": {
       "name": "Tideforce Elemental",
@@ -44361,7 +44653,9 @@
       "name": "Tilonalli's Skinshifter",
       "rating": 0,
       "scryfallId": "aab2765d-cfc4-4381-8cce-adce5aaf05ad",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "830d3450-18e7-4bac-b330-3906ef5e4514": {
       "name": "Tilonalli's Summoner",
@@ -44393,7 +44687,9 @@
       "name": "Time Sieve",
       "rating": 0,
       "scryfallId": "c620e565-f5e1-467c-a1d1-8d05228b2f37",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "fcfb96d7-9b3b-4f60-8714-eebe4d9c002b": {
       "name": "Time of Heroes",
@@ -44436,7 +44732,9 @@
       "name": "Timestream Navigator",
       "rating": 0,
       "scryfallId": "14770537-209a-4260-88a4-30f4e2b5ede0",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "5102b7c8-6886-4004-9992-416d22b4fce7": {
       "name": "Tin Street Market",
@@ -44457,7 +44755,8 @@
       "rating": 0,
       "scryfallId": "ee8e9928-d9b2-4570-adb8-44b34115decd",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "86468528-833d-48f9-b299-cdf54dd47d77": {
@@ -44487,7 +44786,8 @@
       "rating": 0,
       "scryfallId": "224d904a-5972-4152-878a-9a922e7a55b6",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "61e09dd9-7870-48c2-9177-d6abc3162692": {
@@ -44722,7 +45022,8 @@
       "scryfallId": "0e767e07-febd-4025-bf03-d4d816bc1d3d",
       "effects": [
         "CardAdvantage",
-        "Regrowth"
+        "Regrowth",
+        "DeathAffinity"
       ]
     },
     "c3a1bb65-556a-4016-a06a-3894710cb190": {
@@ -45493,7 +45794,9 @@
       "name": "Twilight Shepherd",
       "rating": 0,
       "scryfallId": "119c24ba-4d1d-48ca-bc1c-ea0ed087de80",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "2375a9c6-28ef-4c8f-909c-0aa7e5fc085c": {
       "name": "Twinblade Slasher",
@@ -45599,7 +45902,9 @@
       "name": "Ugin's Nexus",
       "rating": 0,
       "scryfallId": "94002868-a48a-4ea8-bfce-17257078f5db",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "c12b4b1a-fab0-4e9f-8e04-d8a409a965bc": {
       "name": "Uktabi Drake",
@@ -45641,7 +45946,8 @@
       "scryfallId": "51879585-9cdf-499b-b7cc-226319c74a0c",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ]
     },
     "a8f25e67-2112-4355-9298-363ed04a5cb8": {
@@ -45649,7 +45955,8 @@
       "rating": 0,
       "scryfallId": "32ddd5ac-57ed-4e78-8932-a65980191f6e",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "2a79c29c-e539-49c5-b10c-1d5fd77842c9": {
@@ -45657,7 +45964,8 @@
       "rating": 0,
       "scryfallId": "9e3837a7-854a-440d-93d7-d36f50149346",
       "effects": [
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ]
     },
     "0272ca81-e727-4f4b-b06e-072d70bb5558": {
@@ -45683,7 +45991,8 @@
       "scryfallId": "911a2b5d-7e2d-4358-8e38-cbae7192e4d4",
       "effects": [
         "Tokens",
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "4418ff27-57c0-4c94-8aee-6151e4f8b0f9": {
@@ -45697,7 +46006,8 @@
       "rating": 0,
       "scryfallId": "7a9d23d5-2f94-48e6-824f-f1de8f742989",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "a58ee84f-1d9c-4924-b7b1-14a9b2ba3b98": {
@@ -46013,7 +46323,9 @@
       "name": "Unruly Mob",
       "rating": 0,
       "scryfallId": "491c6e40-151a-4efd-980c-e6b6a1057c58",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "362f25a6-01ff-4c53-be52-c6346a9b0065": {
       "name": "Untaidake, the Cloud Keeper",
@@ -46287,9 +46599,7 @@
       "name": "Vampire Nocturnus",
       "rating": 0,
       "scryfallId": "9df4f1ea-dbaa-456c-884c-97f03b64fa17",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "25ad4e88-b5ee-4853-a4fc-0a0420c746f6": {
       "name": "Vampire Outcasts",
@@ -46774,13 +47084,17 @@
       "name": "Vesuva",
       "rating": 0,
       "scryfallId": "82fc9498-7397-4857-87fe-7c9010944ed8",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "ec577886-fb25-455b-9c3d-5fd610959436": {
       "name": "Vesuvan Shapeshifter",
       "rating": 0,
       "scryfallId": "458031cc-238d-45f0-9a81-b52e82286e0f",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "1b1214e9-1581-4008-b3d4-8b7af6b092fd": {
       "name": "Veteran Armorer",
@@ -46951,7 +47265,8 @@
       "rating": 0,
       "scryfallId": "4a87b48b-2ae9-4753-8719-62411f94ca87",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "70570170-be76-4c56-9151-c4b6e253f462": {
@@ -47001,7 +47316,8 @@
       "scryfallId": "f48b0613-127a-4338-aea4-ad0b8aa96d77",
       "effects": [
         "Tokens",
-        "Ramp"
+        "Ramp",
+        "DeathAffinity"
       ]
     },
     "d7b50175-b473-452a-bb30-19a71c42e649": {
@@ -47087,9 +47403,7 @@
       "name": "Vineshaper Mystic",
       "rating": 0,
       "scryfallId": "c4a27502-f6f4-4c12-af0e-eab00d942ada",
-      "effects": [
-        "Buff"
-      ]
+      "effects": []
     },
     "f4a2d9eb-7f2b-4ee6-b38e-cf6e3a837b49": {
       "name": "Vineweft",
@@ -47164,7 +47478,8 @@
       "rating": 0,
       "scryfallId": "2d7f565e-0fb8-40c8-9540-213d35af846a",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ]
     },
     "6da4f16c-f187-479e-b19b-78a137b1abe5": {
@@ -47325,7 +47640,9 @@
       "name": "Vizier of Many Faces",
       "rating": 0,
       "scryfallId": "b2781c44-aa90-4a37-a812-33c643ba4deb",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "79770e65-740a-44c7-bea2-a24e6a722c22": {
       "name": "Vizier of Remedies",
@@ -47352,7 +47669,8 @@
       "rating": 0,
       "scryfallId": "41f505a3-2c54-43a9-b4a9-43a1451b36f6",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGainAffinity"
       ]
     },
     "1d07856b-d9ef-418c-bd06-3888dbcaddf4": {
@@ -47368,7 +47686,8 @@
       "rating": 0,
       "scryfallId": "07246783-d475-4f61-99ac-e2b574072349",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "81b15ed1-7069-4f8b-96b9-f6d67298afef": {
@@ -47437,7 +47756,9 @@
       "name": "Volatile Chimera",
       "rating": 0,
       "scryfallId": "f6d3334c-7cf6-4e50-bece-d1ce462cfce8",
-      "effects": []
+      "effects": [
+        "Clone"
+      ]
     },
     "6944261c-9f35-4a51-9b1a-c29e24f292e1": {
       "name": "Volcanic Rush",
@@ -47505,7 +47826,9 @@
       "name": "Voracious Wurm",
       "rating": 0,
       "scryfallId": "da15100b-2934-438c-9917-84ad8bdc4181",
-      "effects": []
+      "effects": [
+        "LifeGainAffinity"
+      ]
     },
     "fd44986c-cf37-4f6e-b8d6-1795ec794b5f": {
       "name": "Vorapede",
@@ -47671,7 +47994,9 @@
       "name": "Wakedancer",
       "rating": 0,
       "scryfallId": "f533fbfa-42ae-4e27-92a4-9936bcd2a5f4",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "ebf6ef9f-97b2-48cf-855e-d68dc7b11de4": {
       "name": "Waker of the Wilds",
@@ -47691,7 +48016,9 @@
       "name": "Walk the Aeons",
       "rating": 0,
       "scryfallId": "9db567cf-3d26-4216-932b-53ca4cfeb5b7",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "451a3f52-9810-4137-93b1-9594e7727c29": {
       "name": "Walker of Secret Ways",
@@ -47850,7 +48177,9 @@
       "name": "Wanderwine Prophets",
       "rating": 0,
       "scryfallId": "6cdbb6ff-c945-4dd6-aba6-4fd4b77824c0",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "4921a314-fce7-4f3c-8546-6cf520a2c104": {
       "name": "Waning Wurm",
@@ -48224,9 +48553,7 @@
       "name": "Wayward Servant",
       "rating": 0,
       "scryfallId": "e9e00112-8c6c-4551-ad68-389e315fe148",
-      "effects": [
-        "LifeGain"
-      ]
+      "effects": []
     },
     "3875aef0-3102-4fbf-be90-e4139f7a2348": {
       "name": "Wayward Swordtooth",
@@ -48337,7 +48664,8 @@
       "rating": 0,
       "scryfallId": "6bf1b915-7790-43f4-b308-a80a1be6ec29",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "LifeGainAffinity"
       ]
     },
     "10cdb0af-a206-4eec-ba9b-634f6ec583d8": {
@@ -48449,7 +48777,8 @@
       "rating": 0,
       "scryfallId": "66c61828-98b9-4264-b3dd-e83f881f4a67",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ]
     },
     "96ef0bd9-4abb-49af-8744-0b2ad595a393": {
@@ -49078,7 +49407,8 @@
       "rating": 0,
       "scryfallId": "3088a924-58c6-4ab7-baf0-842d6688fcec",
       "effects": [
-        "Regrowth"
+        "Regrowth",
+        "DeathAffinity"
       ]
     },
     "d5f3c711-edfa-4105-9844-e3f444942a03": {
@@ -49153,7 +49483,9 @@
       "name": "World at War",
       "rating": 0,
       "scryfallId": "a47a05ad-fe86-481e-b770-e1760be4f852",
-      "effects": []
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "67c50af9-bb8e-40b6-8b25-c209784b6865": {
       "name": "Worldheart Phoenix",
@@ -49331,7 +49663,8 @@
       "rating": 0,
       "scryfallId": "c37e2466-57c3-453f-aebe-340995f2eca7",
       "effects": [
-        "Sacrifice"
+        "Sacrifice",
+        "DeathAffinity"
       ]
     },
     "ed66cd31-958f-4b28-82a3-e04acc819afc": {
@@ -49402,7 +49735,9 @@
       "name": "Yoke of the Damned",
       "rating": 0,
       "scryfallId": "ab4625e1-4ba4-43cd-8147-059e4d50fd37",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "07237694-b5d5-4c92-a429-55e343b8dd1c": {
       "name": "Yoked Plowbeast",
@@ -49414,7 +49749,9 @@
       "name": "Yomiji, Who Bars the Way",
       "rating": 0,
       "scryfallId": "f611af49-3c59-4365-a398-93f7e05ff0d0",
-      "effects": []
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "5fac139a-07d3-4e6c-98e3-d98b199f7a6f": {
       "name": "Young Pyromancer",
@@ -49617,7 +49954,8 @@
       "rating": 0,
       "scryfallId": "17eed02c-e2af-4642-b411-1b20494109a7",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ]
     },
     "502849a6-8e65-40f3-b348-a41c4f939768": {
@@ -49670,7 +50008,8 @@
       "scryfallId": "5c963d97-c948-45d9-84cc-58e246d35970",
       "effects": [
         "Burn",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ]
     },
     "0ab5fde8-e7db-4265-81c6-2a6488ba56c4": {
