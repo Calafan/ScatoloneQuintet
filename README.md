@@ -86,7 +86,7 @@ times it has been printed.
 
 ## Effect ontology
 
-Every card carries zero or more of the 29 tags below. They describe what the
+Every card carries zero or more of the 33 tags below. They describe what the
 card does **for the cube**: what it answers, what it gains, what it enables.
 General rules:
 
@@ -98,8 +98,6 @@ General rules:
   something else does not earn a tag of its own.
 - **Card types are not effects.** Creature and Land are the card's type, which
   the tagger filters on.
-- **Deliberately absent:** fogs (they buy a turn instead of answering a threat)
-  and lifegain (a resource, and this cube has no lifegain archetype).
 - **The classifier proposes and a person decides.** `classify` reads each
   card's rules text and fills in `effects`, but only a review in the tagger
   stamps `reviewedAt` and makes the tags final.
@@ -135,12 +133,15 @@ General rules:
 | **GraveyardHate** | A graveyard that can be another player's made useless (Tormod's Crypt): cards exiled from it or put back in the library, one at a time too; exiled before they get there, always (Leyline of the Void); cards there that can't be used. Not your own graveyard, a card cast or reanimated from theirs, or one creature's death. |
 | **Tax** | A rule that stays and makes what the others do cost more or forbids it (Thalia, Rule of Law): spells, abilities switched off, untapping rationed, permanents entering tapped, searching or extra cards. Not for one turn (Silence), an attack tax or one permanent (Pacify), nor a cost to target yours (Protection). |
 | **LifeGain** | You gain life again and again, even 1 (Soul Warden), or four or more at once, or an amount that grows. Lifelink printed or given for good. Not one to three life once, lifelink for a turn or a small token's, Food, or life an opponent gains (Swords to Plowshares). |
+| **LifeGainAffinity** | Pays you for gaining life (Ajani's Pridemate, Archangel of Thune): each time you gain it, if you gained some this turn, as much as you gained, more life gained than written, or a life total of 25 or more. Gaining life alone is LifeGain. Not what the opponents gain, nor an amount equal to your life total. |
+| **DeathAffinity** | Pays you when other permanents die or are sacrificed, whoever they belong to (Blood Artist, Mayhem Devil), or for what died this turn (morbid). Making somebody sacrifice is Sacrifice. Not what only leaves the battlefield (revolt), the card's own death, the enchanted creature's, one this card killed, or a tribe's. |
+| **ExtraTurn** | One more turn (Time Walk) or one more combat phase (Relentless Assault), also if you lose the game later. Not a turn given to an opponent, an extra upkeep or end step, or a creature that only untaps. |
+| **Clone** | A copy of another permanent or card on the battlefield: it enters or becomes a copy, also for a turn (Clone, Mirrorweave), or a token copies another card (Rite of Replication; Tokens too). Not a token copy of the card itself or of a token (Esika's Chariot, populate): Tokens alone. Not a copy of a spell (Twincast). |
 
 These are the tagger's tooltips, word for word. The full rulings — each
-boundary with the date it was decided, the cards that settled it and how many
-reviewed cards it moved — are the comments on
-[`CardEffect.cs`](https://github.com/Calafan/ScatoloneDownloader/blob/main/ScatoloneDownloader/Mtg/CardEffect.cs),
-with the tooltips in
+boundary with the date it was decided — are in
+[`docs/ontology`](https://github.com/Calafan/ScatoloneDownloader/tree/main/docs/ontology),
+one file per tag, with the tooltips in
 [`EffectGlossary.cs`](https://github.com/Calafan/ScatoloneDownloader/blob/main/ScatoloneDownloader/Mtg/EffectGlossary.cs).
 When this table and the code disagree, the code is right.
 
