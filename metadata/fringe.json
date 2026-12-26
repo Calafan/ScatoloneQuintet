@@ -71610,7 +71610,9 @@
       "name": "Jinxed Choker",
       "rating": 1,
       "scryfallId": "987910b0-0419-45ff-bda6-c6683fd00e49",
-      "effects": [],
+      "effects": [
+        "Burn"
+      ],
       "reviewedAt": "2026-12-10T10:34:36.2348895+00:00"
     },
     "89b1eab9-4d24-4367-99f7-263349f69c3a": {
@@ -71618,6 +71620,7 @@
       "rating": 1,
       "scryfallId": "0c728e38-5656-4feb-8610-0cf45fb38094",
       "effects": [
+        "Burn",
         "Sacrifice"
       ],
       "reviewedAt": "2026-09-08T10:30:27.7288305+00:00"
@@ -71627,6 +71630,7 @@
       "rating": 1,
       "scryfallId": "1c675814-094c-45d4-93ee-0f50b4755e79",
       "effects": [
+        "Burn",
         "Sacrifice"
       ],
       "reviewedAt": "2026-12-06T20:59:38.7564944+00:00"
@@ -125500,7 +125504,9 @@
       "name": "Sleeper Agent",
       "rating": 1,
       "scryfallId": "b1b2c4bd-2397-4ebd-b4fb-3b3e9c6c7dec",
-      "effects": [],
+      "effects": [
+        "Burn"
+      ],
       "reviewedAt": "2026-12-06T20:24:06.6276576+00:00"
     },
     "1f1b6130-3f18-4989-922b-438e41d683da": {
@@ -140122,8 +140128,7 @@
       "rating": 1,
       "scryfallId": "0efc241f-64b5-4e28-b14a-b3f19ca6e7b5",
       "effects": [
-        "Wipe",
-        "Ramp"
+        "Wipe"
       ],
       "reviewedAt": "2026-12-25T20:29:10.7520336+00:00"
     },
