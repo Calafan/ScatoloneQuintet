@@ -449,7 +449,8 @@
       "scryfallId": "5528886e-3198-48b1-a3b0-6d41ba87bfd6",
       "effects": [
         "Burn",
-        "ManaFixing"
+        "ManaFixing",
+        "LifeGain"
       ]
     },
     "d06a8026-1657-4404-8dff-64e44f1a14f8": {
@@ -13457,7 +13458,8 @@
       "rating": 1,
       "scryfallId": "3bcabe2d-82d2-4c1b-8f28-21dc29c9dbf2",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "c4fe854e-8783-492e-bb2e-9f242ada8a5b": {
@@ -15476,7 +15478,8 @@
       "effects": [
         "Filter",
         "Burn",
-        "Sacrifice"
+        "Sacrifice",
+        "LifeGain"
       ]
     },
     "940ba435-7abc-40f8-a5af-c1c653b3284e": {
@@ -15485,7 +15488,8 @@
       "scryfallId": "e9b00377-9acc-47c4-ae2f-b396d7050a15",
       "effects": [
         "Ramp",
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "3e46381a-7850-4e50-9213-e1a180299977": {
@@ -20279,7 +20283,8 @@
       "scryfallId": "e68b96b1-b75e-4ee1-a6d7-6545a34fef9b",
       "effects": [
         "Removal",
-        "Buff"
+        "Buff",
+        "LifeGain"
       ]
     },
     "cba6563e-96e5-4cd3-bddf-0cf1368f9e15": {
@@ -33766,7 +33771,8 @@
         "Removal",
         "Discard",
         "CardAdvantage",
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "a861ee41-a2c6-4530-9974-82f55ce712b1": {
@@ -48724,7 +48730,8 @@
       "scryfallId": "e244c198-efdc-492a-9c52-76aac006de9d",
       "effects": [
         "Removal",
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "7ac09735-f05c-4e28-83d6-262cddc9eeb3": {
@@ -51701,7 +51708,8 @@
       "rating": 1,
       "scryfallId": "ffd726ce-85f8-4570-96e8-e0cfbd05045a",
       "effects": [
-        "Disenchant"
+        "Disenchant",
+        "LifeGain"
       ]
     },
     "f025c1da-734e-4cbb-99d8-9d700d6edbde": {
@@ -58422,7 +58430,8 @@
       "rating": 1,
       "scryfallId": "6c97f5a9-6e04-45c3-aa8d-dcf0fd81d5b9",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "b5c64331-2ba5-43ad-b77c-979875cc39e3": {
@@ -66158,7 +66167,8 @@
       "scryfallId": "a0cc61ba-e91a-4b30-841c-cae8dd288b40",
       "effects": [
         "Tokens",
-        "Removal"
+        "Removal",
+        "LifeGain"
       ]
     },
     "e1a13723-a6b1-4160-8eb5-f7a4860898a3": {
@@ -73043,7 +73053,8 @@
       "scryfallId": "7a0ddf00-926c-4283-a8b2-daa02fa99b8b",
       "effects": [
         "Wipe",
-        "Buff"
+        "Buff",
+        "GraveyardHate"
       ]
     },
     "f39f33ac-074d-442d-ae4c-1d694ee315f3": {
@@ -80441,7 +80452,8 @@
       "scryfallId": "a7939170-f84e-44c6-b8bc-a180cf7f85d9",
       "effects": [
         "Removal",
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "f3ad60a6-05d0-48a1-a804-7900d306d613": {
@@ -89667,7 +89679,8 @@
       "rating": 1,
       "scryfallId": "8c0eb32c-89b1-40be-a77c-62c114a73ccc",
       "effects": [
-        "Disenchant"
+        "Disenchant",
+        "LifeGain"
       ]
     },
     "2b732c6a-f09c-4ac0-ae3a-1d8820b69aba": {
@@ -94512,7 +94525,8 @@
       "scryfallId": "f603486d-c8d7-4a02-bdb3-c25d2bc62ba6",
       "effects": [
         "CardAdvantage",
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "148271de-3351-41a1-bcf5-3ecaadc51540": {
@@ -96059,7 +96073,8 @@
         "Removal",
         "Filter",
         "Buff",
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "3f96dfd3-975a-4595-95c1-d2f04a86cb37": {
@@ -98731,7 +98746,8 @@
       "rating": 1,
       "scryfallId": "22b83a31-f974-4a49-b9ee-92f7767f11e0",
       "effects": [
-        "Counter"
+        "Counter",
+        "LifeGain"
       ]
     },
     "204f9afe-c20b-4933-b5cd-aa572784762a": {
@@ -99507,7 +99523,8 @@
       "rating": 1,
       "scryfallId": "406380ab-2695-4084-99a5-f5560304f8cb",
       "effects": [
-        "Disenchant"
+        "Disenchant",
+        "LifeGain"
       ]
     },
     "9d973df5-b2e8-4af8-8379-0f8282e1e62a": {
@@ -102976,7 +102993,8 @@
       "rating": 1,
       "scryfallId": "c6439222-de30-44cd-a53f-a7de0cb00b8f",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "cfcf34ba-b412-447f-b200-d841371c0a1c": {
@@ -113261,7 +113279,8 @@
       "rating": 1,
       "scryfallId": "f62d999c-c81e-4bea-aefd-0d12251dcdd1",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "af94fd87-ea37-49eb-b5e6-0b1846f23859": {
@@ -118328,7 +118347,8 @@
       "rating": 1,
       "scryfallId": "15accf35-a174-4ba5-a633-cc46da848dbe",
       "effects": [
-        "Removal"
+        "Removal",
+        "LifeGain"
       ]
     },
     "e96a9f9a-9326-4f0b-98ad-23210c97299f": {
@@ -138226,7 +138246,8 @@
       "rating": 1,
       "scryfallId": "bd68e4c4-0216-4f58-a3ce-3432ab5830c6",
       "effects": [
-        "Discard"
+        "Discard",
+        "LifeGain"
       ]
     },
     "369f086f-3497-496a-94a8-0faccd1d5931": {
@@ -140726,7 +140747,8 @@
       "effects": [
         "Tokens",
         "CardAdvantage",
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "5dedd5a9-bc5d-47bb-9ae1-7d683843d041": {
@@ -146404,7 +146426,8 @@
       "rating": 1,
       "scryfallId": "c101cf1b-cedf-4b74-9e3c-35f9a8695a8f",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "ee334bd7-d344-4684-85c8-d0464bbaf2b4": {
@@ -147919,7 +147942,8 @@
       "rating": 1,
       "scryfallId": "f6ef4c59-ab84-4d84-b795-015b21ae3fe0",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "74a6597c-13ea-47bd-adb3-45671897b11b": {
@@ -150324,7 +150348,8 @@
       "scryfallId": "4392fe0a-a15e-46c6-9a3d-8e30e4dab17f",
       "effects": [
         "Removal",
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "2e5e0abd-38a6-46ca-b922-556db52f1332": {
@@ -151973,7 +151998,8 @@
       "rating": 1,
       "scryfallId": "167822a5-2ab5-42f5-afa4-562fe2d7501b",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGain"
       ]
     },
     "e85d957b-35a8-48a9-8d63-90e3c680e0dd": {
@@ -152755,7 +152781,8 @@
       "rating": 1,
       "scryfallId": "7dbd00dc-0d61-4960-8bc4-1b6ba34fc599",
       "effects": [
-        "Removal"
+        "Removal",
+        "LifeGain"
       ]
     },
     "f3b3173b-f7ae-420e-84ec-ea61414674a0": {
@@ -154338,7 +154365,8 @@
       "scryfallId": "a5b7d724-531c-4f2f-913d-542e4034dca2",
       "effects": [
         "Removal",
-        "Sacrifice"
+        "Sacrifice",
+        "LifeGain"
       ]
     },
     "7b1599c0-bb4f-48f8-a358-dc60166b13e7": {
@@ -155615,7 +155643,8 @@
       "effects": [
         "RemovePermanent",
         "CardAdvantage",
-        "Sacrifice"
+        "Sacrifice",
+        "LifeGain"
       ]
     },
     "7616e834-4852-40c8-9de6-d89f96119f12": {
@@ -161189,7 +161218,8 @@
       "effects": [
         "Wipe",
         "Burn",
-        "LandDestruction"
+        "LandDestruction",
+        "GraveyardHate"
       ]
     },
     "a628186d-b7d9-40a5-9ae2-fbc9d2a14c7c": {
