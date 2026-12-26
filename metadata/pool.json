@@ -115,7 +115,9 @@
       "name": "Absorbing Man",
       "rating": 3,
       "scryfallId": "7114ef87-53ff-43e9-864c-9faa455d86ef",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-12-13T12:33:15.2646055+00:00"
     },
     "a1afb796-1b0b-4f41-9c8f-5320c9af5989": {
@@ -142,7 +144,8 @@
       "effects": [
         "Tokens",
         "Reanimate",
-        "GraveyardHate"
+        "GraveyardHate",
+        "Clone"
       ],
       "reviewedAt": "2026-09-23T14:42:20.8955003+00:00"
     },
@@ -467,7 +470,8 @@
       "rating": 3,
       "scryfallId": "f5f80d82-d64c-466f-8874-9cfb00469f02",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-10T15:17:07.3103307+00:00"
     },
@@ -580,7 +584,8 @@
       "effects": [
         "Tokens",
         "Buff",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-12-20T14:14:57.9420096+00:00"
     },
@@ -645,7 +650,8 @@
       "effects": [
         "Tokens",
         "Removal",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-25T12:21:16.6668741+00:00"
     },
@@ -788,7 +794,8 @@
       "rating": 4,
       "scryfallId": "c94fcb53-a7bd-4a80-a536-9fb0eb24261a",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "ExtraTurn"
       ],
       "reviewedAt": "2026-11-06T15:58:56.1416493+00:00"
     },
@@ -914,7 +921,8 @@
       "rating": 3,
       "scryfallId": "29957f49-9a6b-42f6-b2fb-b48f653ab725",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-11T21:32:01.5012114+00:00"
     },
@@ -1318,7 +1326,9 @@
       "name": "Anzrag, the Quake-Mole",
       "rating": 4,
       "scryfallId": "70e9d8b8-4b32-4414-b32f-1f47523239c5",
-      "effects": [],
+      "effects": [
+        "ExtraTurn"
+      ],
       "reviewedAt": "2026-09-23T10:54:09.7972446+00:00"
     },
     "697ac261-263b-4879-bf45-6d10d23312ae": {
@@ -1391,7 +1401,8 @@
       "rating": 3,
       "scryfallId": "f109f2eb-895b-44a6-b6b5-81bf3831ccd5",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ],
       "reviewedAt": "2026-12-20T10:01:36.1520304+00:00"
     },
@@ -1721,7 +1732,8 @@
         "Tokens",
         "Reanimate",
         "GraveyardHate",
-        "LifeGain"
+        "LifeGain",
+        "Clone"
       ],
       "reviewedAt": "2026-09-11T19:46:20.4664296+00:00"
     },
@@ -1736,7 +1748,9 @@
       "name": "Ares, God of War",
       "rating": 3,
       "scryfallId": "3e121d65-d341-40b9-bebc-1e7d1b83905c",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-12-09T21:03:10.361818+00:00"
     },
     "c5acf2a5-40f4-433d-a74d-1cb56c521464": {
@@ -2014,7 +2028,8 @@
       "rating": 3,
       "scryfallId": "019b1f71-2d99-47da-8df3-237ef25a4916",
       "effects": [
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-27T15:49:43.719577+00:00"
     },
@@ -2885,7 +2900,8 @@
       "rating": 4,
       "scryfallId": "74b1eae0-1bf8-4922-a9e3-45c01ece9005",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-15T21:08:22.3963022+00:00"
     },
@@ -2962,7 +2978,9 @@
       "name": "Battle-Scarred Survivalist",
       "rating": 3,
       "scryfallId": "c567253e-a2ee-45de-b3c6-3aeafbf8237b",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-12-13T12:19:12.9761164+00:00"
     },
     "6b75b94e-83b7-457e-ac41-7ca90b5a59aa": {
@@ -3101,7 +3119,8 @@
       "rating": 3,
       "scryfallId": "4f88ec3a-44a7-4ae5-a68c-24294dabaeed",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-11T13:23:23.3708999+00:00"
     },
@@ -3155,7 +3174,9 @@
       "name": "Benthic Anomaly",
       "rating": 3,
       "scryfallId": "08ff764d-2c0d-4599-a22a-6a64766dad3a",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-09-25T10:29:28.4276895+00:00"
     },
     "30ca8e92-5955-46a1-86c1-094a873f518f": {
@@ -3323,7 +3344,8 @@
       "scryfallId": "127c221f-94e7-4a0e-a7a6-79ef399862d3",
       "effects": [
         "Ramp",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-11T21:58:45.7857595+00:00"
     },
@@ -3818,7 +3840,8 @@
       "scryfallId": "f41d59f6-7fbe-4e67-8098-190b01281fe0",
       "effects": [
         "CardAdvantage",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-10T19:09:45.5175919+00:00"
     },
@@ -4407,7 +4430,8 @@
       "scryfallId": "2570aa04-27ac-406c-b1c8-5d84f7daf693",
       "effects": [
         "Ramp",
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-23T10:47:04.4062903+00:00"
     },
@@ -4754,7 +4778,8 @@
       "scryfallId": "6960f2da-6b84-4680-8ab2-f0567a5d1b0a",
       "effects": [
         "Removal",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-23T13:17:36.4296047+00:00"
     },
@@ -4916,7 +4941,8 @@
       "rating": 3,
       "scryfallId": "aecdc315-95e5-450c-bedc-998eea46cf8c",
       "effects": [
-        "Protection"
+        "Protection",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-20T19:16:52.9879121+00:00"
     },
@@ -4925,7 +4951,8 @@
       "rating": 3,
       "scryfallId": "e0dbbdcf-84e1-494f-8b8c-0a094f603fa9",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "ExtraTurn"
       ],
       "reviewedAt": "2026-12-13T13:24:42.5490922+00:00"
     },
@@ -5010,7 +5037,8 @@
       "rating": 3,
       "scryfallId": "b20a5185-7e31-4fc9-be11-9423bfc389bf",
       "effects": [
-        "Ramp"
+        "Ramp",
+        "ExtraTurn"
       ],
       "reviewedAt": "2026-11-10T08:11:13.8753178+00:00"
     },
@@ -5140,7 +5168,8 @@
         "Tokens",
         "Disenchant",
         "Buff",
-        "Burn"
+        "Burn",
+        "Clone"
       ],
       "reviewedAt": "2026-10-27T15:48:28.2074127+00:00"
     },
@@ -5172,7 +5201,8 @@
       "rating": 3,
       "scryfallId": "e7a70f5a-2056-4c26-b6ea-9f751b5d0d8c",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ],
       "reviewedAt": "2026-09-12T10:29:51.6306258+00:00"
     },
@@ -5192,7 +5222,8 @@
       "scryfallId": "f20015ad-8fda-498f-ac28-1ffb824ab480",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-03T15:43:30.2208252+00:00"
     },
@@ -5220,7 +5251,8 @@
       "rating": 4,
       "scryfallId": "18a5e38a-6c8c-427f-9143-59212e711f1c",
       "effects": [
-        "Removal"
+        "Removal",
+        "Clone"
       ],
       "reviewedAt": "2026-11-03T15:44:51.758035+00:00"
     },
@@ -5730,7 +5762,8 @@
         "Reanimate",
         "Burn",
         "Sacrifice",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-28T13:57:23.9136274+00:00"
     },
@@ -6299,7 +6332,8 @@
       "scryfallId": "fecbf0a3-ebe1-43b6-a720-462ba19002eb",
       "effects": [
         "CardAdvantage",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-28T14:13:04.7418533+00:00"
     },
@@ -6720,7 +6754,9 @@
       "name": "Clone",
       "rating": 3,
       "scryfallId": "f00d33dd-4eb2-4446-9813-1923d8e2d2f3",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-09-04T13:22:37.0912635+00:00"
     },
     "032fdd08-2ea7-442e-8162-0a8e5a585253": {
@@ -6861,7 +6897,8 @@
       "scryfallId": "96d5de3e-0440-4dd1-899c-ab40c0752343",
       "effects": [
         "Tokens",
-        "Reanimate"
+        "Reanimate",
+        "Clone"
       ],
       "reviewedAt": "2026-09-12T16:34:52.7794513+00:00"
     },
@@ -7391,7 +7428,8 @@
       "rating": 3,
       "scryfallId": "2c99c472-8820-43d8-9dfa-508dc3d07478",
       "effects": [
-        "Protection"
+        "Protection",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-13T13:19:55.9622363+00:00"
     },
@@ -7493,7 +7531,9 @@
       "name": "Copy Artifact",
       "rating": 3,
       "scryfallId": "fd5ed955-1193-4e6a-a3e2-f54c1f9bf063",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-09-04T13:23:34.9467473+00:00"
     },
     "ce184565-71fb-4e23-b45b-8786727d21f7": {
@@ -7501,7 +7541,8 @@
       "rating": 3,
       "scryfallId": "52ea5e71-d0a3-4065-918b-9b2af98589ba",
       "effects": [
-        "Filter"
+        "Filter",
+        "Clone"
       ],
       "reviewedAt": "2026-09-12T10:33:52.3520918+00:00"
     },
@@ -7744,7 +7785,8 @@
       "rating": 3,
       "scryfallId": "b6f78616-f54e-43d0-b2ae-9ed06fe4dd9f",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "Clone"
       ],
       "reviewedAt": "2026-10-08T22:36:38.2891365+00:00"
     },
@@ -8095,7 +8137,9 @@
       "name": "Cult Conscript",
       "rating": 3,
       "scryfallId": "fed77513-94ab-44e2-b9a1-30ba927cd6ee",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-10-23T09:33:38.6743174+00:00"
     },
     "1cf40a30-5b42-4dce-ae4f-699bc879e180": {
@@ -8170,7 +8214,8 @@
       "rating": 3,
       "scryfallId": "54870f19-96f3-4cde-ae44-a9c5bbb0dbc1",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "Clone"
       ],
       "reviewedAt": "2026-09-23T10:29:34.5082041+00:00"
     },
@@ -8236,7 +8281,8 @@
       "rating": 4,
       "scryfallId": "458a01ea-f161-43a4-a6db-88f6418b9c6d",
       "effects": [
-        "Ramp"
+        "Ramp",
+        "Clone"
       ],
       "reviewedAt": "2026-11-12T13:51:16.036635+00:00"
     },
@@ -8554,7 +8600,9 @@
       "name": "Darklight Phoenix",
       "rating": 3,
       "scryfallId": "ec454979-3839-4be3-a34a-9d25482948ba",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-12-20T10:25:31.9349688+00:00"
     },
     "2065cada-4078-41c4-9e06-2460d2a2e8ee": {
@@ -9104,7 +9152,8 @@
       "rating": 3,
       "scryfallId": "c7c7fb87-8448-49f4-a9ed-db97f6a41d98",
       "effects": [
-        "Filter"
+        "Filter",
+        "Clone"
       ],
       "reviewedAt": "2026-10-09T08:45:34.1697071+00:00"
     },
@@ -9569,7 +9618,8 @@
       "scryfallId": "fc779971-24e2-46a8-86be-16f0b244a3d2",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "Clone"
       ],
       "reviewedAt": "2026-10-26T22:00:57.0697189+00:00"
     },
@@ -10230,7 +10280,8 @@
       "rating": 4,
       "scryfallId": "a2daec58-78ed-4da5-b3b0-b04f12b0acbd",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ],
       "reviewedAt": "2026-09-23T13:30:24.0136175+00:00"
     },
@@ -10682,7 +10733,9 @@
       "name": "Drizzt Do'Urden",
       "rating": 3,
       "scryfallId": "46e3259e-93c2-48c0-8b96-835cdb883383",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-11-05T11:36:55.8522301+00:00"
     },
     "3bd8ea71-cbcc-4659-b9a8-88cf27ee12d8": {
@@ -10982,7 +11035,8 @@
       "rating": 3,
       "scryfallId": "34d92077-d7b2-4996-848f-fd4917e2fb42",
       "effects": [
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-03T11:10:03.8002915+00:00"
     },
@@ -10990,7 +11044,9 @@
       "name": "Ebondeath, Dracolich",
       "rating": 4,
       "scryfallId": "e6b3f460-92ba-4af0-aad9-cf86615d4177",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-11-06T16:07:47.9018437+00:00"
     },
     "2a2f2d6c-3937-4e4b-9e4a-3480e0c787d0": {
@@ -11008,7 +11064,8 @@
       "rating": 3,
       "scryfallId": "508e1dd7-edbd-4b76-90bc-ff58c55b58a3",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-12-09T21:24:59.9162754+00:00"
     },
@@ -11027,7 +11084,8 @@
       "rating": 4,
       "scryfallId": "5d7086a7-dc42-468a-a2cf-a6f89030f947",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ],
       "reviewedAt": "2026-12-20T09:55:27.3314375+00:00"
     },
@@ -11064,7 +11122,8 @@
       "scryfallId": "6db60c73-5943-49da-9a8a-f4a382a1c0f0",
       "effects": [
         "CardAdvantage",
-        "Steal"
+        "Steal",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-26T21:01:40.2002796+00:00"
     },
@@ -11119,7 +11178,8 @@
       "scryfallId": "b2d9d5ca-7e15-437a-bdfc-5972b42148fe",
       "effects": [
         "Protection",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-20T11:05:36.3719456+00:00"
     },
@@ -11278,7 +11338,8 @@
       "rating": 3,
       "scryfallId": "24955f5f-093c-4d33-b0c1-911cd36032ce",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-09-23T21:49:52.5112189+00:00"
     },
@@ -11612,7 +11673,8 @@
       "rating": 4,
       "scryfallId": "7eb9e83d-515d-4911-a06b-9982200277b2",
       "effects": [
-        "Tutor"
+        "Tutor",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-20T10:19:30.5419158+00:00"
     },
@@ -11806,7 +11868,8 @@
       "rating": 3,
       "scryfallId": "d5756d4b-3068-412c-8643-880d3459151e",
       "effects": [
-        "Burn"
+        "Burn",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-09-25T08:52:19.9418889+00:00"
     },
@@ -11835,7 +11898,8 @@
       "effects": [
         "CardAdvantage",
         "Filter",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-12-13T12:31:04.7369082+00:00"
     },
@@ -12062,7 +12126,8 @@
       "effects": [
         "Tokens",
         "Reanimate",
-        "GraveyardHate"
+        "GraveyardHate",
+        "Clone"
       ],
       "reviewedAt": "2026-09-10T15:38:10.6282228+00:00"
     },
@@ -12090,7 +12155,8 @@
       "scryfallId": "2a3cba55-3fae-4d45-ae03-4d662ec13718",
       "effects": [
         "CardAdvantage",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-29T10:40:17.324085+00:00"
     },
@@ -12242,7 +12308,8 @@
       "rating": 3,
       "scryfallId": "3a53487a-c00b-42da-904c-f022a0c5b1ed",
       "effects": [
-        "Removal"
+        "Removal",
+        "Clone"
       ],
       "reviewedAt": "2026-12-26T18:09:51.1296959+00:00"
     },
@@ -12557,7 +12624,8 @@
       "rating": 4,
       "scryfallId": "9c8a2a5a-cb9b-4582-a453-085da78584f9",
       "effects": [
-        "Steal"
+        "Steal",
+        "ExtraTurn"
       ],
       "reviewedAt": "2026-12-25T11:25:46.346299+00:00"
     },
@@ -12728,7 +12796,9 @@
       "rating": 3,
       "scryfallId": "f46512c2-0d03-406d-a37c-5e4cb8d5a465",
       "effects": [
-        "Protection"
+        "Protection",
+        "DeathAffinity",
+        "Clone"
       ],
       "reviewedAt": "2026-12-20T14:08:32.8383662+00:00"
     },
@@ -12749,7 +12819,8 @@
       "effects": [
         "Tokens",
         "Filter",
-        "Burn"
+        "Burn",
+        "Clone"
       ],
       "reviewedAt": "2026-11-03T15:30:34.2255748+00:00"
     },
@@ -13230,7 +13301,9 @@
       "name": "Fear of Missing Out",
       "rating": 4,
       "scryfallId": "9d48aaff-46ab-411b-9456-171d4709f951",
-      "effects": [],
+      "effects": [
+        "ExtraTurn"
+      ],
       "reviewedAt": "2026-10-26T21:59:26.6458723+00:00"
     },
     "75ae9b87-7137-47a0-b3e1-8915ccd0edf1": {
@@ -13582,7 +13655,8 @@
       "scryfallId": "73255900-11ac-4a82-bd30-2dc24addd8e6",
       "effects": [
         "Tokens",
-        "Steal"
+        "Steal",
+        "Clone"
       ],
       "reviewedAt": "2026-10-16T14:55:57.4618414+00:00"
     },
@@ -13967,7 +14041,8 @@
       "rating": 3,
       "scryfallId": "2bca2cd2-4d4a-44e4-87c3-732692b77921",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ],
       "reviewedAt": "2026-10-26T20:59:34.9277404+00:00"
     },
@@ -14020,7 +14095,9 @@
       "name": "Flesh Duplicate",
       "rating": 3,
       "scryfallId": "512e9bd2-77b9-4c1c-8d30-e6249dbd930e",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-10-06T14:10:33.3221547+00:00"
     },
     "d5b9d250-92f5-40d8-b962-4ae4adb466c8": {
@@ -14170,7 +14247,8 @@
       "rating": 4,
       "scryfallId": "d278f4c9-d20b-4a76-8c5c-4d3e985948b9",
       "effects": [
-        "Removal"
+        "Removal",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-12-20T13:08:20.6131395+00:00"
     },
@@ -14398,7 +14476,8 @@
       "rating": 3,
       "scryfallId": "b2f73f5d-1aad-48c2-9e74-5f7bdd87900f",
       "effects": [
-        "RemovePermanent"
+        "RemovePermanent",
+        "Clone"
       ],
       "reviewedAt": "2026-12-24T11:32:15.7543545+00:00"
     },
@@ -14649,7 +14728,9 @@
       "name": "Full Throttle",
       "rating": 4,
       "scryfallId": "d91f7cad-89e8-45cb-a78e-b35b0ee64783",
-      "effects": [],
+      "effects": [
+        "ExtraTurn"
+      ],
       "reviewedAt": "2026-09-11T12:17:42.4641514+00:00"
     },
     "2a29d028-d1a4-413f-9c01-d6842294420a": {
@@ -14698,7 +14779,8 @@
       "scryfallId": "4037e3b2-cb62-4f88-943d-3edcd6827c23",
       "effects": [
         "Tokens",
-        "Regrowth"
+        "Regrowth",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-13T22:48:49.5609194+00:00"
     },
@@ -14706,7 +14788,9 @@
       "name": "Furious Forebear",
       "rating": 3,
       "scryfallId": "a4f247b6-8212-4e78-a452-d2d3be228d8e",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
     "b623e61a-cdb9-46b0-a443-547be05db877": {
@@ -15393,7 +15477,8 @@
       "rating": 3,
       "scryfallId": "363bd6a6-e8e4-4626-a43c-0b77339dd28b",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-12T14:12:30.837906+00:00"
     },
@@ -16034,7 +16119,8 @@
       "scryfallId": "7e689df7-b85d-4346-bee8-5e978b5cbbbc",
       "effects": [
         "Removal",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-10T15:15:55.2264339+00:00"
     },
@@ -16264,7 +16350,9 @@
       "name": "Grakmaw, Skyclave Ravager",
       "rating": 3,
       "scryfallId": "bd227384-e0e3-40ce-98bb-8b7cf1900ad7",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-11-27T11:58:57.5727948+00:00"
     },
     "dc600c06-8239-409e-b53d-20f813a3f5e7": {
@@ -16343,7 +16431,8 @@
         "CardAdvantage",
         "Burn",
         "Regrowth",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-13T12:03:39.9149125+00:00"
     },
@@ -16361,7 +16450,8 @@
       "rating": 3,
       "scryfallId": "532c5b14-75cf-4e4c-9b80-2d56a86e2844",
       "effects": [
-        "Removal"
+        "Removal",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-23T10:24:14.0011516+00:00"
     },
@@ -16572,7 +16662,9 @@
       "name": "Grim Wanderer",
       "rating": 3,
       "scryfallId": "e339f0f7-a79d-4947-a9c4-b9a0949dd06a",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-11-13T14:11:29.3333834+00:00"
     },
     "4afd88fa-f8bb-46d4-9ba7-09419e6f858c": {
@@ -16813,7 +16905,8 @@
       "scryfallId": "5cb01d4d-91c2-41c6-981e-b4135a1e1e36",
       "effects": [
         "Removal",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-10-09T13:37:43.5424428+00:00"
     },
@@ -17103,7 +17196,8 @@
       "scryfallId": "9e58b2ad-0c5e-468e-983a-45d412454a67",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "Clone"
       ],
       "reviewedAt": "2026-10-20T19:04:56.9216947+00:00"
     },
@@ -17121,7 +17215,8 @@
       "rating": 3,
       "scryfallId": "b0193151-0f5f-457b-a6b2-08f66b53c9b2",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-12T07:35:22.2077626+00:00"
     },
@@ -17335,7 +17430,8 @@
       "scryfallId": "a432470c-7f68-4429-970a-3da8eabcf0b8",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "Clone"
       ],
       "reviewedAt": "2026-12-24T11:22:31.7043705+00:00"
     },
@@ -19008,7 +19104,8 @@
       "scryfallId": "d60c64aa-57a9-4082-82f4-af0d89c1a52d",
       "effects": [
         "Tokens",
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-09T21:29:43.0076128+00:00"
     },
@@ -19122,7 +19219,8 @@
       "scryfallId": "981f091a-17f8-412e-9752-69070ebed4ea",
       "effects": [
         "Discard",
-        "Mill"
+        "Mill",
+        "Clone"
       ],
       "reviewedAt": "2026-09-29T14:17:54.2538751+00:00"
     },
@@ -19536,7 +19634,8 @@
       "rating": 3,
       "scryfallId": "121af600-6143-450a-9f87-12ce4833f1ec",
       "effects": [
-        "Reanimate"
+        "Reanimate",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-12T09:42:47.7123745+00:00"
     },
@@ -19583,7 +19682,8 @@
       "scryfallId": "c6d16a9e-98c0-46e0-987c-f0de0915a204",
       "effects": [
         "Filter",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-26T20:39:55.2651942+00:00"
     },
@@ -19994,7 +20094,9 @@
       "name": "Kang the Conqueror",
       "rating": 3,
       "scryfallId": "79747b45-fd7b-4023-9a9c-4d9dab2429fe",
-      "effects": [],
+      "effects": [
+        "ExtraTurn"
+      ],
       "reviewedAt": "2026-12-20T10:07:52.2054607+00:00"
     },
     "7246638e-0361-40e3-8019-3c10210a593e": {
@@ -20042,7 +20144,9 @@
       "name": "Karlach, Fury of Avernus",
       "rating": 5,
       "scryfallId": "775480ed-f574-40cb-bd9b-21102eaaff63",
-      "effects": [],
+      "effects": [
+        "ExtraTurn"
+      ],
       "reviewedAt": "2026-10-16T14:56:00.1561978+00:00"
     },
     "0ca233f4-1b7f-4807-ab6e-2b1f5439b3db": {
@@ -20059,7 +20163,8 @@
       "rating": 3,
       "scryfallId": "7a64c1a4-02ce-49d2-97f2-970b8c33672d",
       "effects": [
-        "Bounce"
+        "Bounce",
+        "ExtraTurn"
       ],
       "reviewedAt": "2026-12-25T01:47:34.3623012+00:00"
     },
@@ -20178,7 +20283,8 @@
         "Disenchant",
         "CardAdvantage",
         "Burn",
-        "LifeGain"
+        "LifeGain",
+        "Clone"
       ],
       "reviewedAt": "2026-10-09T10:39:25.7560359+00:00"
     },
@@ -20392,7 +20498,9 @@
       "name": "Kimahri, Valiant Guardian",
       "rating": 3,
       "scryfallId": "42006bd4-f6f0-4638-a50e-46d9d7a54b6e",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-09-10T16:04:49.0916241+00:00"
     },
     "211d1c59-0111-48dd-9ff6-d03e7ff2ad5c": {
@@ -20620,7 +20728,8 @@
       "rating": 3,
       "scryfallId": "b7c7a54e-4df6-4745-8bae-aeefda934d82",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-10-27T15:23:08.6171008+00:00"
     },
@@ -20817,7 +20926,8 @@
       "rating": 3,
       "scryfallId": "afdab464-3674-449b-be01-1cbd21fced23",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-11T21:22:04.8182994+00:00"
     },
@@ -20943,7 +21053,8 @@
       "scryfallId": "2d6ff182-a853-4898-895b-072c89324ca7",
       "effects": [
         "Ramp",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-11-29T10:42:19.4998638+00:00"
     },
@@ -21221,7 +21332,9 @@
       "scryfallId": "cc264d1d-689d-41ac-b624-3fc7bb890e58",
       "effects": [
         "CardAdvantage",
-        "GraveyardHate"
+        "GraveyardHate",
+        "DeathAffinity",
+        "Clone"
       ],
       "reviewedAt": "2026-09-25T09:31:36.3172956+00:00"
     },
@@ -21296,7 +21409,8 @@
       "rating": 4,
       "scryfallId": "f14eb369-b8e3-4abf-9e77-79d1fe5b426f",
       "effects": [
-        "Removal"
+        "Removal",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-12T09:33:15.5987878+00:00"
     },
@@ -21350,7 +21464,8 @@
       "rating": 3,
       "scryfallId": "74c11ee3-19d1-4ad5-a727-1d74c565d6a5",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-12-20T14:06:54.8129002+00:00"
     },
@@ -21715,7 +21830,8 @@
         "Tokens",
         "Wipe",
         "CardAdvantage",
-        "LandDestruction"
+        "LandDestruction",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-29T18:53:46.8540465+00:00"
     },
@@ -21944,7 +22060,8 @@
       "effects": [
         "Ramp",
         "ManaFixing",
-        "GraveyardHate"
+        "GraveyardHate",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-06T14:51:49.6709299+00:00"
     },
@@ -22006,7 +22123,8 @@
       "effects": [
         "Tokens",
         "CardAdvantage",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-11T20:40:23.3503796+00:00"
     },
@@ -22131,7 +22249,8 @@
       "scryfallId": "cb535433-f062-4c35-977e-2f896251b1d8",
       "effects": [
         "Tokens",
-        "Reanimate"
+        "Reanimate",
+        "Clone"
       ],
       "reviewedAt": "2026-12-24T11:26:54.3010997+00:00"
     },
@@ -22272,7 +22391,8 @@
       "rating": 3,
       "scryfallId": "bb65df55-d6a6-4a57-a903-e5eb17637982",
       "effects": [
-        "Protection"
+        "Protection",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-13T22:54:10.938874+00:00"
     },
@@ -22337,7 +22457,9 @@
       "name": "Lyra, Archangel of Dawn",
       "rating": 3,
       "scryfallId": "86a3866e-68a8-402c-baf0-1908e98e3995",
-      "effects": [],
+      "effects": [
+        "LifeGainAffinity"
+      ],
       "reviewedAt": "2026-11-28T14:23:54.8059878+00:00"
     },
     "b5058b5c-0359-42ec-ba9e-ae1371bb9c22": {
@@ -22670,7 +22792,8 @@
       "rating": 5,
       "scryfallId": "d6ea704f-a06c-4d3b-80a3-d23f739c74aa",
       "effects": [
-        "Removal"
+        "Removal",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-23T13:11:07.3818345+00:00"
     },
@@ -22678,7 +22801,9 @@
       "name": "Malleable Impostor",
       "rating": 4,
       "scryfallId": "ad0fc934-f49d-4607-a52b-aea5c1d5d342",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-10-09T13:35:49.8878674+00:00"
     },
     "67a3541c-8408-40c8-b44f-90035b860f57": {
@@ -22875,7 +23000,8 @@
       "rating": 3,
       "scryfallId": "3044b232-edf4-4000-9273-cc4653ad653a",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ],
       "reviewedAt": "2026-09-11T21:38:22.7751915+00:00"
     },
@@ -22884,7 +23010,8 @@
       "rating": 3,
       "scryfallId": "d16f8670-f038-400a-83e7-a53a7f8c47ac",
       "effects": [
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-25T10:13:28.7546523+00:00"
     },
@@ -22989,7 +23116,8 @@
       "rating": 3,
       "scryfallId": "be8ec9e1-2c8e-496d-9111-4d453b75b578",
       "effects": [
-        "Wipe"
+        "Wipe",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-11T20:02:54.6995191+00:00"
     },
@@ -22998,7 +23126,8 @@
       "rating": 4,
       "scryfallId": "cb1c8800-9d33-485c-b776-042003b9ea92",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-25T10:09:22.1760047+00:00"
     },
@@ -23101,7 +23230,8 @@
       "scryfallId": "3db59d06-a226-42b2-8f01-6b63a6eea83f",
       "effects": [
         "Wipe",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-09T19:15:23.0364595+00:00"
     },
@@ -23583,7 +23713,8 @@
       "scryfallId": "e67c7b3b-38c0-43ec-9cee-5605fc402af6",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "Clone"
       ],
       "reviewedAt": "2026-12-13T10:35:09.2795455+00:00"
     },
@@ -23612,7 +23743,8 @@
       "rating": 4,
       "scryfallId": "823ad188-bd56-476d-9853-bed90bfad582",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ],
       "reviewedAt": "2026-11-13T14:10:00.7492498+00:00"
     },
@@ -23815,7 +23947,9 @@
       "name": "Mocking Doppelganger",
       "rating": 3,
       "scryfallId": "6c5f81d8-b189-4f6e-872f-a237bb872aa9",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-10-11T19:30:40.3090579+00:00"
     },
     "57f94fcb-a224-410b-a38e-3ed8cca7d0c7": {
@@ -24123,7 +24257,8 @@
       "rating": 3,
       "scryfallId": "5a53982e-3d66-4808-bcb5-46ff40567872",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-12T07:47:07.7803015+00:00"
     },
@@ -24160,7 +24295,8 @@
       "rating": 3,
       "scryfallId": "f1f39fe7-dc12-49c9-80ac-4135dc1f8f08",
       "effects": [
-        "RemovePermanent"
+        "RemovePermanent",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-11-10T18:30:07.3802101+00:00"
     },
@@ -24180,7 +24316,8 @@
       "scryfallId": "6877180c-22a1-4c4d-9178-316f4c34661b",
       "effects": [
         "Reanimate",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-12-20T09:23:56.6156615+00:00"
     },
@@ -24542,7 +24679,9 @@
       "name": "Mystic Reflection",
       "rating": 3,
       "scryfallId": "f7b877e2-60eb-46cd-acd7-8555b9e7e993",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-11-06T16:08:45.2783914+00:00"
     },
     "8a52f3c0-2552-4425-b2e3-5496eb2232a7": {
@@ -24587,7 +24726,8 @@
       "scryfallId": "f1b07082-c5a5-4283-a2f5-5b1e0120d752",
       "effects": [
         "Tokens",
-        "Removal"
+        "Removal",
+        "Clone"
       ],
       "reviewedAt": "2026-11-15T21:07:46.2696145+00:00"
     },
@@ -24632,7 +24772,8 @@
       "rating": 3,
       "scryfallId": "5df17423-9fdd-4432-8660-1d267c685595",
       "effects": [
-        "Buff"
+        "Buff",
+        "Clone"
       ],
       "reviewedAt": "2026-09-11T21:38:41.9907884+00:00"
     },
@@ -25001,7 +25142,8 @@
       "scryfallId": "b0f61742-522c-4b36-97db-41d0c412a072",
       "effects": [
         "Tokens",
-        "CardAdvantage"
+        "CardAdvantage",
+        "Clone"
       ],
       "reviewedAt": "2026-09-25T10:35:38.4054344+00:00"
     },
@@ -25159,7 +25301,9 @@
       "rating": 3,
       "scryfallId": "4a46eec7-bb79-441c-959f-eea599e5c341",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity",
+        "Clone"
       ],
       "reviewedAt": "2026-11-14T20:06:33.1689825+00:00"
     },
@@ -25463,7 +25607,8 @@
       "rating": 3,
       "scryfallId": "405df7c7-0e37-499e-9826-6bf9f5db7a40",
       "effects": [
-        "ManaFixing"
+        "ManaFixing",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-06T07:21:52.6186124+00:00"
     },
@@ -25617,7 +25762,8 @@
       "effects": [
         "Tokens",
         "Wipe",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-12-24T11:23:40.7078896+00:00"
     },
@@ -25717,7 +25863,8 @@
       "scryfallId": "89cf6f57-230f-497e-a14e-ad1e8737fd42",
       "effects": [
         "Tokens",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-09-23T13:38:59.9989853+00:00"
     },
@@ -25843,7 +25990,8 @@
       "scryfallId": "396df8d6-e85d-4486-8116-68841b7e1e2e",
       "effects": [
         "Tokens",
-        "CardAdvantage"
+        "CardAdvantage",
+        "Clone"
       ],
       "reviewedAt": "2026-09-12T10:02:51.3223981+00:00"
     },
@@ -26027,7 +26175,8 @@
       "effects": [
         "Tokens",
         "Removal",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-25T01:54:34.1027439+00:00"
     },
@@ -26592,7 +26741,8 @@
       "scryfallId": "d1a73408-27b3-45d8-9153-ca964d99fe80",
       "effects": [
         "Tokens",
-        "Removal"
+        "Removal",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-25T02:03:31.7173684+00:00"
     },
@@ -26898,7 +27048,8 @@
       "scryfallId": "e27db39c-c4b8-46b9-afe6-1737841bdad6",
       "effects": [
         "Removal",
-        "GraveyardHate"
+        "GraveyardHate",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-25T01:48:33.2978314+00:00"
     },
@@ -27143,7 +27294,8 @@
       "scryfallId": "1f2a066a-7bcd-4e9d-8e52-0769cd6c8124",
       "effects": [
         "Tokens",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-12-20T09:43:35.6903571+00:00"
     },
@@ -27209,7 +27361,8 @@
       "scryfallId": "64513f0a-067d-4b70-bb23-9ebe606bda1a",
       "effects": [
         "Tokens",
-        "Protection"
+        "Protection",
+        "Clone"
       ],
       "reviewedAt": "2026-11-10T17:47:55.2817576+00:00"
     },
@@ -27246,7 +27399,8 @@
       "scryfallId": "ac6d60fe-681b-495e-813c-c8418f3f29e5",
       "effects": [
         "Ramp",
-        "CardAdvantage"
+        "CardAdvantage",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-10-09T12:06:51.9851485+00:00"
     },
@@ -27489,7 +27643,8 @@
       "scryfallId": "916bf331-455a-4694-93d3-15dcf6971072",
       "effects": [
         "CardAdvantage",
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
@@ -28301,7 +28456,8 @@
         "Removal",
         "CardAdvantage",
         "Burn",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-12-20T13:14:50.2649784+00:00"
     },
@@ -29059,7 +29215,8 @@
       "scryfallId": "bb34babd-1b85-4a7d-a066-a8337805056e",
       "effects": [
         "CardAdvantage",
-        "Sacrifice"
+        "Sacrifice",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-10T08:12:17.9580197+00:00"
     },
@@ -29196,7 +29353,8 @@
       "scryfallId": "20f533fc-51d0-49bd-afcc-81b8b3ff9749",
       "effects": [
         "Tokens",
-        "Ramp"
+        "Ramp",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-11T21:46:52.8783259+00:00"
     },
@@ -29295,7 +29453,8 @@
       "rating": 3,
       "scryfallId": "ff9dfba4-07d2-4407-a441-88acc7284d43",
       "effects": [
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-06T14:00:19.7001639+00:00"
     },
@@ -29303,7 +29462,9 @@
       "name": "Raph & Leo, Sibling Rivals",
       "rating": 3,
       "scryfallId": "49293f77-5d7b-4106-b485-db6ce0ed37e6",
-      "effects": [],
+      "effects": [
+        "ExtraTurn"
+      ],
       "reviewedAt": "2026-12-13T12:05:07.3392077+00:00"
     },
     "82563a5f-cae4-4ece-876c-0df245d2dc58": {
@@ -29876,7 +30037,8 @@
       "scryfallId": "3f7c35e0-b304-4b24-a8a1-5ccc4bb2aad0",
       "effects": [
         "Filter",
-        "LifeGain"
+        "LifeGain",
+        "ExtraTurn"
       ],
       "reviewedAt": "2026-10-09T10:01:51.4511224+00:00"
     },
@@ -30022,7 +30184,8 @@
       "rating": 3,
       "scryfallId": "4dde86d6-34a0-4b3b-a46a-d9941501d08c",
       "effects": [
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-25T10:54:52.3809967+00:00"
     },
@@ -30279,7 +30442,8 @@
       "rating": 3,
       "scryfallId": "92162888-35ea-4f4f-ab99-64dd3104e230",
       "effects": [
-        "Removal"
+        "Removal",
+        "ExtraTurn"
       ],
       "reviewedAt": "2026-12-23T13:09:59.954559+00:00"
     },
@@ -30707,7 +30871,8 @@
       "scryfallId": "02fb5f9f-8750-4eb5-a03a-6dacc60e0b90",
       "effects": [
         "Buff",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-11-10T17:50:28.4501487+00:00"
     },
@@ -30742,7 +30907,8 @@
       "scryfallId": "b1e92b9c-4234-436d-a741-37c5e45859e5",
       "effects": [
         "Tokens",
-        "Burn"
+        "Burn",
+        "Clone"
       ],
       "reviewedAt": "2026-11-13T13:47:06.3372046+00:00"
     },
@@ -30790,7 +30956,8 @@
       "rating": 3,
       "scryfallId": "9d3a1ec1-f362-494d-a23b-6a963ce44fdd",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-10T18:04:01.5321837+00:00"
     },
@@ -31557,7 +31724,8 @@
       "rating": 3,
       "scryfallId": "ca9fd318-ffb2-40d0-b1e0-e951d7735f78",
       "effects": [
-        "Steal"
+        "Steal",
+        "Clone"
       ],
       "reviewedAt": "2026-10-20T18:53:32.0472459+00:00"
     },
@@ -31833,7 +32001,8 @@
       "scryfallId": "377d65d8-21c8-4292-97db-610e0173ba59",
       "effects": [
         "Tokens",
-        "Reanimate"
+        "Reanimate",
+        "Clone"
       ],
       "reviewedAt": "2026-10-09T09:16:38.9562221+00:00"
     },
@@ -31987,7 +32156,8 @@
       "scryfallId": "fe85a124-0d8b-4a29-8df1-65888a39147f",
       "effects": [
         "CardAdvantage",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-12-09T20:50:50.8186058+00:00"
     },
@@ -32183,7 +32353,9 @@
       "name": "Sculpting Steel",
       "rating": 3,
       "scryfallId": "3aac5f6f-97c1-4546-94ed-016292e98c9d",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-12-15T14:41:26.4435689+00:00"
     },
     "73109353-51fa-43a1-93e0-b74536f372a5": {
@@ -32413,7 +32585,8 @@
       "effects": [
         "Removal",
         "CardAdvantage",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-12T10:03:41.2663464+00:00"
     },
@@ -32425,7 +32598,8 @@
         "Tokens",
         "Wipe",
         "Bounce",
-        "CardAdvantage"
+        "CardAdvantage",
+        "Clone"
       ],
       "reviewedAt": "2026-09-23T10:59:27.2395448+00:00"
     },
@@ -32492,7 +32666,8 @@
       "scryfallId": "41634103-7b58-4feb-84b7-90a07a7b474f",
       "effects": [
         "Tokens",
-        "Redirect"
+        "Redirect",
+        "Clone"
       ],
       "reviewedAt": "2026-10-09T08:29:04.8279305+00:00"
     },
@@ -32846,7 +33021,8 @@
       "rating": 3,
       "scryfallId": "00ca621f-c409-4255-828b-c9957e82c06f",
       "effects": [
-        "Mill"
+        "Mill",
+        "Clone"
       ],
       "reviewedAt": "2026-11-13T13:28:11.2368722+00:00"
     },
@@ -33097,7 +33273,8 @@
       "scryfallId": "a14c4b29-3363-45ce-9190-0f79e1a0ef7f",
       "effects": [
         "Tokens",
-        "LifeGain"
+        "LifeGain",
+        "Clone"
       ],
       "reviewedAt": "2026-10-06T14:16:13.1875859+00:00"
     },
@@ -33107,7 +33284,8 @@
       "scryfallId": "83944c19-6f9b-4043-9eeb-1a4ca452f698",
       "effects": [
         "Reanimate",
-        "GraveyardHate"
+        "GraveyardHate",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-08T22:37:08.8068838+00:00"
     },
@@ -33200,7 +33378,9 @@
       "name": "Shifting Woodland",
       "rating": 3,
       "scryfallId": "059164e1-894d-4586-9800-e60d6fbd6eb6",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-09-12T09:42:27.2295266+00:00"
     },
     "71ac4d8c-5b58-4ea8-996b-f0289717c4bb": {
@@ -33488,7 +33668,9 @@
       "name": "Silent Hallcreeper",
       "rating": 4,
       "scryfallId": "aac4f0cc-63be-4f08-956e-39839c9735ba",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-09-23T14:29:52.7514463+00:00"
     },
     "f496e8cb-1d79-4a78-be15-fdb7e3d0de71": {
@@ -33668,7 +33850,8 @@
       "rating": 3,
       "scryfallId": "659be746-bd31-4a70-8cec-7798da78b0b5",
       "effects": [
-        "Reanimate"
+        "Reanimate",
+        "Clone"
       ],
       "reviewedAt": "2026-09-10T15:32:48.7611138+00:00"
     },
@@ -34193,7 +34376,9 @@
       "name": "Slumbering Cerberus",
       "rating": 3,
       "scryfallId": "9d06faa8-201d-45db-b398-ad56f7b01848",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-09-12T10:40:19.8009001+00:00"
     },
     "d04bce9a-822b-4a52-8826-b503ef5f5b2e": {
@@ -34575,7 +34760,8 @@
         "Removal",
         "Burn",
         "Steal",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-09-23T10:57:14.3206688+00:00"
     },
@@ -35149,7 +35335,8 @@
       "rating": 4,
       "scryfallId": "f50a8dec-b079-4192-9098-6cdc1026c693",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-27T11:18:45.5043571+00:00"
     },
@@ -35221,7 +35408,8 @@
       "rating": 3,
       "scryfallId": "d59ee7a6-3dfa-44c7-8f00-0183137c4d31",
       "effects": [
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-13T22:54:15.7466351+00:00"
     },
@@ -35328,7 +35516,8 @@
       "scryfallId": "54a3ea87-005e-4985-b2a5-21711d0b71c0",
       "effects": [
         "Tokens",
-        "Buff"
+        "Buff",
+        "Clone"
       ],
       "reviewedAt": "2026-09-12T09:46:28.0871275+00:00"
     },
@@ -35484,7 +35673,8 @@
       "rating": 3,
       "scryfallId": "7722a9a1-2ff9-4a39-b56e-c7eef2ff9dcd",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ],
       "reviewedAt": "2026-10-23T06:33:10.331583+00:00"
     },
@@ -36096,7 +36286,8 @@
       "effects": [
         "Tokens",
         "Counter",
-        "Bounce"
+        "Bounce",
+        "Clone"
       ],
       "reviewedAt": "2026-11-15T21:02:04.4368412+00:00"
     },
@@ -36736,7 +36927,8 @@
       "rating": 3,
       "scryfallId": "ad4adc3e-ec41-4406-8ff2-59ba8067cf4e",
       "effects": [
-        "GraveyardHate"
+        "GraveyardHate",
+        "Clone"
       ],
       "reviewedAt": "2026-09-10T14:29:17.2735319+00:00"
     },
@@ -37239,7 +37431,8 @@
       "scryfallId": "7fbdba12-1369-41ae-b0e9-c405c0f0a2e5",
       "effects": [
         "Filter",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-09T09:32:51.7725412+00:00"
     },
@@ -37249,7 +37442,8 @@
       "scryfallId": "a808868f-aea8-4651-9357-85a4d7b4f290",
       "effects": [
         "Burn",
-        "Mill"
+        "Mill",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-11T19:12:24.0261947+00:00"
     },
@@ -37259,7 +37453,8 @@
       "scryfallId": "49554198-549b-4066-86ce-77a03fda0a2f",
       "effects": [
         "RemovePermanent",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-11T15:07:06.3769561+00:00"
     },
@@ -37521,7 +37716,8 @@
         "Ramp",
         "CardAdvantage",
         "Reanimate",
-        "Pacify"
+        "Pacify",
+        "Clone"
       ],
       "reviewedAt": "2026-10-23T09:20:05.9197795+00:00"
     },
@@ -37672,7 +37868,9 @@
       "name": "Taskmaster, Mercenary Mimic",
       "rating": 3,
       "scryfallId": "0d4265fd-cbfa-4e57-89fd-a1d757acfe81",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-11-28T14:53:41.2494989+00:00"
     },
     "f92673fe-cd73-48ae-bfbd-aa750582b80b": {
@@ -37757,7 +37955,8 @@
       "scryfallId": "9c0c61e3-9f3d-4e7f-9046-0ea336dd8a2d",
       "effects": [
         "Filter",
-        "Pacify"
+        "Pacify",
+        "ExtraTurn"
       ],
       "reviewedAt": "2026-11-15T21:08:30.8224753+00:00"
     },
@@ -37979,7 +38178,8 @@
       "scryfallId": "14dc88ee-bba9-4625-af0d-89f3762a0ead",
       "effects": [
         "Discard",
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-10T18:15:35.8852797+00:00"
     },
@@ -38125,7 +38325,8 @@
       "scryfallId": "9b5a13dd-c2fd-432e-bc49-cc62d94d62a0",
       "effects": [
         "Tokens",
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-23T14:50:39.9627497+00:00"
     },
@@ -38209,7 +38410,8 @@
       "scryfallId": "416880c3-cefb-45ea-bcc3-2ec7a70c8097",
       "effects": [
         "Removal",
-        "Disenchant"
+        "Disenchant",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-08T22:28:10.715902+00:00"
     },
@@ -38217,7 +38419,9 @@
       "name": "The Balrog, Flame of Udûn",
       "rating": 3,
       "scryfallId": "905e7424-2d0b-4877-a7dc-272ea9392ff0",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-10-09T14:53:10.4744417+00:00"
     },
     "bc475376-54eb-4846-9cfc-5fa2e7908905": {
@@ -38274,7 +38478,8 @@
       "scryfallId": "94449d88-2df4-4850-8ffa-d6d193835dda",
       "effects": [
         "Tokens",
-        "Reanimate"
+        "Reanimate",
+        "Clone"
       ],
       "reviewedAt": "2026-12-20T11:13:17.7223591+00:00"
     },
@@ -38582,7 +38787,8 @@
       "scryfallId": "5e9a53d3-7f2f-4a9c-9516-0713da740478",
       "effects": [
         "Tokens",
-        "CardAdvantage"
+        "CardAdvantage",
+        "ExtraTurn"
       ],
       "reviewedAt": "2026-09-29T09:20:05.7973806+00:00"
     },
@@ -38634,7 +38840,8 @@
       "effects": [
         "Wipe",
         "Burn",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-05T11:38:45.8771136+00:00"
     },
@@ -38808,7 +39015,8 @@
       "scryfallId": "def0d0ac-6422-486e-b42b-e1813dd0a23e",
       "effects": [
         "Removal",
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-26T18:23:28.2481763+00:00"
     },
@@ -38818,7 +39026,8 @@
       "scryfallId": "b56a7631-5f94-468d-aab7-7e9e129c5f49",
       "effects": [
         "Tokens",
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-08T10:30:28.8662767+00:00"
     },
@@ -38970,7 +39179,8 @@
       "rating": 3,
       "scryfallId": "1575a14e-fa70-44f0-8384-95cb90031337",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Clone"
       ],
       "reviewedAt": "2026-11-13T13:48:27.1768822+00:00"
     },
@@ -39027,7 +39237,8 @@
       "effects": [
         "Tokens",
         "Burn",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-20T19:10:50.643157+00:00"
     },
@@ -39155,7 +39366,8 @@
       "rating": 3,
       "scryfallId": "a40e6034-aa05-4542-ac12-78e6a76d86e9",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-06T15:58:23.1251859+00:00"
     },
@@ -39226,7 +39438,9 @@
       "name": "Thousand-Faced Shadow",
       "rating": 3,
       "scryfallId": "89a698a5-f4ac-4b04-96dc-32e1eeef6ac7",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-11-03T18:34:27.9689761+00:00"
     },
     "7eccd10d-f224-4467-af25-f2b768993f9f": {
@@ -39308,7 +39522,8 @@
       "effects": [
         "Tokens",
         "Counter",
-        "Filter"
+        "Filter",
+        "Clone"
       ],
       "reviewedAt": "2026-09-23T22:15:50.5112261+00:00"
     },
@@ -39614,21 +39829,27 @@
       "name": "Time Vault",
       "rating": 3,
       "scryfallId": "902441dc-c976-4c92-b897-6376eaa0fe38",
-      "effects": [],
+      "effects": [
+        "ExtraTurn"
+      ],
       "reviewedAt": "2026-09-04T14:11:55.2161445+00:00"
     },
     "d0209d3f-3f7e-4fd5-bce5-10bce6f29c86": {
       "name": "Time Walk",
       "rating": 5,
       "scryfallId": "e0139f60-d48e-46fb-9f5a-1e3d7558c834",
-      "effects": [],
+      "effects": [
+        "ExtraTurn"
+      ],
       "reviewedAt": "2026-09-04T14:08:21.2779094+00:00"
     },
     "dbd6a94b-62ff-4a10-9d52-bdd90b26e425": {
       "name": "Time Warp",
       "rating": 4,
       "scryfallId": "3447aeaf-3b26-442a-99d4-0a7ee76c8e76",
-      "effects": [],
+      "effects": [
+        "ExtraTurn"
+      ],
       "reviewedAt": "2026-09-08T12:23:53.3700369+00:00"
     },
     "36c78a5f-0148-4596-a346-f8e35037b694": {
@@ -39776,7 +39997,8 @@
       "rating": 3,
       "scryfallId": "0073096e-cc3b-499a-87d6-d1692fffe7a9",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-10-16T14:13:37.7881971+00:00"
     },
@@ -40129,7 +40351,8 @@
       "effects": [
         "Tokens",
         "Wipe",
-        "CardAdvantage"
+        "CardAdvantage",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-13T13:22:47.9391738+00:00"
     },
@@ -40138,7 +40361,8 @@
       "rating": 3,
       "scryfallId": "b93cbaad-8ed8-4a1d-b95a-20a616dfedc9",
       "effects": [
-        "Sacrifice"
+        "Sacrifice",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-11-29T10:36:10.3727642+00:00"
     },
@@ -40250,7 +40474,8 @@
       "scryfallId": "dc913ed6-3032-4b45-a6c1-6a4208a7e00a",
       "effects": [
         "CardAdvantage",
-        "Buff"
+        "Buff",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-03T15:51:45.0378512+00:00"
     },
@@ -40325,7 +40550,9 @@
       "name": "Treebeard, Gracious Host",
       "rating": 3,
       "scryfallId": "cf6be41a-1acd-4668-8f13-ccd495fbc7bd",
-      "effects": [],
+      "effects": [
+        "LifeGainAffinity"
+      ],
       "reviewedAt": "2026-10-06T18:27:02.959656+00:00"
     },
     "0798eb13-83f1-4b7c-b537-83a9da2915a6": {
@@ -41144,7 +41371,9 @@
       "name": "Undead Sprinter",
       "rating": 3,
       "scryfallId": "c6b96951-4884-4df7-bdf0-94be2bc044f0",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
     "8e121178-e9e3-43a5-a174-ecbe47d759f9": {
@@ -41179,7 +41408,9 @@
       "name": "Undercover Operative",
       "rating": 3,
       "scryfallId": "4ecec953-ab86-409b-b618-04bb07ff3eac",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-10-10T19:12:05.1495567+00:00"
     },
     "840119bf-e60f-4ff7-9c9b-d420d09df545": {
@@ -41819,7 +42050,8 @@
         "Tokens",
         "Buff",
         "GraveyardHate",
-        "LifeGain"
+        "LifeGain",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-11-06T15:47:24.2131435+00:00"
     },
@@ -41871,7 +42103,8 @@
         "Ramp",
         "Disenchant",
         "CardAdvantage",
-        "GraveyardHate"
+        "GraveyardHate",
+        "Clone"
       ],
       "reviewedAt": "2026-11-11T20:55:24.4327192+00:00"
     },
@@ -41881,7 +42114,8 @@
       "scryfallId": "0e1f1ff2-fa8f-4d38-b631-2d6e08e614c8",
       "effects": [
         "Reanimate",
-        "Protection"
+        "Protection",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-23T21:50:16.1097463+00:00"
     },
@@ -42005,7 +42239,9 @@
       "name": "Vashta Nerada",
       "rating": 3,
       "scryfallId": "8bb2765f-4016-4e41-9db4-5ad463faceab",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-10-06T14:21:52.8835989+00:00"
     },
     "80e5d768-cc1f-48f8-b0fe-ed974e4d1a56": {
@@ -42058,7 +42294,8 @@
       "scryfallId": "078933b3-6d82-45f2-94e8-addf54cf1704",
       "effects": [
         "Burn",
-        "LifeGain"
+        "LifeGain",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-09-12T09:58:44.1879171+00:00"
     },
@@ -42085,7 +42322,8 @@
       "rating": 3,
       "scryfallId": "059e3331-43bc-43a8-90e9-86fef37e032a",
       "effects": [
-        "Burn"
+        "Burn",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-12-20T10:51:13.7700308+00:00"
     },
@@ -42120,7 +42358,8 @@
       "rating": 4,
       "scryfallId": "0de6353b-5c19-40f7-951a-2b600db21846",
       "effects": [
-        "Redirect"
+        "Redirect",
+        "Clone"
       ],
       "reviewedAt": "2026-12-20T11:22:12.7319298+00:00"
     },
@@ -42214,7 +42453,9 @@
       "name": "Vesuvan Drifter",
       "rating": 3,
       "scryfallId": "f2785902-2757-406b-bc75-6f05e0edc98d",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-10-08T22:38:24.0233782+00:00"
     },
     "29f1484c-91b6-436a-a6be-3ab8b58c0fc1": {
@@ -42744,7 +42985,8 @@
       "scryfallId": "ca5297a5-bcaa-41fd-a397-e44dc4e00ba3",
       "effects": [
         "Tokens",
-        "Filter"
+        "Filter",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-10T18:26:57.1980762+00:00"
     },
@@ -42837,7 +43079,9 @@
       "name": "Voq, Torchbearer",
       "rating": 3,
       "scryfallId": "0b4d2344-d615-4982-b656-44419565121a",
-      "effects": [],
+      "effects": [
+        "Clone"
+      ],
       "reviewedAt": "2026-12-20T13:59:35.7652205+00:00"
     },
     "dcc323d6-ddae-4fd9-9c9e-466b07895d73": {
@@ -43065,7 +43309,8 @@
       "rating": 4,
       "scryfallId": "359cc32c-ba90-43e0-b584-09efd321a672",
       "effects": [
-        "Pacify"
+        "Pacify",
+        "Clone"
       ],
       "reviewedAt": "2026-10-20T19:12:15.1545047+00:00"
     },
@@ -43940,7 +44185,8 @@
       "rating": 3,
       "scryfallId": "50aaf618-dddb-4cbe-8231-d634b4498563",
       "effects": [
-        "Wipe"
+        "Wipe",
+        "LifeGainAffinity"
       ],
       "reviewedAt": "2026-12-20T13:39:45.1239999+00:00"
     },
@@ -44284,7 +44530,8 @@
       "rating": 4,
       "scryfallId": "f54dbeb1-51f8-40e2-912a-ec25457de5a2",
       "effects": [
-        "Ramp"
+        "Ramp",
+        "DeathAffinity"
       ],
       "reviewedAt": "2026-11-10T08:12:11.7735812+00:00"
     },
@@ -44427,7 +44674,9 @@
       "name": "Ygra, Eater of All",
       "rating": 4,
       "scryfallId": "b9ac7673-eae8-4c4b-889e-5025213a6151",
-      "effects": [],
+      "effects": [
+        "DeathAffinity"
+      ],
       "reviewedAt": "2026-09-22T11:43:36.6853695+00:00"
     },
     "6c0e22f2-f0f3-43e6-87c5-c543032112d8": {
@@ -44587,7 +44836,8 @@
       "scryfallId": "7be5b866-d479-4698-98b2-87a973f6b8f6",
       "effects": [
         "Tokens",
-        "Buff"
+        "Buff",
+        "ExtraTurn"
       ],
       "reviewedAt": "2026-11-05T10:58:33.9730511+00:00"
     },
@@ -44788,7 +45038,8 @@
       "rating": 3,
       "scryfallId": "71b5538b-4561-4929-8e1c-9763e75cad0e",
       "effects": [
-        "Pacify"
+        "Pacify",
+        "Clone"
       ],
       "reviewedAt": "2026-10-06T18:15:57.5835401+00:00"
     },
@@ -44816,7 +45067,10 @@
       "name": "Éomer, Marshal of Rohan",
       "rating": 3,
       "scryfallId": "0bd31ce9-9551-4efe-8bd2-b97d8efbf75e",
-      "effects": [],
+      "effects": [
+        "DeathAffinity",
+        "ExtraTurn"
+      ],
       "reviewedAt": "2026-10-09T14:59:58.8450269+00:00"
     },
     "dcc349e9-399d-4f33-8131-d1801272466a": {
