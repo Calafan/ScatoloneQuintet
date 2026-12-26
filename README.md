@@ -86,7 +86,7 @@ times it has been printed.
 
 ## Effect ontology
 
-Every card carries zero or more of the 26 tags below. They describe what the
+Every card carries zero or more of the 29 tags below. They describe what the
 card does **for the cube**: what it answers, what it gains, what it enables.
 General rules:
 
@@ -132,6 +132,9 @@ General rules:
 | **Redirect** | A spell or ability ALREADY ON THE STACK, anybody's, made over without countering it: new targets, a new controller, or a copy — aimed, the next one, or each one you cast (Redirect, Fork). Not a card copying itself, a copied creature spell (Tokens), an ability copied on every use, demonstrate, or a copy only on itself or yours. |
 | **Cheat** | Skips the mana cost of a card YOU CHOSE: a NONLAND permanent from hand (Sneak Attack) or SEARCHED from any library (Natural Order, Bribery), or a standing free cast or fixed alternative cost (Omniscience). Nothing off the TOP of a library, under any cap, tribal, or sent back to hand. A graveyard is Reanimate, a land Ramp. |
 | **Fog** | The attack on YOU made harmless (Fog): combat damage prevented for the turn, damage to you prevented, once or again and again (Circle of Protection), combat skipped or forbidden, turn ended, you with protection. Your creatures saved too: Protection as well. Not one creature stopped or an attack tax (Pacify). |
+| **GraveyardHate** | A graveyard that can be another player's made useless (Tormod's Crypt): cards exiled from it or put back in the library, one at a time too; exiled before they get there, always (Leyline of the Void); cards there that can't be used. Not your own graveyard, a card cast or reanimated from theirs, or one creature's death. |
+| **Tax** | A rule that stays and makes what the others do cost more or forbids it (Thalia, Rule of Law): spells, abilities switched off, untapping rationed, permanents entering tapped, searching or extra cards. Not for one turn (Silence), an attack tax or one permanent (Pacify), nor a cost to target yours (Protection). |
+| **LifeGain** | You gain life again and again, even 1 (Soul Warden), or four or more at once, or an amount that grows. Lifelink printed or given for good. Not one to three life once, lifelink for a turn or a small token's, Food, or life an opponent gains (Swords to Plowshares). |
 
 These are the tagger's tooltips, word for word. The full rulings — each
 boundary with the date it was decided, the cards that settled it and how many
