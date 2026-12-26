@@ -2523,7 +2523,9 @@
       "name": "Constant Mists",
       "rating": 2,
       "scryfallId": "97a8a5fe-0391-489b-9556-0a1bf7e1900d",
-      "effects": [],
+      "effects": [
+        "Fog"
+      ],
       "reviewedAt": "2026-12-06T20:50:55.8435564+00:00"
     },
     "c9edddb4-0d60-4d21-8887-51d943c6a31f": {
@@ -4098,7 +4100,7 @@
       "rating": 2,
       "scryfallId": "81ff5770-b207-41e1-97b7-b9347c72b407",
       "effects": [
-        "Pacify"
+        "Fog"
       ],
       "reviewedAt": "2026-12-06T20:22:41.1956349+00:00"
     },
@@ -4980,7 +4982,7 @@
       "rating": 2,
       "scryfallId": "3f2004c1-8efe-407f-bf48-27b807422eea",
       "effects": [
-        "Pacify"
+        "Fog"
       ],
       "reviewedAt": "2026-12-09T19:13:08.3966356+00:00"
     },
@@ -5419,7 +5421,9 @@
       "name": "Glacial Crevasses",
       "rating": 2,
       "scryfallId": "2726b192-f239-470b-8ad6-69887405e7f9",
-      "effects": [],
+      "effects": [
+        "Fog"
+      ],
       "reviewedAt": "2026-09-05T10:23:45.9655743+00:00"
     },
     "7fcf8faa-2c93-4dc8-aa56-6fc40340e212": {
@@ -6926,7 +6930,8 @@
       "rating": 2,
       "scryfallId": "04ce0b01-7b52-4cb9-86ea-13395cf52312",
       "effects": [
-        "Ramp"
+        "Ramp",
+        "Fog"
       ],
       "reviewedAt": "2026-11-03T15:42:12.6842093+00:00"
     },
@@ -8368,7 +8373,9 @@
       "name": "Merciful Mandate",
       "rating": 2,
       "scryfallId": "30bfd653-fd11-415e-906d-b005edd3b811",
-      "effects": [],
+      "effects": [
+        "Fog"
+      ],
       "reviewedAt": "2026-12-20T14:56:35.0188429+00:00"
     },
     "c3c45d50-9038-41df-bb2f-9bc40071845b": {

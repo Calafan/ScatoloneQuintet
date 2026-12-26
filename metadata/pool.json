@@ -8526,7 +8526,8 @@
       "scryfallId": "a4c9667b-1d94-42eb-ae8e-1ae4755e200a",
       "effects": [
         "Counter",
-        "Protection"
+        "Protection",
+        "Fog"
       ],
       "reviewedAt": "2026-12-25T20:18:14.4319655+00:00"
     },
@@ -9059,7 +9060,8 @@
       "rating": 3,
       "scryfallId": "32374918-1bcb-4516-96af-f27da752517e",
       "effects": [
-        "Burn"
+        "Burn",
+        "Fog"
       ],
       "reviewedAt": "2026-12-25T20:14:01.6230355+00:00"
     },
@@ -9699,7 +9701,8 @@
       "rating": 3,
       "scryfallId": "b33ba0a8-04e9-4df6-af20-a3ca4470cdcc",
       "effects": [
-        "Counter"
+        "Counter",
+        "Fog"
       ],
       "reviewedAt": "2026-11-15T20:28:33.9284393+00:00"
     },
@@ -9916,7 +9919,8 @@
       "effects": [
         "Removal",
         "Protection",
-        "Burn"
+        "Burn",
+        "Fog"
       ],
       "reviewedAt": "2026-12-23T13:20:09.8084958+00:00"
     },
@@ -12077,7 +12081,8 @@
       "rating": 4,
       "scryfallId": "9dab0052-7f0c-4b56-847f-20552666a271",
       "effects": [
-        "Protection"
+        "Protection",
+        "Fog"
       ],
       "reviewedAt": "2026-10-09T14:25:06.4165986+00:00"
     },
@@ -13770,7 +13775,8 @@
       "rating": 4,
       "scryfallId": "37b41b59-0296-443b-8a62-8d5c4641ef66",
       "effects": [
-        "Protection"
+        "Protection",
+        "Fog"
       ],
       "reviewedAt": "2026-09-23T13:10:13.4960994+00:00"
     },
@@ -18599,7 +18605,8 @@
       "rating": 5,
       "scryfallId": "5e1c14a0-cd68-45fc-a127-422ca6113048",
       "effects": [
-        "Tokens"
+        "Tokens",
+        "Fog"
       ],
       "reviewedAt": "2026-11-05T11:36:49.6713087+00:00"
     },
@@ -22483,7 +22490,9 @@
       "name": "Mandate of Peace",
       "rating": 3,
       "scryfallId": "d243055f-892e-4042-9694-13d5e99e3550",
-      "effects": [],
+      "effects": [
+        "Fog"
+      ],
       "reviewedAt": "2026-10-20T19:06:21.5627889+00:00"
     },
     "b67db32b-30a9-49d2-b4c2-90a9f80c36eb": {
@@ -23693,7 +23702,9 @@
       "name": "Moment's Peace",
       "rating": 3,
       "scryfallId": "40ebe935-ccf9-435e-8fe8-53bcbf3526e7",
-      "effects": [],
+      "effects": [
+        "Fog"
+      ],
       "reviewedAt": "2026-12-15T10:58:37.4717002+00:00"
     },
     "a3c56e71-0de6-447a-a9b4-0971f56c2362": {
@@ -24680,7 +24691,8 @@
       "scryfallId": "d9d48f9e-79f0-478c-9db0-ff7ac4a8f401",
       "effects": [
         "CardAdvantage",
-        "Burn"
+        "Burn",
+        "Fog"
       ],
       "reviewedAt": "2026-12-09T19:15:05.6763256+00:00"
     },
@@ -25906,7 +25918,9 @@
       "name": "Orim's Chant",
       "rating": 3,
       "scryfallId": "055afa78-b969-498f-a3ad-c792426e5ee6",
-      "effects": [],
+      "effects": [
+        "Fog"
+      ],
       "reviewedAt": "2026-12-10T10:35:45.8654993+00:00"
     },
     "380429d5-82db-449c-b9b9-3e82ab987972": {
@@ -26661,7 +26675,8 @@
       "scryfallId": "1f81d6ea-9a76-43b9-b030-d40c5cfbeefe",
       "effects": [
         "Tokens",
-        "Protection"
+        "Protection",
+        "Fog"
       ],
       "reviewedAt": "2026-09-23T10:52:39.6307371+00:00"
     },
@@ -27454,7 +27469,8 @@
       "rating": 3,
       "scryfallId": "deb2156a-8a77-4954-b557-1bdaf3ba171a",
       "effects": [
-        "Pacify"
+        "Pacify",
+        "Fog"
       ],
       "reviewedAt": "2026-12-25T11:33:27.4869334+00:00"
     },
@@ -27858,7 +27874,8 @@
       "rating": 4,
       "scryfallId": "3454ef42-2e0b-4ce4-945f-e4ec3e83c39d",
       "effects": [
-        "Protection"
+        "Protection",
+        "Fog"
       ],
       "reviewedAt": "2026-12-10T11:30:51.0716664+00:00"
     },
@@ -34851,7 +34868,8 @@
       "rating": 3,
       "scryfallId": "1691a9f4-4ea7-440f-9bdc-4214ab3c90f0",
       "effects": [
-        "Pacify"
+        "Pacify",
+        "Fog"
       ],
       "reviewedAt": "2026-09-04T14:57:50.3724958+00:00"
     },
@@ -36319,7 +36337,7 @@
       "rating": 3,
       "scryfallId": "fbdaca43-a5be-43e3-8dd9-3a5f2cd8f0d0",
       "effects": [
-        "Pacify"
+        "Fog"
       ],
       "reviewedAt": "2026-09-12T10:42:39.5046566+00:00"
     },
@@ -37112,7 +37130,8 @@
       "rating": 4,
       "scryfallId": "6b37e39c-8aa4-4938-a492-7dac5de98dfb",
       "effects": [
-        "Pacify"
+        "Pacify",
+        "Fog"
       ],
       "reviewedAt": "2026-12-10T11:35:33.1955142+00:00"
     },
@@ -38232,7 +38251,8 @@
       "rating": 5,
       "scryfallId": "d5806e68-1054-458e-866d-1f2470f682b2",
       "effects": [
-        "CardAdvantage"
+        "CardAdvantage",
+        "Fog"
       ],
       "reviewedAt": "2026-10-09T14:53:54.4994283+00:00"
     },
@@ -39122,7 +39142,8 @@
       "rating": 3,
       "scryfallId": "f968c5e9-12a8-4542-90b4-84e0238fa375",
       "effects": [
-        "Counter"
+        "Counter",
+        "Fog"
       ],
       "reviewedAt": "2026-12-24T11:09:14.8415461+00:00"
     },
@@ -40501,7 +40522,8 @@
       "rating": 3,
       "scryfallId": "8fdb8414-2f08-42fb-ae0a-c7f0af1e144e",
       "effects": [
-        "Protection"
+        "Protection",
+        "Fog"
       ],
       "reviewedAt": "2026-09-10T16:02:14.3011582+00:00"
     },
