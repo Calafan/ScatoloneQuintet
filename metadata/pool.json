@@ -3647,6 +3647,7 @@
       "rating": 3,
       "scryfallId": "3c05e8a2-b7d0-4f24-b2ae-8e4db30e5842",
       "effects": [
+        "Discard",
         "Burn"
       ]
     },
@@ -17022,8 +17023,7 @@
       "rating": 4,
       "scryfallId": "36ed9f9d-99a7-49f4-b0ad-d71355809d32",
       "effects": [
-        "Burn",
-        "Pacify"
+        "Burn"
       ]
     },
     "0523e271-5e0b-4e4b-9eac-86f915d18952": {
@@ -24781,6 +24781,7 @@
       "scryfallId": "48ee3939-bc12-4275-a446-9de36f0b4672",
       "effects": [
         "RemovePermanent",
+        "Discard",
         "Burn",
         "Steal"
       ]
@@ -25501,8 +25502,7 @@
       "rating": 4,
       "scryfallId": "f2cc79cf-d4db-4236-b3e2-fd12662b2a74",
       "effects": [
-        "Tokens",
-        "Pacify"
+        "Tokens"
       ]
     },
     "54257132-c67a-4c19-bada-08e7025c2929": {
@@ -32257,7 +32257,7 @@
       "rating": 3,
       "scryfallId": "0d7bc9a0-bbc9-406d-83c1-ad7c06891463",
       "effects": [
-        "Pacify"
+        "Fog"
       ]
     },
     "9d2aea05-f55c-4355-950f-bfdc4e985e80": {
