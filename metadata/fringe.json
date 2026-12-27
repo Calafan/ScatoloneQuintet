@@ -75295,7 +75295,6 @@
       "scryfallId": "7118c2e0-04d6-4a71-8ffd-b9365b154050",
       "effects": [
         "Counter",
-        "CardAdvantage",
         "Mill"
       ],
       "reviewedAt": "2026-12-25T20:14:33.9248157+00:00"
@@ -96037,9 +96036,7 @@
       "name": "Myr Servitor",
       "rating": 1,
       "scryfallId": "06127e05-d1d6-4dd5-90e1-a93e3a51b1b0",
-      "effects": [
-        "Reanimate"
-      ],
+      "effects": [],
       "reviewedAt": "2026-12-17T15:51:51.2660276+00:00"
     },
     "b9043dcd-234f-4144-80db-1cb903c009ea": {
@@ -140336,7 +140333,10 @@
       "name": "Storm of Steel",
       "rating": 1,
       "scryfallId": "18836218-292e-4217-b040-2658cea94a29",
-      "effects": [],
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
       "reviewedAt": "2026-12-13T12:37:09.5286946+00:00"
     },
     "bd4810a4-8f86-4d1c-82f1-cbcd7e9479d6": {
