@@ -53,6 +53,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, toglie una vita quando attacca, sacrificandola o pagando | 1 | Pulse Tracker, Vicious Conquistador, Mardu Shadowspear, Vampire Neonate, Bile Urchin |
 | 1 mana, tocco letale; più avanti girarla toglie 2 vite | 1 | Ruthless Ripper |
 | 2 mana, riprende una creatura, ma pagando ancora 3 e sacrificandosi, o col cimitero pieno | 1 | Corpse Hauler, Pit Keeper |
+| 1 mana, 1/1 che sacrifica una creatura per fare scry 1, gratis | 3 | Viscera Seer |
 
 ### 3 e 4 mana
 
@@ -137,6 +138,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, deve colpire un avversario scelto a caso | 1 | Raving Dead |
 | 6 mana, dà estorsione alle altre creature | 1 | Pontiff of Blight |
 | 6 mana meno le carte esiliate dal cimitero, 4/5; la carta che torna la sceglie l'avversario | 1 | Tasigur, the Golden Fang |
+| 5 mana, 6/6 volante con travolgere, che pagando vita sceglie le pescate | 4 | Doom Whisperer |
 
 ## Bianco
 
@@ -190,6 +192,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, entrando cerca due creature da 1 mana o meno | 1 | Ranger of Eos |
 | 3 mana, difensore con estorsione | 3 | Basilica Guards |
 | 3 mana, toglie 1 vita pagando 3 mana, in un altro colore | 1 | Scholar of Athreos |
+| 3 mana, 3/3 con raggiungere e vigilanza che a volte cresce; 2/3 con vigilanza che cerca una creatura piccola tra 4 carte | 3 | Hawkeye, Bowslinger, Militia Bugler |
 
 ### 5 mana e più
 
@@ -231,6 +234,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, looter a pagamento: "costa tanto per quel che fa" | 1 | Strix Lookout |
 | 2 mana, ferma una creatura quando entra | 3 | Merfolk Trickster, Tidebinder Mage |
 | 2 mana, lampo, e rilanci una magia dal cimitero pagandone il costo | 5 | Snapcaster Mage |
+| 2 mana, difficile da bloccare, e colpendo pesca e scarta | 3 | Looter il-Kor, Wharf Infiltrator |
+| 2 mana, 1/3: entrando prende una magia tra 3 carte, o sconta istantanei e stregonerie | 3 | Augur of Bolas, Baral, Chief of Compliance |
+| 1 mana, 1/1 volante che a volte fa scry 1 | 2 | Artificer's Assistant |
+| 1 mana, 1/1 volante che cresce con sette carte nel cimitero | 1 | Most Decrepit Old Bird // Speak Secrets |
 
 ### 3 e 4 mana
 
@@ -254,6 +261,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, entrando cerca un istantaneo o una stregoneria da 2 mana o meno | 3 | Spellseeker |
 | 3 mana, entrando cerca un artefatto di un costo preciso | 1 | Trinket Mage, Trophy Mage, Treasure Mage |
 | 4 mana, 1/2, entrando riprende un istantaneo o una stregoneria | 1 | Archaeomancer |
+| 3 mana, 1/3 che entrando prende la migliore di due carte; se vuole anche il bianco, 1 | 3 / 1 | Sea Gate Oracle 3, Court Hussar 1 |
+| 3 mana, scry 1 a ogni turno e fa passare le creature | 3 | Thassa, God of the Sea |
+| 4 mana, 4/4 volante che si può cambiare con una carta per un mana | 3 | Curator of Mysteries |
+| 4 mana, 2/2 che entrando pesca tre carte e ne rimette due in cima | 1 | Riverwise Augur |
+| 4 mana, un corpo piccolo che entrando prende la migliore di poche carte, anche volante | 1 | Tower Geist, Organ Hoarder, Gurmag Drowner |
 
 ### 5 mana e più
 
@@ -274,6 +286,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 7 mana, esilia una creatura quando entra e ne prende le statistiche | 3 | Phyrexian Ingester |
 | 6 mana, 5/6 con lampo che lancia gratis un istantaneo dal cimitero | 3 | Torrential Gearhulk |
 | 5 mana, un corpo scarso che entrando riprende una magia | 1 | Mnemonic Wall, Ulamog's Reclaimer |
+| 5 mana, 3/5 volante che si protegge scartando, e attaccando fa scry 3 | 2 | Prognostic Sphinx |
+| 5 mana, 3/4 volante con un 1/1 volante | 1 | Falcon, Winged Wonder |
+| 5 mana, volante che cambia o sceglie carte senza darne in più | 1 | Murder of Crows, Prescient Chimera, Windrider Patrol |
 
 ## Rosso
 
@@ -309,6 +324,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 o 2 mana, un danno solo, oppure un danno alla volta pagando ogni volta | 1 | Forge Devil, Sparkmage Apprentice, Fanatical Firebrand, Spikeshot Elder |
 | 2 mana, rapidità, e rilanci una magia dal cimitero pagandone il costo: senza lampo, un punto sotto Snapcaster Mage | 4 | Stingcaster Mage |
 | 2 mana, riprende una magia solo pagando altri 4 | 1 | Ghitu Chronicler |
+| 2 mana, 2/1 con rapidità, entrando prende un artefatto tra 4 carte | 3 | Casey Jones, Jury-Rig Justiciar |
+| 1 mana, 1/1 con minacciare che si sacrifica per cambiare una carta | 1 | Insolent Neonate |
 
 ### 3 e 4 mana
 
@@ -355,6 +372,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, slancio a 3, cambia una carta a ogni attacco | 3 | Vaultbreaker |
 | 4 mana, trasformato fa 2 danni per ogni magia avversaria | 2 | Mondronen Shaman // Tovolar's Magehunter |
 | 4 mana, attacca una volta e si sacrifica, oppure danni solo entrando | 1 | Impetuous Devils, Fanatic of Mogis |
+| 4 mana, travolgente che passa di mano a ogni turno, cresce sempre e non può attaccare chi l'ha giocato | 3 | Alexios, Deimos of Kosmos |
 
 ### 5 mana e più
 
@@ -445,6 +463,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, entrando cambia una carta in mano con una creatura a scelta | 3 | Formidable Speaker |
 | 3 mana, e altri 3 a ogni turno per mettere in campo creature, partendo da quelle da 1 | 1 | Yisan, the Wanderer Bard |
 | 4 mana, cerca terre quando subisce danno | 3 | Hexhaven Invigorator |
+| 3 mana, 4/4 con tocco letale, e più tardi una creatura in campo | 3 | Vastlands Scavenger // Bind to Life |
+| {X}{G}{G}, cresce con il mana e a volte mette in campo un permanente | 1 | Genesis Hydra |
+| 4 mana, 4/3 che esplora quando colpisce un giocatore | 2 | Emperor's Vanguard |
 
 ### 5 mana e più
 
@@ -510,6 +531,9 @@ bicolore, da valutare però caso per caso".
 | 3 mana, riprende solo certe carte, o vuole un mazzo apposta | 1 | Silas Renn, Seeker Adept, Rona, Disciple of Gix, Bloodwater Entity, Massimo, the Magician |
 | 3 mana, cerca una terra a ogni turno sacrificandone una: "non ti accelera" | 1 | Knight of the Reliquary |
 | 3 mana, si sacrifica per fare danni pari alla sua forza | 1 | Hellhole Flailer |
+| 2 mana, 2/2 con travolgere che diventa 4/4 con un cimitero vario | 2 | Grim Flayer |
+| 2 mana ibridi, 2/3, attaccando dà 1 vita e scry 1 | 3 | Wakandan Tusker |
+| 2 mana, 1/3 che con altri 4 dà una carta o una terra | 1 | Thrasios, Triton Hero |
 
 ### 4 e 5 mana
 
@@ -558,6 +582,8 @@ bicolore, da valutare però caso per caso".
 | 4 mana in tre colori, 3/4 volante, rilancia una magia dal cimitero a ogni turno | 3 | Kess, Dissident Mage |
 | 5 mana, 4/3, entrando riprende una creatura o un incantesimo | 1 | Pharika's Mender |
 | 5 mana, 6/6 difficile da bloccare, morendo ridà le creature a tutti i giocatori | 1 | Underworld Cerberus |
+| 4 mana, 4/5 che pagando si protegge e prende tocco letale | 3 | Reaper of the Wilds |
+| 5 mana, migliora le pescate ma da sola non dà carte | 1 | Underrealm Lich |
 
 ### 6 mana e più
 
@@ -586,6 +612,7 @@ bicolore, da valutare però caso per caso".
 | 6 mana, estorsione; o tre colori, vita e carte lente | 1 | Treasury Thrull, Oloro, Ageless Ascetic |
 | 6 mana, 4/5, entrando riprende fino a due creature | 3 | Baloth Null |
 | tre colori, costa meno con le creature nel cimitero e ne rilancia una a turno | 1 | Karador, Ghost Chieftain |
+| 6 mana, 4/4 volante che crea un 1/1 volante a ogni pescata, e se muore torna in mano | 2 | The Locust God |
 
 ## Incolore
 
@@ -604,6 +631,8 @@ bicolore, da valutare però caso per caso".
 | 4 mana, 3/3 con una terra stappata al lancio | 4 | Sowing Mycospawn |
 | 4 mana, 4/x che più avanti diventa rimozione | 3 | Canoptek Tomb Sentinel, Clay Golem |
 | 3 mana, riprende solo un artefatto, quando muore | 1 | Scrap Trawler, Workshop Assistant |
+| 2 mana, 1/1 volante che dà mana incolore, o colorato pagando 1 | 4 | H.E.R.B.I.E., Lovable Robot |
+| 3 mana, 2/3 che con {T} pesca e scarta | 3 | Deal Broker |
 
 ### 5 mana e più
 
