@@ -52,6 +52,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, ogni tua magia può togliere una vita a ogni avversario pagando un mana | 3 | Thrull Parasite |
 | 1 mana, toglie una vita quando attacca, sacrificandola o pagando | 1 | Pulse Tracker, Vicious Conquistador, Mardu Shadowspear, Vampire Neonate, Bile Urchin |
 | 1 mana, tocco letale; più avanti girarla toglie 2 vite | 1 | Ruthless Ripper |
+| 2 mana, riprende una creatura, ma pagando ancora 3 e sacrificandosi, o col cimitero pieno | 1 | Corpse Hauler, Pit Keeper |
 
 ### 3 e 4 mana
 
@@ -85,6 +86,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, volante che con dieci permanenti dà una carta e toglie vite a ogni turno | 3 | Twilight Prophet |
 | 4 mana, 2 o 3 vite una volta sola, o solo attaccando | 1 | Bloodhunter Bat, Howling Banshee, Infectious Horror, Silent Skimmer |
 | 4 mana, un corpo normale che torna per un attacco o attacca subito | 1 | Viscera Dragger, Alesha's Vanguard |
+| 3 mana, 1/1 volante che entrando riprende una creatura | 3 | Cadaver Imp |
+| 3 mana, 3/3 che per altri 3 si esilia e ti fa rigiocare il cimitero per un turno | 2 | Magus of the Will |
+| 3 mana, rilancia un istantaneo quando muore una creatura avversaria | 1 | Toshiro Umezawa |
+| 4 mana, riprende una creatura, ma la sceglie l'avversario o serve scartarlo | 1 | Mausoleum Turnkey, Grave Scrabbler |
 
 ### 5 mana e più
 
@@ -123,6 +128,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 8 mana, 6/6 volante che raddoppia le vite perse dagli avversari a ogni turno | 2 | Archfiend of Despair |
 | 6 mana, poche vite quando entra o muore, o danni anche alla tua squadra | 1 | Bloodborn Scoundrels, Netherborn Phalanx, Caustic Hound, Deathcurse Ogre |
 | 6 o 7 mana, toglie vite solo con artefatti, vita guadagnata o mani vuote | 1 | Marionette Master, Defiant Bloodlord, Hollowborn Barghest |
+| 5 o 6 mana, un corpo normale che entrando riprende una creatura | 1 | Warren Pilferers, Midnight Scavengers, Exhumer Thrull |
+| 6 mana, 6/6 con tocco letale, che per 5 mana riprende tre creature, anche dal cimitero | 2 | Soul of Innistrad |
 
 ## Bianco
 
@@ -168,6 +175,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, quando entra ferma una creatura per un turno intero | 3 | Kor Hookmaster |
 | 4 mana, esilia una creatura e ti dà il monarca | 5 | Palace Jailer |
 | 4 mana, esilia una creatura finché resta in campo, su un 1/1 | 1 | Bishop of Binding |
+| 3 mana, riprende solo un artefatto, un'aura o un equipaggiamento | 1 | Trusty Packbeast, Ironclad Slayer |
+| 4 mana, 3/3 con doppio attacco, che rigioca dal cimitero le creature piccole | 3 | Leonardo, Sewer Samurai |
+| 4 mana, riprende solo un artefatto o un incantesimo | 1 | Sanctum Gargoyle, Daring Archaeologist, Lotus-Eye Mystics, Auriok Salvagers |
 
 ### 5 mana e più
 
@@ -185,6 +195,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 7 mana, un bel corpo che ritorna | 3 | Eternal Dragon |
 | 7 mana, 6/6 volante che esilia una creatura quando entra e a ogni attacco | 5 | Captain Marvel, Shooting Star |
 | 7 mana, esilia una creatura di ogni avversario | 4 | Luminate Primordial |
+| 7 mana, 4/4 volante che riprende permanenti giocando terre | 1 | Emeria Shepherd |
 
 ## Blu
 
@@ -205,6 +216,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, looter gratis senza altri poteri | 2 | Merfolk Looter, Thought Courier |
 | 2 mana, looter a pagamento: "costa tanto per quel che fa" | 1 | Strix Lookout |
 | 2 mana, ferma una creatura quando entra | 3 | Merfolk Trickster, Tidebinder Mage |
+| 2 mana, lampo, e rilanci una magia dal cimitero pagandone il costo | 5 | Snapcaster Mage |
 
 ### 3 e 4 mana
 
@@ -224,6 +236,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 3/3 volante che ferma una creatura finché resta in campo | 4 | Dungeon Geists |
 | 4 mana, 3/3 volante che ferma una creatura solo con le tue magie, o se hai altri Pirati | 1 | Niblis of Frost, Dreamcaller Siren |
 | 3 mana, a ogni attacco una carta se non è bloccato, 2 vite se lo è | 3 | Eternal of Harsh Truths |
+| 3 mana, si sacrifica pagando per riprendere una magia | 1 | Scribe of the Mindful |
 
 ### 5 mana e più
 
@@ -242,6 +255,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 7 mana, il mill "serve ai mazzi che macinano" | 3 | Sphinx Mindbreaker |
 | 7 mana, 8/8 anti-malocchio: lo stesso voto del Wurm verde | 3 | The Terror of Serpent's Pass |
 | 7 mana, esilia una creatura quando entra e ne prende le statistiche | 3 | Phyrexian Ingester |
+| 6 mana, 5/6 con lampo che lancia gratis un istantaneo dal cimitero | 3 | Torrential Gearhulk |
+| 5 mana, un corpo scarso che entrando riprende una magia | 1 | Mnemonic Wall, Ulamog's Reclaimer |
 
 ## Rosso
 
@@ -275,6 +290,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, attacca una volta per 3 con travolgere, e un'altra dal cimitero | 3 | Hellspark Elemental |
 | 2 mana, 2 danni a un giocatore in tutto, su un corpo che non resta o non conta | 1 | Keldon Marauders, Viashino Pyromancer |
 | 1 o 2 mana, un danno solo, oppure un danno alla volta pagando ogni volta | 1 | Forge Devil, Sparkmage Apprentice, Fanatical Firebrand, Spikeshot Elder |
+| 2 mana, rapidità, e rilanci una magia dal cimitero pagandone il costo: senza lampo, un punto sotto Snapcaster Mage | 4 | Stingcaster Mage |
+| 2 mana, riprende una magia solo pagando altri 4 | 1 | Ghitu Chronicler |
 
 ### 3 e 4 mana
 
@@ -348,6 +365,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, danni a tutti i giocatori | 1 | Heartless Hidetsugu, Crimson Honor Guard |
 | 6 mana, 6/6 con attacco improvviso: tre carte, oppure i danni | 4 | Combustible Gearhulk |
 | 6 o 7 mana, danni solo quando muoiono creature o quando viene colpito | 1 | Rage Thrower, Stalking Vengeance, Sun-Crowned Hunters, Coalhauler Swine |
+| 5 mana, 4/4 con minacciare che lancia gratis una magia da 3 mana o meno dal cimitero | 2 | Goblin Dark-Dwellers |
+| 6 mana, una magia a caso dal cimitero a ogni turno | 1 | Charmbreaker Devils |
 
 ## Verde
 
@@ -370,6 +389,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, "blocca e basta, il verde deve picchiare" | 1 | Bamboo Grove Archer |
 | 1 mana, lotta a ogni turno con una tua creatura, pagando 2 | 1 | Ulvenwald Tracker |
 | 2 mana, X con {G}{G}: "il doppio vincolato pesa" | 1 | Voracious Hydra |
+| 2 mana, difficile da bloccare, e più avanti riprende una carta qualsiasi | 4 | Den Protector |
+| 2 mana, 2/3 con tocco letale, e una terra dal cimitero quando colpisce | 3 | Carnivorous Cultivator // Enroot |
 
 ### 3 e 4 mana
 
@@ -393,6 +414,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 1/4 che lotta quando entra | 1 | Atzocan Archer |
 | 3 mana {G}{G}{G}, travolgente con rapidità, per un attacco solo | 3 | Groundbreaker |
 | 3 mana, due mana a turno solo per le creature | 3 | Shaman of Forgotten Ways |
+| 3 mana, riprende una carta qualsiasi quando entra | 4 | Eternal Witness |
+| la stessa con tocco letale, ma riprende una carta anche un avversario | 1 | Skullwinder |
+| 3 mana, riprende solo terre | 1 | Stoic Builder, Tilling Treefolk, Turntimber Sower |
 
 ### 5 mana e più
 
@@ -414,6 +438,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 o 7 mana, lotta quando entra: su un volante 2, su un 4/4 1 | 2 / 1 | Foe-Razer Regent 2, Affectionate Indrik 1 |
 | 5 mana, 3/5 con raggiungere, e tre 1/2 se il cimitero è vario | 3 | Ishkanah, Grafwidow |
 | 6 mana, 8/8 che se colpisce fa lo stesso danno all'altro avversario | 3 | Hydra Omnivore |
+| 6 mana, 5/4 che riprende una carta qualsiasi quando entra e quando muore | 3 | Greenwarden of Murasa |
+| 6 mana, riprende creature con tempo o condizioni, o anche per gli avversari | 1 | Deadwood Treefolk, Paleoloth, Grave Sifter |
 
 ## Oro
 
@@ -448,6 +474,8 @@ bicolore, da valutare però caso per caso".
 | 3 mana, a ogni turno danni pari al costo della tua prima magia | 4 | Vial Smasher the Fierce |
 | 3 mana, 3/4 che fa un danno a chi usa un'abilità, anche alla tua squadra | 4 | Burning-Tree Shaman |
 | 3 mana, un attacco e un altro dal cimitero, senza rapidità al primo | 1 | Shambling Remains, Kathari Bomber |
+| 3 mana, 3/3 con attacco improvviso e tocco letale | 3 | Glissa, the Traitor |
+| 3 mana, riprende solo certe carte, o vuole un mazzo apposta | 1 | Silas Renn, Seeker Adept, Rona, Disciple of Gix, Bloodwater Entity, Massimo, the Magician |
 
 ### 4 e 5 mana
 
@@ -487,6 +515,9 @@ bicolore, da valutare però caso per caso".
 | 5 mana, 4/4 che ti dà il monarca | 3 | Knights of the Black Rose |
 | 5 mana, ibrida, potenzia due colori, con 3 danni o 3 vite a ogni magia | 3 | Balefire Liege |
 | 5 mana, una vita a turno, o carte in più a tutti | 1 | Agent of Masks, Nekusar, the Mindrazer |
+| 4 mana, a ogni turno riprende una creatura, e più avanti la mette in campo | 4 | Meren of Clan Nel Toth |
+| 5 mana, 2/2 volante che potenzia la squadra e riprende una creatura a ogni turno | 1 | Ravos, Soultender |
+| 5 mana, un corpo scarso che entrando riprende una magia | 1 | Izzet Chronarch, Possessed Skaab, Dralnu, Lich Lord |
 
 ### 6 mana e più
 
@@ -511,6 +542,7 @@ bicolore, da valutare però caso per caso".
 | 6 mana, 6/6 che fa 6 danni a chi lancia una magia che non è creatura | 3 | Ruric Thar, the Unbowed |
 | 6 mana, 4/4 volante che per un turno mette in campo una creatura piccola | 1 | Swift Warkite |
 | 6 o 7 mana, tricolore, senza un vantaggio quando entra | 1 | Sedris, the Traitor King, Blood Tyrant, Sphinx Sovereign |
+| 6 mana, tricolore: 6/6 che a ogni turno rigioca permanenti dal cimitero | 2 | Muldrotha, the Gravetide |
 
 ## Incolore
 
@@ -528,6 +560,7 @@ bicolore, da valutare però caso per caso".
 | 4 mana, "lo giochi sempre e sei contento" | 5 | Solemn Simulacrum |
 | 4 mana, 3/3 con una terra stappata al lancio | 4 | Sowing Mycospawn |
 | 4 mana, 4/x che più avanti diventa rimozione | 3 | Canoptek Tomb Sentinel, Clay Golem |
+| 3 mana, riprende solo un artefatto, quando muore | 1 | Scrap Trawler, Workshop Assistant |
 
 ### 5 mana e più
 
