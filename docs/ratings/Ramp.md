@@ -72,6 +72,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | qualsiasi colore, con un bonus che è solo vita | 1 | Ancient Cornucopia, Phyrexian Atlas |
 | un solo colore; si sacrifica per pescare due carte pagando {1}{B}{B} e 2 vite | 1 | Infernal Idol |
 | un solo colore, ma con un potere forte: mana doppio per istantanei e stregonerie, o la copia di una creatura con rapidità | 4 | Tablet of Discovery, Cursed Mirror |
+| qualsiasi colore, e il mana lo può dare anche al socio; lo stesso senza bonus 1 | 3 / 1 | Spectral Searchlight 3, Manalith 1 |
 
 ### 4 mana e più
 
@@ -146,6 +147,8 @@ Le terre deposito bicolori sono in [Colori](ManaFixing.md).
 | ogni turno Tesori e danni a tutti i giocatori: "per provarla, per i mazzi aggro" | 3 | Descent into Avernus |
 | copia le abilità di tutte le terre: "può essere un potere molto forte" | 4 | Manascape Refractor |
 | la prima creatura di ogni turno costa 2 in meno e punisce gli avversari: "ha solo poteri fortissimi", anche se oro | 5 | Shadow in the Warp |
+| 4 mana, un Tesoro a ogni turno, e ogni avversario deve attaccarti | 3 | Trove of Temptation |
+| Tesori solo se le creature colpiscono o quando muoiono, o tanti insieme a 7 mana | 1 | Prying Blade, Storm the Vault // Vault of Catlacan, Revel in Riches, Brass's Bounty |
 
 ### Incantesimi di mana da 4 mana in su
 

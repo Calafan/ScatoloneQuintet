@@ -54,6 +54,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, tocco letale; più avanti girarla toglie 2 vite | 1 | Ruthless Ripper |
 | 2 mana, riprende una creatura, ma pagando ancora 3 e sacrificandosi, o col cimitero pieno | 1 | Corpse Hauler, Pit Keeper |
 | 1 mana, 1/1 che sacrifica una creatura per fare scry 1, gratis | 3 | Viscera Seer |
+| 1 o 2 mana, un corpo piccolo che cresce o si protegge solo sacrificando altre creature | 1 | Indulgent Aristocrat, Bloodthrone Vampire, Syndicate Trafficker |
 
 ### 3 e 4 mana
 
@@ -94,6 +95,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 1 danno a ogni avversario per ogni carta che pesca | 3 | Fate Unraveler |
 | 4 mana, morendo torna come maledizione che toglie vita a ogni turno | 3 | Accursed Witch // Infectious Curse |
 | 4 mana, 1 vita a ogni avversario solo se attaccano Vampiri | 1 | Sanctum Seeker |
+| 3 mana, morendo lascia una pedina grande quanto lui | 3 | Flesh Carver, Rhovanion Rampager |
+| 3 mana, 2/2 con rapidità che cresce a ogni creatura avversaria che muore | 3 | Yahenni, Undying Partisan |
+| 3 mana, 4/3 volante, ma a ogni turno sacrifichi un'altra creatura | 2 | Demonic Taskmaster |
+| 3 o 4 mana, cresce solo sacrificando altre creature | 1 | Blood Bairn, Bloodflow Connoisseur, Ravenous Harpy, Voracious Null, Undercity Necrolisk |
+| 4 mana, un Tesoro quando muore un'altra tua creatura | 1 | Pitiless Plunderer |
 
 ### 5 mana e più
 
@@ -139,6 +145,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, dà estorsione alle altre creature | 1 | Pontiff of Blight |
 | 6 mana meno le carte esiliate dal cimitero, 4/5; la carta che torna la sceglie l'avversario | 1 | Tasigur, the Golden Fang |
 | 5 mana, 6/6 volante con travolgere, che pagando vita sceglie le pescate | 4 | Doom Whisperer |
+| 5 mana, un corpo normale, e per il resto vuole creature da sacrificare | 1 | Ghoulcaller Gisa, Blood Host, Painwracker Oni |
+| 7 mana, volante grande, ma a ogni turno sacrifichi una creatura | 1 | Abhorrent Overlord, Archdemon of Unx |
 
 ## Bianco
 
@@ -160,6 +168,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, protezione da un colore, bivincolo {W}{W} | 2 | White Knight, Silver Knight |
 | 2 mana, legame vitale, che più avanti distrugge una creatura grande | 3 | Hidden Dragonslayer |
 | 2 mana, 2/2 che cresce colpendo e allora prende un Equipaggiamento | 3 | Relic Seeker |
+| 2 mana, 2/2 che entrando prende una Pianura per ogni giocatore con più terre di te | 3 | Oreskos Explorer |
 
 ### 3 e 4 mana
 
@@ -238,6 +247,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, 1/3: entrando prende una magia tra 3 carte, o sconta istantanei e stregonerie | 3 | Augur of Bolas, Baral, Chief of Compliance |
 | 1 mana, 1/1 volante che a volte fa scry 1 | 2 | Artificer's Assistant |
 | 1 mana, 1/1 volante che cresce con sette carte nel cimitero | 1 | Most Decrepit Old Bird // Speak Secrets |
+| 1 mana, cambia per un turno il tipo di una terra | 1 | Grixis Illusionist, Tideshaper Mystic |
 
 ### 3 e 4 mana
 
@@ -266,6 +276,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/4 volante che si può cambiare con una carta per un mana | 3 | Curator of Mysteries |
 | 4 mana, 2/2 che entrando pesca tre carte e ne rimette due in cima | 1 | Riverwise Augur |
 | 4 mana, un corpo piccolo che entrando prende la migliore di poche carte, anche volante | 1 | Tower Geist, Organ Hoarder, Gurmag Drowner |
+| 3 mana, 1/4 con un Tesoro quando entra | 1 | Sailor of Means |
 
 ### 5 mana e più
 
@@ -326,6 +337,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, riprende una magia solo pagando altri 4 | 1 | Ghitu Chronicler |
 | 2 mana, 2/1 con rapidità, entrando prende un artefatto tra 4 carte | 3 | Casey Jones, Jury-Rig Justiciar |
 | 1 mana, 1/1 con minacciare che si sacrifica per cambiare una carta | 1 | Insolent Neonate |
+| 2 mana, 2/2 che per {R} dà anche un Tesoro | 3 | Goblin Glasswright // Craft with Pride |
+| {R}{R}, 1/1 con un Tesoro quando entra | 1 | Wily Goblin |
 
 ### 3 e 4 mana
 
@@ -373,6 +386,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, trasformato fa 2 danni per ogni magia avversaria | 2 | Mondronen Shaman // Tovolar's Magehunter |
 | 4 mana, attacca una volta e si sacrifica, oppure danni solo entrando | 1 | Impetuous Devils, Fanatic of Mogis |
 | 4 mana, travolgente che passa di mano a ogni turno, cresce sempre e non può attaccare chi l'ha giocato | 3 | Alexios, Deimos of Kosmos |
+| 3 mana, 2/2 con un 1/1 volante, e due modi per far passare gli attacchi | 3 | Pia Nalaar |
+| 3 mana, rapidità e un Tesoro a ogni attacco | 4 | Captain Lannery Storm |
+| 4 mana, entrando dà due mana una volta sola | 1 | Stadium Vendors |
 
 ### 5 mana e più
 
@@ -409,6 +425,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, una magia a caso dal cimitero a ogni turno | 1 | Charmbreaker Devils |
 | 5 mana, slancio a 4, attaccando copia un altro attaccante | 3 | Flamerush Rider |
 | 5 mana, slancio a 4, deve sempre attaccare | 1 | Sprinting Warbrute |
+| 10 mana, ma si sospende per {R}: 9/7 con rapidità che arriva prima sacrificando creature, artefatti o terre: "è un generatore di combo" | 5 | Greater Gargadon |
 
 ## Verde
 
@@ -434,6 +451,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, difficile da bloccare, e più avanti riprende una carta qualsiasi | 4 | Den Protector |
 | 2 mana, 2/3 con tocco letale, e una terra dal cimitero quando colpisce | 3 | Carnivorous Cultivator // Enroot |
 | 2 mana, a ogni turno cambia una creatura in mano con una a scelta | 3 | Fauna Shaman |
+| 2 mana, un corpo piccolo che entrando prende una terra base in mano, anche se è un difensore | 3 | Sylvan Ranger, Gatecreeper Vine |
+| 2 mana, la terra va in cima al mazzo, o si prende solo tra le prime quattro carte | 1 | Loam Larva, Ainok Guide, Satyr Wayfinder |
+| 1 o 2 mana, sistema solo i colori | 1 | Orochi Leafcaller, Joiner Adept |
 
 ### 3 e 4 mana
 
@@ -466,6 +486,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 4/4 con tocco letale, e più tardi una creatura in campo | 3 | Vastlands Scavenger // Bind to Life |
 | {X}{G}{G}, cresce con il mana e a volte mette in campo un permanente | 1 | Genesis Hydra |
 | 4 mana, 4/3 che esplora quando colpisce un giocatore | 2 | Emperor's Vanguard |
+| 3 mana, 2/2 che entrando prende una terra base in mano | 3 | Borderland Ranger, Civic Wayfinder, District Guide |
 
 ### 5 mana e più
 
@@ -534,6 +555,7 @@ bicolore, da valutare però caso per caso".
 | 2 mana, 2/2 con travolgere che diventa 4/4 con un cimitero vario | 2 | Grim Flayer |
 | 2 mana ibridi, 2/3, attaccando dà 1 vita e scry 1 | 3 | Wakandan Tusker |
 | 2 mana, 1/3 che con altri 4 dà una carta o una terra | 1 | Thrasios, Triton Hero |
+| 2 o 3 mana, cresce o si protegge solo sacrificando altre creature | 1 | Cartel Aristocrat, Edgar, Ancient Bloodlord, Scarland Thrinax, Varolz, the Scar-Striped |
 
 ### 4 e 5 mana
 
@@ -584,6 +606,8 @@ bicolore, da valutare però caso per caso".
 | 5 mana, 6/6 difficile da bloccare, morendo ridà le creature a tutti i giocatori | 1 | Underworld Cerberus |
 | 4 mana, 4/5 che pagando si protegge e prende tocco letale | 3 | Reaper of the Wilds |
 | 5 mana, migliora le pescate ma da sola non dà carte | 1 | Underrealm Lich |
+| 4 mana, 4/1 volante con rapidità, indistruttibile sacrificando una creatura | 3 | Falkenrath Aristocrat |
+| 4 mana, tricolore, 5/4 volante; o {W}{W}{B}{B}, 4/4 che toglie una vita sola | 1 | Butcher of the Horde, Ghost Council of Orzhova |
 
 ### 6 mana e più
 
@@ -613,6 +637,8 @@ bicolore, da valutare però caso per caso".
 | 6 mana, 4/5, entrando riprende fino a due creature | 3 | Baloth Null |
 | tre colori, costa meno con le creature nel cimitero e ne rilancia una a turno | 1 | Karador, Ghost Chieftain |
 | 6 mana, 4/4 volante che crea un 1/1 volante a ogni pescata, e se muore torna in mano | 2 | The Locust God |
+| 6 mana, tricolore, 5/5 volante con sei pedine 0/1 | 1 | Prossh, Skyraider of Kher |
+| 6 mana, un corpo normale con ciclo terre a {2} in due tipi | 1 | Igneous Pouncer, Jhessian Zombies, Valley Rannet, Pale Recluse, Sanctum Plowbeast |
 
 ## Incolore
 
@@ -633,6 +659,8 @@ bicolore, da valutare però caso per caso".
 | 3 mana, riprende solo un artefatto, quando muore | 1 | Scrap Trawler, Workshop Assistant |
 | 2 mana, 1/1 volante che dà mana incolore, o colorato pagando 1 | 4 | H.E.R.B.I.E., Lovable Robot |
 | 3 mana, 2/3 che con {T} pesca e scarta | 3 | Deal Broker |
+| 3 mana, un corpo piccolo che entrando prende una terra base in mano | 3 | Pilgrim's Eye, Skittering Surveyor |
+| 3 mana, difensore che si sacrifica pagando {2} per due terre base in mano | 1 | Wild-Field Scarecrow |
 
 ### 5 mana e più
 
@@ -650,3 +678,4 @@ bicolore, da valutare però caso per caso".
 | 5 mana, indistruttibile, un danno a turno a un giocatore, e rimanda i danni che riceve | 3 | Stuffy Doll |
 | 6 mana, 6/6 difficile da bloccare, che morendo fa 6 danni | 3 | Scuttling Doom Engine |
 | 7 mana, cinque corpi, che attaccando insieme fanno danni | 3 | Myr Battlesphere |
+| 11 mana, costa meno solo con tanti artefatti | 1 | Metalwork Colossus |

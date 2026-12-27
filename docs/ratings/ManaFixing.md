@@ -30,6 +30,7 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | pain tappata: tappata, poi danno per il colore | 1 | Caldera Lake, Salt Flats |
 | 1 vita per colore, {1}, sacrifica: pesca | 4 | Horizon Canopy, Fiery Islet |
 | filtro: {c}, oppure paghi un mana ibrido e ne fai due dei due colori | 3 | Cascade Bluffs, Graven Cairns |
+| incolore, oppure uno dei due colori, ma ogni avversario guadagna 1 vita | 2 | Grove of the Burnwillows |
 
 ### Due colori, stappate dalla situazione
 
@@ -55,8 +56,10 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | tappata, scrutare 1 entrando | 3 | Temple of Abandon, Temple of Silence |
 | tappata, ritorna in mano una terra: fa i due colori insieme | 3 | Azorius Chancery, Boros Garrison |
 | tappata, indistruttibile, terra artefatto | 4 | Darkmoss Bridge, Goldmire Bridge |
-| tappata, diventa creatura | 4 | Restless Anchorage, Restless Bivouac |
+| tappata, diventa creatura | 4 | Restless Anchorage, Restless Bivouac, Creeping Tar Pit, Celestial Colonnade |
 | due colori, tappata, senza tipi base e senza abilità (anche con 1 vita) | 1 | Arctic Flats, A.I.M. Labs |
+| tre colori con 1 danno per due di loro, tappata senza un Silvantropo in mano, ma le fetch la trovano come Foresta | 3 | Murmuring Bosk |
+| due colori, tappata se non riveli una creatura del tipo giusto | 1 | Ancient Amphitheater, Secluded Glen, Wanderwine Hub |
 
 ### Tappate con un'abilità
 
@@ -77,12 +80,18 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | tappata; il suo colore, o uno scelto entrando | 4 | Citadel Gate, Sea Gate |
 | lo stesso, senza il tipo Gate | 4 | Thriving Bluff, Thriving Isle |
 | tappata; un colore, o qualsiasi colore per due volte: "per un mazzo a due colori la Thriving è una duale tappata per sempre, la Vivid per due volte e poi mono; per tre colori il contrario" | 4 | Vivid Crag, Vivid Meadow |
-| qualsiasi colore con un costo: 1 danno a ogni tap, oppure stappata nei primi tre turni e poi 1 vita | 4 | City of Brass, Starting Town |
+| qualsiasi colore con un costo: 1 danno a ogni tap, oppure stappata nei primi tre turni e poi 1 vita | 4 | City of Brass, Mana Confluence, Starting Town |
 | tappata, paghi {1} o la sacrifichi | 3 | Archway Commons, Rupture Spire, Transguild Promenade |
 | tappata, tappi un tuo permanente (o artefatto o terra) stappato, o la sacrifichi: "tappare una tua terra stappata è lo stesso prezzo di pagare {1}" | 3 | Command Bridge, Public Thoroughfare |
 | tappata, un solo colore scelto entrando | 2 | Mirage Mesa, Crossroads Village |
 | paghi {1} o {2} per avere mana di qualsiasi colore | 1 | Captivating Cave, Baldur's Gate |
 | temporanea o che copia solo i colori che hai già: "tre usi e poi se ne va; copia solo i colori che hai già" | 1 | Gemstone Mine, Meteor Crater |
+| stappata e senza costi, con i colori delle terre degli avversari | 4 | Exotic Orchard |
+| stappata, tre colori scelti durante il draft, due dagli altri giocatori | 4 | Paliano, the High City |
+| qualsiasi colore, ma ogni volta regala un 1/1 a un avversario | 1 | Forbidden Orchard |
+| vuole un comandante | 1 | Command Tower, Opal Palace |
+| il colore solo una volta, un turno sì e uno no, o con una creatura o un artefatto in campo | 1 | Aether Hub, Tendo Ice Bridge, Mirrodin's Core, Holdout Settlement, Spire of Industry |
+| il colore solo per un tipo di creatura o di magia | 1 | Cavern of Souls, Unclaimed Territory, Pillar of the Paruns |
 
 ### Terre che cercano terre
 
@@ -96,6 +105,7 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | {c}; {1}, {t}, sacrifica: una base qualsiasi tappata: "Shire prende qualsiasi base, la Panorama uno di tre tipi" | 2 | Shire Terrace, Unexplored Territory, Promising Vein |
 | tappata; {t}, sacrifica: una terra con uno dei due tipi, in campo stappata: "Mirage molto lenta" | 1 | Bad River, Rocky Tar Pit |
 | {c}; paghi {1} per una base di tre tipi, o {2} per una base qualsiasi, e sacrifichi: "le cercaterre col prezzo restano basse" | 1 | Naya Panorama, Terminal Moraine |
+| {c}; oppure dalla mano, per {1}, diventa una base qualsiasi | 2 | Ash Barrens |
 
 ### Tipi base a tutte le terre
 
@@ -108,4 +118,8 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | carte | voto | esempi |
 |---|---|---|
 | entrando pesca, poi {1}, {t}: un mana di qualsiasi colore; non si sacrifica, "fixa ogni turno" | 4 | Prophetic Prism, Arcum's Astrolabe |
-| usa-e-getta che fixano: "gli usa-e-getta che fixano stanno a 1" | 1 | Kaleidostone, Golden Egg, Omni-Cheese Pizza |
+| usa-e-getta a 2 mana che fixano: "gli usa-e-getta che fixano stanno a 1" | 1 | Kaleidostone, Golden Egg, Omni-Cheese Pizza |
+| Conspiracy: tutte le terre fanno ogni colore, se giochi tutte le carte del tuo pool | 5 | Worldknit |
+| aura a 1 mana: peschi una carta, e la terra fa ogni colore; a 2 mana, o se per pescare la perdi, 1 | 3 / 1 | Abundant Growth 3, Urban Utopia 1, Unbridled Growth 1 |
+| usa-e-getta a 1 mana: dà mana di ogni colore una volta e pesca subito una carta | 3 | Chromatic Star, Chromatic Sphere, Terrarion, Wizard's Rockets |
+| sistema i colori e basta | 1 | Prismatic Omen, Convincing Mirage, Navigator's Compass |

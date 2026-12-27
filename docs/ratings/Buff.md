@@ -59,6 +59,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | +1/+1 alla squadra (o alle creature verdi) a 2 mana: "gli inni sono accettabili (3) a 2 mana" | 3 | Anthem of Champions, Sylvan Anthem |
 | +1/+1 alla squadra a 3 mana, senza un potere forte extra: "a 3 mana devono avere poteri forti extra" | 2 | Glorious Anthem, Amazing Alliance |
 | +1/+1 alla squadra a 3 mana, con un potere forte extra (esilio di un permanente) | 3 | In the Trenches |
+| 3 mana in due colori, un segnalino +1/+1 a ogni turno, poi una terra che fa volare e raddoppia la forza | 3 | Hadana's Climb // Winged Temple of Orazca |
 
 ## Terre
 

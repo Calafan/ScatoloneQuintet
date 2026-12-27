@@ -60,7 +60,9 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - "La rapidità è un vantaggio vero perché funziona subito", "più forte del volo". Su un effetto debole porta un
   punto: due pedine 1/1 in stregoneria valgono 1, con rapidità 2 (Rally at the Hornburg).
 - Sospendi: "buono solo se arriva al primo turno, altrimenti troppo lento e non serve più". Fa eccezione la
-  rimozione: sospesa a poco prezzo vale 3 (Phthisis, Shivan Meteor, Arc Blade).
+  rimozione: sospesa a poco prezzo vale 3 (Phthisis, Shivan Meteor, Arc Blade). Fa eccezione anche Greater Gargadon, a 5:
+  "è un generatore di combo", perché mentre è sospeso sacrifica creature, artefatti e terre senza pagare,
+  e "ricicla tutto quello che viene distrutto": ciò che stai per perdere lo sacrifichi prima, e lui arriva prima.
 
 ## Colore e vincolo
 

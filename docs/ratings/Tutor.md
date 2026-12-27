@@ -63,6 +63,13 @@ In Intuition le carte non scelte vanno anche al cimitero, e riempirsi il cimiter
 | solo una terra base | 1 | Dig Up |
 | una terra a testa per te e il socio, e ogni avversario sacrifica un artefatto o un incantesimo | 4 | Pir's Whim |
 | 4 mana o più per cambiare o cercare terre | 1 | Scapeshift, Tempt with Discovery, Hour of Promise |
+| due terre base in mano, 2 mana per giocarlo e 2 per usarlo | 3 | Armillary Sphere |
+| una terra base in mano, con qualcosa in più: una carta nel verde, oppure una terra a ogni turno e poi una terra che ferma un attaccante | 3 | Horizon Spellbomb, Thaumatic Compass // Spires of Orazca |
+| artefatto da 6 mana in tutto per tre terre in mano, di tre tipi precisi | 2 | Gem of Becoming |
+| una sola terra base in mano, a 1 mana o con un artefatto da 1 mana | 1 | Attune with Aether, Caravan Vigil, Safewright Quest, Traveler's Amulet, Wanderer's Twig, Renegade Map |
+| una terra base in mano per 3 mana a ogni turno, senza altro | 1 | Journeyer's Kite |
+| 4 mana, tre o quattro terre in mano e nessuna in campo | 1 | Seek the Horizon, Shard Convergence |
+| una terra base in mano, oppure un effetto più avanti | 1 | Flower // Flourish, Migratory Route |
 
 ## Un tipo di carta in mano o in campo
 
