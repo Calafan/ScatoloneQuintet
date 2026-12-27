@@ -90,6 +90,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 3/3 che per altri 3 si esilia e ti fa rigiocare il cimitero per un turno | 2 | Magus of the Will |
 | 3 mana, rilancia un istantaneo quando muore una creatura avversaria | 1 | Toshiro Umezawa |
 | 4 mana, riprende una creatura, ma la sceglie l'avversario o serve scartarlo | 1 | Mausoleum Turnkey, Grave Scrabbler |
+| 4 mana, 1 danno a ogni avversario per ogni carta che pesca | 3 | Fate Unraveler |
+| 4 mana, morendo torna come maledizione che toglie vita a ogni turno | 3 | Accursed Witch // Infectious Curse |
+| 4 mana, 1 vita a ogni avversario solo se attaccano Vampiri | 1 | Sanctum Seeker |
 
 ### 5 mana e più
 
@@ -131,6 +134,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 o 6 mana, un corpo normale che entrando riprende una creatura | 1 | Warren Pilferers, Midnight Scavengers, Exhumer Thrull |
 | 6 mana, 6/6 con tocco letale, che per 5 mana riprende tre creature, anche dal cimitero | 2 | Soul of Innistrad |
 | 5 mana o più, entrando cerca una carta qualsiasi, anche sacrificando una creatura | 1 | Sidisi, Undead Vizier, Rune-Scarred Demon |
+| 5 mana, deve colpire un avversario scelto a caso | 1 | Raving Dead |
+| 6 mana, dà estorsione alle altre creature | 1 | Pontiff of Blight |
+| 6 mana meno le carte esiliate dal cimitero, 4/5; la carta che torna la sceglie l'avversario | 1 | Tasigur, the Golden Fang |
 
 ## Bianco
 
@@ -182,6 +188,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, riprende solo un artefatto o un incantesimo | 1 | Sanctum Gargoyle, Daring Archaeologist, Lotus-Eye Mystics, Auriok Salvagers |
 | 3 mana, entrando cerca una creatura piccola | 1 | Recruiter of the Guard |
 | 4 mana, entrando cerca due creature da 1 mana o meno | 1 | Ranger of Eos |
+| 3 mana, difensore con estorsione | 3 | Basilica Guards |
+| 3 mana, toglie 1 vita pagando 3 mana, in un altro colore | 1 | Scholar of Athreos |
 
 ### 5 mana e più
 
@@ -245,6 +253,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, si sacrifica pagando per riprendere una magia | 1 | Scribe of the Mindful |
 | 3 mana, entrando cerca un istantaneo o una stregoneria da 2 mana o meno | 3 | Spellseeker |
 | 3 mana, entrando cerca un artefatto di un costo preciso | 1 | Trinket Mage, Trophy Mage, Treasure Mage |
+| 4 mana, 1/2, entrando riprende un istantaneo o una stregoneria | 1 | Archaeomancer |
 
 ### 5 mana e più
 
@@ -342,6 +351,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, può attaccare subito e tornare in mano, con un effetto piccolo | 1 | Goblin Heelcutter, Warbringer |
 | 4 mana, danni pagando ogni volta, un danno per terra, o solo se colpisce | 1 | Zealot of the God-Pharaoh, Vent Sentinel, Cosi's Ravager, Grenzo's Ruffians |
 | 3 mana, entrando cerca una creatura piccola | 1 | Imperial Recruiter |
+| 4 mana, volante con rapidità, torna in mano a fine turno | 3 | Archwing Dragon |
+| 4 mana, slancio a 3, cambia una carta a ogni attacco | 3 | Vaultbreaker |
+| 4 mana, trasformato fa 2 danni per ogni magia avversaria | 2 | Mondronen Shaman // Tovolar's Magehunter |
+| 4 mana, attacca una volta e si sacrifica, oppure danni solo entrando | 1 | Impetuous Devils, Fanatic of Mogis |
 
 ### 5 mana e più
 
@@ -376,6 +389,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 o 7 mana, danni solo quando muoiono creature o quando viene colpito | 1 | Rage Thrower, Stalking Vengeance, Sun-Crowned Hunters, Coalhauler Swine |
 | 5 mana, 4/4 con minacciare che lancia gratis una magia da 3 mana o meno dal cimitero | 2 | Goblin Dark-Dwellers |
 | 6 mana, una magia a caso dal cimitero a ogni turno | 1 | Charmbreaker Devils |
+| 5 mana, slancio a 4, attaccando copia un altro attaccante | 3 | Flamerush Rider |
+| 5 mana, slancio a 4, deve sempre attaccare | 1 | Sprinting Warbrute |
 
 ## Verde
 
@@ -494,6 +509,7 @@ bicolore, da valutare però caso per caso".
 | 3 mana, 3/3 con attacco improvviso e tocco letale | 3 | Glissa, the Traitor |
 | 3 mana, riprende solo certe carte, o vuole un mazzo apposta | 1 | Silas Renn, Seeker Adept, Rona, Disciple of Gix, Bloodwater Entity, Massimo, the Magician |
 | 3 mana, cerca una terra a ogni turno sacrificandone una: "non ti accelera" | 1 | Knight of the Reliquary |
+| 3 mana, si sacrifica per fare danni pari alla sua forza | 1 | Hellhole Flailer |
 
 ### 4 e 5 mana
 
@@ -537,6 +553,11 @@ bicolore, da valutare però caso per caso".
 | 5 mana, 2/2 volante che potenzia la squadra e riprende una creatura a ogni turno | 1 | Ravos, Soultender |
 | 5 mana, un corpo scarso che entrando riprende una magia | 1 | Izzet Chronarch, Possessed Skaab, Dralnu, Lich Lord |
 | tre colori, attaccando cerca un incantesimo da 3 o meno | 1 | Zur the Enchanter |
+| 4 mana ibridi, +1/+1 alle altre creature nere e rosse | 3 | Ashenmoor Liege |
+| 4 mana, entrando riprende un permanente, un artefatto o una creatura | 3 | Golgari Findbroker, Restoration Gearsmith |
+| 4 mana in tre colori, 3/4 volante, rilancia una magia dal cimitero a ogni turno | 3 | Kess, Dissident Mage |
+| 5 mana, 4/3, entrando riprende una creatura o un incantesimo | 1 | Pharika's Mender |
+| 5 mana, 6/6 difficile da bloccare, morendo ridà le creature a tutti i giocatori | 1 | Underworld Cerberus |
 
 ### 6 mana e più
 
@@ -562,6 +583,9 @@ bicolore, da valutare però caso per caso".
 | 6 mana, 4/4 volante che per un turno mette in campo una creatura piccola | 1 | Swift Warkite |
 | 6 o 7 mana, tricolore, senza un vantaggio quando entra | 1 | Sedris, the Traitor King, Blood Tyrant, Sphinx Sovereign |
 | 6 mana, tricolore: 6/6 che a ogni turno rigioca permanenti dal cimitero | 2 | Muldrotha, the Gravetide |
+| 6 mana, estorsione; o tre colori, vita e carte lente | 1 | Treasury Thrull, Oloro, Ageless Ascetic |
+| 6 mana, 4/5, entrando riprende fino a due creature | 3 | Baloth Null |
+| tre colori, costa meno con le creature nel cimitero e ne rilancia una a turno | 1 | Karador, Ghost Chieftain |
 
 ## Incolore
 

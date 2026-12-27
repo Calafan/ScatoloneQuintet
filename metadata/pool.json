@@ -168,6 +168,16 @@
       ],
       "reviewedAt": "2026-09-23T10:50:17.3188287+00:00"
     },
+    "80b07882-e144-4815-8b6f-04b3ab343d97": {
+      "name": "Accursed Witch // Infectious Curse",
+      "rating": 3,
+      "scryfallId": "8093f8b0-5d50-48ca-b616-e92535a47138",
+      "effects": [
+        "Ramp",
+        "Burn",
+        "LifeGain"
+      ]
+    },
     "6ae3c3a2-bd17-4fea-ae27-9d2d1eaf8cc0": {
       "name": "Acid Rain",
       "rating": 4,
@@ -1708,6 +1718,14 @@
       ],
       "reviewedAt": "2026-11-06T16:08:02.9434331+00:00"
     },
+    "a0a706b2-b237-4183-82fa-2140a23b89e3": {
+      "name": "Archwing Dragon",
+      "rating": 3,
+      "scryfallId": "6c6f1a8b-329e-4094-8141-6bc88311a08c",
+      "effects": [
+        "Burn"
+      ]
+    },
     "32fb0096-546c-4633-b6e3-ba3f2d9fa49c": {
       "name": "Arctic Treeline",
       "rating": 4,
@@ -1934,6 +1952,15 @@
       "rating": 3,
       "scryfallId": "4a53752c-5689-4939-9a8b-bf59d88d7c6b",
       "effects": [
+        "Burn"
+      ]
+    },
+    "f779754a-3de9-4621-b190-cf32949da0e8": {
+      "name": "Ashenmoor Liege",
+      "rating": 3,
+      "scryfallId": "9a40793a-f5d1-4a1b-a7ab-0cb7513a00ca",
+      "effects": [
+        "Buff",
         "Burn"
       ]
     },
@@ -2700,6 +2727,14 @@
       ],
       "reviewedAt": "2026-10-23T09:33:09.0261702+00:00"
     },
+    "55a0a40c-cb40-469d-9bf3-9c33b378f4f7": {
+      "name": "Baloth Null",
+      "rating": 3,
+      "scryfallId": "8811d210-23e2-4318-9730-7ee3b2021c68",
+      "effects": [
+        "Regrowth"
+      ]
+    },
     "2dd32fec-5bc3-4cc0-a9b4-814229a64914": {
       "name": "Balustrade Wurm",
       "rating": 4,
@@ -2902,6 +2937,15 @@
         "Discard"
       ],
       "reviewedAt": "2026-11-11T19:50:05.5469507+00:00"
+    },
+    "24d2e266-2dcb-40f1-a465-cfc63e9aa6ae": {
+      "name": "Basilica Guards",
+      "rating": 3,
+      "scryfallId": "2be39fed-4b39-4027-9c80-f2186f7dd941",
+      "effects": [
+        "Burn",
+        "LifeGain"
+      ]
     },
     "752ebcba-97fb-43a3-8811-d244164b3e16": {
       "name": "Basilica Screecher",
@@ -13345,6 +13389,14 @@
         "Disenchant"
       ]
     },
+    "7d66f67d-3148-4636-ac5a-2cf8a51d5e50": {
+      "name": "Fate Unraveler",
+      "rating": 3,
+      "scryfallId": "f15cd233-e27b-4cfd-aa4e-18040d1de22f",
+      "effects": [
+        "Burn"
+      ]
+    },
     "0ffeec93-89d7-42c2-8abf-802e9f6dc992": {
       "name": "Fate of the Sun-Cryst",
       "rating": 4,
@@ -14180,6 +14232,16 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-09T21:31:47.7669071+00:00"
+    },
+    "f797a325-ec2a-4142-b0ff-90cac1356da9": {
+      "name": "Flamerush Rider",
+      "rating": 3,
+      "scryfallId": "304107d6-d096-43a1-956f-5a3b6ed6dc60",
+      "effects": [
+        "Tokens",
+        "Burn",
+        "Clone"
+      ]
     },
     "bc32c24f-2f2a-4125-917c-60d425166640": {
       "name": "Flames of the Firebrand",
@@ -16509,6 +16571,14 @@
         "Wipe",
         "Disenchant",
         "Protection"
+      ]
+    },
+    "e5456b35-d7a9-4717-90df-c6c46f1ec437": {
+      "name": "Golgari Findbroker",
+      "rating": 3,
+      "scryfallId": "e12bd0e5-db96-4340-9b04-6855fd0fd8b9",
+      "effects": [
+        "Regrowth"
       ]
     },
     "ec970eba-230a-4c41-874a-4a74abf3214e": {
@@ -20815,6 +20885,15 @@
         "Burn"
       ],
       "reviewedAt": "2026-12-25T01:42:19.7554033+00:00"
+    },
+    "f5092c14-eec4-472c-999c-ba96c36b2fbb": {
+      "name": "Kess, Dissident Mage",
+      "rating": 3,
+      "scryfallId": "01711ff6-475c-48c4-91f4-438433f88a95",
+      "effects": [
+        "CardAdvantage",
+        "Regrowth"
+      ]
     },
     "eadd9559-6dcb-4b96-8c95-58abddd0e120": {
       "name": "Kessig Flamebreather",
@@ -26104,6 +26183,14 @@
       ],
       "reviewedAt": "2026-10-20T19:30:41.9111919+00:00"
     },
+    "97cabeda-9fe3-490d-99b4-4c8d87c17157": {
+      "name": "Noxious Revival",
+      "rating": 3,
+      "scryfallId": "1bdd1243-1d14-496a-9b7a-0c5b34461361",
+      "effects": [
+        "Regrowth"
+      ]
+    },
     "f09388e2-f190-4b48-ba85-3ffc33020392": {
       "name": "Nuclear Fallout",
       "rating": 4,
@@ -31154,6 +31241,14 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-10-06T21:13:56.1598732+00:00"
+    },
+    "447c7fe0-6ec7-4163-9d9c-f08f0a4c7109": {
+      "name": "Restoration Gearsmith",
+      "rating": 3,
+      "scryfallId": "228ea9c6-5732-4a2a-ac25-a768ea7d433b",
+      "effects": [
+        "Regrowth"
+      ]
     },
     "ddbe0d17-5cac-417c-afc0-e4aebae83205": {
       "name": "Restoration Magic",
@@ -43113,6 +43208,15 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-10-26T21:24:55.0232512+00:00"
+    },
+    "2577860a-663a-4b56-880c-05576522e3b7": {
+      "name": "Vaultbreaker",
+      "rating": 3,
+      "scryfallId": "12891fcf-7118-428a-bdfe-9495a77f8b3d",
+      "effects": [
+        "Filter",
+        "Burn"
+      ]
     },
     "fddac567-c42c-453b-9c82-c3140b374a06": {
       "name": "Vedalken Shackles",

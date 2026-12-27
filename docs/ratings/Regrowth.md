@@ -20,6 +20,8 @@ Riprendere in mano dal proprio cimitero una o più carte, senza metterle in camp
 | a {2}{G}, senza altro | 1 | Recollect |
 | a caso, o solo carte multicolori | 1 | Fossil Find, Make a Wish, Reborn Hope, Vivid Revival |
 | più carte a 5 mana o più; a 6 mana, una per ogni costo diverso | 1 / 2 | All Suns' Dawn 1, Seeds of Renewal 1, Seasons Past 2 |
+| gratis pagando 2 vite, istantaneo, ma la rimette in cima al grimorio | 3 | Noxious Revival |
+| tutto il cimitero in mano, a 8 mana | 2 | Praetor's Counsel |
 
 ## Un permanente
 
@@ -35,6 +37,7 @@ Riprendere in mano dal proprio cimitero una o più carte, senza metterle in camp
 | a {1}{G}, senza un bonus | 1 | Nature's Spiral |
 | a {2}{G}, istantaneo: una creatura o una terra, e 6 vite | 3 | Pulse of Murasa |
 | solo terre, o solo artefatti e incantesimi | 1 | Life from the Loam, Ritual of Restoration, Mine Excavation |
+| tutte le carte di un tipo, a 5 mana e poi a 7 | 1 | Creeping Renaissance |
 
 ## Creature
 
@@ -60,6 +63,7 @@ Riprendere in mano dal proprio cimitero una o più carte, senza metterle in camp
 | a 6 mana, lanci gratis una magia tua e una di un avversario | 3 | Spelltwine |
 | una magia in mano, da 2 a 4 mana | 1 | Flood of Recollection, Call to Mind, Mystic Retrieval, Surreal Memoir |
 | a 4 mana, vuole un mazzo pieno di magie | 1 | Past in Flames, Mizzix's Mastery |
+| un istantaneo e una stregoneria, a 4 mana | 1 | Pull from the Deep |
 
 ## Permanenti e terre
 
@@ -72,3 +76,5 @@ Riprendere in mano dal proprio cimitero una o più carte, senza metterle in camp
 | incantesimo che riprende creature solo dopo tre terre, con un cimitero vario o se colpisci | 1 | Soul Stair Expedition, Crop Sigil, Necromantic Thirst |
 | vuole un mazzo apposta: ciclo, flashback, copie, molti istantanei | 1 | Abandoned Sarcophagus, Altar of the Lost, Harness the Storm, Metallurgic Summonings |
 | artefatto che fa tante cose piccole, pagando ogni volta | 1 | Trading Post |
+| terra che riprende solo artefatti | 1 | Academy Ruins, Buried Ruin |
+| planeswalker a 5 mana che cambia le carte in mano | 1 | Jaya Ballard |

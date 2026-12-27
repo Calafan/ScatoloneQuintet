@@ -728,6 +728,14 @@
       ],
       "reviewedAt": "2026-12-06T20:18:12.8696196+00:00"
     },
+    "a3da7d5b-2c2b-45fe-b9c5-413b8c8fc0a2": {
+      "name": "Academy Ruins",
+      "rating": 1,
+      "scryfallId": "af09af65-0a3b-42df-b0fd-372e2158beac",
+      "effects": [
+        "Regrowth"
+      ]
+    },
     "0cd77ee1-408c-4c51-ac87-24f4fc50083d": {
       "name": "Academy Wall",
       "rating": 1,
@@ -5870,6 +5878,14 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-15T14:14:46.0567743+00:00"
+    },
+    "a91a3266-cadd-47a0-9b20-160307f14c07": {
+      "name": "Archaeomancer",
+      "rating": 1,
+      "scryfallId": "73c6d1be-55ad-4ee4-b044-88438e9b78cc",
+      "effects": [
+        "Regrowth"
+      ]
     },
     "5a4553fc-f945-4094-b231-2d378ed6609e": {
       "name": "Archaeomender",
@@ -18456,6 +18472,14 @@
       ],
       "reviewedAt": "2026-09-08T10:00:43.9872933+00:00"
     },
+    "3644f316-f9a3-46c9-9b1e-747f86cf4ead": {
+      "name": "Buried Ruin",
+      "rating": 1,
+      "scryfallId": "e910cf59-f7aa-44b1-bb8a-c2211179137c",
+      "effects": [
+        "Regrowth"
+      ]
+    },
     "56f5ed8d-ef53-4766-9ef3-1e24a10e267b": {
       "name": "Buried Treasure",
       "rating": 1,
@@ -29181,6 +29205,14 @@
         "Ramp"
       ],
       "reviewedAt": "2026-09-23T10:59:46.1118394+00:00"
+    },
+    "e2375f13-fd45-4087-abd1-c884acc6c736": {
+      "name": "Creeping Renaissance",
+      "rating": 1,
+      "scryfallId": "b965069d-8513-41ab-98f6-3fbd46c19e2d",
+      "effects": [
+        "Regrowth"
+      ]
     },
     "94431642-cfcf-48f4-9e0b-fcddc5b051ef": {
       "name": "Creeping Trailblazer",
@@ -47287,6 +47319,14 @@
       "effects": [],
       "reviewedAt": "2026-12-18T17:15:33.7130455+00:00"
     },
+    "f19d06af-6caf-41d8-8d0a-d5d50bd67900": {
+      "name": "Fanatic of Mogis",
+      "rating": 1,
+      "scryfallId": "581eaadb-442b-40c9-b8f9-9e19d5eba824",
+      "effects": [
+        "Burn"
+      ]
+    },
     "878e5e0d-beb9-4f8d-a640-62140c907e52": {
       "name": "Fanatic of the Harrowing",
       "rating": 1,
@@ -65133,6 +65173,14 @@
         "Burn"
       ]
     },
+    "e13c1703-1184-4a8c-9310-f11e4e673597": {
+      "name": "Hellhole Flailer",
+      "rating": 1,
+      "scryfallId": "4984a089-84af-4387-9a0d-819b119b5565",
+      "effects": [
+        "Burn"
+      ]
+    },
     "7491e0bf-8335-44e4-8e05-b9a737a0f2e7": {
       "name": "Hellhole Rats",
       "rating": 1,
@@ -69858,6 +69906,14 @@
       "effects": [],
       "reviewedAt": "2026-11-28T13:24:44.7430743+00:00"
     },
+    "01add64a-205d-4c0e-a393-89e7a1a0ea44": {
+      "name": "Impetuous Devils",
+      "rating": 1,
+      "scryfallId": "1ba7acc0-6ef0-4c34-be23-118e1872271f",
+      "effects": [
+        "Burn"
+      ]
+    },
     "f4bd26d5-4448-451f-9909-b6dea1551af7": {
       "name": "Implement of Combustion",
       "rating": 1,
@@ -73819,6 +73875,17 @@
       ],
       "reviewedAt": "2026-12-23T13:19:46.6322965+00:00"
     },
+    "a56c5ca5-70eb-4d5f-8116-2acbe5f5a3cb": {
+      "name": "Jaya Ballard",
+      "rating": 1,
+      "scryfallId": "fa25fedc-6038-48c8-b42a-817ac186492e",
+      "effects": [
+        "Ramp",
+        "CardAdvantage",
+        "Filter",
+        "Regrowth"
+      ]
+    },
     "250f804f-b5d5-414c-bb25-476d1fe1f85a": {
       "name": "Jaya's Firenado",
       "rating": 1,
@@ -75805,6 +75872,15 @@
         "Pacify"
       ],
       "reviewedAt": "2026-12-20T17:59:40.3313546+00:00"
+    },
+    "304c194f-fa0b-42e5-93ca-8c587181d33c": {
+      "name": "Karador, Ghost Chieftain",
+      "rating": 1,
+      "scryfallId": "c7eb0144-34f8-43e1-95fe-f2ca62d88e5d",
+      "effects": [
+        "CardAdvantage",
+        "Regrowth"
+      ]
     },
     "d553ae4d-b2a9-47eb-8c2e-ffab8cc31b26": {
       "name": "Karametra's Blessing",
@@ -99496,6 +99572,17 @@
       "effects": [],
       "reviewedAt": "2026-10-09T08:15:05.6166503+00:00"
     },
+    "620ff5f2-7d3f-467f-943d-3b62c2135023": {
+      "name": "Oloro, Ageless Ascetic",
+      "rating": 1,
+      "scryfallId": "abf8df47-405c-42d8-be9e-0f0d0a49589b",
+      "effects": [
+        "CardAdvantage",
+        "Burn",
+        "LifeGain",
+        "LifeGainAffinity"
+      ]
+    },
     "b19c4bbf-258f-4436-8ef9-fc905c283776": {
       "name": "Oltec Archaeologists",
       "rating": 1,
@@ -103782,6 +103869,14 @@
       ],
       "reviewedAt": "2026-12-23T13:13:11.1910923+00:00"
     },
+    "00771a33-7443-43f9-a61e-1737b62b1f81": {
+      "name": "Pharika's Mender",
+      "rating": 1,
+      "scryfallId": "f3dcd1ce-717c-431a-9895-f7701d276743",
+      "effects": [
+        "Regrowth"
+      ]
+    },
     "a44955e7-f1ad-41b9-b93d-0a980ac341d8": {
       "name": "Pharika's Spawn",
       "rating": 1,
@@ -105856,6 +105951,15 @@
         "Filter"
       ],
       "reviewedAt": "2026-10-20T19:57:36.636282+00:00"
+    },
+    "f5a95092-fb71-4b55-bc54-782bd1c603e1": {
+      "name": "Pontiff of Blight",
+      "rating": 1,
+      "scryfallId": "72e5291f-9281-4cb7-9158-54b7cb336b93",
+      "effects": [
+        "Burn",
+        "LifeGain"
+      ]
     },
     "8cfb5181-8ab7-484b-8821-a62c561f762f": {
       "name": "Ponyback Brigade",
@@ -108290,6 +108394,14 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-23T13:11:37.9422471+00:00"
+    },
+    "1c0a72dc-4756-4d60-b6b4-4c2c69699efd": {
+      "name": "Pull from the Deep",
+      "rating": 1,
+      "scryfallId": "a051b622-fa1d-4694-aef7-0fcdd7bff8d2",
+      "effects": [
+        "Regrowth"
+      ]
     },
     "9c966ba3-3408-4bdd-a4cf-97c9183e1115": {
       "name": "Pulling Teeth",
@@ -111883,6 +111995,14 @@
       "scryfallId": "874510be-7ecd-4eff-abad-b9594eb4821a",
       "effects": [],
       "reviewedAt": "2026-09-23T10:41:35.7404984+00:00"
+    },
+    "30e5d70e-6547-483a-a4ab-4c2eed296543": {
+      "name": "Raving Dead",
+      "rating": 1,
+      "scryfallId": "5d24d153-a014-4524-a496-9fe1c41cbc2b",
+      "effects": [
+        "Burn"
+      ]
     },
     "83157972-3a0b-40e2-a80a-7bfb2a8627ee": {
       "name": "Raving Visionary",
@@ -120397,6 +120517,15 @@
       ],
       "reviewedAt": "2026-12-06T20:17:20.476457+00:00"
     },
+    "afb71560-0fc9-4ea5-9d52-d93c17d72519": {
+      "name": "Sanctum Seeker",
+      "rating": 1,
+      "scryfallId": "72150779-0bb6-4d20-a898-cda93a66e7cd",
+      "effects": [
+        "Burn",
+        "LifeGain"
+      ]
+    },
     "acfe7ec0-0606-4d5e-b1fa-25f0c7aeec47": {
       "name": "Sanctum Weaver",
       "rating": 1,
@@ -122207,6 +122336,15 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-10-06T18:42:14.6033358+00:00"
+    },
+    "18c5e7a0-4397-48bb-b993-1c3e3b08be2c": {
+      "name": "Scholar of Athreos",
+      "rating": 1,
+      "scryfallId": "95a36e06-39f3-47d0-b6a9-43728afceb4a",
+      "effects": [
+        "Burn",
+        "LifeGain"
+      ]
     },
     "ebae61bf-6e8c-4cc9-8071-b63e781f6530": {
       "name": "Scholar of Combustion",
@@ -135409,6 +135547,14 @@
       ],
       "reviewedAt": "2026-12-25T02:03:45.4785641+00:00"
     },
+    "e680f3e9-5c76-41e6-a4a5-662ee05ac3af": {
+      "name": "Sprinting Warbrute",
+      "rating": 1,
+      "scryfallId": "a215bde8-1680-4aea-9d0f-2d6d80a592e3",
+      "effects": [
+        "Burn"
+      ]
+    },
     "d9826660-0f34-4d82-8915-cf2796ab8d9a": {
       "name": "Sproutback Trudge",
       "rating": 1,
@@ -142475,6 +142621,14 @@
         "GraveyardHate"
       ],
       "reviewedAt": "2026-11-10T08:59:02.6661197+00:00"
+    },
+    "837e3fde-241f-4826-ad04-f146fdcf2278": {
+      "name": "Tasigur, the Golden Fang",
+      "rating": 1,
+      "scryfallId": "81f93ac5-d149-4ccf-8b99-13ecf3190c29",
+      "effects": [
+        "Regrowth"
+      ]
     },
     "b80415cd-5887-4146-852e-73119fcd3ec6": {
       "name": "Task Force",
@@ -151576,6 +151730,16 @@
       ],
       "reviewedAt": "2026-11-10T17:59:51.0813096+00:00"
     },
+    "34161ec4-5d99-45e6-b43c-c8d28958660a": {
+      "name": "Treasury Thrull",
+      "rating": 1,
+      "scryfallId": "f013e6f0-85d0-4c8e-a10b-7beea572c32d",
+      "effects": [
+        "Burn",
+        "Regrowth",
+        "LifeGain"
+      ]
+    },
     "d7318464-e400-424f-ae6d-a9070c64df04": {
       "name": "Tree Monkey",
       "rating": 1,
@@ -154386,6 +154550,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-09-29T09:26:47.9191528+00:00"
+    },
+    "a36c2b76-d595-42ba-b8c2-bb8f02639981": {
+      "name": "Underworld Cerberus",
+      "rating": 1,
+      "scryfallId": "3a078c3d-88db-4459-9667-ce610ae2f660",
+      "effects": [
+        "Regrowth",
+        "GraveyardHate"
+      ]
     },
     "39694a3f-536e-41e0-adf6-d49de721aabd": {
       "name": "Underworld Charger",
