@@ -130,6 +130,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 o 7 mana, toglie vite solo con artefatti, vita guadagnata o mani vuote | 1 | Marionette Master, Defiant Bloodlord, Hollowborn Barghest |
 | 5 o 6 mana, un corpo normale che entrando riprende una creatura | 1 | Warren Pilferers, Midnight Scavengers, Exhumer Thrull |
 | 6 mana, 6/6 con tocco letale, che per 5 mana riprende tre creature, anche dal cimitero | 2 | Soul of Innistrad |
+| 5 mana o più, entrando cerca una carta qualsiasi, anche sacrificando una creatura | 1 | Sidisi, Undead Vizier, Rune-Scarred Demon |
 
 ## Bianco
 
@@ -150,6 +151,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, con un'avventura di un altro colore: "opzione bicolore" | 4 | Hildibrand Manderville // Gentleman's Rise, Heartflame Duelist // Heartflame Slash |
 | 2 mana, protezione da un colore, bivincolo {W}{W} | 2 | White Knight, Silver Knight |
 | 2 mana, legame vitale, che più avanti distrugge una creatura grande | 3 | Hidden Dragonslayer |
+| 2 mana, 2/2 che cresce colpendo e allora prende un Equipaggiamento | 3 | Relic Seeker |
 
 ### 3 e 4 mana
 
@@ -178,6 +180,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, riprende solo un artefatto, un'aura o un equipaggiamento | 1 | Trusty Packbeast, Ironclad Slayer |
 | 4 mana, 3/3 con doppio attacco, che rigioca dal cimitero le creature piccole | 3 | Leonardo, Sewer Samurai |
 | 4 mana, riprende solo un artefatto o un incantesimo | 1 | Sanctum Gargoyle, Daring Archaeologist, Lotus-Eye Mystics, Auriok Salvagers |
+| 3 mana, entrando cerca una creatura piccola | 1 | Recruiter of the Guard |
+| 4 mana, entrando cerca due creature da 1 mana o meno | 1 | Ranger of Eos |
 
 ### 5 mana e più
 
@@ -196,6 +200,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 7 mana, 6/6 volante che esilia una creatura quando entra e a ogni attacco | 5 | Captain Marvel, Shooting Star |
 | 7 mana, esilia una creatura di ogni avversario | 4 | Luminate Primordial |
 | 7 mana, 4/4 volante che riprende permanenti giocando terre | 1 | Emeria Shepherd |
+| 5 mana, attacco improvviso, entrando cerca una carta leggendaria | 3 | Thalia's Lancers |
+| 5 mana, cerca solo Equipaggiamenti o planeswalker | 1 | Stonehewer Giant, Djeru, With Eyes Open |
 
 ## Blu
 
@@ -237,6 +243,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 3/3 volante che ferma una creatura solo con le tue magie, o se hai altri Pirati | 1 | Niblis of Frost, Dreamcaller Siren |
 | 3 mana, a ogni attacco una carta se non è bloccato, 2 vite se lo è | 3 | Eternal of Harsh Truths |
 | 3 mana, si sacrifica pagando per riprendere una magia | 1 | Scribe of the Mindful |
+| 3 mana, entrando cerca un istantaneo o una stregoneria da 2 mana o meno | 3 | Spellseeker |
+| 3 mana, entrando cerca un artefatto di un costo preciso | 1 | Trinket Mage, Trophy Mage, Treasure Mage |
 
 ### 5 mana e più
 
@@ -333,6 +341,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, rapidità, e danni che crescono a chi non attacca | 3 | Charging Cinderhorn |
 | 4 mana, può attaccare subito e tornare in mano, con un effetto piccolo | 1 | Goblin Heelcutter, Warbringer |
 | 4 mana, danni pagando ogni volta, un danno per terra, o solo se colpisce | 1 | Zealot of the God-Pharaoh, Vent Sentinel, Cosi's Ravager, Grenzo's Ruffians |
+| 3 mana, entrando cerca una creatura piccola | 1 | Imperial Recruiter |
 
 ### 5 mana e più
 
@@ -391,6 +400,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, X con {G}{G}: "il doppio vincolato pesa" | 1 | Voracious Hydra |
 | 2 mana, difficile da bloccare, e più avanti riprende una carta qualsiasi | 4 | Den Protector |
 | 2 mana, 2/3 con tocco letale, e una terra dal cimitero quando colpisce | 3 | Carnivorous Cultivator // Enroot |
+| 2 mana, a ogni turno cambia una creatura in mano con una a scelta | 3 | Fauna Shaman |
 
 ### 3 e 4 mana
 
@@ -417,6 +427,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, riprende una carta qualsiasi quando entra | 4 | Eternal Witness |
 | la stessa con tocco letale, ma riprende una carta anche un avversario | 1 | Skullwinder |
 | 3 mana, riprende solo terre | 1 | Stoic Builder, Tilling Treefolk, Turntimber Sower |
+| 3 mana, entrando cambia una carta in mano con una creatura a scelta | 3 | Formidable Speaker |
+| 3 mana, e altri 3 a ogni turno per mettere in campo creature, partendo da quelle da 1 | 1 | Yisan, the Wanderer Bard |
+| 4 mana, cerca terre quando subisce danno | 3 | Hexhaven Invigorator |
 
 ### 5 mana e più
 
@@ -440,6 +453,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 8/8 che se colpisce fa lo stesso danno all'altro avversario | 3 | Hydra Omnivore |
 | 6 mana, 5/4 che riprende una carta qualsiasi quando entra e quando muore | 3 | Greenwarden of Murasa |
 | 6 mana, riprende creature con tempo o condizioni, o anche per gli avversari | 1 | Deadwood Treefolk, Paleoloth, Grave Sifter |
+| 6 mana, entrando mette in campo una creatura verde da 3 o meno, oppure due terre | 3 | Woodland Bellower, Primeval Titan |
+| 6 mana, grande quanto le tue terre, entrando ne cerca una | 2 | Ulvenwald Hydra |
+| 7 mana, morendo mette in campo altre creature | 2 | Protean Hulk |
+| 6 mana, grande quanto le mani di tutti, cerca terre togliendosi segnalini | 1 | Realm Seekers |
 
 ## Oro
 
@@ -476,6 +493,7 @@ bicolore, da valutare però caso per caso".
 | 3 mana, un attacco e un altro dal cimitero, senza rapidità al primo | 1 | Shambling Remains, Kathari Bomber |
 | 3 mana, 3/3 con attacco improvviso e tocco letale | 3 | Glissa, the Traitor |
 | 3 mana, riprende solo certe carte, o vuole un mazzo apposta | 1 | Silas Renn, Seeker Adept, Rona, Disciple of Gix, Bloodwater Entity, Massimo, the Magician |
+| 3 mana, cerca una terra a ogni turno sacrificandone una: "non ti accelera" | 1 | Knight of the Reliquary |
 
 ### 4 e 5 mana
 
@@ -518,6 +536,7 @@ bicolore, da valutare però caso per caso".
 | 4 mana, a ogni turno riprende una creatura, e più avanti la mette in campo | 4 | Meren of Clan Nel Toth |
 | 5 mana, 2/2 volante che potenzia la squadra e riprende una creatura a ogni turno | 1 | Ravos, Soultender |
 | 5 mana, un corpo scarso che entrando riprende una magia | 1 | Izzet Chronarch, Possessed Skaab, Dralnu, Lich Lord |
+| tre colori, attaccando cerca un incantesimo da 3 o meno | 1 | Zur the Enchanter |
 
 ### 6 mana e più
 
