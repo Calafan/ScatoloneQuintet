@@ -37,6 +37,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, alla morte un Tesoro o una rimozione a scelta; deathtouch con avventura che pesca | 3 | Shambling Ghast, Foulmire Knight // Profane Insight |
 | 2 mana, potere vero | 4 / 5 | Dauthi Voidwalker 4, Umbral Collar Zealot 4, Orcish Bowmasters 5 |
 | 2 mana, drenare ogni avversario ogni turno senza condizioni | 4 | Creeping Bloodsucker |
+| 2 mana, 2/2 che dà tocco letale a chi attacca, e se il colpo passa prepara Exsanguinate | 4 | Stensian Sanguinist // Exsanguinate |
+| 2 mana, volante, e ogni tua magia può togliere una vita a ogni avversario pagando un mana | 3 | Basilica Screecher |
+| 2 mana, una vita per ogni creatura che muore, di tutti i giocatori; solo delle tue | 3 / 1 | Blood Artist 3, Zulaport Cutthroat 1 |
+| 2 mana, una vita per ogni tua creatura o artefatto che va al cimitero, e porta un secondo pezzo | 3 | Marionette Apprentice |
+| 2 mana, toglie vite solo attaccando, pagando o con un mazzo apposta | 1 | Spiteful Returned, Kalastria Highborn, Whispering Snitch |
 | 2 mana, valore alla morte: un Tesoro o una pedina 1/1 | 1 | Crooked Custodian, Tenacious Drone |
 | 2 mana, il lander che prende terra "è buono"; il 3/1 con valore alla morte "tiene il 3" | 3 | Beamsaw Prospector, Mintstrosity |
 | 1 mana, che crescendo di livello dà -2/-2 a ogni turno | 3 | Guul Draz Assassin |
@@ -67,6 +72,19 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, tre segnalini -1/-1 su un corpo 3/3 | 3 | Skinrender |
 | 4 mana, un -2/-2 all'ingresso o un -1/-1 per ogni tua creatura che entra | 1 | Keening Banshee, Orc Sureshot |
 | 4 mana, quando muore colpisce tutti e due gli avversari | 4 | Vindictive Lich |
+| 3 mana {B}{B}{B}, 3/2 che torna una volta e toglie 2 vite ogni volta che entra | 3 | Geralf's Messenger |
+| 3 mana, può attaccare subito e tornare in mano: una pedina a ogni attacco, o un 5/3 che costa 2 vite a turno | 3 | Mardu Strike Leader, Pitiless Horde |
+| 3 mana, tocco letale, e colpendo toglie una vita per ogni creatura nel tuo cimitero | 3 | Graveblade Marauder |
+| 3 mana, 5/5 che rimpicciolisce a ogni magia avversaria | 2 | Ammit Eternal |
+| costo X più {B}{B}{B}, toglie tante vite quanto è grande | 1 | Maga, Traitor to Mortals |
+| 3 mana, toglie vite solo morendo, pagando tanto o con un mazzo apposta | 1 | Infectious Host, Blistergrub, Bloodrite Invoker, Thief of Hope, Grim Guardian |
+| 3 mana, l'effetto colpisce o aiuta tutti i giocatori | 1 | Maralen of the Mornsong, Soot Imp, Soulcage Fiend, Skirsdag Supplicant |
+| 4 mana, volante, una vita per ogni creatura che muore, di tutti i giocatori | 3 | Falkenrath Noble |
+| 4 mana, ogni tua creatura che attacca toglie una vita, e più avanti decidi i blocchi | 3 | Brutal Hordechief |
+| 4 mana, raddoppia il mana delle paludi, e ogni tua magia può togliere una vita | 3 | Crypt Ghast |
+| 4 mana, volante che con dieci permanenti dà una carta e toglie vite a ogni turno | 3 | Twilight Prophet |
+| 4 mana, 2 o 3 vite una volta sola, o solo attaccando | 1 | Bloodhunter Bat, Howling Banshee, Infectious Horror, Silent Skimmer |
+| 4 mana, un corpo normale che torna per un attacco o attacca subito | 1 | Viscera Dragger, Alesha's Vanguard |
 
 ### 5 mana e più
 
@@ -93,6 +111,18 @@ valgono per tutte le carte sono nel [README](README.md).
 | 7 mana, ogni avversario sacrifica a ogni suo turno e tu riprendi creature | 5 | Sheoldred, Whispering One |
 | 7 mana, volante: ogni avversario scarta a ogni tuo turno | 3 | Herald of Anguish |
 | 6 o 7 mana, uccide solo quando muoiono creature | 1 | Vengeant Vampire, Noxious Dragon, Butcher of Malakir |
+| 5 mana, volante che prende per un attacco una creatura dal cimitero di un avversario, e torna una volta | 4 | Puppeteer Clique |
+| 5 mana, volante che lascia un 2/2 quando entra e a ogni attacco | 4 | Ultron the Annihilator |
+| 5 mana, vite a ogni avversario quando entra, almeno 2, di più con altri permanenti neri | 3 | Gray Merchant of Asphodel |
+| 5 mana, 4/4 volante con protezione dal bianco | 3 | Malakir Bloodwitch |
+| 5 mana, a ogni terra 3 vite e tre segnalini +1/+1 | 3 | Ob Nixilis, the Fallen |
+| 5 mana, 2 o 3 vite una volta sola, o con un mazzo di Vampiri, Alleati o artefatti | 1 | Vampire Sovereign, Rabid Bloodsucker, Bishop of the Bloodstained, Hagra Diabolist, Bleak Coven Vampires |
+| 5 mana, 6/5 che a ogni turno dà due carte a tutti, per 2 vite | 1 | Seizan, Perverter of Truth |
+| 6 mana, 5/5 volante che quando muore toglie 5 vite a ogni avversario | 4 | Kokusho, the Evening Star |
+| 6 mana, 4/4 volante che punisce solo chi cerca nel mazzo | 1 | Ob Nixilis, Unshackled |
+| 8 mana, 6/6 volante che raddoppia le vite perse dagli avversari a ogni turno | 2 | Archfiend of Despair |
+| 6 mana, poche vite quando entra o muore, o danni anche alla tua squadra | 1 | Bloodborn Scoundrels, Netherborn Phalanx, Caustic Hound, Deathcurse Ogre |
+| 6 o 7 mana, toglie vite solo con artefatti, vita guadagnata o mani vuote | 1 | Marionette Master, Defiant Bloodlord, Hollowborn Barghest |
 
 ## Bianco
 
@@ -106,6 +136,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 o 2 mana, tappa una creatura a turno e basta | 1 | Benalish Trapper, Gideon's Lawkeeper, Avacynian Priest |
 | 1 mana, vita dalle creature di tutti i giocatori | 3 | Soul Warden |
 | 1 mana, vita solo dalle tue creature | 1 | Hinterland Sanctifier |
+| 2 mana, 2/2, e ogni tua magia può togliere una vita a ogni avversario pagando un mana | 3 | Syndic of Tithes |
+| 2 mana, una vita a te per ogni tua creatura che entra, e una in meno all'avversario per ogni sua | 2 | Suture Priest |
 | 2 mana, volante con almeno 2 di forza e un bonus piccolo o condizionato | 3 | Giada, Font of Hope, Senu, Keen-Eyed Protector, Dawnwing Marshal |
 | 2 mana, "scambia sempre senza morire" | 4 | Seasoned Hallowblade |
 | 2 mana, con un'avventura di un altro colore: "opzione bicolore" | 4 | Hildibrand Manderville // Gentleman's Rise, Heartflame Duelist // Heartflame Slash |
@@ -191,6 +223,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 3/5 e 3/4 volanti: "sono peggio" di un 4/4 volante | 1 | Tekuthal, Inquiry Dominus, Zephyr Singer |
 | 4 mana, 3/3 volante che ferma una creatura finché resta in campo | 4 | Dungeon Geists |
 | 4 mana, 3/3 volante che ferma una creatura solo con le tue magie, o se hai altri Pirati | 1 | Niblis of Frost, Dreamcaller Siren |
+| 3 mana, a ogni attacco una carta se non è bloccato, 2 vite se lo è | 3 | Eternal of Harsh Truths |
 
 ### 5 mana e più
 
@@ -234,6 +267,13 @@ valgono per tutte le carte sono nel [README](README.md).
 | la stessa, {R}{R} e solo danni | 1 | Ember Hauler |
 | 2 mana, cambia una carta a ogni turno e poi si sacrifica per 4 danni | 2 | Dismissive Pyromancer |
 | 2 mana, attacco improvviso, con un Lightning Bolt alla terza magia del turno | 3 | Emeritus of Conflict // Lightning Bolt |
+| 2 mana, un danno a turno a ogni avversario, e uno in più per ogni istantaneo o stregoneria | 4 | Thermo-Alchemist |
+| 2 mana, un danno a ogni avversario per ogni tua magia, senza pagare | 3 | Firebrand Archer, Electrostatic Field |
+| 2 mana, danni a un avversario ogni volta che usa un'abilità | 2 | Harsh Mentor, Immolation Shaman |
+| 2 mana, 2 danni per ogni magia economica, anche alla tua squadra | 1 | Eidolon of the Great Revel |
+| 2 mana, 2/2 con attacco improvviso e rapidità | 3 | Ash Zealot |
+| 2 mana, attacca una volta per 3 con travolgere, e un'altra dal cimitero | 3 | Hellspark Elemental |
+| 2 mana, 2 danni a un giocatore in tutto, su un corpo che non resta o non conta | 1 | Keldon Marauders, Viashino Pyromancer |
 | 1 o 2 mana, un danno solo, oppure un danno alla volta pagando ogni volta | 1 | Forge Devil, Sparkmage Apprentice, Fanatical Firebrand, Spikeshot Elder |
 
 ### 3 e 4 mana
@@ -260,6 +300,22 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 2 o 4 danni solo a una creatura, pagando ancora | 1 | Crater Elemental, Ghost-Lit Raider, Torch Slinger |
 | 4 mana, tre corpi, due volanti, che poi si sacrificano per 2 danni | 4 | Pia and Kiran Nalaar |
 | 4 mana, 4 danni a una creatura quando entra, pagando 2 vite | 3 | Elektra, Femme Fatale |
+| 3 mana, 4/4 volante o di terra con rapidità, per due attacchi | 3 | Hell's Thunder, Lathnu Hellion |
+| la stessa per un attacco solo, senza altro | 1 | Arc Runner |
+| 3 mana, a ogni turno una carta in più, o danni a chi te la nega | 4 | Sin Prodder |
+| 3 mana, a ogni turno copia per un attacco una creatura del tuo cimitero | 3 | Feldon of the Third Path |
+| 3 mana, danni senza pagare a ogni tua magia o terra, o quando si tappa | 3 | Guttersnipe, Tunneling Geopede, Spireside Infiltrator |
+| 3 mana, danni a chi lancia certe magie, su un corpo che attacca | 3 | Mindsparker, Scab-Clan Berserker |
+| 3 mana, un danno per ogni creatura che entra o che muore, di tutti i giocatori | 3 | Rampaging Ferocidon, Hissing Iguanar |
+| 3 mana, un danno a turno solo ai giocatori, con uno stappo che vuole un mazzo apposta | 1 | Lightning-Rig Crew, Nettle Drone, Lobber Crew, Cinder Pyromancer |
+| 3 mana, 2 danni per ogni terra che entra, anche alla tua squadra | 1 | Zo-Zu the Punisher |
+| 3 mana, danni solo con un mazzo di Maghi, di Umani o di artefatti | 1 | Ghitu Journeymage, Kessig Malcontents, Embraal Gear-Smasher |
+| 4 mana, rapidità, e ogni tua creatura che attacca fa un danno | 4 | Hellrider |
+| 4 mana, indistruttibile, 2 danni a ogni avversario per ogni tua creatura che entra | 4 | Purphoros, God of the Forge |
+| 4 mana, volante {R}{R} con un potere: danni a chi lo prende di mira, o torna quando muore | 3 | Thunderbreak Regent, Ashcloud Phoenix |
+| 4 mana, rapidità, e danni che crescono a chi non attacca | 3 | Charging Cinderhorn |
+| 4 mana, può attaccare subito e tornare in mano, con un effetto piccolo | 1 | Goblin Heelcutter, Warbringer |
+| 4 mana, danni pagando ogni volta, un danno per terra, o solo se colpisce | 1 | Zealot of the God-Pharaoh, Vent Sentinel, Cosi's Ravager, Grenzo's Ruffians |
 
 ### 5 mana e più
 
@@ -285,6 +341,13 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 6/6 con 3 danni all'avversario e 3 a una creatura; 6 danni a una creatura per 3 mana | 3 | Burning Sun's Avatar, Spitebellows |
 | 8 mana, 5/5 volante con lampo e 5 danni divisi | 3 | Bogardan Hellkite |
 | 6 mana, fa danno solo attaccando o pagando ogni volta: corpo grande 2, altrimenti 1 | 2 / 1 | Flameblast Dragon 2, Soul of Shandalar 2, Forgestoker Dragon 1, Akoum Hellkite 1 |
+| 5 mana, 4/4 volante con rapidità e protezione dal bianco, che più avanti cresce e fa danni | 4 | Stormbreath Dragon |
+| 5 mana {R}{R}{R}, rapidità, a ogni turno copia una tua creatura per un attacco | 3 | Kiki-Jiki, Mirror Breaker |
+| 5 mana, 4/6 che attaccando toglie vite e le trasforma in mana | 3 | Neheb, the Eternal |
+| 5 mana, 2 o 3 danni a un giocatore, quando entra o pagando ogni volta | 1 | Cinder Hellion, Manticore of the Gauntlet, Deathforge Shaman, Chakram Slinger |
+| 5 mana, danni a tutti i giocatori | 1 | Heartless Hidetsugu, Crimson Honor Guard |
+| 6 mana, 6/6 con attacco improvviso: tre carte, oppure i danni | 4 | Combustible Gearhulk |
+| 6 o 7 mana, danni solo quando muoiono creature o quando viene colpito | 1 | Rage Thrower, Stalking Vengeance, Sun-Crowned Hunters, Coalhauler Swine |
 
 ## Verde
 
@@ -328,6 +391,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 5/5 che più avanti fa danno a più creature | 4 | Polukranos, World Eater |
 | 4 mana, 5/5 che a 7 mana lotta; un 2/2 a ogni mantenimento che poi uccide | 3 | Territorial Allosaurus, Master of the Wild Hunt |
 | 3 mana, 1/4 che lotta quando entra | 1 | Atzocan Archer |
+| 3 mana {G}{G}{G}, travolgente con rapidità, per un attacco solo | 3 | Groundbreaker |
+| 3 mana, due mana a turno solo per le creature | 3 | Shaman of Forgotten Ways |
 
 ### 5 mana e più
 
@@ -347,6 +412,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 7 mana, i draghi antichi: "gli diamo una possibilità quest'anno, il prossimo vediamo" | 3 | Ancient Bronze Dragon |
 | 6 mana, un 12/12 oppure un 6/6 che lotta, a scelta dell'avversario | 3 | Nessian Wilds Ravager |
 | 6 o 7 mana, lotta quando entra: su un volante 2, su un 4/4 1 | 2 / 1 | Foe-Razer Regent 2, Affectionate Indrik 1 |
+| 5 mana, 3/5 con raggiungere, e tre 1/2 se il cimitero è vario | 3 | Ishkanah, Grafwidow |
+| 6 mana, 8/8 che se colpisce fa lo stesso danno all'altro avversario | 3 | Hydra Omnivore |
 
 ## Oro
 
@@ -361,6 +428,9 @@ bicolore, da valutare però caso per caso".
 | 2 mana, vincolo "non prima del turno 4": "è un vincolo pesante" | 2 | Spider-Man 2099 |
 | costo X, che spara i suoi segnalini pagando | 3 | Apocalypse Hydra |
 | 2 mana, il corpo conta nei motori: "quasi un 3/3" | 3 | Black Panther, Wakandan King |
+| 2 mana, 2/1 con legame vitale, e ogni tua magia può togliere una vita pagando un mana | 3 | Tithe Drinker |
+| 2 mana, dà mana, e ogni volta fa un danno a ogni avversario | 3 | Zhur-Taa Druid |
+| 2 mana, danni o vite solo pagando ogni volta | 1 | Vizkopa Guildmage, Orzhov Guildmage, Gruul Guildmage |
 | 3 mana, monovincolato e indistruttibile: "quasi sempre meglio di hexproof" | 4 | Spider-Man, To the Rescue |
 | 3 mana, volante 3/3 con un potere vero | 3 | Linvala, Shield of Sea Gate |
 | 3 mana, volante che ferma un permanente quando entra | 3 | Lyev Skyknight |
@@ -370,6 +440,14 @@ bicolore, da valutare però caso per caso".
 | 3 mana, sacrifica creature per danni e carte | 3 | Lyzolda, the Blood Witch |
 | 3 mana, tricolore: rimozione temporanea o a segnalini | 1 | Lagrella, the Magpie, Marath, Will of the Wild |
 | 3 mana, 1 danno a turno solo alle creature | 1 | Rakdos Ickspitter, Izzet Staticaster |
+| 3 mana, volante che toglie una vita a ogni avversario a ogni turno, o a ogni tua magia pagando un mana | 3 | Drana's Emissary, Kingpin's Pet |
+| 3 mana, 2 vite a ogni magia avversaria che non è creatura | 3 | Kambal, Consul of Allocation |
+| 3 mana, entra al posto di chi non è bloccato, e colpendo dà una carta e toglie vite | 3 | Yuriko, the Tiger's Shadow |
+| 3 mana, toglie vite solo con un mazzo di Elfi, di Saprolingi o di segnalini | 1 | Shaman of the Pack, Slimefoot, the Stowaway, Obelisk Spider |
+| 3 mana, volante con legame vitale, che toglie 3 vite solo nei turni in cui ne guadagni almeno 3 | 1 | Indulging Patrician |
+| 3 mana, a ogni turno danni pari al costo della tua prima magia | 4 | Vial Smasher the Fierce |
+| 3 mana, 3/4 che fa un danno a chi usa un'abilità, anche alla tua squadra | 4 | Burning-Tree Shaman |
+| 3 mana, un attacco e un altro dal cimitero, senza rapidità al primo | 1 | Shambling Remains, Kathari Bomber |
 
 ### 4 e 5 mana
 
@@ -397,6 +475,18 @@ bicolore, da valutare però caso per caso".
 | 5 mana, ibrida, potenzia la squadra di due colori | 3 | Deathbringer Liege |
 | 5 mana, 4/4 che ferma per un turno i permanenti piccoli di tutti gli avversari | 3 | Lavinia of the Tenth |
 | 5 mana, vuole creature da sacrificare o segnalini | 1 | Brood Butcher, Grimgrin, Corpse-Born, Korozda Gorgon |
+| 4 mana, tricolore: 4/5 con travolgere e 3 vite a ogni avversario quando entra | 3 | Siege Rhino |
+| 4 mana, travolgente con legame vitale e rapidità, per un attacco solo | 3 | Spark Trooper |
+| 4 mana, legame vitale, e sacrifica creature per danni a un giocatore | 3 | Brion Stoutarm |
+| 4 mana, 5/5 che fa un danno a turno a tutti i giocatori | 3 | Rumbling Slum |
+| 4 mana, volante che dà una carta a tutti e toglie vite a tutti | 1 | Duskmantle Seer |
+| 4 mana, toglie vite solo sacrificando, guadagnando vita o con un mazzo apposta | 1 | Jarad, Golgari Lich Lord, Cliffhaven Vampire, Sludge Strider |
+| 5 mana, 5/5 che per 4 mana si prende creature da ogni cimitero, e se muore torna in mano | 4 | The Scarab God |
+| 5 mana, 5/5 che toglie 2 vite ogni volta che entra, e sparisce nel turno degli avversari | 4 | Obzedat, Ghost Council |
+| 5 mana, 4/5 volante che può attaccare subito e tornare in mano | 3 | Kolaghan, the Storm's Fury |
+| 5 mana, 4/4 che ti dà il monarca | 3 | Knights of the Black Rose |
+| 5 mana, ibrida, potenzia due colori, con 3 danni o 3 vite a ogni magia | 3 | Balefire Liege |
+| 5 mana, una vita a turno, o carte in più a tutti | 1 | Agent of Masks, Nekusar, the Mindrazer |
 
 ### 6 mana e più
 
@@ -417,6 +507,10 @@ bicolore, da valutare però caso per caso".
 | 7 mana, un 5/5 per ogni terra; 9 mana, un 9/9 che stappa le terre | 3 | Omnath, Locus of Rage, Zacama, Primal Calamity |
 | 6 o 7 mana, il potere arriva dal turno dopo o attaccando | 2 | Niv-Mizzet, the Firemind, Thraximundar |
 | 6 o 7 mana, scarti la mano per far sacrificare; lotta quando entrano creature | 1 | Malfegor, Gruul Ragebeast |
+| 6 mana, 6/5 volante che dà rapidità alla squadra | 3 | Dragonlord Kolaghan |
+| 6 mana, 6/6 che fa 6 danni a chi lancia una magia che non è creatura | 3 | Ruric Thar, the Unbowed |
+| 6 mana, 4/4 volante che per un turno mette in campo una creatura piccola | 1 | Swift Warkite |
+| 6 o 7 mana, tricolore, senza un vantaggio quando entra | 1 | Sedris, the Traitor King, Blood Tyrant, Sphinx Sovereign |
 
 ## Incolore
 
@@ -448,3 +542,6 @@ bicolore, da valutare però caso per caso".
 | 8 mana, rimozione al lancio e a ogni attacco | 3 | Cityscape Leveler |
 | da 9 a 12 mana, i titani Eldrazi: "servono per mazzi che rampano molto" | 4 | Emrakul, the World Anew, Kozilek, the Broken Reality, Ulamog, the Defiler |
 | 6 mana, un danno nel turno di ognuno, ma vuole mana incolore {C} | 1 | Endbringer |
+| 5 mana, indistruttibile, un danno a turno a un giocatore, e rimanda i danni che riceve | 3 | Stuffy Doll |
+| 6 mana, 6/6 difficile da bloccare, che morendo fa 6 danni | 3 | Scuttling Doom Engine |
+| 7 mana, cinque corpi, che attaccando insieme fanno danni | 3 | Myr Battlesphere |
