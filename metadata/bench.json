@@ -55,6 +55,15 @@
       ],
       "reviewedAt": "2026-12-09T21:39:01.0575469+00:00"
     },
+    "a3da7d5b-2c2b-45fe-b9c5-413b8c8fc0a2": {
+      "name": "Academy Ruins",
+      "rating": 2,
+      "scryfallId": "af09af65-0a3b-42df-b0fd-372e2158beac",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-12-27T16:35:58.641916+00:00"
+    },
     "a63eb744-71c4-447d-9372-c3a734f022c5": {
       "name": "Accumulate Wisdom",
       "rating": 2,
@@ -146,6 +155,15 @@
         "Bounce"
       ],
       "reviewedAt": "2026-12-25T20:11:38.4433367+00:00"
+    },
+    "61c89b11-65c9-4fda-bbcd-d84de25df801": {
+      "name": "Aether Hub",
+      "rating": 2,
+      "scryfallId": "25ea04d8-5d85-49d3-8d8d-7fe123d0ed6c",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-27T16:35:55.7619987+00:00"
     },
     "6697fe5b-90ac-4321-aa2f-cdc6ec283cb4": {
       "name": "Aether Mutation",
@@ -710,7 +728,8 @@
       "scryfallId": "9d7ac112-bb20-4ea4-b797-5d21f6b7c121",
       "effects": [
         "ManaFixing"
-      ]
+      ],
+      "reviewedAt": "2026-12-27T16:36:41.0434328+00:00"
     },
     "162572f2-1757-42e9-bd97-e6bd9a762c0e": {
       "name": "Ashaya, Soul of the Wild",
@@ -727,7 +746,8 @@
       "scryfallId": "602e43b1-1b1c-4eb1-be0a-61b673646c6f",
       "effects": [
         "RemovePermanent"
-      ]
+      ],
+      "reviewedAt": "2026-12-27T16:40:14.1231886+00:00"
     },
     "67d66678-a8e6-4f80-bade-1f1daf4b0610": {
       "name": "Ashiok, Wicked Manipulator",
@@ -1292,7 +1312,8 @@
       "effects": [
         "Tokens",
         "ManaFixing"
-      ]
+      ],
+      "reviewedAt": "2026-12-27T16:37:32.9028039+00:00"
     },
     "a5cbd257-c836-493e-bb1a-76242619dea2": {
       "name": "Big Score",
@@ -4189,7 +4210,8 @@
       "scryfallId": "f10c22b9-bdb7-4933-a58a-c53d040ae3bb",
       "effects": [
         "Filter"
-      ]
+      ],
+      "reviewedAt": "2026-12-27T16:26:11.233976+00:00"
     },
     "6832f9e2-294a-44a2-8af9-eb16ccfdfc36": {
       "name": "Empowered Autogenerator",
@@ -5427,7 +5449,8 @@
       "scryfallId": "6fe6633a-dee9-4840-9a18-ab4a511eb4c4",
       "effects": [
         "Bounce"
-      ]
+      ],
+      "reviewedAt": "2026-12-27T16:39:34.4118209+00:00"
     },
     "f48f2a9b-4ba5-4984-8180-3950889bba65": {
       "name": "Gandalf, Goblins' Bane // Flameshape",
@@ -5480,6 +5503,16 @@
         "Burn"
       ],
       "reviewedAt": "2026-11-11T20:40:02.0612703+00:00"
+    },
+    "8039df5c-b26b-4277-8226-4c08a5a69fbb": {
+      "name": "Gelectrode",
+      "rating": 2,
+      "scryfallId": "83fa9c4a-7027-4ddd-93e0-3c5dcaa8e48b",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-12-27T16:33:42.6968389+00:00"
     },
     "6b1e4940-11ac-4d85-98f4-3f50d1060b96": {
       "name": "Gem of Becoming",
@@ -6057,7 +6090,8 @@
       "scryfallId": "e0b4d4b1-6e25-4c4b-a21a-1b7b1c1d6452",
       "effects": [
         "ManaFixing"
-      ]
+      ],
+      "reviewedAt": "2026-12-27T16:37:01.8708568+00:00"
     },
     "34bcc217-dd91-45a0-90d7-a94d02f1f317": {
       "name": "Growth Spiral",
@@ -8605,7 +8639,8 @@
       "scryfallId": "1d94a1d1-6d24-46e1-9568-42e1a810ad31",
       "effects": [
         "LandDestruction"
-      ]
+      ],
+      "reviewedAt": "2026-12-27T16:28:23.8352493+00:00"
     },
     "6cdc6548-cb32-437f-850a-9002542ad3d5": {
       "name": "Memories Returning",
@@ -8898,6 +8933,15 @@
       "scryfallId": "50fbedc0-bc66-4ffb-87f6-a2df69995091",
       "effects": [],
       "reviewedAt": "2026-12-20T13:21:56.9038107+00:00"
+    },
+    "ea53adbe-3f9a-4847-87c7-723ac2789918": {
+      "name": "Mirrodin's Core",
+      "rating": 2,
+      "scryfallId": "cf0e60c9-1548-4981-ada1-6656804a772e",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-27T16:35:01.503794+00:00"
     },
     "cd727e02-5064-4b89-9398-e3cc4463ba56": {
       "name": "Mirrorshell Crab",
@@ -9408,7 +9452,8 @@
       "scryfallId": "ef058312-6926-49f8-ae72-a8d60fedbf6c",
       "effects": [
         "Mill"
-      ]
+      ],
+      "reviewedAt": "2026-12-27T16:35:48.6199464+00:00"
     },
     "139a5f0b-6f76-4918-96e6-cdcf27253230": {
       "name": "Nessian Boar",
@@ -12467,7 +12512,8 @@
       "name": "Sigarda, Champion of Light",
       "rating": 2,
       "scryfallId": "5c6cf357-c231-4512-aa9a-ab4a60007136",
-      "effects": []
+      "effects": [],
+      "reviewedAt": "2026-12-27T16:28:48.4162957+00:00"
     },
     "14bc9e20-a6ad-4eca-8c5c-5459ce078d9a": {
       "name": "Sigardian Savior",
@@ -13845,6 +13891,15 @@
         "Ramp"
       ],
       "reviewedAt": "2026-12-09T21:39:33.4494418+00:00"
+    },
+    "9e006a4b-8dde-4416-8cb4-8401562d0fd5": {
+      "name": "Tendo Ice Bridge",
+      "rating": 2,
+      "scryfallId": "d246f521-b9a0-4b4f-b38c-0e4eb4066212",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-27T16:37:05.5990053+00:00"
     },
     "d4738552-3a5e-43c5-a975-8b77618bacaf": {
       "name": "Terashi's Grasp",
@@ -16213,6 +16268,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-12T10:12:55.8561135+00:00"
+    },
+    "0e412b68-9179-4094-960a-95692428855b": {
+      "name": "Zo-Zu the Punisher",
+      "rating": 2,
+      "scryfallId": "fa4666b6-76f2-4c25-989e-d6a0e50be94d",
+      "effects": [
+        "Burn"
+      ],
+      "reviewedAt": "2026-12-27T16:32:54.3554246+00:00"
     },
     "bb95db4d-5017-4121-bf79-d68476602d8c": {
       "name": "Zombify",
