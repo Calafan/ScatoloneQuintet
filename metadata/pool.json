@@ -31490,6 +31490,16 @@
       ],
       "reviewedAt": "2026-12-09T21:50:25.3842409+00:00"
     },
+    "5e62b51d-faec-4aa0-9504-cf2c282d08ea": {
+      "name": "Rakdos Charm",
+      "rating": 3,
+      "scryfallId": "0fcd4394-d22d-4eec-ad73-ffaf10ad60de",
+      "effects": [
+        "Disenchant",
+        "Burn",
+        "GraveyardHate"
+      ]
+    },
     "a8828c17-190b-4e64-a0f2-8d14c013d692": {
       "name": "Rakdos Headliner",
       "rating": 3,
@@ -32323,6 +32333,15 @@
         "Redirect"
       ],
       "reviewedAt": "2026-09-10T16:15:30.5995646+00:00"
+    },
+    "661736eb-97d7-4b3c-ab18-708479a5fb29": {
+      "name": "Reduce to Memory",
+      "rating": 3,
+      "scryfallId": "7bfc408e-34d6-4e94-8678-4cc229cbc6f5",
+      "effects": [
+        "RemovePermanent"
+      ],
+      "reviewedAt": "2026-11-10T17:44:31.8289679+00:00"
     },
     "e14532e9-ecc2-4028-b99e-3629533962bc": {
       "name": "Referee Squad",
@@ -33324,6 +33343,17 @@
         "Bounce"
       ],
       "reviewedAt": "2026-12-26T18:18:28.4773843+00:00"
+    },
+    "ee28937b-7ead-45ad-8448-35c51a09fb32": {
+      "name": "Righteous Confluence",
+      "rating": 3,
+      "scryfallId": "ca3b9184-938f-4732-977c-8fb094730384",
+      "effects": [
+        "Tokens",
+        "Disenchant",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-12-25T20:11:17.8325038+00:00"
     },
     "891d2690-7144-4f87-b6ef-96f2469780a9": {
       "name": "Righteous Valkyrie",
@@ -37139,6 +37169,17 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-12-23T13:09:57.0439498+00:00"
+    },
+    "cb19d2f7-0511-4c66-ba4c-f38516920c20": {
+      "name": "Smashing Success",
+      "rating": 3,
+      "scryfallId": "c22c7383-ba4d-4b3c-91d6-2d6528e19825",
+      "effects": [
+        "Disenchant",
+        "ManaFixing",
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-11-05T10:20:44.8016102+00:00"
     },
     "ce2fc562-7a71-4846-bfef-0a7c5f6c1ff3": {
       "name": "Smaug the Impenetrable",
@@ -41359,6 +41400,16 @@
       ],
       "reviewedAt": "2026-11-06T15:36:13.304442+00:00"
     },
+    "a14d89b6-23eb-4337-8dee-93c39b0efbf1": {
+      "name": "Territory Forge",
+      "rating": 3,
+      "scryfallId": "71059bc8-f63a-4d9c-9d08-2e995e74cc59",
+      "effects": [
+        "Disenchant",
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-09-12T10:23:06.6772738+00:00"
+    },
     "b81f041d-98db-4408-9472-c483e4a502bc": {
       "name": "Terror",
       "rating": 5,
@@ -43594,6 +43645,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-09T21:38:11.7705724+00:00"
+    },
+    "7f1a9248-8e7b-46a8-942b-ca18c7da8c4a": {
+      "name": "Traitorous Blood",
+      "rating": 3,
+      "scryfallId": "8220f18a-f23f-4fe6-bb58-58b6c5f36c79",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-12-25T11:27:38.8088817+00:00"
     },
     "e87a4461-f3d1-443f-ad4c-dba91a993809": {
       "name": "Tranquil Frillback",
@@ -47961,6 +48021,16 @@
         "Burn"
       ],
       "reviewedAt": "2026-10-23T10:22:37.8367391+00:00"
+    },
+    "0a1b0910-3b0c-4aa3-b47f-8eb069122743": {
+      "name": "Wrecking Ball",
+      "rating": 3,
+      "scryfallId": "1182e0cf-475e-4cb9-a00a-c9a4032f51e4",
+      "effects": [
+        "Removal",
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-12-23T13:16:27.5615372+00:00"
     },
     "484eeb13-fe74-45fe-b089-7beec87cfcdb": {
       "name": "Wrench Mind",

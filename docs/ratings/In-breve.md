@@ -42,7 +42,7 @@ Il 2 è raro: "quelle vagamente interessanti a 2, le altre a 1". La massa delle 
 | [Creature](Creature.md) | Deep-Cavern Bat 4; ai costi alti la creatura deve fare qualcosa quando entra, il corpo non basta |
 | [Rimozione di creature](Removal.md) | Swords to Plowshares 5, Doom Blade 5; a 4 mana vale 1, o 3 con un bonus vero |
 | [Spazzate](Wipe.md) | Wrath of God 5, Doomskar 4; il mana in più toglie un punto, il bonus vero lo restituisce |
-| [Rimozione di permanenti](RemovePermanent.md) | Stroke of Midnight 4, Banishing Light 3; un O-ring da 3 mana vale 3, da 5 mana 1 |
+| [Rimozione di permanenti](RemovePermanent.md) | Stroke of Midnight 4, Banishing Light 3; un O-ring da 3 mana vale 3, da 4 mana in su 1 |
 | [Artefatti e incantesimi](Disenchant.md) | Disenchant 4; il metro è a 2 mana in istantaneo, la stregoneria vale un punto meno |
 | [Rimbalzo](Bounce.md) | Unsummon 5, Geistwave 4, Boomerang Basics 1; il rimbalzo in stregoneria sta basso |
 | [Neutralizzare creature](Pacify.md) | Pacifism 1, Petrify 3, Stasis 4; un'aura che ferma la creatura e basta vale 1, sale a 3 con un bonus vero |

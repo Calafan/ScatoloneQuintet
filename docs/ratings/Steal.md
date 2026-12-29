@@ -7,7 +7,7 @@ e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/
 ## Principi
 
 - Threaten, a {2}{R}, è il metro delle magie temporanee: vale 3, e un bonus piccolo o condizionato non lo abbassa mai
-  sotto. Con un bonus vero sale a 4. A {1}{R}{R} vale un punto meno.
+  sotto. Con un bonus vero sale a 4. A {1}{R}{R} senza un bonus vero vale 1.
 - Control Magic è il metro delle aure: "molto più forte" di una rimozione, "non è solo una rimozione". Ogni variante
   vale un punto sotto per il prezzo che chiede, uno in più per un bonus vero, uno in meno se costa 5 mana.
 - Un furto istantaneo che stappa la creatura vale di più: prendi un attaccante e ci blocchi. Una carta che funziona
@@ -21,12 +21,12 @@ e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/
 | a 1-3 mana, come Threaten: un bonus piccolo o condizionato non scende sotto | 3 | Threaten, Shackles of Treachery, Price of Loyalty |
 | a 1-3 mana, con un bonus vero | 4 | Vengeful Possession |
 | a 4 o più mana, istantaneo e stappa la creatura | 4 | Ray of Command, Reins of Power |
-| a {1}{R}{R}, con un bonus piccolo | 2 | Traitorous Blood, Besmirch, Hijack |
-| a {1}{R}{R}, con un bonus vero | 4 / 3 | Harness by Force 4, Kari Zev's Expertise 3 |
+| a {1}{R}{R}, con un bonus piccolo | 1 | Besmirch, Hijack |
+| a {1}{R}{R}, con un bonus vero | 4 / 3 | Harness by Force 4, Kari Zev's Expertise 3, Traitorous Blood 3 |
 | a 3 mana, ma il segnalino resta alla creatura dell'avversario | 1 | Mark of Mutiny |
 | a 5 mana, istantaneo, e la creatura può bloccare | 3 | Turn Against, Word of Seizing |
 | a 5 mana, istantaneo, ma la creatura non può bloccare | 1 | Caught Red-Handed |
-| a 4 o più mana, stregoneria su una creatura sola | 1 | Involuntary Employment, Traitorous Instinct |
+| a 4 o più mana, stregoneria su una creatura sola, anche con un bonus piccolo | 1 | Involuntary Employment, Traitorous Instinct, Lose Calm |
 | più creature insieme | 4 / 3 / 2 / 1 | Mass Mutiny 4, Mob Rule 3, Insurrection 2, Call for Aid 1 |
 | a 4 o più mana, funziona solo in un caso (condizione sul cimitero) | 1 | Temporary Insanity |
 
@@ -37,8 +37,8 @@ e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/
 | il metro: "molto più forte", "non è solo una rimozione" | 4 | Control Magic |
 | Control Magic con un prezzo o 5 mana: un punto sotto; Binding Grasp "costa poco, monovincolata, il problema ora ce l'ha lui" | 3 | Kitnap, Persuasion, Binding Grasp |
 | Control Magic con un bonus vero | 4 | Become the Pilot |
-| con un odio di colore | 2 | Mind Harness |
-| Persuasion a 6 mana | 2 | Enslave |
+| con un odio di colore | 1 | Mind Harness |
+| Persuasion a 6 mana | 1 | Enslave |
 | qualunque permanente, a 6 mana | 3 | Confiscate, In Bolas's Clutches, Volition Reins |
 | a 7 mana | 1 | Lay Claim, Take Possession, Spirit Away |
 | prende solo i piccoli, o solo in un caso | 1 | Domestication, Threads of Disloyalty, Dream Leash |

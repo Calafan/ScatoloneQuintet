@@ -7657,6 +7657,15 @@
         "Reanimate"
       ]
     },
+    "115fd5ac-460b-49a3-83ed-9d56a7aecb14": {
+      "name": "Artisan's Sorrow",
+      "rating": 1,
+      "scryfallId": "b4f38f7e-2369-48c9-9121-4b13c29ea869",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-20T17:43:55.7960346+00:00"
+    },
     "0c061a1b-206a-4fcc-92e5-30c8ed9d65c1": {
       "name": "Artistic Process",
       "rating": 1,
@@ -8807,6 +8816,15 @@
       ],
       "reviewedAt": "2026-12-25T02:03:40.6535979+00:00"
     },
+    "4e3c3bdc-667d-42ec-b960-159a39c53cb3": {
+      "name": "Aura Blast",
+      "rating": 1,
+      "scryfallId": "090f5ad6-e10e-49b3-8643-51a4e792517c",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-10T15:16:01.7315121+00:00"
+    },
     "84100106-1f97-4859-aadd-a35796ee000f": {
       "name": "Aura Extraction",
       "rating": 1,
@@ -8841,6 +8859,16 @@
       ],
       "reviewedAt": "2026-12-15T14:32:23.3807378+00:00"
     },
+    "19bb51dd-2b93-45f0-927d-bbafddadd0a3": {
+      "name": "Aura Mutation",
+      "rating": 1,
+      "scryfallId": "38421179-615e-4aba-91a4-503bfee05403",
+      "effects": [
+        "Tokens",
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-15T14:38:31.9715383+00:00"
+    },
     "8d03d050-391c-4311-8c42-4ee632d40fdc": {
       "name": "Aura Shards",
       "rating": 1,
@@ -8858,6 +8886,16 @@
         "Steal"
       ],
       "reviewedAt": "2026-12-06T22:10:17.1272372+00:00"
+    },
+    "e7faf8eb-e829-4109-8dfe-42865a23ba86": {
+      "name": "Aura of Silence",
+      "rating": 1,
+      "scryfallId": "57e6c366-b8c7-4f66-b8e1-82dc69c0081c",
+      "effects": [
+        "Disenchant",
+        "Tax"
+      ],
+      "reviewedAt": "2026-09-08T09:56:49.8510411+00:00"
     },
     "bd5eb181-6a69-4dc2-93a0-fa000291bc3d": {
       "name": "Auramancer",
@@ -13202,6 +13240,15 @@
       "effects": [
         "Tutor"
       ]
+    },
+    "fc80380c-7d75-4556-aaf2-bf7b2c757e75": {
+      "name": "Besmirch",
+      "rating": 1,
+      "scryfallId": "534c652a-2345-48d5-bd78-33f91ed914b4",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-12-24T11:07:44.7362951+00:00"
     },
     "c7b6d2cd-9105-404b-88f0-a67037fb2120": {
       "name": "Besotted Knight // Betroth the Beast",
@@ -19555,6 +19602,16 @@
       ],
       "reviewedAt": "2026-12-17T14:56:23.8736814+00:00"
     },
+    "814adb99-6100-4c36-96d9-763bc20dca5d": {
+      "name": "Builder's Bane",
+      "rating": 1,
+      "scryfallId": "fb398027-5a29-4c81-aab5-b1a2b82fd655",
+      "effects": [
+        "Disenchant",
+        "Burn"
+      ],
+      "reviewedAt": "2026-09-08T07:25:38.7393707+00:00"
+    },
     "33a64de1-dc78-43d3-b89e-b4b13049e174": {
       "name": "Builder's Blessing",
       "rating": 1,
@@ -23838,6 +23895,15 @@
         "Pacify"
       ],
       "reviewedAt": "2026-09-05T10:38:09.8333809+00:00"
+    },
+    "0b1a27bd-bb98-44f8-8357-666fabfeabf0": {
+      "name": "Chain of Acid",
+      "rating": 1,
+      "scryfallId": "1d47ddca-a363-4ab7-b7f2-d0e0043c9916",
+      "effects": [
+        "RemovePermanent"
+      ],
+      "reviewedAt": "2026-12-10T14:48:06.7394401+00:00"
     },
     "029d08cb-da4d-4f4e-b667-62712af63260": {
       "name": "Chain of Plasma",
@@ -46384,6 +46450,15 @@
       ],
       "reviewedAt": "2026-09-10T15:19:25.4771311+00:00"
     },
+    "904b3db5-70bc-4d49-9887-f504aff8666f": {
+      "name": "Emerald Charm",
+      "rating": 1,
+      "scryfallId": "e9c9199b-61b3-4794-878b-f065058f50f3",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-09-08T10:33:21.1553912+00:00"
+    },
     "d12534c8-6be7-41b0-852b-4461e7f962a1": {
       "name": "Emerald Collector",
       "rating": 1,
@@ -47283,6 +47358,15 @@
       ],
       "reviewedAt": "2026-12-13T13:15:22.0514022+00:00"
     },
+    "879ba7c4-4557-4166-adb0-b52454816e5a": {
+      "name": "Enslave",
+      "rating": 1,
+      "scryfallId": "6c6283e1-e4f1-4ff6-be01-b66ab623e0ac",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-12-25T20:20:10.1039555+00:00"
+    },
     "ff052137-2ffd-4399-8fdd-906f8e2041f8": {
       "name": "Enslaved Dwarf",
       "rating": 1,
@@ -47734,6 +47818,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-15T14:14:16.0564988+00:00"
+    },
+    "c2ceb15c-5d02-4cf4-a7c9-c1a40b7ca667": {
+      "name": "Erase",
+      "rating": 1,
+      "scryfallId": "05c89d61-3c2e-4d70-86d6-f70eba3d327f",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-06T22:05:51.6491507+00:00"
     },
     "a5690dc9-f12e-4ecc-b528-f2f83c79c3c8": {
       "name": "Erebos, Bleak-Hearted",
@@ -62064,6 +62157,15 @@
       ],
       "reviewedAt": "2026-12-15T14:42:10.4850673+00:00"
     },
+    "f30f17f0-bd2d-4f10-9739-111917acc100": {
+      "name": "Glissa's Scorn",
+      "rating": 1,
+      "scryfallId": "f11187c1-de35-4e85-87c3-656f978b2d7e",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-25T20:02:23.9853396+00:00"
+    },
     "bcbb318d-0ebc-48a2-afd7-69cf5351893d": {
       "name": "Glistener Seer",
       "rating": 1,
@@ -71104,6 +71206,14 @@
       ],
       "reviewedAt": "2026-10-22T14:42:17.5778905+00:00"
     },
+    "207c7f93-3abf-44c5-ace6-3f86359c9745": {
+      "name": "Hieromancer's Cage",
+      "rating": 1,
+      "scryfallId": "197743cd-249c-42ba-ac8d-027c088f8418",
+      "effects": [
+        "RemovePermanent"
+      ]
+    },
     "f334c57b-0a57-4fbd-8798-948371d6589d": {
       "name": "Hierophant Bio-Titan",
       "rating": 1,
@@ -71290,6 +71400,15 @@
       "effects": [
         "Tutor"
       ]
+    },
+    "fd5651f7-52f8-4845-8a1b-32e5d2e9b00e": {
+      "name": "Hijack",
+      "rating": 1,
+      "scryfallId": "0e925954-faa3-4d16-8442-e34af1f85fb6",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-12-25T11:30:12.0417212+00:00"
     },
     "342199e0-15b6-4824-83da-25caef2592b3": {
       "name": "Hill Giant",
@@ -78584,6 +78703,16 @@
       "effects": [],
       "reviewedAt": "2026-10-22T18:17:57.3712293+00:00"
     },
+    "5a2d0df9-950e-4c3d-8a08-275f179e33c7": {
+      "name": "Ixalan's Binding",
+      "rating": 1,
+      "scryfallId": "5f3c8c31-ceb8-4a2c-beb6-0ff5f7b6ae07",
+      "effects": [
+        "RemovePermanent",
+        "Tax"
+      ],
+      "reviewedAt": "2026-12-24T11:13:39.4819655+00:00"
+    },
     "a3ce0fa9-8742-4e2c-a8a0-00fc009f998a": {
       "name": "Ixalli's Lorekeeper",
       "rating": 1,
@@ -80851,6 +80980,15 @@
         "Protection"
       ],
       "reviewedAt": "2026-11-11T19:05:05.5941922+00:00"
+    },
+    "a52ccb40-e950-4cd0-93ab-50daa52b03f3": {
+      "name": "Juxtapose",
+      "rating": 1,
+      "scryfallId": "c48d78db-d982-4c28-9308-2d57dc2b947e",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-09-04T15:13:38.7101346+00:00"
     },
     "8b96f837-7c32-473a-b5ae-1d66527eaf7b": {
       "name": "Jwar Isle Refuge",
@@ -88707,6 +88845,15 @@
       "effects": [],
       "reviewedAt": "2026-12-15T14:08:10.2809091+00:00"
     },
+    "101407b4-e7e8-4aff-84a2-a97947358b88": {
+      "name": "Liminal Hold",
+      "rating": 1,
+      "scryfallId": "a5a40c16-7a5c-4ad1-be53-6b1b1be2affe",
+      "effects": [
+        "RemovePermanent"
+      ],
+      "reviewedAt": "2026-12-09T20:14:34.1485145+00:00"
+    },
     "a2184c37-ee92-40f2-b7d1-97c39ce5f277": {
       "name": "Limits of Solidarity",
       "rating": 1,
@@ -90086,6 +90233,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-09T21:38:13.2924931+00:00"
+    },
+    "73d71731-f694-471c-b2ad-a36854bb06a1": {
+      "name": "Lose Calm",
+      "rating": 1,
+      "scryfallId": "732a4912-97d1-4640-976e-ae1ffeb70236",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-12-25T20:02:08.0175001+00:00"
     },
     "4f6dbd90-f7fe-4adf-a00f-27573c0bd5c4": {
       "name": "Lose Hope",
@@ -96751,6 +96907,15 @@
       ],
       "reviewedAt": "2026-12-06T20:08:18.6247998+00:00"
     },
+    "bba30360-c54a-4906-8b2e-84bb1209c43d": {
+      "name": "Mind Harness",
+      "rating": 1,
+      "scryfallId": "5bf17780-801d-4ab8-91f4-a803ede51395",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-09-08T09:50:55.7371324+00:00"
+    },
     "f9be5566-c3df-44cc-9de4-29510c8c245f": {
       "name": "Mind Knives",
       "rating": 1,
@@ -98761,6 +98926,15 @@
       "scryfallId": "94e9cc0a-c210-4525-8c7f-9c6306cc21b0",
       "effects": [],
       "reviewedAt": "2026-09-25T07:38:02.0046617+00:00"
+    },
+    "0923ad85-2ea4-4463-8f71-b7d0a162b486": {
+      "name": "Mogg Salvage",
+      "rating": 1,
+      "scryfallId": "403aa48c-b684-4c54-8863-460958055a1f",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-17T08:22:52.9023852+00:00"
     },
     "ac6f490b-6cf7-4afc-910e-4c8b51fcb2de": {
       "name": "Mogg Sentry",
@@ -102359,6 +102533,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-12-15T14:51:30.6121353+00:00"
+    },
+    "fbafbe3a-3980-4457-a77b-3f72df7b3329": {
+      "name": "Natural Obsolescence",
+      "rating": 1,
+      "scryfallId": "ff693e03-4cc6-4903-8fc4-388d23c2f92f",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-23T13:13:03.3971925+00:00"
     },
     "98266582-12fd-4a7b-a9bb-e9cc4370ed28": {
       "name": "Natural Reclamation",
@@ -106020,6 +106203,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-20T10:19:59.0060846+00:00"
+    },
+    "860e744d-899c-43c7-84bb-d52c69d2f45a": {
+      "name": "Oblation",
+      "rating": 1,
+      "scryfallId": "58561356-4a97-467b-88e5-412e633715fb",
+      "effects": [
+        "RemovePermanent"
+      ],
+      "reviewedAt": "2026-12-15T14:07:27.6720987+00:00"
     },
     "e690461b-2925-4484-b6fa-69ca1166f5a2": {
       "name": "Oblivion Crown",
@@ -116713,6 +116905,15 @@
       ],
       "reviewedAt": "2026-09-11T10:35:34.1713193+00:00"
     },
+    "cfd1b276-ef5d-4f60-9f63-a548ad315e07": {
+      "name": "Purify",
+      "rating": 1,
+      "scryfallId": "5341da18-df05-4135-b948-7aa3e3d7a492",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-06T22:06:19.6971826+00:00"
+    },
     "1dafc03b-6c45-4f28-8a1f-b4f1044adc97": {
       "name": "Purify the Grave",
       "rating": 1,
@@ -118105,6 +118306,15 @@
       ],
       "reviewedAt": "2026-10-26T22:00:34.4213464+00:00"
     },
+    "e04552f4-41c1-40f3-996e-de796c9967e4": {
+      "name": "Rack and Ruin",
+      "rating": 1,
+      "scryfallId": "a46e8f6a-3a1a-4c30-9348-4b31882267eb",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-06T22:13:28.6001171+00:00"
+    },
     "41d116d7-3b1e-4777-b3c0-54f8ca6b2785": {
       "name": "Rackling",
       "rating": 1,
@@ -118752,6 +118962,15 @@
         "LandDestruction"
       ],
       "reviewedAt": "2026-12-25T01:53:32.3944487+00:00"
+    },
+    "1219e330-01ac-405a-b75a-dd4298598167": {
+      "name": "Rain of Salt",
+      "rating": 1,
+      "scryfallId": "661ffab2-9cf5-492d-874f-de73d7a13e2b",
+      "effects": [
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-09-08T10:52:00.9837477+00:00"
     },
     "79bf98c8-1169-477d-838e-2ebc0fa396dc": {
       "name": "Rainbow Crow",
@@ -120807,6 +121026,17 @@
         "Buff"
       ]
     },
+    "efce3575-66ee-412f-af5b-961fd242bbde": {
+      "name": "Reap and Sow",
+      "rating": 1,
+      "scryfallId": "ff6c4ae7-8509-47a2-bc28-d131b1e6676c",
+      "effects": [
+        "Ramp",
+        "Tutor",
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-12-27T16:59:13.5411962+00:00"
+    },
     "70034860-5198-421f-871d-7c1676337b6e": {
       "name": "Reaper King",
       "rating": 1,
@@ -121512,6 +121742,17 @@
       ],
       "reviewedAt": "2026-09-05T08:10:41.7041406+00:00"
     },
+    "21c77cdb-9ba1-4621-b096-7eb94c076cef": {
+      "name": "Red Sun's Twilight",
+      "rating": 1,
+      "scryfallId": "7cac1827-69af-469d-b88c-fb9f2f33866a",
+      "effects": [
+        "Disenchant",
+        "Burn",
+        "Clone"
+      ],
+      "reviewedAt": "2026-10-26T21:57:57.1977206+00:00"
+    },
     "94c9aea7-564d-4fc8-ae14-7b22cba18b95": {
       "name": "Red Tiger Mechan",
       "rating": 1,
@@ -122191,6 +122432,14 @@
         "Burn"
       ],
       "reviewedAt": "2026-09-04T15:14:48.1188612+00:00"
+    },
+    "92381398-94f6-471f-874a-b5894e6f9487": {
+      "name": "Relic Crush",
+      "rating": 1,
+      "scryfallId": "01c924b2-3b10-4bb0-b51d-122bfdd298aa",
+      "effects": [
+        "Disenchant"
+      ]
     },
     "7e6fd429-f925-4ff7-9c6e-34c2c9d15d04": {
       "name": "Relic Putrescence",
@@ -133139,6 +133388,16 @@
       ],
       "reviewedAt": "2026-11-28T12:17:37.1977448+00:00"
     },
+    "fc2e441c-bc0b-439f-af71-daba3b033381": {
+      "name": "Seed Spark",
+      "rating": 1,
+      "scryfallId": "33af31cf-d730-4f54-a0be-3229cdccf60c",
+      "effects": [
+        "Tokens",
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-24T11:04:19.623592+00:00"
+    },
     "863d6607-912b-4186-9874-87d5473ec481": {
       "name": "Seed of Hope",
       "rating": 1,
@@ -133443,6 +133702,15 @@
         "Wipe"
       ],
       "reviewedAt": "2026-12-25T02:04:58.6602949+00:00"
+    },
+    "25ec6309-0ccb-4f27-80f1-ec6dcc6461fa": {
+      "name": "Seismic Spike",
+      "rating": 1,
+      "scryfallId": "b9caddbe-1329-4ac2-9071-6fc5059d4dec",
+      "effects": [
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-12-25T01:53:31.2936641+00:00"
     },
     "3513d862-ef0d-4949-b33a-3fa9437cc444": {
       "name": "Seismic Strike",
@@ -134147,6 +134415,16 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-09-08T07:23:25.7323744+00:00"
+    },
+    "6cef0548-6010-4781-8e83-431d014dd1da": {
+      "name": "Serene Offering",
+      "rating": 1,
+      "scryfallId": "6c0b3795-7f30-4c61-b5d8-f238055d6be1",
+      "effects": [
+        "Disenchant",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-09-08T10:53:57.3495738+00:00"
     },
     "b0d639cb-71d4-454f-9dd6-89cd7a59b702": {
       "name": "Serene Sleuth",
@@ -135492,6 +135770,15 @@
       "effects": [
         "Reanimate"
       ]
+    },
+    "84d32e68-72b9-432d-a023-7bc6a26b8ad0": {
+      "name": "Shatter",
+      "rating": 1,
+      "scryfallId": "50dc7fc1-cb6a-4c68-b993-1a25cf16226e",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-09-04T14:20:28.5694944+00:00"
     },
     "c1372f18-9b33-40e8-bfe2-dc4ca3b3ef55": {
       "name": "Shatter Assumptions",
@@ -146874,6 +147161,16 @@
       "effects": [],
       "reviewedAt": "2026-12-06T21:06:41.9556966+00:00"
     },
+    "3f285781-ee03-4a58-a85e-a33f5efffc9d": {
+      "name": "Static Net",
+      "rating": 1,
+      "scryfallId": "5ab5cb30-3ced-4450-a3c4-b519f3762620",
+      "effects": [
+        "RemovePermanent",
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-03T15:32:14.9168505+00:00"
+    },
     "b5b742d2-f19b-47c9-84bd-e85d975900e6": {
       "name": "Static Snare",
       "rating": 1,
@@ -150247,6 +150544,16 @@
       "effects": [
         "Removal"
       ]
+    },
+    "09f75f28-09b9-4a6e-a1b0-671208d274d3": {
+      "name": "Sunder from Within",
+      "rating": 1,
+      "scryfallId": "46783ba7-6e23-43d0-b5aa-9a0ea75cfb67",
+      "effects": [
+        "Disenchant",
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-12-25T02:04:04.6715777+00:00"
     },
     "c01b221f-3993-43ab-8cde-b42fb344e2a7": {
       "name": "Sunderflock",
@@ -154109,6 +154416,15 @@
       "scryfallId": "e3529277-8409-45fe-9f29-64354597e918",
       "effects": [],
       "reviewedAt": "2026-12-15T10:57:01.3410511+00:00"
+    },
+    "6c853b95-3d98-44fd-b05a-02d05d5eb0b8": {
+      "name": "Tel-Jilad Justice",
+      "rating": 1,
+      "scryfallId": "99fefa37-c876-4039-8cc4-4b2138181a1d",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-25T20:10:12.8150575+00:00"
     },
     "1ef49064-eb2a-49ae-917e-3d441ba14bf9": {
       "name": "Tel-Jilad Lifebreather",
@@ -168364,6 +168680,16 @@
       ],
       "reviewedAt": "2026-09-12T10:08:24.9182257+00:00"
     },
+    "586fb987-cd77-420f-978c-2ce140bcdcfb": {
+      "name": "Vault 13: Dweller's Journey",
+      "rating": 1,
+      "scryfallId": "a22ad436-215a-4da1-b12e-1faac474f948",
+      "effects": [
+        "Disenchant",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-10-16T12:51:53.5247738+00:00"
+    },
     "8d83d816-518c-4557-a3c4-0255f772c57a": {
       "name": "Vault 21: House Gambit",
       "rating": 1,
@@ -176057,6 +176383,15 @@
       "effects": [],
       "reviewedAt": "2026-12-06T22:05:38.9032113+00:00"
     },
+    "41d16975-d6c0-4343-bea2-4f360ead9a1c": {
+      "name": "Wild Magic Surge",
+      "rating": 1,
+      "scryfallId": "c4c89d88-9d40-46b6-bee0-6bc2e2ca8ba1",
+      "effects": [
+        "RemovePermanent"
+      ],
+      "reviewedAt": "2026-10-23T11:48:56.9891245+00:00"
+    },
     "29ef65bf-1066-44a5-a2eb-e3670b076647": {
       "name": "Wild Mammoth",
       "rating": 1,
@@ -177090,6 +177425,15 @@
         "Bounce"
       ],
       "reviewedAt": "2026-12-25T02:04:03.6610946+00:00"
+    },
+    "f5cbc4f3-4e73-405f-9daf-e5b7c73fa6ee": {
+      "name": "Wipe Clean",
+      "rating": 1,
+      "scryfallId": "cf7c14c9-cb5a-49f0-be2c-eb3166f02510",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-10T14:46:27.0347082+00:00"
     },
     "c51078d9-a53a-49ae-9658-2bc00cce2b81": {
       "name": "Wire Surgeons",

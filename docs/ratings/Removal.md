@@ -79,6 +79,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | 4 mana con un bonus vero (anche BB) | 3 | Eat to Extinction, Deadly Derision, Lethal Protection |
 | 4 mana che valgono due carte, anche in stregoneria | 3 | Seize the Soul, Consuming Vapors, Sever the Bloodline |
 | 4 mana senza bonus vero, anche se prendono i planeswalker | 1 | Extinguish the Light, Vraska's Contempt, Chastise, Eviscerate |
+| 4 mana, una creatura oppure una terra: istantaneo su qualsiasi creatura 3, stregoneria che non colpisce le nere 2 | 3 / 2 | Wrecking Ball 3; Befoul, Stream of Acid 2 |
 | 4 mana, stregoneria con un Treasure o un Gold | 1 | Grim Bounty, Gild |
 | 4 mana, una creatura con un limite oppure un artefatto o un incantesimo | 1 | Repel the Vile, Shoot Down, Radiant Strike |
 | 5 mana e più: due uccisioni a 4 mana nel 2 contro 2, oppure ogni avversario perde creature e carte in mano | 4 | Curtains' Call, Capital Punishment, Dark Intimations |

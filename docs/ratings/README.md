@@ -124,8 +124,8 @@ Magie che fanno scegliere uno o due modi. Si votano come famiglia: contano i mod
 
 | carte | voto | esempi |
 |---|---|---|
-| Charm e Command di due colori a 2 mana, con modi che servono spesso | 3 | Izzet Charm, Boros Charm, Dimir Charm, Atarka's Command, Dromoka's Command |
-| la stessa, con modi che servono solo in certe situazioni | 2 / 1 | Rakdos Charm 2; Gruul Charm 1 |
+| Charm e Command di due colori a 2 mana, con modi che servono spesso | 3 | Izzet Charm, Boros Charm, Dimir Charm, Rakdos Charm, Atarka's Command, Dromoka's Command |
+| la stessa, con modi che servono solo in certe situazioni | 1 | Gruul Charm |
 | Charm di tre colori | 1 | Esper Charm, Mardu Charm, Crosis's Charm, Brokers Charm |
 | Command di due colori a 3 mana, scegli due modi | 4 | Kolaghan's Command, Prismari Command, Quandrix Command |
 | Command a 4 e 5 mana: valgono due carte, ma costano o hanno un colore pesante | 3 | Cryptic Command, Ojutai's Command, Primal Command, Lorehold Command |
