@@ -1009,6 +1009,15 @@
       ],
       "reviewedAt": "2026-09-04T13:17:06.7912702+00:00"
     },
+    "3e00326d-2bf4-4731-a6cd-1c015f94f553": {
+      "name": "Anchor to the Aether",
+      "rating": 3,
+      "scryfallId": "15058f91-d266-4804-96af-fc050b6c8436",
+      "effects": [
+        "Bounce"
+      ],
+      "reviewedAt": "2026-12-23T13:21:11.3523201+00:00"
+    },
     "7d79fb4e-2ca0-404a-9663-1f5abce6e733": {
       "name": "Ancient Brass Dragon",
       "rating": 3,
@@ -1268,6 +1277,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-10-06T21:09:24.1438028+00:00"
+    },
+    "d08e9784-75f7-4164-ac48-d06160f8c56b": {
+      "name": "Annul",
+      "rating": 3,
+      "scryfallId": "3f8c73ff-be92-41ca-93a7-76f9823adb38",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-12-06T20:48:44.5000644+00:00"
     },
     "402c3afe-7041-41a3-8fcd-64a060c12d4a": {
       "name": "Anoint with Affliction",
@@ -8283,6 +8301,16 @@
       ],
       "reviewedAt": "2026-12-25T02:03:34.9254616+00:00"
     },
+    "fc3353e9-fe24-4ca7-bff8-9da767f2903a": {
+      "name": "Countersculpt",
+      "rating": 3,
+      "scryfallId": "145b928d-a7ff-4fe5-ae4d-bbae7b1d955b",
+      "effects": [
+        "Counter",
+        "Filter"
+      ],
+      "reviewedAt": "2026-12-20T14:30:26.7528586+00:00"
+    },
     "cc187110-1148-4090-bbb8-e205694a39f5": {
       "name": "Counterspell",
       "rating": 5,
@@ -13311,6 +13339,15 @@
         "Bounce"
       ],
       "reviewedAt": "2026-12-25T20:11:47.4870191+00:00"
+    },
+    "6c2cf22e-5dbb-4fa9-8ece-17069e6f1d7f": {
+      "name": "Excommunicate",
+      "rating": 3,
+      "scryfallId": "6fe080bc-e642-4fce-b4ee-bbe25d735673",
+      "effects": [
+        "Bounce"
+      ],
+      "reviewedAt": "2026-12-23T13:14:03.237685+00:00"
     },
     "d32c9439-4c97-412b-83cc-6d9acb48be3c": {
       "name": "Exhibition Tidecaller",
@@ -28824,6 +28861,15 @@
       "effects": [],
       "reviewedAt": "2026-11-28T12:43:32.8503157+00:00"
     },
+    "45aa8bdb-54da-4069-bd6c-c63396154464": {
+      "name": "Overwhelming Denial",
+      "rating": 3,
+      "scryfallId": "33ff1000-1a4e-43f6-aa02-1dbe9fac6901",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-12-24T11:21:36.4988202+00:00"
+    },
     "bb4507c1-1e5d-48b5-8fc0-1d26bd1c9e72": {
       "name": "Overwhelming Remorse",
       "rating": 3,
@@ -29963,6 +30009,16 @@
         "Buff"
       ],
       "reviewedAt": "2026-11-10T18:12:44.2766391+00:00"
+    },
+    "3673219d-d2b5-43ad-b0c8-58b583491158": {
+      "name": "Plasm Capture",
+      "rating": 3,
+      "scryfallId": "0ffe8485-d5fb-47cc-af53-6e0fd062b7a2",
+      "effects": [
+        "Counter",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-25T20:31:06.1282453+00:00"
     },
     "ac5258c1-5b46-4892-a445-bfd56875f039": {
       "name": "Plasma Bolt",
@@ -33603,6 +33659,16 @@
         "Burn"
       ],
       "reviewedAt": "2026-11-15T20:40:21.0807477+00:00"
+    },
+    "ebc1d343-26f1-4d85-ac3a-610da24c990e": {
+      "name": "Roil Spout",
+      "rating": 3,
+      "scryfallId": "ee9fdecc-ba16-4aa2-9c20-7c2942ec143e",
+      "effects": [
+        "Tokens",
+        "Bounce"
+      ],
+      "reviewedAt": "2026-12-23T13:10:04.2601434+00:00"
     },
     "65d63518-3261-40b5-87b8-19c152b29ee3": {
       "name": "Roiling Regrowth",
@@ -41095,6 +41161,15 @@
       ],
       "reviewedAt": "2026-09-10T15:35:04.3360782+00:00"
     },
+    "1d7a4e9c-b3c9-421e-b5f4-82d51d7d5125": {
+      "name": "Temporal Spring",
+      "rating": 3,
+      "scryfallId": "b584dfd1-a56c-406e-8504-47ea136dc102",
+      "effects": [
+        "Bounce"
+      ],
+      "reviewedAt": "2026-12-15T11:50:19.2573203+00:00"
+    },
     "2fdc0d17-b683-4263-949e-4f74ec76badf": {
       "name": "Temur Battle Rage",
       "rating": 3,
@@ -42361,6 +42436,15 @@
         "Burn"
       ],
       "reviewedAt": "2026-10-09T12:26:07.1740895+00:00"
+    },
+    "2550c2ae-834d-46e7-9ab4-d7bf7bfa6a78": {
+      "name": "This Town Ain't Big Enough",
+      "rating": 3,
+      "scryfallId": "bb206e27-da4d-4abe-9d8c-6d18c5f2f52a",
+      "effects": [
+        "Bounce"
+      ],
+      "reviewedAt": "2026-09-23T21:45:12.5864642+00:00"
     },
     "44c2fefb-5de3-4406-955a-3fabc46357d0": {
       "name": "Thor, Asgard's Avenger",
