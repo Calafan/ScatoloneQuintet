@@ -211,6 +211,15 @@
       "effects": [],
       "reviewedAt": "2026-11-12T14:10:20.723268+00:00"
     },
+    "0eec9984-cd11-4a52-9234-469c6a5fb9aa": {
+      "name": "Abandoned Campground",
+      "rating": 1,
+      "scryfallId": "ee0565f5-ebdb-43f9-bbb4-0485b1968937",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-23T10:26:38.6243979+00:00"
+    },
     "5a70ccfa-d12d-4e62-a1a4-f05cda2fd442": {
       "name": "Abandoned Outpost",
       "rating": 1,
@@ -1452,6 +1461,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-18T16:49:05.9929365+00:00"
+    },
+    "0c97aea7-c997-45b4-a044-84fb5c07a021": {
+      "name": "Aerie Auxiliary",
+      "rating": 1,
+      "scryfallId": "5e4c134b-a416-467e-a158-def84c92c6af",
+      "effects": [
+        "Buff"
+      ],
+      "reviewedAt": "2026-12-29T09:13:13.4329263+00:00"
     },
     "70cdd24a-8dc5-47b5-8729-9ebf486f4821": {
       "name": "Aerie Ouphes",
@@ -9382,6 +9400,15 @@
         "Pacify"
       ]
     },
+    "27e04c41-f42c-4d60-8a71-ec2d7c326f64": {
+      "name": "Azorius Cluestone",
+      "rating": 1,
+      "scryfallId": "09eeb301-bc28-4515-ad69-0b1b5164a5bc",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-29T09:22:03.2233844+00:00"
+    },
     "ad1712d8-809f-410c-8b91-ffe6fb8a69a1": {
       "name": "Azorius Guildgate",
       "rating": 1,
@@ -10255,6 +10282,15 @@
         "Bounce"
       ]
     },
+    "567b676b-54f3-44c7-8654-4d2b0262ea12": {
+      "name": "Banishment Decree",
+      "rating": 1,
+      "scryfallId": "2c5f605c-9d16-493e-bc44-0e15bdf8c0bf",
+      "effects": [
+        "Bounce"
+      ],
+      "reviewedAt": "2026-12-23T13:16:50.2478698+00:00"
+    },
     "10a66403-606d-4814-9583-50cdcd6976e0": {
       "name": "Bankrupt in Blood",
       "rating": 1,
@@ -10983,6 +11019,13 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-12-10T13:22:27.1871148+00:00"
+    },
+    "e7aeabd9-a72c-47ee-b275-b025d7142766": {
+      "name": "Bashful Beastie",
+      "rating": 1,
+      "scryfallId": "c20fa7ee-a4c2-4eb0-9467-195f3b894fa0",
+      "effects": [],
+      "reviewedAt": "2026-12-29T09:26:17.3912877+00:00"
     },
     "547ab16c-b8d1-4357-9219-7cabde80f5ba": {
       "name": "Basic Conjuration",
@@ -13743,6 +13786,15 @@
       ],
       "reviewedAt": "2026-09-24T21:29:06.6753077+00:00"
     },
+    "47b6d2ae-d3d7-41eb-9172-2076eb8d028d": {
+      "name": "Bleeding Woods",
+      "rating": 1,
+      "scryfallId": "cb224874-aff5-461f-82ee-89b06663231a",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-25T09:31:45.1411261+00:00"
+    },
     "04e3d36f-5dec-422c-a371-15e135fdface": {
       "name": "Blessed Defiance",
       "rating": 1,
@@ -16119,6 +16171,13 @@
       ],
       "reviewedAt": "2026-09-04T15:09:11.2855471+00:00"
     },
+    "ce77fff1-32f8-4a55-9124-b1dafe95840d": {
+      "name": "Bookwurm",
+      "rating": 1,
+      "scryfallId": "57d230fc-d382-40b4-bdbd-5fe880fa16bf",
+      "effects": [],
+      "reviewedAt": "2026-12-29T09:26:58.1906388+00:00"
+    },
     "b0fdf2e0-3025-4919-a9dc-d33100e487fd": {
       "name": "Boom Box",
       "rating": 1,
@@ -16379,6 +16438,15 @@
         "Pacify"
       ],
       "reviewedAt": "2026-12-27T17:09:28.5227456+00:00"
+    },
+    "f6c3b420-9aca-4fab-b7bb-1814bd2d93f6": {
+      "name": "Boros Cluestone",
+      "rating": 1,
+      "scryfallId": "87252577-3e7b-4ea2-b0ac-3ba3f0eaac40",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:40:51.7314481+00:00"
     },
     "73c423b7-cab8-4e69-8070-9edbf96a6c2c": {
       "name": "Boros Guildgate",
@@ -18685,6 +18753,16 @@
         "Pacify"
       ]
     },
+    "dd39cccb-095c-4ef4-8423-f4d328849295": {
+      "name": "Burdened Aerialist",
+      "rating": 1,
+      "scryfallId": "8387bc7c-2e0a-4ff2-9882-e5e7c92c8463",
+      "effects": [
+        "ManaFixing",
+        "DeathAffinity"
+      ],
+      "reviewedAt": "2026-12-29T09:24:52.0976828+00:00"
+    },
     "8a5e17a0-6f3c-49ed-b328-ed90a46ed6c5": {
       "name": "Burdened Stoneback",
       "rating": 1,
@@ -19053,6 +19131,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-12-17T15:43:24.5548601+00:00"
+    },
+    "d5e67016-1740-42f8-8be2-9eb9d4adb142": {
+      "name": "Bury in Books",
+      "rating": 1,
+      "scryfallId": "ac2a2cf5-80cf-4c06-8b04-bc04a5460de5",
+      "effects": [
+        "Bounce"
+      ],
+      "reviewedAt": "2026-12-29T09:24:24.5093717+00:00"
     },
     "21067a25-f749-4b79-bc6d-820a91af2834": {
       "name": "Bushmaster, Coiled Henchman",
@@ -26320,6 +26407,15 @@
       ],
       "reviewedAt": "2026-10-20T18:32:43.0620439+00:00"
     },
+    "076cf4f1-b3d4-4175-b976-938ad851cc0e": {
+      "name": "Coliseum Behemoth",
+      "rating": 1,
+      "scryfallId": "900206f1-7dd6-4db9-a430-73e560fd196b",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-29T09:13:03.81051+00:00"
+    },
     "9fea3f42-643f-43c8-a9a9-4516dd72af5b": {
       "name": "Collapsing Borders",
       "rating": 1,
@@ -26553,6 +26649,15 @@
       "scryfallId": "7642bfc5-ace8-419e-b57b-2b881bfe023e",
       "effects": [],
       "reviewedAt": "2026-12-06T19:54:45.0469805+00:00"
+    },
+    "05c5ee65-651b-4bfb-b57f-305026507135": {
+      "name": "Colossification",
+      "rating": 1,
+      "scryfallId": "7b6e6f2a-5015-44c6-aa8d-85188494d1a6",
+      "effects": [
+        "Buff"
+      ],
+      "reviewedAt": "2026-12-29T09:30:18.3447375+00:00"
     },
     "a322ad80-e64b-4e9a-b542-3a036dc14d28": {
       "name": "Colossodon Yearling",
@@ -29973,6 +30078,15 @@
         "GraveyardHate"
       ],
       "reviewedAt": "2026-11-13T14:13:06.9243697+00:00"
+    },
+    "b26cfeb0-7bbe-4d93-8eed-e832f175a80c": {
+      "name": "Crossroads Village",
+      "rating": 1,
+      "scryfallId": "64db46d4-f91f-49cc-971c-b8e19f0c4ea9",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T19:49:25.3641906+00:00"
     },
     "ab5f8b8c-e3f7-4265-bbc6-814bbfd4693a": {
       "name": "Crossroads Watcher",
@@ -35733,6 +35847,15 @@
       ],
       "reviewedAt": "2026-12-17T10:25:22.228567+00:00"
     },
+    "77fa18fa-5dba-4e4c-9b24-9bfa9b68779f": {
+      "name": "Despoil",
+      "rating": 1,
+      "scryfallId": "06bb6ff7-2cd6-430e-a618-0b83d9c1d044",
+      "effects": [
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-12-10T11:34:51.5391097+00:00"
+    },
     "a68ac1ba-f51e-446c-abf0-7a2bd4d65a8c": {
       "name": "Despondency",
       "rating": 1,
@@ -35835,6 +35958,15 @@
         "Bounce"
       ],
       "reviewedAt": "2026-09-12T09:42:22.670556+00:00"
+    },
+    "dae81b1b-28dd-4f7f-9bcb-65e72eaa37e2": {
+      "name": "Desynchronize",
+      "rating": 1,
+      "scryfallId": "46e101e5-2b20-48dd-aac4-15a3c32a7441",
+      "effects": [
+        "Bounce"
+      ],
+      "reviewedAt": "2026-10-23T10:05:42.2209427+00:00"
     },
     "d59488b5-1118-4276-b862-11e860c7c32a": {
       "name": "Detained by Legionnaires",
@@ -36124,6 +36256,15 @@
       "effects": [],
       "reviewedAt": "2026-12-15T14:40:51.6519175+00:00"
     },
+    "83647f5b-2b0f-4f9d-83c5-75c52460f35b": {
+      "name": "Devout Witness",
+      "rating": 1,
+      "scryfallId": "48ca7aeb-09db-4409-9ba2-c5c5500ad72f",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-29T09:31:21.6469301+00:00"
+    },
     "07634620-a83a-4ca0-8a60-2a21368a2661": {
       "name": "Dewdrop Cure",
       "rating": 1,
@@ -36392,6 +36533,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-10T16:36:01.5810851+00:00"
+    },
+    "62f834c7-4765-4b6f-812c-7ce14e13ea0d": {
+      "name": "Dimir Cluestone",
+      "rating": 1,
+      "scryfallId": "0d8ac24f-3309-453a-b2d6-6363df9a1ddd",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:40:41.789596+00:00"
     },
     "52d14717-0cbc-4d7e-b546-54ea91580338": {
       "name": "Dimir Guildgate",
@@ -37591,6 +37741,16 @@
         "Tokens"
       ],
       "reviewedAt": "2026-12-18T16:25:44.2730784+00:00"
+    },
+    "abf4dcd8-5176-4f4a-b7c1-5ce24ff181bf": {
+      "name": "Diviner of Mist",
+      "rating": 1,
+      "scryfallId": "c2880977-4e68-4f04-9218-e6ade72238f6",
+      "effects": [
+        "CardAdvantage",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-12-29T09:22:16.1110164+00:00"
     },
     "e7b78acd-5288-4528-97a8-a5b43de90bf5": {
       "name": "Diviner of Victory // Unwind History",
@@ -45793,6 +45953,15 @@
       ],
       "reviewedAt": "2026-10-09T09:13:07.5165689+00:00"
     },
+    "6ccca5c2-66c3-495a-8d9e-1a9805569e52": {
+      "name": "Etched Cornfield",
+      "rating": 1,
+      "scryfallId": "f8900b89-0e10-4602-bba2-da8d60ea5885",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-23T21:51:21.0137346+00:00"
+    },
     "e2bc064e-4739-4eb1-ba44-1fd92b2829d7": {
       "name": "Etched Familiar",
       "rating": 1,
@@ -45903,6 +46072,15 @@
         "Tutor"
       ],
       "reviewedAt": "2026-10-20T19:22:19.7817446+00:00"
+    },
+    "a3f3a5b5-b931-4961-828c-501a33e5a0a0": {
+      "name": "Ethereal Forager",
+      "rating": 1,
+      "scryfallId": "97543d69-547e-41f8-9a4f-908e5eb0ee4a",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-12-29T09:24:46.0723655+00:00"
     },
     "0e24c0d2-2333-425c-952e-9a13e6519cd3": {
       "name": "Ethereal Guidance",
@@ -49873,6 +50051,16 @@
       ],
       "reviewedAt": "2026-12-09T21:47:55.9244356+00:00"
     },
+    "a32e08fa-bea4-4ba9-a126-9bf0a91f67e2": {
+      "name": "Fields of Strife",
+      "rating": 1,
+      "scryfallId": "3dc7a4c3-c356-4fba-bea0-e8788da3eb57",
+      "effects": [
+        "Filter",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-09T20:10:26.2508082+00:00"
+    },
     "060c7999-ab81-4e37-af65-7cd219b693c8": {
       "name": "Fiend Binder",
       "rating": 1,
@@ -50436,6 +50624,13 @@
         "Buff"
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
+    },
+    "f2000fb8-39c6-4ad6-a020-5245faaa1eba": {
+      "name": "Fire Nation Palace",
+      "rating": 1,
+      "scryfallId": "c91ac3f2-9fcd-4b41-a168-ae7f70b67d3c",
+      "effects": [],
+      "reviewedAt": "2026-12-29T09:25:15.0462451+00:00"
     },
     "b37e9bc5-6a2c-4f08-b856-3f8d0d16defb": {
       "name": "Fire Nation Raider",
@@ -52966,6 +53161,15 @@
       "effects": [],
       "reviewedAt": "2026-12-13T11:54:09.3411472+00:00"
     },
+    "469bdca3-d373-4420-9266-921b6605f327": {
+      "name": "Force Void",
+      "rating": 1,
+      "scryfallId": "226555ba-22af-45f1-a3f4-d265f8685dd5",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-09-05T08:08:40.3686207+00:00"
+    },
     "e3c4c27d-f263-4c69-a4fe-2928136ff68b": {
       "name": "Force of Nature",
       "rating": 1,
@@ -53523,6 +53727,16 @@
       ],
       "reviewedAt": "2026-12-20T10:51:24.7705532+00:00"
     },
+    "349ea6c7-6b3e-417f-b082-b712e2b1635b": {
+      "name": "Forum of Amity",
+      "rating": 1,
+      "scryfallId": "1de6c6cc-0c55-4997-8623-d7f796bd9ab8",
+      "effects": [
+        "Filter",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-09T21:37:21.7305875+00:00"
+    },
     "97b97728-bfe6-483a-a323-c758f41ff9dc": {
       "name": "Fossil Find",
       "rating": 1,
@@ -53613,6 +53827,15 @@
       "scryfallId": "71d00175-5e5e-40dd-a71b-5ba56d763134",
       "effects": [],
       "reviewedAt": "2026-11-10T18:26:02.1242672+00:00"
+    },
+    "fbf27d1b-2b2a-49f3-abcd-20a6c79c44ee": {
+      "name": "Foul-Tongue Invocation",
+      "rating": 1,
+      "scryfallId": "ac6d021a-7bb8-4173-9a2f-e4a1d21fda8e",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-12-26T21:41:01.7122817+00:00"
     },
     "a4dc1fea-427c-424c-99c8-af2e6d3ad2a9": {
       "name": "Foul-Tongue Shriek",
@@ -54202,6 +54425,16 @@
       "scryfallId": "d79129e7-6cc4-4060-8b76-3afbd2e0d456",
       "effects": [],
       "reviewedAt": "2026-12-10T11:52:01.7803914+00:00"
+    },
+    "13ca3ede-a4c8-463d-b160-99b4071034b0": {
+      "name": "Frightful Delusion",
+      "rating": 1,
+      "scryfallId": "38c9ba98-90b4-4c28-9eef-a4fe0913b921",
+      "effects": [
+        "Counter",
+        "Discard"
+      ],
+      "reviewedAt": "2026-12-25T20:11:10.326018+00:00"
     },
     "10e3e284-943a-45aa-accb-bb7d2a420098": {
       "name": "Frightshroud Courier",
@@ -55681,6 +55914,16 @@
       ],
       "reviewedAt": "2026-09-29T14:19:11.5958934+00:00"
     },
+    "f48f2a9b-4ba5-4984-8180-3950889bba65": {
+      "name": "Gandalf, Goblins' Bane // Flameshape",
+      "rating": 1,
+      "scryfallId": "9b0d29a1-7da9-4fb3-8536-8ff8d8acae0b",
+      "effects": [
+        "Filter",
+        "Burn"
+      ],
+      "reviewedAt": "2026-12-29T09:26:51.0136664+00:00"
+    },
     "11e30c21-41a8-4f2f-b37a-db10656b7cad": {
       "name": "Gandalf, Party Guest",
       "rating": 1,
@@ -56741,6 +56984,16 @@
         "Buff"
       ],
       "reviewedAt": "2026-12-13T11:43:38.3225065+00:00"
+    },
+    "01591d42-4ef8-471d-beda-d31186bba6a6": {
+      "name": "Gerrard's Hourglass Pendant",
+      "rating": 1,
+      "scryfallId": "580ca958-4df7-4f42-b497-d412d286bd4e",
+      "effects": [
+        "Protection",
+        "DeathAffinity"
+      ],
+      "reviewedAt": "2026-12-29T09:18:35.0500446+00:00"
     },
     "595cbe23-4969-4fc2-8386-e5f3e6adfd5f": {
       "name": "Gerrard's Irregulars",
@@ -57917,6 +58170,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-03T15:21:04.5878459+00:00"
+    },
+    "27e83bae-0ffe-4cc7-a6c0-cbca25f2ba4e": {
+      "name": "Gilraen, Dúnedain Protector",
+      "rating": 1,
+      "scryfallId": "07efe592-5851-4577-b73f-0bb232feb68b",
+      "effects": [
+        "Protection"
+      ],
+      "reviewedAt": "2026-12-29T09:13:54.2652566+00:00"
     },
     "63e86054-5e9c-48fe-92a1-b71aeb6ee57f": {
       "name": "Gilt-Blade Prowler",
@@ -60704,6 +60966,15 @@
       ],
       "reviewedAt": "2026-12-10T10:22:49.6992818+00:00"
     },
+    "e917ad3d-df8e-442b-918c-3aa7a10f3cc4": {
+      "name": "Golgari Cluestone",
+      "rating": 1,
+      "scryfallId": "ff77e1ee-7fa3-4370-a0c9-ec008b63302f",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:40:41.0278366+00:00"
+    },
     "fa2da325-6859-45bb-b185-35526b01bcc1": {
       "name": "Golgari Guildgate",
       "rating": 1,
@@ -63075,6 +63346,15 @@
         "Wipe"
       ],
       "reviewedAt": "2026-12-27T16:09:30.1581581+00:00"
+    },
+    "80911151-1e72-4d10-b00a-9fcff2dd131a": {
+      "name": "Gruul Cluestone",
+      "rating": 1,
+      "scryfallId": "bc47d1fe-8ab2-42f6-bcab-4bc2084ceba7",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:41:09.4970258+00:00"
     },
     "d38476e9-2e47-4c0c-8129-483c0bd09ec0": {
       "name": "Gruul Guildgate",
@@ -65878,6 +66158,15 @@
         "Burn"
       ],
       "reviewedAt": "2026-12-06T20:58:05.9663534+00:00"
+    },
+    "329f6434-8f1b-4a10-8feb-2a9dc5f2712b": {
+      "name": "Heated Argument",
+      "rating": 1,
+      "scryfallId": "0038d212-3d95-4f98-8c2e-7b2404d0ced7",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-12-29T09:17:21.2412822+00:00"
     },
     "03d3fee8-f7de-4152-8c18-6d279cc6c125": {
       "name": "Heaven // Earth",
@@ -69473,6 +69762,16 @@
       ],
       "reviewedAt": "2026-11-12T07:39:36.7430901+00:00"
     },
+    "057e1cfc-d528-49e1-a386-9fb1edc1d135": {
+      "name": "Hunting Cheetah",
+      "rating": 1,
+      "scryfallId": "56a63628-17e6-4845-96b4-c82c3e7e8fb5",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-29T09:11:53.8108495+00:00"
+    },
     "d5978943-52fc-4b57-9c1c-d802ade1b014": {
       "name": "Hunting Drake",
       "rating": 1,
@@ -69506,6 +69805,15 @@
       "scryfallId": "926cefa1-3c5c-4bd6-859b-de620a3ee777",
       "effects": [],
       "reviewedAt": "2026-12-10T11:13:37.8074572+00:00"
+    },
+    "d3e1848a-c236-4352-a7be-b0b4699af968": {
+      "name": "Hunting Pack",
+      "rating": 1,
+      "scryfallId": "8b0f5d29-5342-4591-bdc9-c2bc9289ed41",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-12-29T09:13:06.16377+00:00"
     },
     "bca33fb6-cd37-4259-8c0b-7a4675754a00": {
       "name": "Hunting Velociraptor",
@@ -71119,6 +71427,15 @@
       ],
       "reviewedAt": "2026-12-20T09:31:17.9696795+00:00"
     },
+    "fa7c8092-94da-4147-aa90-0a951d2a8be8": {
+      "name": "Impossible Inferno",
+      "rating": 1,
+      "scryfallId": "a35248f9-9a4e-4758-a4c1-0e0c83e3fd75",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-23T13:04:21.6139335+00:00"
+    },
     "9be1d4b1-064d-4051-aafc-ca48def28e3b": {
       "name": "Impossible Man",
       "rating": 1,
@@ -72583,6 +72900,15 @@
       ],
       "reviewedAt": "2026-12-20T10:58:47.994442+00:00"
     },
+    "5f1386d5-b802-46b2-9803-275621ebda80": {
+      "name": "Inspired Idea",
+      "rating": 1,
+      "scryfallId": "2fe4ee8e-579d-4bfa-8c19-bfdb1c0b7177",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-12-29T09:28:43.4664741+00:00"
+    },
     "126679aa-f150-4949-8566-12d223af3960": {
       "name": "Inspired Inventor",
       "rating": 1,
@@ -73633,6 +73959,13 @@
       ],
       "reviewedAt": "2026-10-10T19:21:02.1353277+00:00"
     },
+    "28fa9211-96bb-4fef-81bf-8f58114a8df7": {
+      "name": "Iridescent Angel",
+      "rating": 1,
+      "scryfallId": "f3bce4f8-3a3f-4ec2-9b37-10bb12713afc",
+      "effects": [],
+      "reviewedAt": "2026-12-29T09:10:42.8606067+00:00"
+    },
     "5e1fd76b-46c8-41b5-87b3-e078f7a47535": {
       "name": "Iridescent Blademaster",
       "rating": 1,
@@ -74398,6 +74731,15 @@
       "effects": [
         "Regrowth"
       ]
+    },
+    "3c76bb90-92fb-428b-8e94-def4cf4b6f2d": {
+      "name": "Izzet Cluestone",
+      "rating": 1,
+      "scryfallId": "8cf63def-e2cc-48c7-8409-c08a36eddf93",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:41:29.3698549+00:00"
     },
     "6a618c4a-e604-4dce-a078-755fd35ac5d9": {
       "name": "Izzet Generatorium",
@@ -76486,6 +76828,15 @@
         "Sacrifice"
       ],
       "reviewedAt": "2026-10-10T19:49:41.7140573+00:00"
+    },
+    "efd73b8a-1caa-4fc8-855a-cad33ea54097": {
+      "name": "Juntu Stakes",
+      "rating": 1,
+      "scryfallId": "3ab7cf53-f62d-47e1-af70-ab12be0d22e2",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-29T09:21:45.2591882+00:00"
     },
     "afda663e-c5f7-4182-86f7-d95d71793717": {
       "name": "Junún Efreet",
@@ -81322,6 +81673,15 @@
       "effects": [],
       "reviewedAt": "2026-12-09T20:37:08.7584678+00:00"
     },
+    "c56cd2ec-5907-4282-9162-d93b7dfd63b5": {
+      "name": "Lakeside Shack",
+      "rating": 1,
+      "scryfallId": "a9367acd-393a-4966-ba60-af2ecd4e7596",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-12T10:32:57.175017+00:00"
+    },
     "84c7d60a-7a7a-4344-8db5-d658792e3ac4": {
       "name": "Lambholt Harrier",
       "rating": 1,
@@ -83499,6 +83859,15 @@
       ],
       "reviewedAt": "2026-11-14T19:44:45.8054893+00:00"
     },
+    "932177b8-70f8-4908-a48f-fe03204daddc": {
+      "name": "Light of Judgment",
+      "rating": 1,
+      "scryfallId": "98bb716d-ca66-445f-9cb3-0fc656c8ebff",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-09-11T10:20:34.6871694+00:00"
+    },
     "64c54c9f-0550-41e2-a44a-5892a199f670": {
       "name": "Light of Promise",
       "rating": 1,
@@ -85413,6 +85782,16 @@
       ],
       "reviewedAt": "2026-11-05T10:34:01.4053294+00:00"
     },
+    "1251691e-3c4c-4e45-9f59-f156852f2268": {
+      "name": "Lossarnach Captain",
+      "rating": 1,
+      "scryfallId": "08b78cd2-7c52-4dcd-b063-1ac5e96420d4",
+      "effects": [
+        "Tokens",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-29T09:28:28.0134971+00:00"
+    },
     "9adf1568-248a-4a41-807e-2d7bc6f4f84d": {
       "name": "Lost Auramancers",
       "rating": 1,
@@ -85420,6 +85799,15 @@
       "effects": [
         "Tutor"
       ]
+    },
+    "3bc47eae-cf6f-4b5e-96e1-94a4f307f474": {
+      "name": "Lost Days",
+      "rating": 1,
+      "scryfallId": "db8e88e3-0931-403f-90e7-3c22c0b61dac",
+      "effects": [
+        "Bounce"
+      ],
+      "reviewedAt": "2026-09-11T13:29:28.4266237+00:00"
     },
     "0efbf29c-09a0-4472-83ad-8d692c0232a5": {
       "name": "Lost Isle Calling",
@@ -87252,6 +87640,15 @@
       "effects": [],
       "reviewedAt": "2026-09-08T12:41:57.5276887+00:00"
     },
+    "82bdf9cb-61fe-4eaf-8762-c32002403d96": {
+      "name": "Magnificent End",
+      "rating": 1,
+      "scryfallId": "430c8916-1167-400b-9cad-d301f59d5e5d",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-12-29T09:22:32.256466+00:00"
+    },
     "421c661a-24d9-4797-b538-2a4243825628": {
       "name": "Magnify",
       "rating": 1,
@@ -87760,6 +88157,15 @@
         "Steal"
       ],
       "reviewedAt": "2026-12-24T11:29:18.2667528+00:00"
+    },
+    "aee2cd1b-9bf9-4b91-83a4-2f1dbc82dcf4": {
+      "name": "Malevolent Witchkite",
+      "rating": 1,
+      "scryfallId": "d6cb3c6d-560d-40ca-b5c0-27322863cead",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-12-29T09:25:41.8552611+00:00"
     },
     "52e1546a-63eb-48d7-acc4-81b912aabc90": {
       "name": "Malfegor",
@@ -90124,6 +90530,15 @@
       "effects": [],
       "reviewedAt": "2026-09-08T08:32:27.0444166+00:00"
     },
+    "1c0940d6-9f0d-4d84-ab28-ff6595254675": {
+      "name": "Melt Terrain",
+      "rating": 1,
+      "scryfallId": "1d94a1d1-6d24-46e1-9568-42e1a810ad31",
+      "effects": [
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-12-29T09:25:45.7894788+00:00"
+    },
     "8fd85a54-f0c7-4e9f-a4b4-b9b513b98d95": {
       "name": "Meltdown",
       "rating": 1,
@@ -90795,6 +91210,13 @@
       "scryfallId": "d5b4e77f-012f-47f4-8b44-930148250b1d",
       "effects": [],
       "reviewedAt": "2026-12-17T13:31:17.1859522+00:00"
+    },
+    "699fa8e6-84f5-4010-a8fe-7b2e4f280ef9": {
+      "name": "Merry Bards",
+      "rating": 1,
+      "scryfallId": "b0058b9b-e919-45eb-9da0-690f62aa252e",
+      "effects": [],
+      "reviewedAt": "2026-12-29T09:26:37.8550727+00:00"
     },
     "4dce1f49-ddad-4748-893a-e10d831ee7d7": {
       "name": "Merry, Esquire of Rohan",
@@ -91955,6 +92377,15 @@
       ],
       "reviewedAt": "2026-12-09T21:28:33.0445804+00:00"
     },
+    "a806f4ee-f48a-46c3-8772-5aaabebe4c7e": {
+      "name": "Mindslaver",
+      "rating": 1,
+      "scryfallId": "98fb1eaa-2871-491a-a4f5-3e358778ba40",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-12-29T09:14:51.0558603+00:00"
+    },
     "76c229d2-4bdd-4520-97dd-afb40f8c65ec": {
       "name": "Mindslicer",
       "rating": 1,
@@ -92133,6 +92564,15 @@
       ],
       "reviewedAt": "2026-11-05T14:53:05.8034486+00:00"
     },
+    "670cf656-5c72-4d28-b5e6-dc77781dc001": {
+      "name": "Minion Missile",
+      "rating": 1,
+      "scryfallId": "cc8567c6-f409-44d4-a19c-480c6e4abe56",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-12-29T09:21:39.3763076+00:00"
+    },
     "8af3b981-6eda-46b0-a7b8-226bc719d137": {
       "name": "Minion of Leshrac",
       "rating": 1,
@@ -92303,6 +92743,15 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-09-04T14:54:44.7852354+00:00"
+    },
+    "e103f422-85c0-43f8-8a2f-8b7863e503fa": {
+      "name": "Mirage Mesa",
+      "rating": 1,
+      "scryfallId": "c3d2e816-c06d-4c5d-98fe-c350d8cfab27",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-29T09:15:24.9603747+00:00"
     },
     "2b0c08fb-7c46-484a-a446-b26a94db7172": {
       "name": "Mirage Mockery",
@@ -95744,6 +96193,15 @@
         "Bounce"
       ]
     },
+    "c2cdefeb-3176-4faf-be54-a62d31f777a5": {
+      "name": "Murky Sewer",
+      "rating": 1,
+      "scryfallId": "6098d8be-4e3f-455d-8799-91435bf45a1c",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-23T10:50:52.2381504+00:00"
+    },
     "84e7be36-b8cd-4111-a91b-3628f421d5d5": {
       "name": "Murmuration",
       "rating": 1,
@@ -96228,6 +96686,13 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-08T07:13:20.6167989+00:00"
+    },
+    "937d663d-c9a7-4312-a4cc-fcb54faa92bc": {
+      "name": "Mystic Crusader",
+      "rating": 1,
+      "scryfallId": "27ce1baf-8a89-4884-b0f7-19311bfc8c4c",
+      "effects": [],
+      "reviewedAt": "2026-12-29T09:24:57.8932437+00:00"
     },
     "06eb8b90-aad8-41c1-bbc5-85ded2fe76bc": {
       "name": "Mystic Decree",
@@ -97809,6 +98274,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-12-17T14:59:57.8247186+00:00"
+    },
+    "c8c632ab-14ec-44e1-ac00-81d48336320d": {
+      "name": "Neglected Manor",
+      "rating": 1,
+      "scryfallId": "11cf1531-8a3c-4e28-a114-d3a342b33bb6",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-23T13:38:39.2627756+00:00"
     },
     "092847a7-a238-4acf-9dcd-be6f3e6a6b93": {
       "name": "Neheb, the Worthy",
@@ -100517,6 +100991,15 @@
       ],
       "reviewedAt": "2026-12-20T10:19:59.0060846+00:00"
     },
+    "2fd61c9f-44d2-48d7-a271-8e4208407cca": {
+      "name": "Oblivion Stone",
+      "rating": 1,
+      "scryfallId": "ddba1566-2778-4636-b4d3-9095fb2d83c8",
+      "effects": [
+        "Wipe"
+      ],
+      "reviewedAt": "2026-12-29T09:28:51.3506729+00:00"
+    },
     "ad3564f5-11f7-456b-8881-4db00a18a2ed": {
       "name": "Oblivion Strike",
       "rating": 1,
@@ -101329,6 +101812,16 @@
       "scryfallId": "7ecd8b6f-b9aa-466a-909c-3209beef8244",
       "effects": [],
       "reviewedAt": "2026-09-12T09:21:41.8558926+00:00"
+    },
+    "676141c3-a433-4aba-86fb-729628f96dfa": {
+      "name": "Ominous Asylum",
+      "rating": 1,
+      "scryfallId": "4329f94a-9110-4f07-b4a6-f1ccae97ccc9",
+      "effects": [
+        "Filter",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T21:22:46.5969609+00:00"
     },
     "d002391f-1dad-4966-ac36-56cc3ec015b2": {
       "name": "Ominous Cemetery",
@@ -102716,6 +103209,15 @@
       ],
       "reviewedAt": "2026-11-28T13:28:25.2932673+00:00"
     },
+    "09650a76-05c4-40a0-b861-d146b3ba87d6": {
+      "name": "Orzhov Cluestone",
+      "rating": 1,
+      "scryfallId": "4823f904-1c41-42cf-aef7-db0dcf82b10b",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-29T09:25:25.4903315+00:00"
+    },
     "f60b879e-82b4-442d-a544-2349429fe4c9": {
       "name": "Orzhov Enforcer",
       "rating": 1,
@@ -103918,6 +104420,16 @@
       "effects": [],
       "reviewedAt": "2026-10-16T12:48:27.4176494+00:00"
     },
+    "638ff242-63d5-457d-a7a6-40ad51052e2e": {
+      "name": "Paradox Gardens",
+      "rating": 1,
+      "scryfallId": "dbc3447e-1329-4ea1-b4ca-b321b0ffec8f",
+      "effects": [
+        "Filter",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-09T21:36:20.5138602+00:00"
+    },
     "511951ed-fbff-4e44-9429-27f237496672": {
       "name": "Paradox Shaper // Omit Variables",
       "rating": 1,
@@ -104765,6 +105277,15 @@
       "scryfallId": "bcc9d1e0-c8f4-4bac-90d4-8167f7a1515a",
       "effects": [],
       "reviewedAt": "2026-12-10T11:15:57.6378879+00:00"
+    },
+    "d55f7e20-11c6-44e2-8a21-dca67d3dbc68": {
+      "name": "Peculiar Lighthouse",
+      "rating": 1,
+      "scryfallId": "3a6e40c0-e70e-4353-a920-9851cfac71dd",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-12T09:25:27.6108558+00:00"
     },
     "22196948-9f30-4fcd-b43b-c7f81a0f4f36": {
       "name": "Pedal to the Metal",
@@ -107623,6 +108144,15 @@
       "scryfallId": "3de4bf10-a502-4748-9118-5459684542a7",
       "effects": [],
       "reviewedAt": "2026-10-16T14:58:16.2832894+00:00"
+    },
+    "a47ae84f-dcbc-4a60-9266-c1a02f92e7f8": {
+      "name": "Poison the Well",
+      "rating": 1,
+      "scryfallId": "cb86eeec-d50f-4823-86bd-35437926a6e4",
+      "effects": [
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-12-25T11:24:17.1042874+00:00"
     },
     "60a3345c-3234-4f4b-baab-df12dad6b44b": {
       "name": "Poison-Blade Mentor",
@@ -112016,6 +112546,16 @@
       ],
       "reviewedAt": "2026-12-23T13:20:25.1046553+00:00"
     },
+    "8f5ef838-839a-4eb0-8d65-c8c8def0a233": {
+      "name": "Radiant Scrollwielder",
+      "rating": 1,
+      "scryfallId": "c8152ab0-c6fc-4568-b837-4e84129e7b57",
+      "effects": [
+        "Regrowth",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-12-29T09:13:22.4423091+00:00"
+    },
     "21a86dcd-03e3-409b-b214-5feed07db584": {
       "name": "Radiant Solar",
       "rating": 1,
@@ -112655,6 +113195,15 @@
         "Discard"
       ],
       "reviewedAt": "2026-12-25T01:49:43.3719867+00:00"
+    },
+    "b4f0bda0-1051-4ab8-b254-891f427b33ad": {
+      "name": "Rakdos Cluestone",
+      "rating": 1,
+      "scryfallId": "9ef43817-1813-4608-8e3d-3c14321ab736",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:40:50.5229358+00:00"
     },
     "361f534b-39d1-4421-b5a8-d3813c62f86d": {
       "name": "Rakdos Guildgate",
@@ -113650,6 +114199,15 @@
       ],
       "reviewedAt": "2026-09-11T13:31:49.7482768+00:00"
     },
+    "24a97436-ba61-4ebc-a560-a6c027ccfdf3": {
+      "name": "Raucous Carnival",
+      "rating": 1,
+      "scryfallId": "3604a211-9bf7-474e-bd78-32a862f4259c",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-23T14:48:29.0553883+00:00"
+    },
     "534e74f6-52f4-4824-9178-cce5e4bcbcc2": {
       "name": "Raucous Entertainer",
       "rating": 1,
@@ -114273,6 +114831,15 @@
       "scryfallId": "ae869780-27e8-4a6d-9ac6-cdab617725e2",
       "effects": [],
       "reviewedAt": "2026-09-08T10:54:49.7584464+00:00"
+    },
+    "8f69bd3a-244e-42d8-bfac-5a426f4b54b4": {
+      "name": "Razortrap Gorge",
+      "rating": 1,
+      "scryfallId": "98d0d067-b52d-47ec-ba7b-8cfcd716c0e5",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-29T09:17:24.4748815+00:00"
     },
     "a1ac6d5c-b2d0-4ca4-8af8-16fd3dd3b3b5": {
       "name": "Razzle-Dazzler",
@@ -114938,7 +115505,8 @@
       "scryfallId": "52aa7f09-a2cc-4bef-857a-32bcccb7366a",
       "effects": [
         "Regrowth"
-      ]
+      ],
+      "reviewedAt": "2026-12-27T17:39:53.3861677+00:00"
     },
     "e43e8c00-f1e7-49d2-bb27-f1c16d85cc22": {
       "name": "Recommission",
@@ -119442,6 +120010,15 @@
         "LifeGain"
       ]
     },
+    "5e90f187-42fe-4f32-ad75-302e6709192d": {
+      "name": "Roiling Terrain",
+      "rating": 1,
+      "scryfallId": "87d3a425-01d1-4001-92f9-8e297dd862b7",
+      "effects": [
+        "LandDestruction"
+      ],
+      "reviewedAt": "2026-12-20T18:04:01.8639254+00:00"
+    },
     "34f83b7a-45a7-40a8-abcb-31d7aae4cea1": {
       "name": "Roiling Vortex",
       "rating": 1,
@@ -120937,6 +121514,15 @@
         "Sacrifice"
       ],
       "reviewedAt": "2026-09-23T10:57:20.4721677+00:00"
+    },
+    "22000392-99e9-4927-a488-1bcb576f6275": {
+      "name": "Runeboggle",
+      "rating": 1,
+      "scryfallId": "37b2fb23-f8b5-4f83-9b29-b18507acaa1a",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-12-29T09:16:37.0682895+00:00"
     },
     "955e4c54-14c4-49bb-94e1-c6cc800c6d91": {
       "name": "Runebound Wolf",
@@ -123557,6 +124143,16 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-09T21:15:45.2577474+00:00"
+    },
+    "1af15c1d-a41c-44cc-9614-d72694dd26e8": {
+      "name": "Savage Mansion",
+      "rating": 1,
+      "scryfallId": "855f59a5-17a8-4aca-8a4d-f98111eba14c",
+      "effects": [
+        "Filter",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T21:23:46.0921034+00:00"
     },
     "b5944ca8-d54e-4830-9f66-be8fe97d101d": {
       "name": "Savage Offensive",
@@ -126559,6 +127155,15 @@
       ],
       "reviewedAt": "2026-12-20T09:24:46.1612464+00:00"
     },
+    "792d4afd-b3de-4be2-b68a-03a5be7b9627": {
+      "name": "Selesnya Cluestone",
+      "rating": 1,
+      "scryfallId": "34ad5631-439a-43e2-b00a-04f78d66b8e6",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:41:02.9552108+00:00"
+    },
     "a0335224-9523-47d5-8944-486f2d4a6b8f": {
       "name": "Selesnya Eulogist",
       "rating": 1,
@@ -128318,6 +128923,16 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-10-09T14:25:44.3934897+00:00"
+    },
+    "d8b3bcf2-1be1-46ed-9531-ca4ce98e3b3c": {
+      "name": "Shatter the Source",
+      "rating": 1,
+      "scryfallId": "032720a1-410b-4638-9294-35fd8e27375f",
+      "effects": [
+        "Removal",
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-12-29T09:26:12.4118309+00:00"
     },
     "77bef290-7229-420a-a5c6-8c1b6fea63df": {
       "name": "Shattered Crypt",
@@ -130165,6 +130780,13 @@
       "effects": [],
       "reviewedAt": "2026-11-12T08:46:07.8613293+00:00"
     },
+    "24919141-82d2-42ad-963c-e53511a868b3": {
+      "name": "Sigarda, Champion of Light",
+      "rating": 1,
+      "scryfallId": "5c6cf357-c231-4512-aa9a-ab4a60007136",
+      "effects": [],
+      "reviewedAt": "2026-12-29T09:15:19.3825562+00:00"
+    },
     "472756f7-7fb8-4630-be14-d78bb9c99157": {
       "name": "Sigardian Paladin",
       "rating": 1,
@@ -130857,6 +131479,15 @@
       ],
       "reviewedAt": "2026-11-11T20:09:31.371942+00:00"
     },
+    "0b65050d-a9cd-4b6c-9114-af89bfa6682f": {
+      "name": "Simic Cluestone",
+      "rating": 1,
+      "scryfallId": "e3c47552-afed-463d-bd24-13eb1cd724fc",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:41:10.875079+00:00"
+    },
     "e8705df9-6439-4930-91b6-229f818559af": {
       "name": "Simic Guildgate",
       "rating": 1,
@@ -131011,6 +131642,16 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-28T14:31:36.9947735+00:00"
+    },
+    "80f08b47-a237-4efd-8d86-dfe35a816b0e": {
+      "name": "Sinister Hideout",
+      "rating": 1,
+      "scryfallId": "23190d7e-5165-49bd-b307-bf81877d228d",
+      "effects": [
+        "Filter",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T10:46:44.924847+00:00"
     },
     "6ee431f3-64ec-4015-8f5a-9c2ac6004ebd": {
       "name": "Sinister Possession",
@@ -135794,6 +136435,16 @@
       ],
       "reviewedAt": "2026-11-05T10:20:48.5464323+00:00"
     },
+    "33a4e73d-d93a-4b6f-88ff-cd53f20d178c": {
+      "name": "Spectacle Summit",
+      "rating": 1,
+      "scryfallId": "a0a66f7b-eab4-45da-8895-c2c2c7eb05f8",
+      "effects": [
+        "Filter",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-09T21:38:07.4031157+00:00"
+    },
     "b6f61b77-d571-4508-a5e8-435b4e097f3a": {
       "name": "Spectacular Showdown",
       "rating": 1,
@@ -138114,6 +138765,13 @@
         "Protection"
       ],
       "reviewedAt": "2026-09-08T10:44:40.0837667+00:00"
+    },
+    "0ef760f4-bbec-4735-8d60-fc24d973452a": {
+      "name": "Squee, Goblin Nabob",
+      "rating": 1,
+      "scryfallId": "4ba8325a-1203-4125-9111-94d9e2b1f14b",
+      "effects": [],
+      "reviewedAt": "2026-12-29T09:13:30.6080085+00:00"
     },
     "e18d8326-c3c3-43c2-ac13-6861c0ef3888": {
       "name": "Squeeze",
@@ -140825,6 +141483,15 @@
       "effects": [],
       "reviewedAt": "2026-12-18T16:47:24.890475+00:00"
     },
+    "3a5b3405-a1e3-4aad-ab4e-1b8db2d1f3a8": {
+      "name": "Strangled Cemetery",
+      "rating": 1,
+      "scryfallId": "c1ce9250-bdbe-4c77-9243-6db9ffffe69b",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-23T14:29:04.1647633+00:00"
+    },
     "444493a6-0f90-4847-9619-4ea8fbf7cf6f": {
       "name": "Strangling Spores",
       "rating": 1,
@@ -141583,6 +142250,16 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-23T13:11:21.7750943+00:00"
+    },
+    "6ef30340-a26d-49aa-bc86-0b8aa5252f87": {
+      "name": "Suburban Sanctuary",
+      "rating": 1,
+      "scryfallId": "467df77a-a99c-4cfd-9af4-502eaa2eb2e3",
+      "effects": [
+        "Filter",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-29T09:24:15.4019993+00:00"
     },
     "0772c5d2-9189-47e2-b0ee-13babd94ea93": {
       "name": "Subversion",
@@ -142943,6 +143620,16 @@
       ],
       "reviewedAt": "2026-11-05T09:10:11.0024314+00:00"
     },
+    "424084cf-418f-47b4-915f-b254c8adb3bd": {
+      "name": "Surtr, Fiery Jötun",
+      "rating": 1,
+      "scryfallId": "be38985c-f7a9-4885-9035-09390b4b754a",
+      "effects": [
+        "Removal",
+        "Burn"
+      ],
+      "reviewedAt": "2026-12-29T09:27:14.3994018+00:00"
+    },
     "9be5a350-c38e-425f-9d6a-8eb111132a89": {
       "name": "Surveillance Monitor",
       "rating": 1,
@@ -143351,6 +144038,16 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-15T10:56:28.432389+00:00"
+    },
+    "7eaf3fd0-e141-42c2-874d-b471f4a94ad2": {
+      "name": "Swift Demise",
+      "rating": 1,
+      "scryfallId": "442feb65-9c0f-4962-8518-78e6d314c916",
+      "effects": [
+        "Removal",
+        "Wipe"
+      ],
+      "reviewedAt": "2026-12-29T09:29:38.8276073+00:00"
     },
     "8c54fd75-e89f-490e-90dd-788f22b6e316": {
       "name": "Swift Kick",
@@ -144816,6 +145513,16 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-06T18:24:35.4963297+00:00"
+    },
+    "75d56a0a-2f64-4e80-b83e-85942d3e6dd7": {
+      "name": "Tamiyo, Collector of Tales",
+      "rating": 1,
+      "scryfallId": "76776b24-a2e1-4590-88e7-8a421baf2fc4",
+      "effects": [
+        "CardAdvantage",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-12-29T09:12:12.7153828+00:00"
     },
     "73c44cf5-a601-4625-9550-e722fba2ec0b": {
       "name": "Tanazir Quandrix",
@@ -152161,6 +152868,16 @@
       ],
       "reviewedAt": "2026-10-29T18:38:17.9919069+00:00"
     },
+    "595f0eb5-f521-4174-9c48-b89e85ea907c": {
+      "name": "Titan's Grave",
+      "rating": 1,
+      "scryfallId": "a9ab41c8-3ee2-4676-9b8b-20c34d9f5f21",
+      "effects": [
+        "Filter",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-09T21:37:55.5627985+00:00"
+    },
     "b011d6b2-8930-4192-aa94-82869faa991b": {
       "name": "Titan's Presence",
       "rating": 1,
@@ -153191,6 +153908,15 @@
       "scryfallId": "6107388b-ec1e-401e-a407-a821c908ed8d",
       "effects": [],
       "reviewedAt": "2026-09-05T12:04:35.692041+00:00"
+    },
+    "e0462a2c-fb88-495f-813b-6476ee3e62bb": {
+      "name": "Totally Lost",
+      "rating": 1,
+      "scryfallId": "ec8e4142-7c46-4d2f-aaa6-6410f323d9f0",
+      "effects": [
+        "Bounce"
+      ],
+      "reviewedAt": "2026-12-29T09:11:59.236887+00:00"
     },
     "61aa0e56-e8d9-4223-895f-e54cdc5a3f0f": {
       "name": "Totem Speaker",
@@ -154852,6 +155578,16 @@
       ],
       "reviewedAt": "2026-10-10T19:47:24.4392668+00:00"
     },
+    "dc5a501c-e16c-4d4b-a510-70a14272473e": {
+      "name": "Tribute to Hunger",
+      "rating": 1,
+      "scryfallId": "f77e0f88-2285-4b59-9165-9948c75d77a3",
+      "effects": [
+        "Removal",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-12-29T09:21:20.897168+00:00"
+    },
     "8355d44d-cf03-4b19-b2dc-0ca3450dbf5c": {
       "name": "Tribute to Urborg",
       "rating": 1,
@@ -156190,6 +156926,13 @@
       ],
       "reviewedAt": "2026-10-10T19:25:50.7601144+00:00"
     },
+    "560e6fd6-c061-44ba-b5c5-814d6a14e469": {
+      "name": "Tyrant Guard",
+      "rating": 1,
+      "scryfallId": "4e785abe-ae43-4e6b-9d6d-56e39ea348ef",
+      "effects": [],
+      "reviewedAt": "2026-12-29T09:22:54.9276016+00:00"
+    },
     "a4ddd9e2-ea59-4bba-bb2f-a655cabbb65c": {
       "name": "Tyrant of Valakut",
       "rating": 1,
@@ -156868,6 +157611,15 @@
       "effects": [],
       "reviewedAt": "2026-10-20T19:37:10.9523404+00:00"
     },
+    "d23c3613-bc5e-4fc5-939c-62a090c53a79": {
+      "name": "Uncharted Haven",
+      "rating": 1,
+      "scryfallId": "1d4ad89a-3a00-4bf4-a357-4a8a089d4a82",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-22T18:09:52.4213864+00:00"
+    },
     "584b15f2-6ae9-413a-8b8d-9244dbea4878": {
       "name": "Unclaimed Territory",
       "rating": 1,
@@ -157111,6 +157863,16 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-23T13:21:38.1618885+00:00"
+    },
+    "5b7b1839-2b44-4446-80b4-ddb59e4e835e": {
+      "name": "Undercity's Embrace",
+      "rating": 1,
+      "scryfallId": "bfcb9805-eca0-476c-9480-0c958acdb50f",
+      "effects": [
+        "Removal",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-11-28T12:51:53.3780086+00:00"
     },
     "ff135dc7-31c8-41d6-a5d5-626217844d09": {
       "name": "Undercover Butler",
@@ -157605,6 +158367,16 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-03T15:31:23.9001206+00:00"
+    },
+    "98e547de-b963-4ee4-9a08-67bae010734b": {
+      "name": "University Campus",
+      "rating": 1,
+      "scryfallId": "2752f21c-f535-4772-a8b3-e97e1339e9c9",
+      "effects": [
+        "Filter",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-10T15:54:55.9867312+00:00"
     },
     "82c5ec8e-27be-475a-9921-ad61209fd022": {
       "name": "Unknown Shores",
@@ -165420,6 +166192,15 @@
       "effects": [],
       "reviewedAt": "2026-12-06T22:04:55.7918124+00:00"
     },
+    "e87dd341-416c-4e93-8eb4-1519ecd2674c": {
+      "name": "Wei Assassins",
+      "rating": 1,
+      "scryfallId": "9b448c08-140f-41d6-aed5-ce9b68efafa9",
+      "effects": [
+        "Removal"
+      ],
+      "reviewedAt": "2026-12-29T09:28:57.2556607+00:00"
+    },
     "2db5e0cd-c991-4fda-9001-9e4f10e8a805": {
       "name": "Wei Elite Companions",
       "rating": 1,
@@ -166545,6 +167326,15 @@
         "Filter"
       ]
     },
+    "9d250088-d5f2-40ed-bdb7-a6decce0fb67": {
+      "name": "Wild Hunger",
+      "rating": 1,
+      "scryfallId": "a564e8d4-4111-4d8e-897d-523bc4cfef94",
+      "effects": [
+        "Buff"
+      ],
+      "reviewedAt": "2026-12-29T09:11:14.332783+00:00"
+    },
     "2e56507d-af77-47c8-a29a-410cf14cfe20": {
       "name": "Wild Hypothesis",
       "rating": 1,
@@ -166660,6 +167450,15 @@
         "RemovePermanent"
       ],
       "reviewedAt": "2026-12-25T20:18:52.1745985+00:00"
+    },
+    "4297ab35-9f16-4d9e-af77-010469ec4f59": {
+      "name": "Wild Wasteland",
+      "rating": 1,
+      "scryfallId": "ca1024d6-c5f1-48f5-9081-fb90d0c46fdb",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-12-29T09:25:54.8007498+00:00"
     },
     "ba14d185-9432-4a67-8bfb-544c2cebe71d": {
       "name": "Wild Wurm",

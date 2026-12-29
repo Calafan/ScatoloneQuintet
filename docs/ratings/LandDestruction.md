@@ -24,8 +24,8 @@ Togliere le terre agli avversari: una sola, tutte, o quelle di un tipo. Cosa ent
 | 2-3 mana: il controllore cerca una base tappata al posto della terra distrutta; restituire una base al controllore tiene l'1 | 1 | Cleansing Wildfire, Sundering Eruption |
 | 4 mana, distruggi una terra: a 4 mana senza un bonus vero vale 1 | 1 | Craterize, Lay Waste, Earth Rift |
 | 5 mana, distruggi una terra e ricevi qualcosa in cambio (una carta, o una tua base tappata se è oro) | 1 | Implode, Frenzied Tilling |
-| 4 mana, distruggi una terra e il controllore perde 2 vite: bonus piccolo, nel nero che ha poche carte così | 2 | Despoil |
-| 4 mana con un bonus vero: 2 danni, due mana, un secondo modo; con una Foresta in campo 3 | 2 / 3 | Melt Terrain, Seismic Spike, Reap and Sow; Mwonvuli Acid-Moss 3 |
+| 4 mana, distruggi una terra e il controllore perde vite o riceve danni: bonus piccolo | 1 | Despoil, Melt Terrain, Poison the Well, Roiling Terrain |
+| 4 mana con un bonus vero: due mana, un secondo modo; con una Foresta in campo 3 | 2 / 3 | Seismic Spike, Reap and Sow; Mwonvuli Acid-Moss 3 |
 | creatura da 4-5 mana che toglie una terra entrando | 3 | Goblin Ruinblaster, Avalanche Riders, Marshdrinker Giant |
 | distruggi terre snow o che producono {C}: "io posso avere le terre neve se voglio, gli avversari lo stesso ma non decido io per loro" | 1 | Break the Ice, Avalanche |
 | il prezzo è una tua terra: la sacrifichi o la scarti | 1 | Raze, Scorched Earth |

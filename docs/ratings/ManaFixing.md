@@ -69,9 +69,9 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | {4}, {t}, sacrifica: pesca | 2 | Kyoshi Village, Omashu City |
 | {2} più due simboli colorati, {t}, sacrifica: pesca | 1 | Botanical Plaza |
 | 1 danno a un avversario entrando | 2 | Abraded Bluffs, Lush Oasis |
-| stappata se un giocatore ha 13 vite o meno | 2 | Abandoned Campground, Neglected Manor |
-| {2} più due simboli colorati, {t}: sorveglia 1 | 2 | Fields of Strife, Forum of Amity |
-| {4}, {t}: sorveglia 1 | 2 | Ominous Asylum, University Campus, Savage Mansion |
+| stappata se un giocatore ha 13 vite o meno | 1 | Abandoned Campground, Neglected Manor |
+| {2} più due simboli colorati, {t}: sorveglia 1 | 1 | Fields of Strife, Forum of Amity |
+| {4}, {t}: sorveglia 1 | 1 | Ominous Asylum, University Campus, Savage Mansion |
 
 ### Qualsiasi colore
 
@@ -83,7 +83,7 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | qualsiasi colore con un costo: 1 danno a ogni tap, oppure stappata nei primi tre turni e poi 1 vita | 4 | City of Brass, Mana Confluence, Starting Town |
 | tappata, paghi {1} o la sacrifichi | 3 | Archway Commons, Rupture Spire, Transguild Promenade |
 | tappata, tappi un tuo permanente (o artefatto o terra) stappato, o la sacrifichi: "tappare una tua terra stappata è lo stesso prezzo di pagare {1}" | 3 | Command Bridge, Public Thoroughfare |
-| tappata, un solo colore scelto entrando | 2 | Mirage Mesa, Crossroads Village |
+| tappata, un solo colore scelto entrando, senza altro | 1 | Mirage Mesa, Crossroads Village |
 | paghi {1} o {2} per avere mana di qualsiasi colore | 1 | Captivating Cave, Baldur's Gate |
 | temporanea o che copia solo i colori che hai già: "tre usi e poi se ne va; copia solo i colori che hai già" | 1 | Gemstone Mine, Meteor Crater |
 | stappata e senza costi, con i colori delle terre degli avversari | 4 | Exotic Orchard |

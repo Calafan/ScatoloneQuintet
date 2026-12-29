@@ -66,7 +66,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | carte | voto | esempi |
 |---|---|---|
 | due o tre colori, solo mana | 1 | Bloodstone Cameo, Obelisk of Naya |
-| due colori, si sacrifica per pescare una carta | 2 | Orzhov Cluestone, Simic Cluestone |
+| due colori, si sacrifica per pescare una carta | 1 | Orzhov Cluestone, Simic Cluestone |
 | qualsiasi colore, con scrutare 1 entrando: il bonus è piccolo | 2 | Mana Geode |
 | qualsiasi colore, con un bonus costoso ({5}: tappa una creatura) che usa il mana quando non serve più | 3 | Spinning Wheel |
 | qualsiasi colore, con un bonus che è solo vita | 1 | Ancient Cornucopia, Phyrexian Atlas |

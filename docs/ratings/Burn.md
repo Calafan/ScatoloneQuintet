@@ -125,8 +125,8 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | carte | voto | esempi |
 |---|---|---|
 | 5 danni, istantaneo, con una carta scelta tra due | 3 | Stress Dream |
-| quelle vagamente interessanti (la riserva) | 2 | Heated Argument, Light of Judgment |
-| le altre, anche con qualche danno al giocatore | 1 | Narset's Rebuke, Burn the Accursed, Unleash Shell, Punish the Enemy |
+| quelle vagamente interessanti (la riserva) | 2 | Marvelous Melee, Arrow Storm |
+| le altre, anche 6 danni a una creatura o con qualche danno al giocatore | 1 | Heated Argument, Light of Judgment, Narset's Rebuke, Burn the Accursed, Unleash Shell, Punish the Enemy |
 
 ## Solo alla faccia
 

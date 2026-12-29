@@ -54,7 +54,7 @@ Qui vale la regola del README: a 4 mana una magia senza bonus vero vale 1, con u
 | stregoneria a 4 mana che rimbalza uno o due bersagli (una creatura e una terra, o due creature): "i costi devono abbassarsi" | 1 | Churning Eddy, Counterintelligence |
 | stregoneria a 4 mana che rimbalza un permanente non terra e pesca | 1 | Gust of Wind, Johann's Stopgap |
 | artefatto a {1}: lo sacrifichi per rimbalzare una creatura (con {U}) o pescare (con {1}): "= Seal of Removal 3" | 3 | Aether Spellbomb, Seal of Removal |
-| rimbalzo o esilio a 5 mana, in cima, seconda o in fondo al grimorio: "le carte a 5 mana in cima/seconda/fondo vanno a 2" | 2 | Bury in Books, Desynchronize, Lost Days |
+| rimbalzo o esilio a 5 mana, in cima, seconda o in fondo al grimorio: care per una risposta spesso temporanea | 1 | Bury in Books, Desynchronize, Lost Days |
 
 ## Terre
 

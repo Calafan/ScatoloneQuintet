@@ -58,7 +58,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | due simboli colorati con un bonus (anche solo prendere i planeswalker) | 3 | Breathe Your Last, Poison the Cup, Hero's Downfall |
 | oro senza limite: un punto meno del monocolore | 3 | Mortify, Putrefy, Unlicensed Disintegration |
 | ogni avversario sacrifica una creatura scelta da lui | 4 | Vraska's Fall, Vona's Hunger |
-| un solo avversario sacrifica una creatura scelta da lui, con al massimo un po' di vita per te | 2 | Undercity's Embrace, Tribute to Hunger |
+| un solo avversario sacrifica una creatura scelta da lui, con al massimo un po' di vita per te | 1 | Undercity's Embrace, Tribute to Hunger, Foul-Tongue Invocation |
 | la stessa, anche un artefatto, con danni pari al suo costo | 3 | Hit // Run |
 | solo creature attaccanti: come Immolating Glare, un mana in più | 1 | Rebuke, Kill Shot |
 | terra con canalizza: scarti la terra e fai danno a una creatura; si vota anche come la magia che fa | 4 | Eiganjo, Seat of the Empire |

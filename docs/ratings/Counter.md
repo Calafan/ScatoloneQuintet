@@ -45,7 +45,7 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | paga {3} a 2 mana | 4 | Mana Leak |
 | paga {1}: "il mana singolo è un pregio, ma si gioca intorno" | 3 | Force Spike |
 | paga X con un bonus vero (una X alta senza bonus non regge) | 3 | Power Sink |
-| paga {1} a 2 mana, o paga {2}, con un bonus piccolo | 1 | Censor, Scatter Ray, Spectral Interference |
+| paga {1} a 2 o 3 mana, o paga {2}, con un bonus piccolo | 1 | Censor, Scatter Ray, Spectral Interference, Runeboggle, Force Void |
 | paga N a 4 mana | 1 | — |
 
 ## Abilità e magie rimandate
