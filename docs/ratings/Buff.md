@@ -20,6 +20,15 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | +3/+3 per {G} | 3 | Giant Growth |
 | +7/+7 per {3}{G} | 3 | Might of Oaks |
 | +4/+4 per 3 mana (con presagio o con travolgere): "gli altri non tanto" | 1 | Mammoth Growth, Bestow Greatness |
+| +3/+3 per {R}, come Giant Growth | 3 | Brute Force |
+| +2/+2 pagando 2 vite invece del mana, in ogni mazzo | 3 | Mutagenic Growth |
+| +2/+2 per {G}, che diventa +4/+4 solo a una condizione | 1 | Might of Old Krosa, Groundswell, Mirran Mettle |
+| +X/+X per {G}, quanto le tue creature, le tue Foreste o la devozione al verde | 1 | Might of the Masses, Primal Bellow, Aspect of Hydra |
+| +4/+4 per 2 mana, senza altro | 1 | Titanic Growth |
+| +4/+4 per 3 mana, con travolgere solo su uno Spirito | 1 | Unchecked Growth |
+| +6/+6 per 6 mana, ridotti esiliando carte dal tuo cimitero | 1 | Become Immense |
+| +2/+0 a tutte le tue creature per 3 mana, con flashback a 3 mana | 2 | Rally the Peasants |
+| lo stesso, ma solo alle creature attaccanti e con flashback a 4 mana | 1 | Auron's Inspiration |
 
 ### Con un'abilità in più
 
@@ -30,12 +39,28 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | doppio attacco per un turno con ciclo {2}: "ti permette di usarla in altro modo se non sei in spinta" | 3 | Raking Claws |
 | +1/+1 e doppio attacco per un turno, con presagio | 3 | Kaya's Onslaught |
 | doppio attacco per un turno senza ciclo né presagio: il bonus dipende da un 20 naturale o da un segnalino già sul bersaglio | 1 | Critical Hit, Dual-Sun Technique |
+| 1 mana, +2/+0 e rigenera la creatura | 3 | Unnatural Endurance |
+| lo stesso, ma perdi 2 vite | 1 | Boon of Erebos |
+| +4/+2 e travolgere per 2 mana di due colori | 2 | Colossal Might |
+| doppio attacco per un turno, senza altro | 1 | Double Cleave |
+| +2/+2 e legame vitale per un turno, a 2 mana | 3 | Moment of Heroism, Give In to Violence |
+| doppio attacco per un turno, a 2 mana, e anche travolgere a una condizione | 3 | Temur Battle Rage, Team Tactics |
+| +1/+1 e doppio attacco per un turno, a 3 mana, senza presagio | 2 | Uncaged Fury |
+| +3/+0, legame vitale e rigenera la creatura, a 3 mana | 2 | Butcher's Glee |
+| raddoppia la forza e dà travolgere, ma a fine turno sacrifichi la creatura, a 3 mana | 1 | Fatal Frenzy |
 
 ## Stregonerie
 
 | carte | voto | esempi |
 |---|---|---|
 | pump di squadra a 4 mana con vigilanza e legame vitale: "ti difendono e ti mettono in una buona situazione anche se non uccidi l'avversario" | 2 | For the Emperor! |
+| 2 mana, un segnalino +1/+1 su due creature, con flashback a 2 mana | 3 | Travel Preparations |
+| doppio attacco per un turno, a 1 mana | 1 | Assault Strobe |
+| 5 mana, due segnalini +1/+1 su ogni tua creatura, da rilanciare gratis a ogni tuo turno | 3 | Germination Practicum |
+| 4 mana, cinque segnalini +1/+1 su una creatura, e dieci con il flashback a 7 mana | 3 | Increasing Savagery |
+| segnalini +1/+1 su tutta la squadra una volta sola, a 4 mana o più | 1 | Regna's Sanction, Inspiring Roar, Strength of the Pack |
+| travolgere e un bonus fisso alla squadra per un turno, a 4 mana o più | 1 | Overrun, Overcome, Triumph of the Hordes, Titanic Ultimatum |
+| 5 mana, travolgere e alla squadra un bonus pari alla forza della tua creatura più grossa | 3 | Overwhelming Stampede |
 
 ## Aure
 
