@@ -4445,15 +4445,6 @@
       ],
       "reviewedAt": "2026-12-23T13:14:30.9269007+00:00"
     },
-    "62cca25f-3bf7-4b67-97d5-280bf2544722": {
-      "name": "Bond of Revival",
-      "rating": 3,
-      "scryfallId": "c6482fb9-f874-4e33-aa74-7a0da4c9760c",
-      "effects": [
-        "Reanimate"
-      ],
-      "reviewedAt": "2026-11-28T13:26:44.375376+00:00"
-    },
     "634a61a1-47a4-4a23-b138-fb487e6a7cba": {
       "name": "Bonder's Ornament",
       "rating": 4,
@@ -8466,6 +8457,16 @@
       ],
       "reviewedAt": "2026-12-24T11:09:35.5432745+00:00"
     },
+    "6f52008f-3365-4cf9-9cae-8e761d657902": {
+      "name": "Covetous Urge",
+      "rating": 3,
+      "scryfallId": "f3b4871d-4d74-411b-88e0-9a9d386cafe1",
+      "effects": [
+        "Discard",
+        "GraveyardHate"
+      ],
+      "reviewedAt": "2026-11-28T12:59:58.6194939+00:00"
+    },
     "5c26c30b-bc4a-4d20-8406-ef9022256e0d": {
       "name": "Crabomination",
       "rating": 4,
@@ -8603,6 +8604,16 @@
         "Wipe"
       ],
       "reviewedAt": "2026-11-05T13:36:29.0123212+00:00"
+    },
+    "28b46183-c62f-47b1-9fee-3ba148202cab": {
+      "name": "Crop Rotation",
+      "rating": 3,
+      "scryfallId": "6563f790-862c-465a-b963-7a61f2385516",
+      "effects": [
+        "Tutor",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-15T14:40:25.9884154+00:00"
     },
     "2e3cc9b6-7849-4385-a487-c8f5364174e7": {
       "name": "Cruel Reality",
@@ -12808,6 +12819,15 @@
       ],
       "reviewedAt": "2026-12-13T12:31:04.7369082+00:00"
     },
+    "c5229c17-b7be-4b05-b683-f2277edc4849": {
+      "name": "Enlightened Tutor",
+      "rating": 3,
+      "scryfallId": "cbac1d27-15e2-4e2f-82ab-625a16e096cb",
+      "effects": [
+        "Tutor"
+      ],
+      "reviewedAt": "2026-09-08T07:11:51.4568912+00:00"
+    },
     "16090270-0ac5-404c-b0c8-a6c8a4b508a4": {
       "name": "Ensnared by the Mara",
       "rating": 5,
@@ -13271,6 +13291,16 @@
       ],
       "reviewedAt": "2026-09-23T21:52:17.5816339+00:00"
     },
+    "5f73fd4e-0d24-4daa-8d82-73c0cf7f801d": {
+      "name": "Evolution Charm",
+      "rating": 3,
+      "scryfallId": "e4546059-71fe-43c1-9272-3b054e668e3c",
+      "effects": [
+        "ManaFixing",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-12-25T11:31:56.3470964+00:00"
+    },
     "44cf5ef4-2b0f-4d9d-bf87-8835424721d0": {
       "name": "Evolutionary Leap",
       "rating": 3,
@@ -13398,6 +13428,15 @@
         "Mill"
       ],
       "reviewedAt": "2026-11-29T10:52:03.1027514+00:00"
+    },
+    "fbe61f74-1b3c-4e12-8758-7029872c9ff1": {
+      "name": "Exhume",
+      "rating": 3,
+      "scryfallId": "a88b23ce-ce19-47da-b9f2-055a4d6bdc79",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-12-06T20:43:04.7394936+00:00"
     },
     "8c91d50b-bf58-4d06-b3b7-4b6db867bfce": {
       "name": "Exile",
@@ -16341,6 +16380,16 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-09T21:37:52.4119185+00:00"
+    },
+    "85e1556d-c4da-4979-a5db-4ce3842c7797": {
+      "name": "Gathering of Darkness",
+      "rating": 3,
+      "scryfallId": "2ce066be-e5ad-4b93-8245-1b5018990d03",
+      "effects": [
+        "Tokens",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-12-13T12:46:45.4091562+00:00"
     },
     "c01d6fde-1bd2-4412-932a-9bc97d4e5aef": {
       "name": "Gatta and Luzzu",
@@ -37591,6 +37640,16 @@
         "Ramp"
       ]
     },
+    "bdb80d7b-672c-4e2a-b93b-9b96721b93f2": {
+      "name": "Song of Inspiration",
+      "rating": 3,
+      "scryfallId": "a231a41f-1609-420f-9a9b-3c8358591da1",
+      "effects": [
+        "Regrowth",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-11-11T21:02:35.8144227+00:00"
+    },
     "5f4d0c87-7d59-41d5-9910-86765a0c144b": {
       "name": "Song of Totentanz",
       "rating": 4,
@@ -44787,6 +44846,15 @@
         "Bounce"
       ],
       "reviewedAt": "2026-09-29T09:27:13.2289514+00:00"
+    },
+    "6de489bf-6922-4f97-8001-efa8cb5a27cb": {
+      "name": "Uncle's Musings",
+      "rating": 3,
+      "scryfallId": "55724dab-93c8-4a7f-89c2-13e94820635b",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-10-26T20:47:55.7843381+00:00"
     },
     "3416ac84-c5ef-44be-894f-ab3b89e592ce": {
       "name": "Undead Sprinter",

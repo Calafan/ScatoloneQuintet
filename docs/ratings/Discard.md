@@ -21,8 +21,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | la stessa a 3 mana; con un segnalino +1/+1 o una Powerstone 2, con una pedina 3 | 1 / 2 / 3 | Dark Inquiry 1, Night Terrors 1, Never Happened 1, Memory Leak 1, Aggressive Negotiations 2, Gix's Caress 2, Toll of the Invasion 3 |
 | nomini una carta e la cerchi ovunque | 1 | Dispossess, Infinite Obliteration, Lost Legacy, Unmoored Ego |
 | due modi utili | 3 | Dread Fugue |
-| bonus vero, ma quattro simboli {U/B} sono difficili da pagare | 1 | Covetous Urge |
-| 5 mana, esili una carta dalla mano o dal cimitero e la lanci tu | 3 | Psychic Intrusion |
+| 4-5 mana, esili una carta dalla mano o dal cimitero e la lanci tu | 3 | Covetous Urge, Psychic Intrusion |
 | due carte a un giocatore, e le scegli tu | 3 | Extortion |
 
 ## Magie a caso o cieche (sceglie lui)
@@ -37,7 +36,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | una carta a 1-2 mana, cieca: "non vale anche se instant" | 1 | Funeral Charm, Ruthless Negotiation |
 | due carte a 3 mana, anche con un bonus piccolo | 1 | Mind Rot, Deception, Mind Rake, Waking Nightmare, Consult the Necrosages |
 | la stessa, ed esilia il cimitero, o con un bonus più forte ma a condizione | 2 | Go Blank, Bog Down, Heartless Pillage |
-| la stessa con un bonus vero: 2 vite in meno, una terra rubata, o in alternativa guardi la mano e scegli | 3 | Ozai's Cruelty, Demogorgon's Clutches, Mind Roots, Cerebral Confiscation |
+| la stessa con un bonus vero: 2 vite in meno a lui ("i danni sono meglio delle vite" guadagnate), una terra rubata, o in alternativa guardi la mano e scegli | 3 | Ozai's Cruelty, Demogorgon's Clutches, Mind Roots, Cerebral Confiscation |
 | due carte a un giocatore a 4 mana: una la scegli tu, l'altra è a caso | 3 | Tourach's Canticle |
 
 ## Magie a 4 o più mana
@@ -52,7 +51,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | 4 mana, tutte le carte di un colore | 2 | Persecute |
 | 6 mana, ogni avversario scarta due carte e tu ne peschi due | 3 | Bad Deal |
 | cambi tutta la mano di un avversario con carte scelte da te: magia a 6 mana 2, artefatto più lento 1 | 2 / 1 | Head Games 2, Jester's Mask 1 |
-| quattro carte o tutta la mano, a 5-6 mana | 1 | Haunting Hymn, Identity Crisis, Tyrannize |
+| quattro carte o tutta la mano, a 5-6 mana: a quel turno un giocatore solo rischia di non averle più | 1 | Haunting Hymn, Identity Crisis, Tyrannize |
 | due carte a un giocatore a 4 mana, con un bonus piccolo | 1 | Mental Agony, Fill with Fright, Purge the Profane |
 | nomini una carta e la cerchi ovunque | 1 | Cranial Extraction, Memoricide, Slaughter Games |
 

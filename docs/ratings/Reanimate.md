@@ -7,17 +7,19 @@ Rimettere in campo una creatura da un cimitero, la tua o quella di un altro gioc
 
 - Reanimate e Animate Dead sono il metro e valgono 5.
 - "La rapidità è forte, qui siamo al limite": la rapidità fino al tuo prossimo turno vale un punto sulla stessa carta
-  senza (Bond of Revival 3, Zombify 2).
+  senza (Bond of Revival 2, Zombify 1).
 - Una stregoneria da 7 mana tiene un voto alto solo se fa molto subito (Moment of Reckoning).
 
 ## Dal tuo cimitero
 
 | carte | voto | esempi |
 |---|---|---|
-| a 4 mana, stregoneria: una creatura in campo, anche con un extra che capita di rado | 2 | Zombify, Dread Return, Vigor Mortis |
+| a 4 mana, stregoneria: una creatura in campo, anche con un extra piccolo o che capita di rado | 1 | Zombify, Resurrection, Late to Dinner, Vigor Mortis |
+| la stessa, ma si rilancia dal cimitero sacrificando tre creature | 2 | Dread Return |
 | istantaneo: a 4 mana, ma la creatura se ne va appena qualcuno la bersaglia; oppure a 5 mana, con un segnalino +1/+1 | 2 | Makeshift Mannequin, Miraculous Recovery |
+| a 3 mana: ne sacrifichi una e ne riprendi due | 2 | Victimize |
 | a 5 mana, stregoneria: una creatura, senza altro o con segnalini solo per un tipo | 1 | Rise Again, Fearsome Awakening, Defy Death |
-| a {4}{B}, stregoneria: una creatura, con rapidità fino al tuo prossimo turno | 3 | Bond of Revival |
+| a {4}{B}, stregoneria: una creatura, con rapidità fino al tuo prossimo turno | 2 | Bond of Revival |
 | a 5 mana, stregoneria: una creatura, e tutta la squadra attacca più forte; oppure la magia si usa due volte | 3 | Torrent of Souls, Unburial Rites |
 | a {3}{W}{B}, stregoneria: qualsiasi permanente, non solo una creatura | 3 | Obzedat's Aid |
 | a 6 mana, stregoneria: fino a due creature | 3 | Ever After |
@@ -41,7 +43,7 @@ Rimettere in campo una creatura da un cimitero, la tua o quella di un altro gioc
 | a 5 mana, stregoneria: solo una creatura | 1 | Rise from the Grave, Necromantic Summons |
 | a 3 mana, istantaneo: solo una creatura morta in questo turno | 1 | Grim Return |
 | ogni giocatore riprende le sue creature o i suoi artefatti: aiuta anche gli avversari | 1 | Twilight's Call, Pyrrhic Revival, Open the Vaults, Roar of Reclamation |
-| a {1}{B}, ogni giocatore rimette in campo una sua creatura: "simmetria, qui niente Entomb" | 2 | Exhume |
+| a {1}{B}, ogni giocatore rimette in campo una sua creatura: "simmetria, qui niente Entomb" | 3 | Exhume |
 
 ## Permanenti che rianimano
 
@@ -52,6 +54,7 @@ Rimettere in campo una creatura da un cimitero, la tua o quella di un altro gioc
 | planeswalker da 4 mana: fa crescere due creature a turno, e ne riprende una da 2 mana o meno | 3 | Ajani, Adversary of Tyrants |
 | incantesimo da 7 mana: una creatura a ogni tuo mantenimento, da qualsiasi cimitero, senza altro; con anche una rimozione da 2 mana vale 3 | 1 / 3 | Debtors' Knell 1, Virtue of Persistence // Locthwain Scorn 3 |
 | aura: la creatura torna quando muore; Changing Loyalty, a 2 mana e con flash, vale 3: "flash è importante" | 1 / 3 | False Demise 1, Fool's Demise 1, Journey to Eternity // Atzal, Cave of Eternity 1, Changing Loyalty 3 |
+| a 4 mana, utile anche da solo, che poi rianima attivandolo | 2 | Whip of Erebos, The Darkness Crystal, Cursecloth Wrappings |
 | artefatto o incantesimo lento, o che chiede ancora molto mana o altre carte dopo averlo giocato | 1 | Grimoire of the Dead, Soul Separator, Back from the Brink |
 | terra che rianima tardi, o solo con sette Pianure | 1 | Emeria, the Sky Ruin, Tomb Fortress, Port of Karfell |
 

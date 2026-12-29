@@ -6,8 +6,8 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 
 ## Principi
 
-- Tra i tutor da 1 mana che mettono in cima un solo tipo di carta conta il tipo: istantanei e stregonerie valgono più
-  di artefatti e incantesimi, che valgono più delle creature.
+- Tra i tutor da 1 mana che mettono in cima un solo tipo di carta conta il tipo: istantanei e stregonerie, o
+  artefatti e incantesimi, valgono più delle creature.
 - Se l'avversario sceglie quale carta ti resta, il tutor vale 1: "tutor che ti fa perdere una delle due carte forti".
 - Cercare terre non base conta: "fix con terre non base o tricolore conta".
 
@@ -23,7 +23,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | carte | voto | esempi |
 |---|---|---|
 | un istantaneo o una stregoneria, a {U} | 3 | Mystical Tutor |
-| un artefatto o un incantesimo, a {W} | 2 | Enlightened Tutor |
+| un artefatto o un incantesimo, a {W} | 3 | Enlightened Tutor |
 | una creatura, a {G} | 1 | Worldly Tutor |
 
 ## Una carta qualsiasi in mano
@@ -35,7 +35,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | esili le prime 13 carte del grimorio, un terzo di un mazzo da 40 | 1 | Demonic Bargain |
 | sacrifichi una creatura: una creatura più una magia per una carta sola | 1 | Diabolic Intent |
 | a {R}, scarti una carta a caso, che può essere quella appena cercata: "la casualità dipende dall'effetto. In questo caso resta 1" | 1 | Gamble |
-| a 4 mana o più, anche con un bonus: ripeterlo, il ciclo, una seconda carta al cimitero | 1 | Mastermind's Acquisition, Razaketh's Rite, Increasing Ambition, Final Parting |
+| a 4 mana o più, anche con un bonus: ripeterlo, il ciclo, una seconda carta al cimitero, un costo ridotto se un attaccante passa | 1 | Splinter's Technique, Mastermind's Acquisition, Razaketh's Rite, Increasing Ambition, Final Parting |
 | a 2 o 3 mana, con una condizione: la mano vuota, le creature nel cimitero, le terre che controlli | 1 | Infernal Tutor, Mausoleum Secrets, Beseech the Queen |
 
 ## Più carte, sceglie l'avversario
@@ -58,6 +58,7 @@ In Intuition le carte non scelte vanno anche al cimitero, e riempirsi il cimiter
 
 | carte | voto | esempi |
 |---|---|---|
+| una terra qualsiasi in campo, a {G}, istantaneo, sacrificandone una | 3 | Crop Rotation |
 | una terra qualsiasi in mano, a {1}{G} | 3 | Sylvan Scrying |
 | una terra qualsiasi in mano, sacrificando un artefatto incolore da 1 mana | 3 | World Map, Expedition Map |
 | solo una terra base | 1 | Dig Up |
@@ -76,11 +77,14 @@ In Intuition le carte non scelte vanno anche al cimitero, e riempirsi il cimiter
 | carte | voto | esempi |
 |---|---|---|
 | una creatura verde in campo, a {X}{G} | 3 | Green Sun's Zenith |
-| una creatura in campo, con tre mana di colore in più o un sacrificio | 1 | Chord of Calling, Eldritch Evolution |
+| una creatura in campo, con tre mana di colore in più o un sacrificio | 1 | Chord of Calling, Eldritch Evolution, Neoform |
 | solo Equipaggiamenti, Aure, incantesimi, planeswalker o leggendarie | 1 | Steelshaper's Gift, Open the Armory, Idyllic Tutor, Call the Gatewatch, Time of Need |
 | più creature, a {X}{G}{G} | 1 | Uncage the Menagerie |
 | doppioni: nel mazzo non ce ne sono | 1 | Secret Salvage, Doubling Chant, Clarion Ultimatum |
-| una creatura in campo, a {X}{G}{G}, con un secondo uso | 2 | Nature's Rhythm, Finale of Devastation |
+| una creatura in campo, a {X}{G}{G}, con un secondo uso | 1 | Nature's Rhythm, Finale of Devastation |
+| una creatura verde in campo, a 4 mana, sacrificandone una verde | 2 | Natural Order |
+| un artefatto in mano, a 3 mana | 2 | Fabricate |
+| solo un istantaneo blu in mano, a 2 mana | 1 | Merchant Scroll |
 
 ## Permanenti e congiure che cercano
 

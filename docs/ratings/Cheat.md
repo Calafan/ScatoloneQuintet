@@ -25,7 +25,7 @@ dell'avversario, o lanciando una magia gratis o con un costo alternativo. Cosa e
 | 4 mana: mette in campo una creatura senza pagare, ma deve attaccare e poi salta un turno | 2 | Champion of Rhonas |
 | corpo da 4-6 mana che poi chiede altro mana e la carta giusta in mano | 1 | Mindwrack Liege, Omnispell Adept, Master Transmuter |
 | 9-10 mana, e poi servono ancora carte in mano | 1 | Omniscience, Myojin of Life's Web |
-| istantaneo che mette in campo una creatura verde | 2 | Dramatic Entrance, Lure of Prey |
+| istantaneo che mette in campo una creatura verde | 1 | Dramatic Entrance, Lure of Prey |
 | cinque colori, da avere o da pagare | 1 | Maelstrom Archangel, Jodah, Archmage Eternal, Fist of Suns |
 | un'attivazione che costa molto a ogni uso, o uno sconto stretto: Flash si sacrifica se non paghi il costo meno {2}, Quicksilver Amulet paga {4}, Arms Race {3}{R} per un artefatto | 1 | Flash, Quicksilver Amulet, Arms Race |
 | attivazione cara che mette in campo solo certe creature (di un tipo scelto, o multicolori) | 1 | Dragon Arch, Belbe's Portal |

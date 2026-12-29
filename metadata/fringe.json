@@ -2415,6 +2415,15 @@
       ],
       "reviewedAt": "2026-09-10T15:30:46.7998377+00:00"
     },
+    "acb0084d-3b09-4d2a-a4c1-848c92588845": {
+      "name": "Aid the Fallen",
+      "rating": 1,
+      "scryfallId": "5f8bc010-f1af-42a2-9009-2039cf3d8f0a",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-11-11T19:01:47.4583363+00:00"
+    },
     "c169929a-850b-4d46-9f14-a922f4465d85": {
       "name": "Aim High",
       "rating": 1,
@@ -6081,6 +6090,16 @@
         "Filter"
       ],
       "reviewedAt": "2026-12-20T13:28:28.8733566+00:00"
+    },
+    "1e36a42f-58e2-49bc-8c14-7f75e1d8ef98": {
+      "name": "Arcane Bombardment",
+      "rating": 1,
+      "scryfallId": "31f1b2bd-fe06-45ec-99dc-ff357a7a31d2",
+      "effects": [
+        "CardAdvantage",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-10-11T19:29:50.7401232+00:00"
     },
     "901ee0e3-1011-40e1-815a-09246112e8dc": {
       "name": "Arcane Endeavor",
@@ -10105,6 +10124,16 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-11-27T12:05:55.8703289+00:00"
+    },
+    "ee3d21b9-58b4-480c-bae3-26de50f1a5c6": {
+      "name": "Back for Seconds",
+      "rating": 1,
+      "scryfallId": "660845b5-96fa-4484-822b-aa0508801306",
+      "effects": [
+        "Reanimate",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-10-08T10:32:13.3220131+00:00"
     },
     "704aaf92-590f-46d3-8b39-4ab84e1c766d": {
       "name": "Back from the Brink",
@@ -18538,6 +18567,15 @@
       ],
       "reviewedAt": "2026-12-17T14:59:52.9452913+00:00"
     },
+    "30d9e200-b944-43ff-89b8-a550a788ae03": {
+      "name": "Breath of Life",
+      "rating": 1,
+      "scryfallId": "bcea5e09-6385-41df-970b-ac26c9b46127",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-09-08T09:58:30.3150716+00:00"
+    },
     "eb887067-4466-45da-8387-4444fdc723f8": {
       "name": "Breath of the Sleepless",
       "rating": 1,
@@ -19685,6 +19723,17 @@
         "Buff"
       ],
       "reviewedAt": "2026-12-09T21:42:43.4116127+00:00"
+    },
+    "0b19082c-8f80-448b-9e1b-0f324a159409": {
+      "name": "Builder's Talent",
+      "rating": 1,
+      "scryfallId": "15fa581a-724e-4196-a9a3-ff84c54bdb7d",
+      "effects": [
+        "Tokens",
+        "Reanimate",
+        "Buff"
+      ],
+      "reviewedAt": "2026-09-12T16:38:07.7832972+00:00"
     },
     "403e554b-72a5-48b3-acea-0b4062ffb913": {
       "name": "Built to Last",
@@ -21338,6 +21387,16 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-11-13T13:22:24.7358145+00:00"
+    },
+    "d34a3b58-a905-4e90-b35c-9f5c21149b04": {
+      "name": "Campus Renovation",
+      "rating": 1,
+      "scryfallId": "6d925d13-fcd6-417b-b2b2-bbdd114aae78",
+      "effects": [
+        "CardAdvantage",
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-10-09T14:32:36.331571+00:00"
     },
     "69ae219e-bf97-4626-9b16-7901f51f0343": {
       "name": "Can't Stay Away",
@@ -25605,6 +25664,15 @@
       ],
       "reviewedAt": "2026-11-10T18:22:28.1487991+00:00"
     },
+    "cd50bff0-c461-4023-b62a-6746eaaeab0e": {
+      "name": "Chorale of the Void",
+      "rating": 1,
+      "scryfallId": "7389fe88-f6ff-4497-a037-9ca283fb89e3",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-11-10T08:09:52.3203032+00:00"
+    },
     "6789a170-f2c5-4fc0-8a45-2b2361e67410": {
       "name": "Chord of Calling",
       "rating": 1,
@@ -27874,6 +27942,16 @@
         "Removal"
       ],
       "reviewedAt": "2026-09-08T10:45:03.2441545+00:00"
+    },
+    "e43b478b-4cb8-42b1-a5b0-0b1421b84852": {
+      "name": "Coin of Fate",
+      "rating": 1,
+      "scryfallId": "cde3765f-e25c-4d16-b361-448167ed8736",
+      "effects": [
+        "CardAdvantage",
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-09-29T09:01:26.0218728+00:00"
     },
     "2e18ee5b-cda3-428b-be91-939c410256ac": {
       "name": "Cold Case Cracker",
@@ -30853,16 +30931,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-12T16:28:19.9864614+00:00"
-    },
-    "6f52008f-3365-4cf9-9cae-8e761d657902": {
-      "name": "Covetous Urge",
-      "rating": 1,
-      "scryfallId": "f3b4871d-4d74-411b-88e0-9a9d386cafe1",
-      "effects": [
-        "Discard",
-        "GraveyardHate"
-      ],
-      "reviewedAt": "2026-11-28T12:59:58.6194939+00:00"
     },
     "a1ddf985-1646-468c-b1a4-ab6bb8e9dd7c": {
       "name": "Cowabunga!",
@@ -35402,6 +35470,15 @@
       ],
       "reviewedAt": "2026-12-23T13:16:14.5273334+00:00"
     },
+    "4354eb0a-28c5-4f3f-8e78-fd7eec230c7b": {
+      "name": "Dead Revels",
+      "rating": 1,
+      "scryfallId": "f5b2c21a-419d-4896-82e3-1b5cb32b158e",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-10-29T18:49:11.3334382+00:00"
+    },
     "fb34e487-f7a9-48ad-8f42-00295a80a160": {
       "name": "Dead Ringers",
       "rating": 1,
@@ -39010,6 +39087,16 @@
       ],
       "reviewedAt": "2026-11-05T11:52:27.4491928+00:00"
     },
+    "1920254f-0f65-4426-aabc-f3807476b67b": {
+      "name": "Diregraf Rebirth",
+      "rating": 1,
+      "scryfallId": "b51ed1ea-661e-49c6-9751-1eb7bb651bb1",
+      "effects": [
+        "Reanimate",
+        "DeathAffinity"
+      ],
+      "reviewedAt": "2026-11-05T15:04:03.3638606+00:00"
+    },
     "54731e3f-a84a-4fc9-8c02-2f769133c71c": {
       "name": "Diregraf Scavenger",
       "rating": 1,
@@ -39725,6 +39812,16 @@
       ],
       "reviewedAt": "2026-09-11T10:53:08.6249468+00:00"
     },
+    "cdbaa21d-5896-4b8b-9a08-f0839ccfddfc": {
+      "name": "Disturbed Burial",
+      "rating": 1,
+      "scryfallId": "06254b6c-eb22-4ec9-9420-74e9ee15e072",
+      "effects": [
+        "CardAdvantage",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-11-10T16:36:17.5174733+00:00"
+    },
     "6a381297-ebce-403c-b1dc-b7405fa6902c": {
       "name": "Disturbed Slumber",
       "rating": 1,
@@ -40256,6 +40353,17 @@
       "scryfallId": "9b5617c2-6d23-4bfb-bc1f-c27f0cfdb022",
       "effects": [],
       "reviewedAt": "2026-10-27T15:10:39.8608932+00:00"
+    },
+    "df54b79d-f31d-4582-86c0-1d34ec77be0f": {
+      "name": "Does Machines",
+      "rating": 1,
+      "scryfallId": "989da63a-2cbd-41a9-9bbb-99f4ad1c6a25",
+      "effects": [
+        "Tokens",
+        "Buff",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-11-29T10:43:33.9714584+00:00"
     },
     "c5a1516a-5e01-48c5-88c7-2178f4b2ad24": {
       "name": "Dogged Detective",
@@ -41735,6 +41843,15 @@
         "Pacify"
       ],
       "reviewedAt": "2026-09-12T09:37:16.2381753+00:00"
+    },
+    "dda8bf18-9396-45e6-829c-8691f49f7290": {
+      "name": "Dramatic Entrance",
+      "rating": 1,
+      "scryfallId": "4562a300-8777-4a47-8650-8a2bc2678def",
+      "effects": [
+        "Cheat"
+      ],
+      "reviewedAt": "2026-12-24T11:32:41.9646412+00:00"
     },
     "e0155236-13c5-4e01-b4de-b8fa4af846d8": {
       "name": "Dramatic Finale",
@@ -50091,6 +50208,16 @@
       ],
       "reviewedAt": "2026-12-17T15:12:04.1742516+00:00"
     },
+    "0b1557e8-3dd6-4276-8b8e-505e7ea944ec": {
+      "name": "Eye of Ojer Taq // Apex Observatory",
+      "rating": 1,
+      "scryfallId": "15304957-dbb5-4010-a0a6-27343d4c20a3",
+      "effects": [
+        "Ramp",
+        "Cheat"
+      ],
+      "reviewedAt": "2026-10-08T10:13:57.5428563+00:00"
+    },
     "a1bdea9f-56d0-411a-9da8-601dd6dc6d32": {
       "name": "Eye of Ramos",
       "rating": 1,
@@ -50944,6 +51071,15 @@
       "scryfallId": "1695e0ba-005a-4652-aea7-e1d1f9ff5d66",
       "effects": [],
       "reviewedAt": "2026-12-17T07:53:23.4194866+00:00"
+    },
+    "8b119579-38e1-4509-9dcb-019d5a160ac2": {
+      "name": "False Defeat",
+      "rating": 1,
+      "scryfallId": "5ca71ce3-8633-428a-8d9e-9b807b77a8e2",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-12-13T11:53:36.7211088+00:00"
     },
     "50ffa9f0-fb3b-4de4-b463-6d7ee8b5e93a": {
       "name": "False Demise",
@@ -53431,6 +53567,26 @@
       "scryfallId": "7a51d392-58dc-483e-81f7-2d51e64e54ff",
       "effects": [],
       "reviewedAt": "2026-09-23T10:52:19.725437+00:00"
+    },
+    "69872a9a-fe54-4e58-940c-89395af71acd": {
+      "name": "Finale of Devastation",
+      "rating": 1,
+      "scryfallId": "985453e7-997e-4d77-a338-cc0290791ebe",
+      "effects": [
+        "Reanimate",
+        "Buff",
+        "Tutor"
+      ],
+      "reviewedAt": "2026-11-11T19:42:38.2445677+00:00"
+    },
+    "3113afec-d4ae-46b5-9952-89e2e2c9ae7b": {
+      "name": "Finale of Eternity",
+      "rating": 1,
+      "scryfallId": "85c60177-8b71-4e24-87e7-395d5e4f93ff",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-11-11T20:11:34.1807524+00:00"
     },
     "d6fafb50-9531-4fbf-bb1e-ebb4dd39281c": {
       "name": "Finale of Promise",
@@ -55939,6 +56095,15 @@
         "Mill"
       ],
       "reviewedAt": "2026-10-06T18:45:24.1631873+00:00"
+    },
+    "b8805aa6-fa5f-4c70-ad90-8502611bef5a": {
+      "name": "Font of Return",
+      "rating": 1,
+      "scryfallId": "c13eacff-0fd1-4e2e-8213-5bf5fff973c8",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-12-29T09:13:59.3770969+00:00"
     },
     "5c8e5092-962e-49ef-ab82-8434e475e4e7": {
       "name": "Food Chain",
@@ -59967,6 +60132,17 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-12-10T15:16:14.6687852+00:00"
+    },
+    "bb86849c-fdec-4ca5-a8c0-ed682d921759": {
+      "name": "Genesis Device",
+      "rating": 1,
+      "scryfallId": "6a5b94ba-ac1f-478e-981f-7dfc31ad02f9",
+      "effects": [
+        "Ramp",
+        "Tutor",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-20T15:03:14.0295104+00:00"
     },
     "ec763f36-3504-4bfe-8481-1a7d0bff8d8e": {
       "name": "Genesis Effect",
@@ -66197,6 +66373,14 @@
       "scryfallId": "732b5444-0410-430b-87ca-cf2d9f165bd7",
       "effects": [
         "Burn"
+      ]
+    },
+    "231ca538-b277-4c12-979f-57640a0e87f0": {
+      "name": "Grim Harvest",
+      "rating": 1,
+      "scryfallId": "bdb1972f-2ef7-4fe2-8c8e-ab07f48a3176",
+      "effects": [
+        "Regrowth"
       ]
     },
     "89738595-dafb-400a-bfba-91a53a37e717": {
@@ -77770,6 +77954,16 @@
       ],
       "reviewedAt": "2026-10-09T14:13:30.101679+00:00"
     },
+    "b5fe62f0-d914-4789-afd3-3831dcdbed7b": {
+      "name": "Invasion of Shandalar // Leyline Surge",
+      "rating": 1,
+      "scryfallId": "5f80764e-8fa2-44e2-84c6-3b55f1c40ee7",
+      "effects": [
+        "Regrowth",
+        "Cheat"
+      ],
+      "reviewedAt": "2026-10-09T13:56:03.753728+00:00"
+    },
     "5c7f02ad-1daf-4d1a-bef0-0b2064f9b67e": {
       "name": "Invasion of Tarkir // Defiant Thundermaw",
       "rating": 1,
@@ -77790,6 +77984,17 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-10-09T10:56:58.0937278+00:00"
+    },
+    "7f8dad7f-a573-469f-9095-4ba3886b4f0b": {
+      "name": "Invasion of Tolvada // The Broken Sky",
+      "rating": 1,
+      "scryfallId": "00255899-aaaf-46c6-8037-bd0e3c06250c",
+      "effects": [
+        "Tokens",
+        "Reanimate",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-10-09T13:19:14.0554998+00:00"
     },
     "f1acb469-9d02-44e6-8c09-8b4157551b2c": {
       "name": "Invasion of Ulgrotha // Grandmother Ravi Sengir",
@@ -77995,6 +78200,15 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-12-20T13:51:07.899007+00:00"
+    },
+    "5b3f041e-ad4a-47ea-bdc4-1be2353f2e18": {
+      "name": "Invoke Calamity",
+      "rating": 1,
+      "scryfallId": "fe666c86-6734-4c47-9244-bcd26b54068d",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-10-11T19:14:01.7898547+00:00"
     },
     "2037659f-2efe-4321-afaf-961bbec35e9e": {
       "name": "Invoke the Firemind",
@@ -85748,6 +85962,15 @@
       "effects": [],
       "reviewedAt": "2026-11-11T20:51:41.0152642+00:00"
     },
+    "e7b746c8-1b32-42ed-8328-4e16274209d8": {
+      "name": "Kylox's Voltstrider",
+      "rating": 1,
+      "scryfallId": "86a8a1af-b1cf-47fc-ab42-7efa07a1c95b",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-10-16T09:54:58.4719942+00:00"
+    },
     "37f6bbb8-2136-4f03-966c-85d72180e71f": {
       "name": "Kylox, Visionary Inventor",
       "rating": 1,
@@ -86640,6 +86863,15 @@
       "scryfallId": "ef32d51e-1ec0-46aa-b240-e28a1fb64d73",
       "effects": [],
       "reviewedAt": "2026-12-18T20:14:51.8540174+00:00"
+    },
+    "31bf199b-dfb1-428e-96a5-eb25104e2b43": {
+      "name": "Late to Dinner",
+      "rating": 1,
+      "scryfallId": "6633cab9-23f9-474e-96f1-ca7c0c67691c",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-11-12T15:08:53.7688813+00:00"
     },
     "d3c56fc4-3611-41b1-952e-4c5311b1510b": {
       "name": "Lathiel, the Bounteous Dawn",
@@ -90542,6 +90774,17 @@
       "effects": [],
       "reviewedAt": "2026-09-04T14:46:10.2462945+00:00"
     },
+    "69ac3757-66f8-47d4-af7b-dda66c96c254": {
+      "name": "Lost in Memories",
+      "rating": 1,
+      "scryfallId": "00cc4de5-f9b2-4a46-a410-b39446a9eaee",
+      "effects": [
+        "CardAdvantage",
+        "Buff",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-09-11T21:56:48.8490014+00:00"
+    },
     "820ba630-c543-491c-8c77-ada69b01c79d": {
       "name": "Lost in Thought",
       "rating": 1,
@@ -91316,6 +91559,15 @@
       "scryfallId": "2a87b26e-0431-42e9-b44f-94ba8546111a",
       "effects": [],
       "reviewedAt": "2026-09-04T14:12:09.8896453+00:00"
+    },
+    "3c83ea11-7141-41a2-ba77-1ed2722dfe74": {
+      "name": "Lure of Prey",
+      "rating": 1,
+      "scryfallId": "7165f1d8-7b31-4a81-aab4-c6cd4ff2e67d",
+      "effects": [
+        "Cheat"
+      ],
+      "reviewedAt": "2026-09-08T07:12:38.6708341+00:00"
     },
     "4aedbbaf-b6ae-4bf0-84eb-31b0b28cfdfa": {
       "name": "Lurker",
@@ -95880,6 +96132,15 @@
         "Pacify"
       ],
       "reviewedAt": "2026-10-20T18:46:29.3271903+00:00"
+    },
+    "86cebe2a-95e7-4f22-99cc-e805aeaf347e": {
+      "name": "Merchant Scroll",
+      "rating": 1,
+      "scryfallId": "d4133ceb-6176-411a-9eb8-51721c1bb435",
+      "effects": [
+        "Tutor"
+      ],
+      "reviewedAt": "2026-09-05T12:02:38.8822669+00:00"
     },
     "69556f6c-c05b-4902-bac7-012f0ed81b75": {
       "name": "Merchant Ship",
@@ -102122,6 +102383,16 @@
       ],
       "reviewedAt": "2026-12-17T08:24:32.4361291+00:00"
     },
+    "14596108-a8ed-4e68-b787-d655b28bdab4": {
+      "name": "Mythos of Brokkos",
+      "rating": 1,
+      "scryfallId": "fa4fc5b1-6666-4c60-898f-f927212c7923",
+      "effects": [
+        "Tutor",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-11-15T21:01:29.2137282+00:00"
+    },
     "4b0b4d16-1d2b-497e-a1ae-bfb89eece665": {
       "name": "Mythos of Snapdax",
       "rating": 1,
@@ -102897,6 +103168,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-09-08T12:11:24.2240612+00:00"
+    },
+    "0259f063-3e3f-4e07-9066-f748d4819829": {
+      "name": "Nature's Rhythm",
+      "rating": 1,
+      "scryfallId": "1397d904-c51d-451e-8505-7f3118acc1f6",
+      "effects": [
+        "Tutor"
+      ],
+      "reviewedAt": "2026-09-10T13:40:12.5045713+00:00"
     },
     "565922d6-8152-411f-8d4d-dc7c8523a49b": {
       "name": "Nature's Spiral",
@@ -103674,6 +103954,15 @@
         "Clone"
       ],
       "reviewedAt": "2026-12-23T13:11:26.5110962+00:00"
+    },
+    "420c6dcf-966d-4a4c-a0ef-23037ab8b325": {
+      "name": "Neoform",
+      "rating": 1,
+      "scryfallId": "92d8f67e-4f2f-4a1f-b190-7c3f39e477e4",
+      "effects": [
+        "Tutor"
+      ],
+      "reviewedAt": "2026-11-11T19:10:57.8737277+00:00"
     },
     "721aeedc-1de5-40d0-a04c-a2ebc056d06a": {
       "name": "Neonate's Rush",
@@ -107690,6 +107979,16 @@
       ],
       "reviewedAt": "2026-10-10T19:52:23.4423714+00:00"
     },
+    "06bb4272-25d1-46db-8585-15f919267e1e": {
+      "name": "One with the Multiverse",
+      "rating": 1,
+      "scryfallId": "7868529f-8abb-4b1d-9c04-e628f81e08d2",
+      "effects": [
+        "CardAdvantage",
+        "Cheat"
+      ],
+      "reviewedAt": "2026-10-10T19:50:07.4705444+00:00"
+    },
     "0ab43fc3-53ec-4686-873d-8dbeee2634f4": {
       "name": "One with the Stars",
       "rating": 1,
@@ -109438,6 +109737,15 @@
         "Wipe"
       ],
       "reviewedAt": "2026-11-05T14:50:23.5576066+00:00"
+    },
+    "ed4cd3a1-688b-4c05-948d-39d3336e00c0": {
+      "name": "Oversold Cemetery",
+      "rating": 1,
+      "scryfallId": "3bbfd715-0772-4516-8cd8-89495dbccf4a",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-12-17T10:26:14.9171416+00:00"
     },
     "71668016-cefb-43d2-a84c-47956cffd71e": {
       "name": "Overtaker",
@@ -116500,6 +116808,16 @@
         "Burn"
       ],
       "reviewedAt": "2026-12-10T13:55:58.1155558+00:00"
+    },
+    "1c3e6980-97fe-4e15-93a0-368280da8608": {
+      "name": "Psionic Ritual",
+      "rating": 1,
+      "scryfallId": "9eb36d21-0136-4fee-a348-92a99b7c5305",
+      "effects": [
+        "Regrowth",
+        "GraveyardHate"
+      ],
+      "reviewedAt": "2026-10-10T19:45:11.0643577+00:00"
     },
     "ea79d4ee-c7b5-4687-9e33-22f98e46e8ec": {
       "name": "Psionic Sliver",
@@ -123658,6 +123976,15 @@
       ],
       "reviewedAt": "2026-12-20T18:02:32.7944852+00:00"
     },
+    "c415bfdd-3d42-4f94-9f93-7e310becbc8b": {
+      "name": "Restart Sequence",
+      "rating": 1,
+      "scryfallId": "9a2b1b20-e5fd-4ccb-8529-12dbde0e0811",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-10-26T21:23:55.0298942+00:00"
+    },
     "7aef5d2e-b66d-4822-b563-44d21d008272": {
       "name": "Restless Bloodseeker // Bloodsoaked Reveler",
       "rating": 1,
@@ -123765,6 +124092,15 @@
       "scryfallId": "e41bd259-e81f-432a-bebf-4c6534f23db7",
       "effects": [],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
+    },
+    "837417d8-8260-486d-a3ed-3b5711eaf34a": {
+      "name": "Resurrection",
+      "rating": 1,
+      "scryfallId": "4fff6e6f-4ebd-4ec8-9443-59efb22d376c",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-09-04T14:15:58.1227177+00:00"
     },
     "b410f294-cbb6-4016-981f-808fd9b7bbae": {
       "name": "Resurrection Orb",
@@ -123994,6 +124330,16 @@
       "scryfallId": "e85d85c2-9f34-4375-adcd-a1c5b487cacc",
       "effects": [],
       "reviewedAt": "2026-12-06T20:18:32.5483405+00:00"
+    },
+    "be2b3954-e4d7-438c-a549-252bd7f4a9bd": {
+      "name": "Return the Past",
+      "rating": 1,
+      "scryfallId": "74de4341-d10a-47c6-8a60-9dfa491f1d02",
+      "effects": [
+        "CardAdvantage",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-10-06T14:08:12.8790844+00:00"
     },
     "cf6676b7-b40a-46bd-b166-bd3cbb49d80d": {
       "name": "Return to Battle",
@@ -141423,6 +141769,16 @@
       ],
       "reviewedAt": "2026-10-22T14:41:42.3744287+00:00"
     },
+    "9228f04c-506f-4453-a335-e66876b8ce8d": {
+      "name": "Smile at Death",
+      "rating": 1,
+      "scryfallId": "ae2da18f-0d7d-446c-b463-8bf170ed95da",
+      "effects": [
+        "Reanimate",
+        "Buff"
+      ],
+      "reviewedAt": "2026-09-11T22:15:22.8683593+00:00"
+    },
     "367379f2-e1e4-48e7-b2c0-1003de55adbe": {
       "name": "Smite",
       "rating": 1,
@@ -145887,6 +146243,15 @@
       ],
       "reviewedAt": "2026-12-24T11:12:28.1472021+00:00"
     },
+    "532ee9c3-391c-44db-8ed5-a1d28fd7f876": {
+      "name": "Splinter's Technique",
+      "rating": 1,
+      "scryfallId": "fd3a5465-074a-4688-b79b-68e232076581",
+      "effects": [
+        "Tutor"
+      ],
+      "reviewedAt": "2026-11-28T13:52:32.231764+00:00"
+    },
     "41fbdaa2-7a7a-44d5-a8f4-77624350eedd": {
       "name": "Splinter, Hamato Yoshi",
       "rating": 1,
@@ -145919,6 +146284,15 @@
         "Bounce"
       ],
       "reviewedAt": "2026-11-13T11:32:41.2824849+00:00"
+    },
+    "48ad5bd6-9568-4813-be29-99aef8b9327a": {
+      "name": "Split the Spoils",
+      "rating": 1,
+      "scryfallId": "55893f8b-0fea-40a5-b96d-954c99938810",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-10-10T19:10:46.7330879+00:00"
     },
     "82732de2-b98d-4534-967f-2cf4c9e6bfbe": {
       "name": "Split-Tail Miko",
@@ -149075,6 +149449,15 @@
         "Redirect"
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
+    },
+    "7022ae9a-2589-493b-a050-a230fd02f80b": {
+      "name": "Storm of Souls",
+      "rating": 1,
+      "scryfallId": "30cb1c3f-19d4-47d3-960e-f2de828e6feb",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-11-13T13:54:14.9472778+00:00"
     },
     "d5021db4-64d3-4a0f-9167-499ccbe16e1e": {
       "name": "Storm of Steel",
@@ -157104,6 +157487,15 @@
       "effects": [],
       "reviewedAt": "2026-10-08T17:19:34.5957634+00:00"
     },
+    "9f4093a6-83f1-4c1d-8b03-8fe15647fb11": {
+      "name": "The Falcon, Airship Restored",
+      "rating": 1,
+      "scryfallId": "080fc2be-d463-4e8e-ba42-8f3cb0c95ed3",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-09-11T22:11:24.3396993+00:00"
+    },
     "359332d6-c42a-4dfa-b148-3296d7e74661": {
       "name": "The Falcon, Sam Wilson",
       "rating": 1,
@@ -161493,6 +161885,20 @@
       "effects": [],
       "reviewedAt": "2026-12-06T20:40:09.8602432+00:00"
     },
+    "7aae0a3d-8882-4485-a126-f06ea6593dcb": {
+      "name": "Titania's Command",
+      "rating": 1,
+      "scryfallId": "753567c7-c484-4c0d-8128-7710e23c428f",
+      "effects": [
+        "Tokens",
+        "Ramp",
+        "Buff",
+        "Tutor",
+        "GraveyardHate",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-11-10T08:58:40.5154464+00:00"
+    },
     "30ac0f06-3dd3-4827-8136-4cf8adbf9b12": {
       "name": "Titania's Song",
       "rating": 1,
@@ -162097,6 +162503,16 @@
         "Sacrifice"
       ],
       "reviewedAt": "2026-09-08T12:45:24.5250657+00:00"
+    },
+    "382b7873-e78d-473b-8346-d92d16e8f634": {
+      "name": "Tooth and Nail",
+      "rating": 1,
+      "scryfallId": "02f0067c-2d38-46bd-b52e-070c2ce424f0",
+      "effects": [
+        "Tutor",
+        "Cheat"
+      ],
+      "reviewedAt": "2026-12-15T10:32:29.3919188+00:00"
     },
     "e5e7e7e4-a774-4d68-8767-8ba2bae38250": {
       "name": "Tooth of Chiss-Goria",
@@ -163554,6 +163970,16 @@
         "Mill"
       ],
       "reviewedAt": "2026-12-15T14:55:05.7407806+00:00"
+    },
+    "2d47a98b-5700-4096-b080-32df4d79910c": {
+      "name": "Travel Through Caradhras",
+      "rating": 1,
+      "scryfallId": "955058b2-9758-4797-8ffc-c5fbee619309",
+      "effects": [
+        "Ramp",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-10-06T14:35:05.8207159+00:00"
     },
     "61e3709e-7ecd-4a59-bca1-019d16795740": {
       "name": "Travel the Overworld",
@@ -167401,6 +167827,14 @@
       ],
       "reviewedAt": "2026-12-17T14:24:44.3767202+00:00"
     },
+    "d9b99c58-8e2e-496c-8288-eda934f49162": {
+      "name": "Unmake the Graves",
+      "rating": 1,
+      "scryfallId": "d6fd00bb-b247-45b7-9cb2-0d65b92c0360",
+      "effects": [
+        "Regrowth"
+      ]
+    },
     "134dfb35-0c32-4143-aa63-7701f406b59e": {
       "name": "Unmarked Grave",
       "rating": 1,
@@ -170382,6 +170816,16 @@
       "effects": [],
       "reviewedAt": "2026-11-13T14:46:17.9559293+00:00"
     },
+    "7267ab16-2157-4b86-93ea-ca2c0fee064a": {
+      "name": "Vexing Puzzlebox",
+      "rating": 1,
+      "scryfallId": "c477fb1a-5aac-4722-80d8-7570a8b09e44",
+      "effects": [
+        "Ramp",
+        "Tutor"
+      ],
+      "reviewedAt": "2026-10-23T11:40:23.5408374+00:00"
+    },
     "2a5605a8-606e-4866-9473-7a2240ac6b8c": {
       "name": "Vexing Scuttler",
       "rating": 1,
@@ -170816,6 +171260,15 @@
       "scryfallId": "a9db329b-6248-4082-bfc8-5d2c0db43338",
       "effects": [],
       "reviewedAt": "2026-12-20T18:00:33.4586208+00:00"
+    },
+    "6de27cba-5500-4448-abef-68e69fe519dc": {
+      "name": "Vigor Mortis",
+      "rating": 1,
+      "scryfallId": "8fe06560-bb3f-4f0b-ad3c-7257419eb8ef",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-12-24T11:22:22.123715+00:00"
     },
     "fcb35d42-bcd2-427c-9640-ff3602b79912": {
       "name": "Vigorbloom Annex",
@@ -178054,6 +178507,15 @@
       ],
       "reviewedAt": "2026-11-10T18:11:32.6531957+00:00"
     },
+    "81c70ae7-3c18-4c9b-8505-e4db9e0e6518": {
+      "name": "Wishclaw Talisman",
+      "rating": 1,
+      "scryfallId": "07c17b01-ee5d-491a-8403-b3f819b778c4",
+      "effects": [
+        "Tutor"
+      ],
+      "reviewedAt": "2026-11-28T12:39:35.7461691+00:00"
+    },
     "abc519b8-82de-4559-be03-ddb1ddaab993": {
       "name": "Wishcoin Crab",
       "rating": 1,
@@ -178959,6 +179421,16 @@
       "effects": [],
       "reviewedAt": "2026-12-17T15:51:42.8191556+00:00"
     },
+    "8c4da760-8913-46ca-b00c-bba6d877d482": {
+      "name": "World War Hulk",
+      "rating": 1,
+      "scryfallId": "9032f05b-5c21-4996-90c1-268dc6dffbaa",
+      "effects": [
+        "Buff",
+        "Cheat"
+      ],
+      "reviewedAt": "2026-12-20T09:35:20.1138221+00:00"
+    },
     "de6e0f80-3a9e-4499-aec1-2513a0264538": {
       "name": "World-Weary",
       "rating": 1,
@@ -179416,6 +179888,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-23T13:14:10.2294902+00:00"
+    },
+    "47735ef2-fc4c-4634-83ab-715b1e86da0c": {
+      "name": "Writ of Return",
+      "rating": 1,
+      "scryfallId": "d826b38e-a026-472b-afe7-d3a6bd806cf6",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-10-11T19:38:15.0444606+00:00"
     },
     "4fc69345-4c1f-4113-8e1c-15b8e2e597fc": {
       "name": "Write into Being",
@@ -179946,6 +180427,16 @@
       ],
       "reviewedAt": "2026-12-06T20:06:14.7827023+00:00"
     },
+    "322f0459-f394-44f0-977b-55fd0cbe0712": {
+      "name": "Yawgmoth's Will",
+      "rating": 1,
+      "scryfallId": "6d3e3c3a-d351-4d91-8884-312d4b6f540d",
+      "effects": [
+        "CardAdvantage",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-12-06T20:18:53.3219218+00:00"
+    },
     "a1e232c0-dc38-47be-a5a0-f68bc1d86a29": {
       "name": "Yawgmoth, Thran Physician",
       "rating": 1,
@@ -180377,6 +180868,17 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-26T21:29:33.3584064+00:00"
+    },
+    "77dd6ce0-91fc-4e71-99ff-47cdf3359067": {
+      "name": "Yuna's Decision",
+      "rating": 1,
+      "scryfallId": "5044eedb-f7d9-4b65-aa5b-fb494d00facd",
+      "effects": [
+        "Ramp",
+        "Regrowth",
+        "Cheat"
+      ],
+      "reviewedAt": "2026-09-25T13:08:52.6770327+00:00"
     },
     "39bf633c-41a6-496d-8aef-1ab7befb503d": {
       "name": "Yuna's Whistle",
@@ -181325,6 +181827,15 @@
       "scryfallId": "82e4675f-ebec-483f-a111-b505629760fd",
       "effects": [],
       "reviewedAt": "2026-12-10T13:55:52.6135313+00:00"
+    },
+    "bb95db4d-5017-4121-bf79-d68476602d8c": {
+      "name": "Zombify",
+      "rating": 1,
+      "scryfallId": "513a2a6f-9ae6-42cb-b75f-6b45fc35f36e",
+      "effects": [
+        "Reanimate"
+      ],
+      "reviewedAt": "2026-12-13T11:36:12.2576305+00:00"
     },
     "107e9ada-4e2e-4032-addd-274bca956621": {
       "name": "Zoo Escapees",
