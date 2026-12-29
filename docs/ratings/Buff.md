@@ -68,6 +68,19 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 |---|---|---|
 | aura a {G} che pompa e, quando va al cimitero, pesca (o torna in mano): "aura che pesca quando va al cimitero = Rancor che torna in mano" | 3 | Audacity, Rancor |
 | aura oro a 3 mana con +2/+2, travolgere e vita pari ai danni: se la creatura muore perdi due carte | 1 | Armadillo Cloak |
+| aura a 1 mana con un bonus piccolo, anche con un'abilità o un effetto quando entra | 1 | Hammerhand, Cartouche of Zeal, Predator's Gambit, Glaring Aegis |
+| aura a 1 mana che salva la creatura una volta, o la riporta in mano quando muore | 1 | Hyena Umbra, Spider Umbra, Demonic Vigor |
+| aura a 1 mana che pesca quando entra o si riprende dal cimitero a pagamento | 1 | Dragon Mantle, Gryff's Boon, Vineweft |
+| aura a 1 o 2 mana che cresce con i tuoi incantesimi o artefatti | 1 | Ethereal Armor, All That Glitters |
+| aura a 2 mana che cresce con le creature in tutti i cimiteri | 3 | Exoskeletal Armor |
+| lo stesso a 1 mana, ma conta solo il tuo cimitero | 1 | Wreath of Geists |
+| aura a 2 mana che pesca quando entra, o dà volare con un bonus piccolo | 1 | Cartouche of Knowledge, Feather of Flight, Spectral Flight |
+| aura a 2 mana che vuole un'altra aura già sulla creatura, anche se dà molto | 1 | Daybreak Coronet |
+| aura a 3 mana, anche con +2/+2 e legame vitale o con doppio attacco | 1 | Unflinching Courage, Battle Mastery, Steel of the Godhead |
+| aura a 4 mana con +4/+4, volare e attacco improvviso, che torna in mano quando la creatura muore | 3 | Angelic Destiny |
+| aura da 4 mana in su che non lancia all'improvviso e non torna in mano, anche con un bonus enorme | 1 | Eldrazi Conscription, Mammoth Umbra, On Serra's Wings, Celestial Mantle |
+| aura a 6 mana con +5/+5 e travolgere, che si lancia anche nel turno avversario | 3 | Epic Proportions |
+| aura a 6 mana con +7/+7 e travolgere, solo nel tuo turno | 1 | Prodigious Growth |
 
 ## Equipaggiamenti
 
@@ -76,6 +89,22 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | a {1}, equip {1} (Leather Armor {0}): +2/+0, oppure +1/+0 con rapidità e ward {1}, vale 3; "+0/+1 e ward {1} non bastano" | 3 / 1 | Bonesplitter 3, Lavaspur Boots 3, Leather Armor 1 |
 | flash: attacca una tua creatura entrando e le dà doppio attacco: "un trucco che funziona solo sulle tue creature vale meno" | 1 | Twin Blades |
 | si attacca entrando, ma "non è flash ed equippa a troppo" (equip {2}{W}{W}) | 1 | Maul of the Skyclaves |
+| a {1}, +2/+0 o +2/+1 con equip {2} | 1 | Darksteel Axe, Trusty Machete, Vanquisher's Axe |
+| a {1}, +1/+0 o +1/+1 con equip {0} o {1}, senza un extra forte | 1 | Shuko, Leonin Scimitar, Sylvok Lifestaff |
+| a 0 mana, un bonus piccolo | 1 | Bone Saw, Accorder's Shield, Spidersilk Net |
+| a {2}, +1/+1 e tocco letale con equip {2} | 2 | Gorgon Flail |
+| a {2}, +2/+2 con equip {3} | 1 | Cultist's Staff, Warmonger's Chariot |
+| a {2}, un bonus piccolo con attacco improvviso, travolgere o cautela | 1 | Viridian Claw, No-Dachi, Horned Helm, True-Faith Censer |
+| a {2}, +1/+0 per ogni tuo artefatto | 1 | Cranial Plating |
+| a {2}, +2/+2 e, pagando {4}, riporta in campo le tue creature che muoiono | 1 | Nim Deathmantle |
+| a {2}, +2/+0 e velo, con equip {3} | 1 | Cloak and Dagger |
+| a {2}, +2/+2 con equip {2}, senza altro | 1 | Vulshok Morningstar |
+| a {2}, +2/+0 con equip {2} o {B}, e pesca una carta quando la creatura muore | 3 | Transmogrant's Crown |
+| rapidità e un bonus di +1, con equip {1}, a 2 o 3 mana | 3 | Strider Harness, Crystal Slipper |
+| a {3}, +3/+2 con equip {0}, ma se lo sposti perdi la creatura | 3 | Grafted Wargear |
+| a {3}, +3/+1 con equip {1}, e quando la creatura muore ne trovi un'altra dello stesso tipo | 3 | Heirloom Blade |
+| a {3}, +2/+2 con equip {1}, e anti-bersaglio alle leggendarie | 2 | Champion's Helm |
+| a 3 mana con equip {3} o {4}, anche con volare, travolgere o legame vitale | 1 | Behemoth Sledge, Loxodon Warhammer, Sword of Vengeance, Angelic Armaments, Brawler's Plate |
 
 ## Inni (anthem)
 
@@ -85,9 +114,29 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | +1/+1 alla squadra a 3 mana, senza un potere forte extra: "a 3 mana devono avere poteri forti extra" | 2 | Glorious Anthem, Amazing Alliance |
 | +1/+1 alla squadra a 3 mana, con un potere forte extra (esilio di un permanente) | 3 | In the Trenches |
 | 3 mana in due colori, un segnalino +1/+1 a ogni turno, poi una terra che fa volare e raddoppia la forza | 3 | Hadana's Climb // Winged Temple of Orazca |
+| +1/+1 a 2 mana alle sole creature bianche | 3 | Honor of the Pure |
+| a 2 mana, ma solo per una parte della squadra: chi vola, chi ha segnalini livello | 1 | Favorable Winds, Time of Heroes |
+| 2 mana, un segnalino +1/+1 a ogni creatura che colpisce un giocatore | 2 | Curse of Stalked Prey, Sphere Grid |
+| saga a 2 mana che fa crescere la squadra o la tua creatura più forte | 2 | Origin of the Avengers, Triumph of Gerrard |
+| a 4 mana o più, +1/+1 a un solo colore e mana in più dalle terre di quel colore | 1 | Caged Sun, Gauntlet of Might |
+| 3 mana, doppio attacco a una creatura a ogni attacco, anche del socio | 4 | Duelist's Heritage |
+| +1/+1 alla squadra a 3 mana, anche con cautela se le pedine restano fuori | 2 | Gaea's Anthem, Always Watching |
+| 3 mana, un segnalino +1/+1 a ogni creatura che attacca il giocatore maledetto | 2 | Curse of Predation |
+| a 3 mana, ma solo a una condizione o per un solo tipo di creatura | 1 | Path of Bravery, Beastmaster Ascension, Radiant Destiny, Tempered Steel |
+| 5 mana, +2/+2 alla squadra, giocabile anche nel turno avversario | 3 | Dictate of Heliod |
+| 5 mana, un segnalino +1/+1 a tutta la squadra per ogni creatura che entra, o a ogni turno | 3 | Cathars' Crusade, Virtue of Loyalty // Ardenvale Fealty |
+| 6 mana in due colori, +3/+3 alla squadra | 2 | Collective Blessing |
+| 4 mana in due colori, +1/+0 e minaccia a chi attacca | 2 | Gruul War Chant |
+| da 4 mana in su, doppio attacco alla squadra o a una creatura per turno | 1 | Berserkers' Onslaught, True Conviction, Rage Reflection, Blood Mist |
+| planeswalker a 4 mana che fa crescere la squadra, ma non si difende | 2 | Ajani Steadfast |
 
 ## Terre
 
 | carte | voto | esempi |
 |---|---|---|
 | terra di un colore con un'abilità attivata che aiuta una creatura: una terra senza fix prende il voto solo dalla sua abilità | 2 | Pendelhaven |
+| terra incolore che per 4 mana di due colori mette un segnalino +1/+1 su ogni tua creatura | 2 | Gavony Township |
+| terra incolore che per 2 mana di due colori, o per X, dà forza e un'abilità a una creatura | 2 | Slayers' Stronghold, Skarrg, the Rage Pits, Kessig Wolf Run |
+| terra incolore che dà doppio attacco a una creatura, ma per 4 mana di due colori | 1 | Sunhome, Fortress of the Legion |
+| terra verde che entra tappata e, senza altro mana, mette un segnalino +1/+1 sulle creature verdi entrate nel turno | 2 | Oran-Rief, the Vastwood |
+| terra che si sacrifica, o sacrifica un Deserto, per un bonus di un turno | 1 | Hashep Oasis, Shefet Dunes, Centaur Garden |
