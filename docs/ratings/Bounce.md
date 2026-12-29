@@ -49,7 +49,7 @@ Qui vale la regola del README: a 4 mana una magia senza bonus vero vale 1, con u
 |---|---|---|
 | rimbalza un permanente non terra e pesca: la pescata è un bonus vero | 3 | Turn into a Pumpkin, Out of the Way, Eject |
 | rimbalza una creatura mettendola in cima al grimorio | 3 | Griptide, Repel |
-| la stessa, ma in cima o in fondo lo sceglie il proprietario; con uno sconto o sorveglia 3 | 2 / 3 | Misleading Motes 2, Unlucky Drop 2, Return to the Sewers 2, Revenge of the Drowned 2, Run Behind 3, Uncharted Voyage 3 |
+| la stessa, ma in cima o in fondo lo sceglie il proprietario: 3 solo con un potere extra (una pedina, sorveglia, ciclo, uno sconto, colpisce anche altri permanenti o una magia) | 2 / 3 | Misleading Motes 2, Unlucky Drop 3, Run Out of Town 3, Return to the Sewers 3, Revenge of the Drowned 3, Run Behind 3, Uncharted Voyage 3 |
 | la stessa, ma la creatura va seconda dalla cima: il posto lo sceglie chi lancia, quindi almeno 3 | 3 | Isolation at Orthanc |
 
 ## Stregonerie a 4 mana, magie più care e artefatti
