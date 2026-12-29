@@ -24,11 +24,11 @@ un colpo solo. Il modello è il Wrath: distruggi tutte le creature. Cosa entra e
 | 4 mana, monocolore, senza difetti | 5 / 4 | Wrath of God 5, Damnation 5, Day of Judgment 4 |
 | 5 mana, stregoneria, monocolore, senza un bonus vero (le vite di Fumigate non lo sono) | 3 | Winds of Rath, Hallowed Burial, End Hostilities, Fumigate |
 | 5 mana, stregoneria, monocolore, con un bonus vero (per esempio il ciclo) | 4 | Doomskar, Sunfall, Spectacular Pileup, Cleansing Nova |
-| 4 mana, ma regala carte a chi aveva certe creature: conta quanto spesso succede, raramente 4, spesso 2 | 4 / 2 | Depopulate 4, Shatter the Sky 2, No Witnesses 2 |
+| 4 mana, ma regala carte a chi aveva certe creature: conta quanto spesso succede, raramente 4, spesso 1 | 4 / 1 | Depopulate 4; Shatter the Sky, No Witnesses 1 |
 | 4 mana, oro: "i pip doppi sono il prezzo dell'oro" | 4 | Kaya's Wrath, Supreme Verdict |
 | 6 o più mana, con un effetto in più (pesca e ciclo, oppure oro e un mana in più) | 3 | Decree of Pain, Exterminatus |
 | 6 o più mana, e ti resta una creatura grossa | 3 | Phyrexian Rebirth, Necromantic Selection |
-| 6 o più mana, con un bonus incerto, oppure in tre colori | 2 | Terminus, Descend upon the Sinful, Deadly Tempest, Duneblast |
+| 6 o più mana, con un bonus incerto, oppure in tre colori | 3 / 1 | Terminus 3 (a volte costa {W}), Descend upon the Sinful 3 (esilia, e può lasciare un Angelo 4/4); Deadly Tempest, Duneblast 1 |
 | 6 o più mana, solo creature e troppo cara per quello che fa | 1 | Blood Money, Final Judgment, Sunscour |
 
 ## Spazzate parziali e care (6 o più mana)
@@ -53,7 +53,7 @@ rarità dell'effetto: i reset che prendono anche le terre sono pochi e restano a
 | carte | voto | esempi |
 |---|---|---|
 | 1-3 mana con una soglia a X: "le soglie a X sono pericolose" | 1 | Wrath of the Skies, Zero Point Ballad |
-| 1-3 mana, mono, con un secondo effetto molto più forte | 2 | Path of Peril |
+| 1-3 mana, mono, con un secondo effetto molto più forte | 1 | Path of Peril |
 | 3 mana, decidi tu quanto togliere pagando vite | 5 | Toxic Deluge |
 | 3 mana, si salva una creatura a caso | 3 | Last One Standing |
 | 3 mana, prende solo le creature grandi | 2 / 1 | Citywide Bust 2, Slaughter the Strong 1 |
@@ -77,13 +77,13 @@ o che resta. Senza, vale 1.
 | X che colpisce un solo avversario, ma ogni danno costa due mana | 1 | Bonfire of the Damned |
 | X con qualcosa in più: istantaneo, segnalini che restano, un colore a scelta | 3 | Delete, Magmaquake, Black Sun's Zenith, Sudden Demise |
 | X senza altro | 1 | Torrent of Lava |
-| danno fisso, altre magie da 1-3 mana (il tipo fuorilegge non è affidabile) | 1 / 2 | Dry Spell 1, Caught in the Crossfire 1, Canopy Surge 2 |
+| danno fisso, altre magie da 1-3 mana (il tipo fuorilegge non è affidabile) | 1 | Dry Spell, Caught in the Crossfire, Canopy Surge |
 | 3 danni a tutte a 3 mana; con il ciclo 4 | 3 / 4 | Anger of the Gods, Slagstorm, Firespout; Sweltering Suns 4 |
 | 2 danni a tutte a 2 mana, risparmiando gli artefatti | 4 | Whipflare |
-| 2 danni a tutte a 3 mana: istantaneo 3, stregoneria 2, stregoneria che non prende i volanti 1 | 3 / 2 / 1 | Volcanic Fallout 3, Radiant Flames 2, Seismic Rupture 1 |
-| un danno a tutte; se pesca una carta 2 | 1 / 2 | Yamabushi's Storm, Rain of Embers; Shake the Foundations 2 |
+| 2 danni a tutte a 3 mana: istantaneo 3, stregoneria 1 | 3 / 1 | Volcanic Fallout 3; Radiant Flames, Steam Blast, Seismic Rupture 1 |
+| un danno a tutte; se pesca una carta 3 | 1 / 3 | Yamabushi's Storm, Rain of Embers; Shake the Foundations 3 |
 | danno fisso, magia da 4 o più mana: il minimo garantito (3 a tutte a 4 mana), o un effetto in più | 3 / 4 | Wildfire 3, Megaton's Fate 3, Sulfurous Blast 3, Burn Down the House 4, Hour of Devastation 4, Fiery Confluence 4 |
-| 3 danni a 4 mana, con un bonus che decide il dado | 2 | Thunderwave |
+| 3 danni a 4 mana, con un bonus che decide il dado | 1 | Thunderwave |
 | il danno dipende da quante creature ci sono, oppure Wildfire a 7 mana | 1 | Chain Reaction, Destructive Force |
 
 ## Meno N/meno N a tutte
@@ -91,11 +91,13 @@ o che resta. Senza, vale 1.
 | carte | voto | esempi |
 |---|---|---|
 | 2-3 mana, senza bonus (l'odio di colore contro bianco e verde, colori che arrancano, vale poco) | 1 | Bloodline Culling, Holy Light |
-| meno 2/meno 2 a tutte a 3 mana, con un bonus piccolo | 2 | Drown in Sorrow, Flaying Tendrils |
+| meno 2/meno 2 a tutte a 3 mana, con un bonus piccolo | 3 / 2 | Drown in Sorrow 3; Malicious Eclipse, Golden Demise 2 |
+| meno 2/meno 2 a tutte a 3 mana, senza bonus o con uno che costa altro mana | 1 | Infest, Ruinous Waterbending, Choking Miasma |
+| meno 2/meno 2 a tutte a 3 mana, ed esilia quelle che morirebbero, anche le tue | 1 | Flaying Tendrils, Malicious Malfunction |
 | 2-3 mana, con X non meno delle tue terre | 4 | Dead of Winter |
 | 2-3 mana, con un modo in più (il modo pedine è troppo situazionale, non conta) | 3 | Poison the Waters |
 | 4 mana, meno 4/meno 4, oppure meno 3/meno 3 con una magia gratis | 4 | Languish, Yahenni's Expertise |
-| 4-5 mana, meno 2/meno 2 a tutte; in istantaneo 2 | 1 / 2 | Biting Rain, Death Frenzy; Hideous Laughter 2 |
+| 4-5 mana, meno 2/meno 2 a tutte, anche in istantaneo | 1 | Biting Rain, Death Frenzy, Hideous Laughter |
 | 4 o più mana, meno 3/meno 3 che salva un tipo | 3 | Crippling Fear, Feast of Succession |
 | 4 o più mana, dominio: "il dominio non è affidabile" | 1 | Drag to the Bottom |
 | a un lato, 3-4 mana, con il ciclo (un bonus vero) | 3 | Suffocating Fumes, Wail of War |
@@ -112,7 +114,7 @@ pedine, e vale più di uno che parte da 1. Tra i permanenti, l'odio di un tipo o
 |---|---|---|
 | permanente che spazza, entra tappato o si distrugge prima di agire | 1 | Nevinyrral's Disk |
 | permanente che usa "The Ring tempts you", una meccanica bannata | 1 | One Ring to Rule Them All |
-| meno N/meno N da un permanente continuo; se colpisce un solo avversario 2 | 3 / 2 | Ethereal Absolution 3, Curse of Death's Hold 2 |
+| meno N/meno N da un permanente continuo; se colpisce un solo avversario 1 | 3 / 1 | Ethereal Absolution 3, Curse of Death's Hold 1 |
 | permanente che toglie solo le pedine | 1 | Illness in the Ranks, Virulent Plague |
 | creatura che spazza entrando o morendo: "l'entrata di una creatura non vale un istantaneo" | 3 / 2 / 1 | Zenos yae Galvus 3, Night Incarnate 3, Bane of the Living 2, Night Clubber 1 |
 | creatura forte già da sola, e la spazzata è un di più | 5 / 4 | Archangel Avacyn 5, Thundermaw Hellkite 4 |
@@ -130,7 +132,7 @@ pedine, e vale più di uno che parte da 1. Tra i permanenti, l'odio di un tipo o
 | contatore che parte da zero e prende le pedine | 3 | The Filigree Sylex, Ratchet Bomb, Engineered Explosives |
 | artefatto che spazza, ma è lento, caro o a caso | 1 | Perilous Vault, Plague Boiler, Boompile |
 | artefatto che pesca ogni turno e può spazzare | 3 | Coercive Portal |
-| Saga che spazza solo dal secondo capitolo in poi | 2 / 1 | Phyrexian Scriptures 2, Time of Ice 1 |
+| Saga che spazza solo dal secondo capitolo in poi | 1 | Phyrexian Scriptures, Time of Ice |
 | planeswalker che spazza | 5 / 4 / 3 | Elspeth, Sun's Champion 5, Chandra, Flamecaller 4, Nicol Bolas, God-Pharaoh 4, Elspeth Tirel 3, Gideon, Champion of Justice 3 |
 
 ## Edict e rimbalzo di massa
@@ -145,7 +147,7 @@ rimozione).
 | lo stesso edict a 6 mana | 1 | Abyssal Gorestalker |
 | rimbalzo di massa che si decide da solo | 4 / 3 | Upheaval 4, Evacuation 3, Coastal Breach 3 |
 | rimbalzo singolo a 2 mana che a 7 diventa di massa | 5 | Cyclonic Rift |
-| rimbalzo di massa che prende tempo senza risolvere | 2 | Perplexing Test |
+| rimbalzo di massa che prende tempo senza risolvere | 1 | Perplexing Test |
 | rimbalzo di massa modale o situazionale: "vuole certezze" | 1 | Consuming Tide, Flood of Tears, Crush of Tentacles |
 | due creature a un giocatore, con delve, che la fa costare poco | 3 | Dead Drop |
 
@@ -155,5 +157,5 @@ Un effetto poco affidabile tiene basso il voto.
 
 | carte | voto | esempi |
 |---|---|---|
-| magie che sacrificano, esiliano o rimbalzano: sale quella che "funziona sempre" | 4 / 2 / 1 | Damn 4, Avatar's Wrath 2, Crisis of Conscience 2, Desynchronization 1 |
-| magie a danni: "le cose non certe valgono meno"; "un 2/2 lasciato vale meno di un 4/4" | 3 / 2 / 1 | Too Greedily, Too Deep 3, Nylea's Intervention 2, Fear, Fire, Foes! 1, Solar Blaze 1 |
+| magie che sacrificano, esiliano o rimbalzano: sale quella che "funziona sempre" | 4 / 1 | Damn 4; Avatar's Wrath, Crisis of Conscience, Desynchronization 1 |
+| magie a danni: "le cose non certe valgono meno"; "un 2/2 lasciato vale meno di un 4/4" | 3 / 1 | Too Greedily, Too Deep 3; Nylea's Intervention, Fear, Fire, Foes!, Solar Blaze 1 |

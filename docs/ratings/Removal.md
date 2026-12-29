@@ -143,7 +143,7 @@ Rimozioni attaccate a un permanente che resta in campo o che si sacrifica.
 | ruba una creatura che muore un po' alla volta, 5 mana | 3 | Biting Tether |
 | sacrifichi una creatura per 1 danno: gratis 3; pagando un mana 3 se sacrifica anche artefatti, altrimenti 1 | 3 / 1 | Goblin Bombardment 3, Makeshift Munitions 3, Barrage of Expendables 1 |
 | quando muore una tua creatura, ne sacrificano una: solo gli avversari 3, anche il socio 1 | 3 / 1 | Dictate of Erebos 3, Grave Pact 1 |
-| 4-6 mana, forte nel mazzo giusto ma quando entra non fa quasi niente: 3 se dà una carta ogni turno | 3 / 2 / 1 | Outpost Siege 3; Sarkhan's Unsealing 2; Warstorm Surge 1 |
+| 4-6 mana, forte nel mazzo giusto ma quando entra non fa quasi niente: 3 se dà una carta ogni turno | 3 / 1 | Outpost Siege 3; Sarkhan's Unsealing, Warstorm Surge 1 |
 | aure che rimpiccioliscono | 1 | Dead Weight, Debilitating Injury, Stab Wound |
 | aure con cui la creatura spara | 1 | Power of Fire, Lightning Prowess, Burning Anger |
 | danni a ripetizione con una condizione o una carta scartata | 1 | Molten Vortex, Burning Vengeance, Pyroconvergence |
