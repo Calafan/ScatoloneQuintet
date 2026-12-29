@@ -76,7 +76,7 @@ Le regole che valgono per tutte le carte sono nel [README](README.md).
 |---|---|---|
 | istantaneo a 4 mana: fino a due creature da 3 o meno tra 6 carte | 3 | Collected Company |
 | a 6 mana, una creatura o un permanente tra 6, 7 o 8 carte | 3 | See the Unwritten, Summoning Trap, Wakanda Forever! |
-| a 7 mana, una creatura tra 7 carte, che entrando fa danno a una avversaria | 2 | Vivien's Invocation |
+| a 7 mana, una creatura tra 7 carte, che entrando fa danno a una avversaria | 1 | Vivien's Invocation |
 | a 6 mana, fino a due permanenti da 5 o meno tra 5 carte: "il vincolo di costo è importante" | 1 | Storm the Festival |
 | vuole molto mana, o la creatura torna in mano a fine turno | 1 | Genesis Wave, Aethermage's Touch |
 

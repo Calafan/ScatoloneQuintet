@@ -41,6 +41,8 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | {X}{R}, stregoneria | 4 | Disintegrate, Lava Burst, Blaze |
 | {X}{R}, stregoneria, flash pagando {2} in più | 4 | Ghitu Fire |
 | {X}{R}{R}, istantaneo (anche con il lancio gratis di una magia) | 3 | Volcanic Geyser, Electrodominance |
+| {X} oro, stregoneria, e riprendi la vita che togli | 3 | Death Grasp |
+| la stessa, ma la X si paga solo con mana nero: "non è a livello" | 1 | Consume Spirit, Drain Life |
 
 ### 3 mana
 
@@ -65,22 +67,22 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | 4 danni, istantaneo, anche oro con un po' di vita | 3 | Lightning Blast, Warleader's Helix |
 | 3 danni, istantaneo, con un bonus vero (il ciclo con un danno) | 3 | Solar Blast |
 | 3 danni, istantaneo, senza bonus vero | 1 | Provoke the Trolls, Cackling Flames |
-| 4 danni, stregoneria: l'istantaneo meno 1 | 2 | Rekindled Flame |
-| danni divisi: 2 a due bersagli in stregoneria, o 4 in istantaneo con RRR | 2 | Furious Reprisal, Violent Eruption |
+| 4 danni, stregoneria | 1 | Rekindled Flame |
+| danni divisi: 2 a due bersagli in stregoneria, o 4 in istantaneo con RRR | 1 | Furious Reprisal, Violent Eruption |
 | fino a 3 danni a un bersaglio, stregoneria | 1 | Bee Sting, Lightning Javelin |
-| la stessa, con un flashback in altri colori | 2 | Smiting Helix |
+| la stessa, con un flashback in altri colori | 1 | Smiting Helix |
 
 ### 5 mana e più
 
 | carte | voto | esempi |
 |---|---|---|
 | 5 danni o più, fino a 7 mana | 3 | Beacon of Destruction, Sarkhan's Rage, Bottle-Cap Blast, Cinder Storm |
-| 5 danni a 6 mana, senza altro | 2 | Explosive Impact |
+| 5 danni a 6 mana, senza altro | 1 | Explosive Impact |
 | 4 danni con un bonus vero | 3 | Prophetic Bolt, Lightning Surge |
-| 4 danni in istantaneo, oppure in stregoneria con un quinto danno | 2 | Unfriendly Fire, Arrow Storm |
+| 4 danni in istantaneo, oppure in stregoneria con un quinto danno | 1 | Unfriendly Fire, Arrow Storm |
 | 4 danni in stregoneria, senza altro | 1 | Cleansing Screech |
 | danni a tre bersagli | 3 | Cone of Flame |
-| 2 danni che tornano ogni tre turni | 3 | Arc Blade |
+| 2 danni che tornano ogni tre turni | 1 | Arc Blade |
 | danni a caso, o che contano le Montagne o le carte in mano | 1 | Riddle of Lightning, Jaws of Stone, Master the Way |
 
 ## Solo creature o planeswalker
@@ -117,7 +119,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 |---|---|---|
 | solo danni | 1 | Judgment Bolt, Crash and Burn |
 | 4 danni, istantaneo, più 2 danni al giocatore | 3 | Chandra's Outrage |
-| 4 o 5 danni divisi, stregoneria | 2 | Forked Lightning, Mythos of Vadrok |
+| 4 o 5 danni divisi, stregoneria | 1 | Forked Lightning, Mythos of Vadrok |
 | con un costo alternativo (sacrificare una Montagna nel tuo turno) | 4 | Mine Collapse |
 
 ### 5 mana e più
@@ -125,8 +127,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | carte | voto | esempi |
 |---|---|---|
 | 5 danni, istantaneo, con una carta scelta tra due | 3 | Stress Dream |
-| quelle vagamente interessanti (la riserva) | 2 | Marvelous Melee, Arrow Storm |
-| le altre, anche 6 danni a una creatura o con qualche danno al giocatore | 1 | Heated Argument, Light of Judgment, Narset's Rebuke, Burn the Accursed, Unleash Shell, Punish the Enemy |
+| le altre, anche 6 danni a una creatura o con qualche danno al giocatore | 1 | Heated Argument, Light of Judgment, Narset's Rebuke, Burn the Accursed, Unleash Shell, Punish the Enemy, Marvelous Melee, Arrow Storm |
 
 ## Solo alla faccia
 

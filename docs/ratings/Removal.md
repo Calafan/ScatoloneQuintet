@@ -68,7 +68,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | carte | voto | esempi |
 |---|---|---|
 | l'istantaneo meno 1: un solo simbolo colorato, senza limite | 3 | Come Back Wrong |
-| non uccide le creature nere: "sono sorcery e non uccidono le nere" | 2 | Ghostly Visit, Hand of Death |
+| non uccide le creature nere: "sono sorcery e non uccidono le nere" | 1 | Ghostly Visit, Hand of Death |
 | due simboli colorati, oppure solo volanti | 1 | Claim the Precious, Aerial Assault |
 | due simboli colorati, anche i planeswalker, con una seconda metà dal cimitero | 4 | Never // Return |
 
@@ -80,14 +80,14 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | 4 mana che valgono due carte, anche in stregoneria | 3 | Seize the Soul, Consuming Vapors, Sever the Bloodline |
 | 4 mana senza bonus vero, anche se prendono i planeswalker | 1 | Extinguish the Light, Vraska's Contempt, Chastise, Eviscerate |
 | 4 mana, stregoneria con un Treasure o un Gold | 1 | Grim Bounty, Gild |
-| 4 mana, una creatura con un limite oppure un artefatto o un incantesimo | 2 | Repel the Vile, Shoot Down, Radiant Strike |
+| 4 mana, una creatura con un limite oppure un artefatto o un incantesimo | 1 | Repel the Vile, Shoot Down, Radiant Strike |
 | 5 mana e più: due uccisioni a 4 mana nel 2 contro 2, oppure ogni avversario perde creature e carte in mano | 4 | Curtains' Call, Capital Punishment, Dark Intimations |
-| 5 mana e più: le uccisioni piene del rosso e le mini-spazzate | 3 | Cinder Cloud, Fissure, Blight Grenade |
+| 5 mana e più: le uccisioni piene del rosso e le mini-spazzate | 3 | Fissure, Blight Grenade; Cinder Cloud 1 |
 | 5 mana e più, che si possono sospendere a poco e uccidono qualsiasi creatura | 3 | Shivan Meteor, Phthisis |
-| 5 mana e più, che il cimitero può pagare: senza limite 3, con un limite 2 | 3 / 2 | Murderous Cut 3; Death Rattle 2 |
-| 6 mana, una creatura e una terra: istantaneo 3, stregoneria 2 | 3 / 2 | Grip of Desolation 3; Spiteful Blow, Into the Maw of Hell 2 |
+| 5 mana e più, che il cimitero può pagare: senza limite 3, con un limite 1 | 3 / 1 | Murderous Cut 3; Death Rattle 1 |
+| 6 mana, una creatura e una terra: istantaneo 3, stregoneria 1 | 3 / 1 | Grip of Desolation 3; Spiteful Blow, Into the Maw of Hell 1 |
 | 5 mana, rubi una creatura, attacchi e la sacrifichi | 3 | Slave of Bolas |
-| 5 mana, ogni avversario sacrifica una creatura | 2 | Perilous Predicament, Szat's Will |
+| 5 mana, ogni avversario sacrifica una creatura: 3 se ne perde anche una artefatto | 3 / 1 | Perilous Predicament 3; Szat's Will 1 |
 | 5 mana e più, il resto | 1 | Annihilate |
 
 ## Esiliare
@@ -117,8 +117,8 @@ Rimozioni attaccate a un permanente che resta in campo o che si sacrifica.
 | cresce da sola e poi colpisce qualsiasi bersaglio | 1 | Shrine of Burning Rage |
 | 1 danno ogni turno per {1}, e chi lo riceve crea una pedina 1/1 | 3 | Acorn Catapult |
 | 3 mana, un effetto continuo o più usi a scelta, con la rimozione in più | 3 | Bow of Nylea, Spear of Heliod |
-| 3 mana in tutto, distrugge una creatura non nera, ma si vede arrivare | 2 | Executioner's Capsule, Seal of Doom |
-| una carta e un danno ogni turno, ma a 6 mana | 2 | Staff of Nin |
+| 3 mana in tutto, distrugge una creatura non nera, ma si vede arrivare | 1 | Executioner's Capsule, Seal of Doom |
+| una carta e un danno ogni turno, ma a 6 mana | 1 | Staff of Nin |
 | si sacrifica per pochi danni, oppure costa 6-7 mana in tutto | 1 | Aeolipile, Silent Dart, Bloodtallow Candle |
 | spara 1 o 2 danni a ripetizione, ma costa troppo mana | 1 | Viridian Longbow, Rod of Ruin, Heavy Arbalest |
 | uccide più volte, ma lascia ogni volta un 2/4 all'avversario | 1 | Transmogrifying Wand |
@@ -141,9 +141,9 @@ Rimozioni attaccate a un permanente che resta in campo o che si sacrifica.
 | 3 danni a qualsiasi bersaglio quando entra, 3 mana | 3 | Trial of Zeal, Galvanic Arc |
 | 3 danni solo a una creatura quando entra | 1 | Oath of Chandra, Case of the Burning Masks |
 | ruba una creatura che muore un po' alla volta, 5 mana | 3 | Biting Tether |
-| sacrifichi una creatura per 1 danno: gratis 3, pagando un mana 2 | 3 / 2 | Goblin Bombardment 3, Barrage of Expendables 2, Makeshift Munitions 2 |
-| quando muore una tua creatura, gli altri ne sacrificano una | 2 | Grave Pact, Dictate of Erebos |
-| 4-6 mana, forte nel mazzo giusto ma quando entra non fa quasi niente | 2 | Warstorm Surge, Sarkhan's Unsealing, Outpost Siege |
+| sacrifichi una creatura per 1 danno: gratis 3; pagando un mana 3 se sacrifica anche artefatti, altrimenti 1 | 3 / 1 | Goblin Bombardment 3, Makeshift Munitions 3, Barrage of Expendables 1 |
+| quando muore una tua creatura, ne sacrificano una: solo gli avversari 3, anche il socio 1 | 3 / 1 | Dictate of Erebos 3, Grave Pact 1 |
+| 4-6 mana, forte nel mazzo giusto ma quando entra non fa quasi niente: 3 se dà una carta ogni turno | 3 / 2 / 1 | Outpost Siege 3; Sarkhan's Unsealing 2; Warstorm Surge 1 |
 | aure che rimpiccioliscono | 1 | Dead Weight, Debilitating Injury, Stab Wound |
 | aure con cui la creatura spara | 1 | Power of Fire, Lightning Prowess, Burning Anger |
 | danni a ripetizione con una condizione o una carta scartata | 1 | Molten Vortex, Burning Vengeance, Pyroconvergence |

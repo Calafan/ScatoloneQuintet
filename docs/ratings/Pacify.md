@@ -37,7 +37,7 @@ per tutte le carte sono nel [README](README.md).
 |---|---|---|
 | non attacca né blocca, 2 mana, e basta | 1 | Pacifism, Compulsory Rest, Bonds of Faith |
 | la stessa, e blocca anche le abilità | 3 | Petrify, Realmbreaker's Grasp |
-| la stessa, e più avanti la può esiliare: con 2-3 mana 3, con 5 mana 2 | 3 / 2 | Cooped Up 3, Spiral into Solitude 3, Path to Redemption 2, Uneasy Alliance 2 |
+| la stessa, e più avanti la può esiliare: con 2-3 mana 3, con 5 mana 1 | 3 / 1 | Cooped Up 3, Spiral into Solitude 3, Path to Redemption 1, Uneasy Alliance 1 |
 | la stessa, istantanea, che può anche salvare una tua creatura | 3 | Dog Umbra |
 | la stessa, ma l'avversario la può rompere, o vale solo su certe creature | 1 | Ice Cage, Trapped in the Tower |
 | la stessa con un'uscita per l'avversario, anche se ti ripaga con una carta | 1 | Hold for Ransom |
