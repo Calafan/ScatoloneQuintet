@@ -147,6 +147,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, 6/6 volante con travolgere, che pagando vita sceglie le pescate | 4 | Doom Whisperer |
 | 5 mana, un corpo normale, e per il resto vuole creature da sacrificare | 1 | Ghoulcaller Gisa, Blood Host, Painwracker Oni |
 | 7 mana, volante grande, ma a ogni turno sacrifichi una creatura | 1 | Abhorrent Overlord, Archdemon of Unx |
+| 6 mana, 5/5 che potenzia le creature non Umane e le fa tornare una volta | 3 | Mikaeus, the Unhallowed |
+| 8 mana, 8/8 volante che torna sempre, insieme alle altre creature | 3 | Avacyn, Angel of Horror |
 
 ## Bianco
 
@@ -170,6 +172,14 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, 2/2 che cresce colpendo e allora prende un Equipaggiamento | 3 | Relic Seeker |
 | 2 mana, 2/2 che entrando prende una Pianura per ogni giocatore con più terre di te | 3 | Oreskos Explorer |
 | 2 mana, attacco improvviso, e una Pianura stappata se un avversario ha più terre | 4 | Knight of the White Orchid |
+| 1 mana, 2/1 che più avanti diventa indistruttibile pagando, o un planeswalker attaccando in tre | 4 | Kytheon, Hero of Akros // Gideon, Battle-Forged |
+| 2 mana, volante che si sacrifica per salvare tutta la squadra | 4 | Selfless Spirit |
+| 2 mana, protegge un tuo permanente ogni volta che paghi 3 mana | 3 | Eight-and-a-Half-Tails |
+| 2 mana, 2/2 lampo che riprende in mano una creatura, anche se stesso | 3 | Whitemane Lion |
+| 1 mana, un corpo piccolo con uno scudo a 2 mana in avventura | 2 | Bofur, Reliable Guardian // Concerted Care |
+| 1 mana, si sacrifica per salvare una creatura: su un 2/1 che la sceglie entrando 2, su un 1/1 1 | 2 / 1 | Dauntless Bodyguard 2, Selfless Savior 1 |
+| 1 o 2 mana, ferma uno o due danni a turno, o salva solo artefatti | 1 | Abuna Acolyte, Split-Tail Miko, Metallurgeon, Pteron Ghost |
+| 2 mana, 0/4 lampo che non attacca e riprende in mano una creatura | 1 | Jeskai Barricade |
 
 ### 3 e 4 mana
 
@@ -205,6 +215,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 3/3 con raggiungere e vigilanza che a volte cresce; 2/3 con vigilanza che cerca una creatura piccola tra 4 carte | 3 | Hawkeye, Bowslinger, Militia Bugler |
 | 3 mana, 2/2 con attacco improvviso, cautela e legame vitale | 2 | Danitha Capashen, Paragon |
 | 3 mana, volante, prende Pianure solo quando lascia il campo e se sei indietro di terre | 1 | Boreas Charger |
+| 3 mana, volante lampo che riprende in mano una creatura | 3 | Stonecloaker, Loyal Gryff |
+| 3 mana, ferma danni a una creatura a turno | 1 | Oriss, Samite Guardian, Kithkin Healer, Kitsune Bonesetter |
+| 4 mana, 3/4 volante lampo che fa un blink quando entra | 4 | Restoration Angel |
+| 4 mana, 3/4 volante che protegge te e il resto della squadra | 3 | Shalai, Voice of Plenty |
+| 4 mana, ferma uno o due danni a turno | 1 | Loxodon Anchorite, Kitsune Healer, Wojek Apothecary |
 
 ### 5 mana e più
 
@@ -225,6 +240,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 7 mana, 4/4 volante che riprende permanenti giocando terre | 1 | Emeria Shepherd |
 | 5 mana, attacco improvviso, entrando cerca una carta leggendaria | 3 | Thalia's Lancers |
 | 5 mana, cerca solo Equipaggiamenti o planeswalker | 1 | Stonehewer Giant, Djeru, With Eyes Open |
+| 5 mana, 5/4 volante con vigilanza che pagando salva le altre dai danni | 3 | Avacyn, Guardian Angel |
+| 6 mana, 4/5 volante che fa tornare una creatura se muore nel turno | 2 | Adarkar Valkyrie |
+| 8 mana, 8/8 volante indistruttibile, come tutto il tuo campo | 3 | Avacyn, Angel of Hope |
+| 8 mana, 5/5 volante, anche se le creature aiutano a pagarlo | 1 | Angel of Salvation |
 
 ## Blu
 
@@ -251,6 +270,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, 1/1 volante che a volte fa scry 1 | 2 | Artificer's Assistant |
 | 1 mana, 1/1 volante che cresce con sette carte nel cimitero | 1 | Most Decrepit Old Bird // Speak Secrets |
 | 1 mana, cambia per un turno il tipo di una terra | 1 | Grixis Illusionist, Tideshaper Mystic |
+| 2 mana, volante 2/2 lampo che deve riprendere in mano un'altra creatura | 3 | Quickling |
+| 1 o 2 mana, riprende o protegge una creatura a turno, pagando ogni volta | 1 | Nephalia Smuggler, Vedalken Mastermind, Hisoka's Guard |
+| 2 mana, 2/2 lampo che protegge la squadra, ma resta in campo solo con il verde | 1 | Plaxmanta |
 
 ### 3 e 4 mana
 
@@ -280,6 +302,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 2/2 che entrando pesca tre carte e ne rimette due in cima | 1 | Riverwise Augur |
 | 4 mana, un corpo piccolo che entrando prende la migliore di poche carte, anche volante | 1 | Tower Geist, Organ Hoarder, Gurmag Drowner |
 | 3 mana, 1/4 con un Tesoro quando entra | 1 | Sailor of Means |
+| 3 mana, volante lampo che aiuta solo le altre Fate | 1 | Scion of Oona |
+| 4 mana, volante che protegge o riprende una creatura solo pagando o scartando | 1 | Mistfire Weaver, Tolarian Sentinel |
 
 ### 5 mana e più
 
@@ -495,6 +519,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 2/2 che entrando prende una terra base in mano | 3 | Borderland Ranger, Civic Wayfinder, District Guide |
 | 3 mana, 3/3 lampo, con pedine se le tue creature sono morte in quel turno | 3 | Vile Redeemer |
 | 4 mana, 4/3 che sconta di 2 le creature grandi e le rinforza quando attacca | 3 | Goreclaw, Terror of Qal Sisma |
+| 3 mana, 3/3 lampo che protegge solo un Tritone | 1 | Swift Warden |
+| 4 mana, 4/3 che riprende in mano le altre creature pagando ogni volta | 1 | Temur Sabertooth |
 
 ### 5 mana e più
 
@@ -523,6 +549,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 7 mana, morendo mette in campo altre creature | 2 | Protean Hulk |
 | 6 mana, grande quanto le mani di tutti, cerca terre togliendosi segnalini | 1 | Realm Seekers |
 | 6 mana, 6/5; prima, per 4 mana, è una terra stappata e una carta | 4 | Shefet Monitor |
+| 7 o 8 mana, protegge le altre creature ma non fa nulla quando entra | 1 | Archetype of Endurance, Spearbreaker Behemoth |
 
 ## Oro
 
@@ -566,6 +593,10 @@ bicolore, da valutare però caso per caso".
 | 2 mana, 1/3 che con altri 4 dà una carta o una terra | 1 | Thrasios, Triton Hero |
 | 2 o 3 mana, cresce o si protegge solo sacrificando altre creature | 1 | Cartel Aristocrat, Edgar, Ancient Bloodlord, Scarland Thrinax, Varolz, the Scar-Striped |
 | 2 mana, blu e rosso: istantanei e stregonerie costano 1 in meno, su un 2/2 o su un 1/1 con rapidità che cresce con le magie | 2 | Goblin Electromancer, Stormcatch Mentor |
+| 3 mana, 3/2 con rapidità che fa crescere chi attacca con lui e ferma i danni delle magie alle altre | 3 | Tajic, Legion's Edge |
+| 2 mana, lampo, riprende in mano una creatura | 1 | Deputy of Acquittals |
+| 3 mana, protegge una creatura entrando o pagando, senza altro | 1 | Void Grafter, Plaxcaster Frogling |
+| 2 o 3 mana, protegge solo i Tritoni o le creature artefatto | 1 | Sygg, River Guide, Ethersworn Shieldmage |
 
 ### 4 e 5 mana
 
@@ -626,6 +657,7 @@ bicolore, da valutare però caso per caso".
 | 4 mana, una terra in più a turno, su un 4/4 | 1 | Mina and Denn, Wildborn |
 | 5 mana, 3/3 con doppio attacco che cresce a ogni terra | 3 | Chani, Blade of Sietch Tabr |
 | 5 mana, 4/4 con travolgere e legame vitale, scomodo da bersagliare | 3 | Elderwood Scion |
+| 4 mana, 4/4 con 4 vite quando entra, e si sacrifica per rigenerare la squadra | 2 | Loxodon Hierarch |
 
 ### 6 mana e più
 
@@ -697,3 +729,4 @@ bicolore, da valutare però caso per caso".
 | 6 mana, 6/6 difficile da bloccare, che morendo fa 6 danni | 3 | Scuttling Doom Engine |
 | 7 mana, cinque corpi, che attaccando insieme fanno danni | 3 | Myr Battlesphere |
 | 11 mana, costa meno solo con tanti artefatti | 1 | Metalwork Colossus |
+| 6 mana, 6/6 con travolgere; lo scudo a tutto il campo costa altri 5, anche dal cimitero | 2 | Soul of New Phyrexia |
