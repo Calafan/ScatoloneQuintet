@@ -28,7 +28,8 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | 4 mana: un avversario macina 7, e lanci gratis una sua magia tra quelle | 4 | Talent of the Telepath |
 | 2-3 mana: un giocatore macina 7-10 carte | 3 | Mind Sculpt, Breaking // Entering, Mind Funeral |
 | 4-5 mana: un avversario macina 13, e la carta torna o può costare zero | 3 | Startled Awake // Persistent Nightmare, Archive Trap |
-| 6 mana, o 2 riprendendo un attaccante non bloccato: metà del grimorio | 2 | Kitsune's Technique |
+| 6 mana: metà del grimorio, anche se può costare meno o copiarsi | 1 | Traumatize, Cut Your Losses, Kitsune's Technique |
+| 9 mana, ma il cimitero la paga: un avversario macina 9, e lanci gratis una sua magia dal cimitero | 3 | Sorcerous Squall |
 | 2 mana, stregoneria: un giocatore macina 4 e c'è la fuga | 3 | Sweet Oblivion |
 | 1 mana, istantaneo: un giocatore macina 3, con flashback | 3 | Dream Twist |
 | 5 mana, istantaneo: rimescoli il tuo cimitero e un giocatore macina altrettanto | 3 | Psychic Spiral |
@@ -44,6 +45,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | equipaggiamento: a ogni colpo un Lupo 2/2 e dieci carte macinate | 5 | Sword of Body and Mind |
 | planeswalker: dieci carte a turno 5; tre a turno e ti dà le creature esiliate, o pesca soltanto 4 | 5 / 4 | Jace, Memory Adept 5, Ashiok, Nightmare Weaver 4, Jace Beleren 4 |
 | artefatto da {3}: macina X a ogni turno | 4 | Sands of Delirium |
+| artefatto che, pagando ogni volta, macina due carte; se può ripetersi 3 | 1 / 3 | Millstone 1, Grindstone 3 |
 | macina a ogni turno senza pagare altro, ma poco o tardi | 3 | Curse of the Bloody Tome, Patient Rebuilding, Grindclock |
 | 1-3 mana: una o due carte ogni volta che peschi, metti un permanente, o un avversario lancia una magia | 3 | Jace's Erasure, Altar of the Brood, Memory Erosion |
 | artefatto che ogni tanto ti dà un artefatto dell'avversario | 3 | Thought Dissector |

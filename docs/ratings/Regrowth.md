@@ -45,7 +45,7 @@ Riprendere in mano dal proprio cimitero una o più carte, senza metterle in camp
 |---|---|---|
 | istantaneo, fino a due creature in mano a {2}{B} | 3 | Fight On!, Another Chance |
 | stregoneria a {2}{B}, fino a due creature in mano: con un bonus (si cicla, 2 vite) un punto sotto l'istantaneo, senza bonus due | 2 / 1 | Wander in Death 2, Back for Seconds 2, Pull from the Grave 2, Death's Duet 1, Soul Salvage 1, Morbid Plunder 1 |
-| fino a due creature in mano dopo che ogni giocatore ha macinato 3: "macinarsi non piace" | 2 | Unseal the Necropolis |
+| fino a due creature in mano dopo che ogni giocatore ha macinato 3: "macinarsi non piace" | 1 | Unseal the Necropolis |
 | veicolo che entrando macina 2 e riprende una creatura: "veicolo e automacina non funzionano bene" | 1 | Carrion Cruiser |
 | a {2}{B}, una in mano, e ogni avversario ne sacrifica una | 4 | Virtus's Maneuver |
 | istantaneo a {X}{B}{B}, X creature | 3 | Death Denied |

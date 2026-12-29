@@ -521,15 +521,6 @@
       ],
       "reviewedAt": "2026-10-20T19:13:11.3226794+00:00"
     },
-    "c469133e-174d-476b-b135-bbf15e415e72": {
-      "name": "Aggressive Negotiations",
-      "rating": 3,
-      "scryfallId": "993ade84-031f-4a3e-bd68-55f61b559248",
-      "effects": [
-        "Discard"
-      ],
-      "reviewedAt": "2026-09-25T07:42:29.53583+00:00"
-    },
     "1ad5766b-9ae3-437b-bd91-c4c988a8b095": {
       "name": "Agonasaur Rex",
       "rating": 5,
@@ -2779,6 +2770,17 @@
       "effects": [],
       "reviewedAt": "2026-12-17T15:52:17.0725889+00:00"
     },
+    "47258c3e-b4a7-466d-9464-3924f75d9293": {
+      "name": "Bad Deal",
+      "rating": 3,
+      "scryfallId": "7a3f8bc2-ef66-474f-92a3-9c4df1670cec",
+      "effects": [
+        "Discard",
+        "CardAdvantage",
+        "Burn"
+      ],
+      "reviewedAt": "2026-11-27T12:10:01.367875+00:00"
+    },
     "2b0afb89-0944-4861-b9c3-e909e2ac215e": {
       "name": "Badgermole Cub",
       "rating": 5,
@@ -4192,6 +4194,17 @@
       "scryfallId": "d4f6027a-003a-4f9d-929a-0b6da1fa42c9",
       "effects": [],
       "reviewedAt": "2026-09-29T14:53:07.11587+00:00"
+    },
+    "c52fc8a1-43c6-41f8-b010-03be7c89ef1d": {
+      "name": "Bloodsoaked Insight // Sanguine Morass",
+      "rating": 3,
+      "scryfallId": "0a08e0d2-1e60-47f5-9228-4c11a127089d",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing",
+        "Mill"
+      ],
+      "reviewedAt": "2026-11-29T11:29:04.0258241+00:00"
     },
     "fc0707c7-d504-4ccf-a0d2-3eb6e26e7a57": {
       "name": "Bloodstained Mire",
@@ -6469,6 +6482,15 @@
       "effects": [],
       "reviewedAt": "2026-10-09T13:37:36.7431412+00:00"
     },
+    "1ea71ea2-65ca-4907-b857-dbd1ba8efacd": {
+      "name": "Cerebral Confiscation",
+      "rating": 3,
+      "scryfallId": "3c3c3d15-b775-44a2-91ea-4abcc3cf2dba",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-09-23T14:27:47.0045195+00:00"
+    },
     "f27889b9-40d9-4cc7-b8af-8716c53c44f5": {
       "name": "Cerebral Download",
       "rating": 3,
@@ -8724,6 +8746,15 @@
       ],
       "reviewedAt": "2026-12-20T11:09:28.0588832+00:00"
     },
+    "865715e9-6759-4e01-803d-702c959e386e": {
+      "name": "Cryoshatter",
+      "rating": 3,
+      "scryfallId": "7b62b1e2-9e43-4a66-a647-7e5de2871f2a",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-09-11T21:58:59.1790223+00:00"
+    },
     "a3c8d817-7949-4dae-b9f5-f9d952479270": {
       "name": "Crypt Ghast",
       "rating": 3,
@@ -10046,6 +10077,16 @@
       "scryfallId": "cfe235a9-9ecb-49a9-b91c-18e9725550cd",
       "effects": [],
       "reviewedAt": "2026-12-27T14:55:30.4183851+00:00"
+    },
+    "0bbab99f-2ff6-4d48-b7c1-1ab0500c9422": {
+      "name": "Demogorgon's Clutches",
+      "rating": 3,
+      "scryfallId": "581e7ac6-65e5-4a16-ab0b-0988c3a3cfea",
+      "effects": [
+        "Discard",
+        "Burn"
+      ],
+      "reviewedAt": "2026-11-13T13:37:46.9355159+00:00"
     },
     "6e786f0b-e2cb-40ee-96bc-81945a0b35a3": {
       "name": "Demon Bolt",
@@ -16925,16 +16966,6 @@
       ],
       "reviewedAt": "2026-10-20T19:49:40.5291898+00:00"
     },
-    "0180bed7-892a-4af9-ac4b-96c9cd4beb42": {
-      "name": "Gix's Caress",
-      "rating": 3,
-      "scryfallId": "f1140cb9-6c48-4054-966e-5cc02aa7d5a4",
-      "effects": [
-        "Ramp",
-        "Discard"
-      ],
-      "reviewedAt": "2026-10-29T19:24:38.7740383+00:00"
-    },
     "9270eb03-4600-40cc-83a5-ea987d5d4978": {
       "name": "Gix's Command",
       "rating": 4,
@@ -18044,6 +18075,15 @@
         "Mill"
       ],
       "reviewedAt": "2026-12-25T02:04:51.2743344+00:00"
+    },
+    "97560adc-814e-450c-9ca7-f9364e910a0b": {
+      "name": "Grindstone",
+      "rating": 3,
+      "scryfallId": "f4459187-de64-456f-bb66-56dea40d5c3e",
+      "effects": [
+        "Mill"
+      ],
+      "reviewedAt": "2026-09-08T12:00:11.035996+00:00"
     },
     "3db0207d-d80b-4915-b157-6a3e5b3a154e": {
       "name": "Grinning Demon",
@@ -25439,15 +25479,6 @@
         "Filter"
       ]
     },
-    "3212e47a-5492-4c50-9d4a-6ea562f1a6e1": {
-      "name": "Millstone",
-      "rating": 3,
-      "scryfallId": "107646bc-2181-49f4-8821-1eaa46291855",
-      "effects": [
-        "Mill"
-      ],
-      "reviewedAt": "2026-09-04T23:15:26.9263129+00:00"
-    },
     "6ebdc9f3-6b23-4716-8011-48f00d7e30c8": {
       "name": "Mimic Vat",
       "rating": 3,
@@ -25487,6 +25518,16 @@
         "Mill"
       ],
       "reviewedAt": "2026-12-25T01:56:52.1332132+00:00"
+    },
+    "5d32dbf3-c157-4543-8813-da88f463de0e": {
+      "name": "Mind Roots",
+      "rating": 3,
+      "scryfallId": "9d5fdbda-ebbe-45d6-a668-5ddee057a063",
+      "effects": [
+        "Ramp",
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-28T14:28:51.585187+00:00"
     },
     "4d8592d7-2e36-4a7a-be9e-7c8f512d5f62": {
       "name": "Mind Sculpt",
@@ -27891,6 +27932,16 @@
       ],
       "reviewedAt": "2026-10-10T19:42:04.2664225+00:00"
     },
+    "0c729806-3a23-491e-847f-23a394d27291": {
+      "name": "Observed Stasis",
+      "rating": 3,
+      "scryfallId": "6301c10c-8c27-4595-a0a7-30c621332b2c",
+      "effects": [
+        "CardAdvantage",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-09-10T15:38:23.3576216+00:00"
+    },
     "c995bc01-f278-4088-9ae2-1b50f87b2a61": {
       "name": "Obsidian Charmaw",
       "rating": 4,
@@ -28933,6 +28984,16 @@
         "Disenchant"
       ]
     },
+    "aba5c046-2f8c-4749-b347-9a7d8cb1c865": {
+      "name": "Ozai's Cruelty",
+      "rating": 3,
+      "scryfallId": "22cad680-d46a-4589-a633-b6ee9a78d61e",
+      "effects": [
+        "Discard",
+        "Burn"
+      ],
+      "reviewedAt": "2026-09-11T13:30:44.0282787+00:00"
+    },
     "04e575d1-f843-4330-972f-e77b264073e0": {
       "name": "Ozox, the Clattering King",
       "rating": 3,
@@ -28986,6 +29047,16 @@
         "Burn"
       ],
       "reviewedAt": "2026-10-26T20:56:24.5680039+00:00"
+    },
+    "c37051cc-6683-4dbb-b5ff-5c3a5bdab1df": {
+      "name": "Painful Quandary",
+      "rating": 3,
+      "scryfallId": "fecf3dae-1a0c-4cf3-b9bd-ec2ad6acaa1b",
+      "effects": [
+        "Discard",
+        "Burn"
+      ],
+      "reviewedAt": "2026-12-25T11:28:22.5688778+00:00"
     },
     "680a3e17-5144-4e97-bc59-9f5fc3ad6514": {
       "name": "Pako, Arcane Retriever",
@@ -29307,6 +29378,16 @@
       "scryfallId": "4951863f-1c16-4d09-ba9a-f57dc3d81a20",
       "effects": [],
       "reviewedAt": "2026-12-06T20:02:06.9445354+00:00"
+    },
+    "d824a319-fa74-42e4-9cbe-dba1576d6bad": {
+      "name": "Perfected Theory",
+      "rating": 3,
+      "scryfallId": "d0ecae06-bc5a-4886-84df-c2900816f226",
+      "effects": [
+        "Buff",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-18T16:28:07.4659759+00:00"
     },
     "a3643f66-dfa2-4275-a093-23e162496354": {
       "name": "Perforating Artist",
@@ -33389,6 +33470,16 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-11-13T13:54:12.2747207+00:00"
+    },
+    "d37e595f-afe7-4ad9-87db-b9ceb3f435e8": {
+      "name": "Ring of the Lucii",
+      "rating": 3,
+      "scryfallId": "75761f1e-9449-4c58-8265-8abac71dafc1",
+      "effects": [
+        "Ramp",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-09-11T10:22:09.9754498+00:00"
     },
     "be4f47e9-1bd2-4aa9-bc85-3f203ad21639": {
       "name": "Rionya, Fire Dancer",
@@ -37525,6 +37616,15 @@
       "scryfallId": "cb70fa62-fea1-4e91-a8a1-64b43b777091",
       "effects": [],
       "reviewedAt": "2026-09-29T14:48:42.878625+00:00"
+    },
+    "a986d83d-22f1-45c3-bc2d-f5b210c539fb": {
+      "name": "Sorcerous Squall",
+      "rating": 3,
+      "scryfallId": "c06274ff-892e-418b-8ba5-4d3b3231e327",
+      "effects": [
+        "Mill"
+      ],
+      "reviewedAt": "2026-11-10T08:48:36.2850433+00:00"
     },
     "c151e8b7-4b28-4f03-8a81-9bf623f893d7": {
       "name": "Sorin Markov",
@@ -43535,6 +43635,15 @@
       ],
       "reviewedAt": "2026-11-27T11:30:17.2211462+00:00"
     },
+    "738d2be9-c40b-4a9b-95ed-18d659080918": {
+      "name": "Tourach's Canticle",
+      "rating": 3,
+      "scryfallId": "4d97fd7d-c29f-4db0-b909-2f6aa9c39d65",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-12T07:14:43.121599+00:00"
+    },
     "0c952586-e522-4982-bebd-96f1db73053d": {
       "name": "Tourach, Dread Cantor",
       "rating": 4,
@@ -44160,6 +44269,16 @@
         "Pacify"
       ],
       "reviewedAt": "2026-12-24T11:25:42.5229395+00:00"
+    },
+    "715d0777-4d36-463b-9102-6bb6bb00b7e9": {
+      "name": "Turnabout",
+      "rating": 3,
+      "scryfallId": "52000066-a8cd-418f-98d2-30354b959b32",
+      "effects": [
+        "Ramp",
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-06T20:13:42.8024622+00:00"
     },
     "0f35cf85-6783-4d69-b5e6-a81f7c1f21e7": {
       "name": "Turncoat Kunoichi",

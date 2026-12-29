@@ -2302,6 +2302,16 @@
       ],
       "reviewedAt": "2026-12-18T16:54:18.8184654+00:00"
     },
+    "a47ff11e-dbcf-45b1-a13d-fff677ea42c9": {
+      "name": "Aggressive Sabotage",
+      "rating": 1,
+      "scryfallId": "ac809fca-664a-4e7d-a39f-2bc1dea0fbd8",
+      "effects": [
+        "Discard",
+        "Burn"
+      ],
+      "reviewedAt": "2026-10-16T14:59:39.8360933+00:00"
+    },
     "43f5a93b-0f8d-48d2-ab9d-275d44cf88b5": {
       "name": "Aggressive Urge",
       "rating": 1,
@@ -2412,6 +2422,15 @@
       "effects": [
         "Buff"
       ]
+    },
+    "b191ae0c-7d54-459f-abe3-aab5d792e514": {
+      "name": "Aim for the Head",
+      "rating": 1,
+      "scryfallId": "1174e8e1-2e8e-4070-9871-7d5d93e0dd56",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-13T11:23:56.6913985+00:00"
     },
     "e5f96482-4bae-4d1b-97b2-dcc09676eb6e": {
       "name": "Ainok Guide",
@@ -5678,6 +5697,15 @@
       ],
       "reviewedAt": "2026-12-13T12:37:23.2953242+00:00"
     },
+    "7849426d-895d-4dfe-a94d-b8df634618a5": {
+      "name": "Apple of Eden, Isu Relic",
+      "rating": 1,
+      "scryfallId": "17dd0b7f-bd26-4a46-a7a1-bc65138d54ed",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-10T08:43:11.6134935+00:00"
+    },
     "93ee2ea1-4f9b-47dd-b7d4-b0ed5a26d719": {
       "name": "Applied Biomancy",
       "rating": 1,
@@ -8025,6 +8053,15 @@
       "scryfallId": "2aa5b289-36ba-49b1-a5ac-f23bf71f8241",
       "effects": [],
       "reviewedAt": "2026-09-25T07:37:17.2213223+00:00"
+    },
+    "0a0a051c-59ed-4286-b842-a34da7ef15d5": {
+      "name": "Asinine Antics",
+      "rating": 1,
+      "scryfallId": "50b96a97-0d7d-4e05-9e2f-0b99a039b655",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-10-09T08:53:08.5963698+00:00"
     },
     "a0397f06-d557-4c9f-af89-238ab38ada3e": {
       "name": "Asmira, Holy Avenger",
@@ -13669,6 +13706,15 @@
       ],
       "reviewedAt": "2026-12-15T14:14:23.6728113+00:00"
     },
+    "8d1a3935-8a8c-4754-b474-189611188bc5": {
+      "name": "Bind the Monster",
+      "rating": 1,
+      "scryfallId": "080be8d1-e453-4250-b917-f0eb26644895",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-11-10T18:09:56.4033309+00:00"
+    },
     "dcd41ed1-4a12-416b-8ba0-51a9c0927ddb": {
       "name": "Binding Agony",
       "rating": 1,
@@ -14991,6 +15037,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-11-28T13:26:28.143207+00:00"
+    },
+    "0766cf02-ea55-4271-8c73-213c93b0baac": {
+      "name": "Blinding Beam",
+      "rating": 1,
+      "scryfallId": "b73f6e4c-9da7-45ec-b786-1b2f59d6b73b",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-17T07:52:43.2286887+00:00"
     },
     "c924e240-02a0-46b5-b004-d5c42db277ec": {
       "name": "Blinding Drone",
@@ -16741,6 +16796,16 @@
         "Filter"
       ],
       "reviewedAt": "2026-11-28T12:46:48.6433178+00:00"
+    },
+    "3a877718-ff90-4d6e-9f95-47b06adad7f8": {
+      "name": "Bond of Insight",
+      "rating": 1,
+      "scryfallId": "648629af-e911-49e1-b564-c98f339b84a1",
+      "effects": [
+        "Mill",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-11-11T19:32:08.6210032+00:00"
     },
     "826f9f42-f2ff-4b9e-be79-a9de6b5b7b38": {
       "name": "Bond of Passion",
@@ -29275,6 +29340,16 @@
       ],
       "reviewedAt": "2026-12-24T11:15:55.4972295+00:00"
     },
+    "c9edddb4-0d60-4d21-8887-51d943c6a31f": {
+      "name": "Consult the Necrosages",
+      "rating": 1,
+      "scryfallId": "6f51484b-3bad-4332-87f8-61924e153799",
+      "effects": [
+        "Discard",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-12-27T16:08:07.1028478+00:00"
+    },
     "861fa80d-99e0-4332-a2b8-5aa959fd41a4": {
       "name": "Consume Spirit",
       "rating": 1,
@@ -30778,6 +30853,16 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-12T16:28:19.9864614+00:00"
+    },
+    "6f52008f-3365-4cf9-9cae-8e761d657902": {
+      "name": "Covetous Urge",
+      "rating": 1,
+      "scryfallId": "f3b4871d-4d74-411b-88e0-9a9d386cafe1",
+      "effects": [
+        "Discard",
+        "GraveyardHate"
+      ],
+      "reviewedAt": "2026-11-28T12:59:58.6194939+00:00"
     },
     "a1ddf985-1646-468c-b1a4-ab6bb8e9dd7c": {
       "name": "Cowabunga!",
@@ -33248,6 +33333,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-09-11T15:01:37.0402868+00:00"
+    },
+    "54530a84-8278-4c93-a2cb-f5c86619a053": {
+      "name": "Cut Your Losses",
+      "rating": 1,
+      "scryfallId": "31184dd0-4080-44c1-a3e0-f6d10a4d1fcb",
+      "effects": [
+        "Mill"
+      ],
+      "reviewedAt": "2026-11-03T10:55:37.0066474+00:00"
     },
     "8b5cffd5-5db3-4151-9275-d91387554412": {
       "name": "Cut a Deal",
@@ -36113,6 +36207,15 @@
         "Pacify"
       ],
       "reviewedAt": "2026-12-27T15:50:50.6160592+00:00"
+    },
+    "ae1b44df-1d8c-453a-9efb-6d1c93e52418": {
+      "name": "Deception",
+      "rating": 1,
+      "scryfallId": "bdb63768-2d8a-4a74-a312-b981dd462cdc",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-12-10T09:51:42.6227342+00:00"
     },
     "96d7b761-b0b2-4ba3-98bd-3a9191ba544e": {
       "name": "Deceptive Frostkite",
@@ -55033,6 +55136,15 @@
       "effects": [],
       "reviewedAt": "2026-10-09T08:15:39.77628+00:00"
     },
+    "e8eb2abb-daf9-43e0-b909-d96b679f71c2": {
+      "name": "Flood",
+      "rating": 1,
+      "scryfallId": "fabc3267-b59b-4f36-8873-5b4b072711ca",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-09-04T14:50:48.0269712+00:00"
+    },
     "9043d8d5-b38a-406f-a44c-49f579c644f0": {
       "name": "Flood Plain",
       "rating": 1,
@@ -68986,6 +69098,15 @@
       "effects": [],
       "reviewedAt": "2026-10-16T15:07:28.2662414+00:00"
     },
+    "b9a0977a-6364-4358-bab1-112898a1b942": {
+      "name": "Haunting Hymn",
+      "rating": 1,
+      "scryfallId": "e8163a9d-5a1b-4d36-b20a-b220207a3b94",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-12-25T02:04:25.0466046+00:00"
+    },
     "8db6651b-c368-46fd-b9c2-69a4d6562246": {
       "name": "Haunting Misery",
       "rating": 1,
@@ -70247,6 +70368,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-12-18T16:27:26.1199076+00:00"
+    },
+    "16cadebf-c484-41f8-9e38-5c2c528f5b54": {
+      "name": "Helm of Obedience",
+      "rating": 1,
+      "scryfallId": "b17e9216-b1ed-4101-a04e-2bb139ccfa55",
+      "effects": [
+        "Mill"
+      ],
+      "reviewedAt": "2026-12-15T11:13:30.1846428+00:00"
     },
     "66fa528f-0e3a-450f-9035-1ba5a8a921e6": {
       "name": "Helm of the Ghastlord",
@@ -73337,6 +73467,15 @@
       "effects": [],
       "reviewedAt": "2026-12-27T15:56:46.8126117+00:00"
     },
+    "d2d41f12-18d8-473b-9308-3f02d7d791f0": {
+      "name": "Humble",
+      "rating": 1,
+      "scryfallId": "01383c7f-685f-4e77-a143-8418fe1fe436",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-06T20:22:34.3921134+00:00"
+    },
     "ff3a69a7-a244-4958-9e8b-d153942c1ba6": {
       "name": "Humble Naturalist",
       "rating": 1,
@@ -74426,6 +74565,16 @@
         "Pacify"
       ],
       "reviewedAt": "2026-12-17T15:03:44.6026311+00:00"
+    },
+    "0abe0584-d876-4827-972b-589da53dbe96": {
+      "name": "Identity Crisis",
+      "rating": 1,
+      "scryfallId": "930d0de1-39af-4b08-81a3-2cca8aae5d40",
+      "effects": [
+        "Discard",
+        "GraveyardHate"
+      ],
+      "reviewedAt": "2026-12-25T20:24:31.5369263+00:00"
     },
     "a200daec-983c-4ea6-ae98-1c963b50fbb1": {
       "name": "Identity Thief",
@@ -77453,6 +77602,17 @@
       ],
       "reviewedAt": "2026-10-09T08:33:32.3175487+00:00"
     },
+    "86c32a56-3272-4738-b0b3-a8aa49a17ce4": {
+      "name": "Invasion of Gobakhan // Lightshield Array",
+      "rating": 1,
+      "scryfallId": "11798730-6788-4e0b-a828-b46cab1a4fa7",
+      "effects": [
+        "Discard",
+        "Buff",
+        "Protection"
+      ],
+      "reviewedAt": "2026-10-08T11:09:38.776317+00:00"
+    },
     "21d90735-5e04-4a8c-a546-ff26d4d5998d": {
       "name": "Invasion of Ikoria // Zilortha, Apex of Ikoria",
       "rating": 1,
@@ -79738,6 +79898,24 @@
       ],
       "reviewedAt": "2026-12-20T14:36:17.0158678+00:00"
     },
+    "8783a94a-d0b2-4291-a550-dbcf8e16bf4b": {
+      "name": "Jester's Cap",
+      "rating": 1,
+      "scryfallId": "47ac44d0-8090-4e7b-ac47-c567294f185e",
+      "effects": [
+        "Mill"
+      ],
+      "reviewedAt": "2026-12-15T11:13:24.3821244+00:00"
+    },
+    "bcc797b9-d2e5-4fde-8d80-c890c871f344": {
+      "name": "Jester's Mask",
+      "rating": 1,
+      "scryfallId": "daa1ba0c-cb89-4bb2-8a35-6a4a4eecccf7",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-09-05T12:00:46.1631661+00:00"
+    },
     "396b943c-b45d-4e5b-a9c1-f70bc603ee9f": {
       "name": "Jester's Scepter",
       "rating": 1,
@@ -81249,6 +81427,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
+    },
+    "23b7fd18-3129-448f-881f-947ba988f98d": {
+      "name": "Kaito's Pursuit",
+      "rating": 1,
+      "scryfallId": "dd73fa5a-be0f-49a4-a921-afefbc8fa9c5",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-10-16T14:13:17.7950929+00:00"
     },
     "4fca09ac-8134-43d9-a84b-686db5e2bf69": {
       "name": "Kalain, Reclusive Painter",
@@ -83852,6 +84039,15 @@
       "scryfallId": "f545d9d0-52d8-4b90-a8bb-178f4ba3c4b7",
       "effects": [],
       "reviewedAt": "2026-12-18T20:20:02.2280019+00:00"
+    },
+    "3e0f8ab3-75a6-49a2-a228-fa720cbde3d8": {
+      "name": "Kitsune's Technique",
+      "rating": 1,
+      "scryfallId": "9ca5327e-df90-483c-875f-73a23781f56d",
+      "effects": [
+        "Mill"
+      ],
+      "reviewedAt": "2026-12-25T01:50:00.8575557+00:00"
     },
     "b6e3af71-0d68-4bf0-b886-c29dae15e9ae": {
       "name": "Kitt Kanto, Mayhem Diva",
@@ -87545,6 +87741,15 @@
       "scryfallId": "4e0a6b4e-95b4-40f6-bb19-568dbd908a2b",
       "effects": [],
       "reviewedAt": "2026-09-05T08:14:35.8026153+00:00"
+    },
+    "98388eba-31ab-4302-be9e-ea67ea2b8c1a": {
+      "name": "Leshrac's Sigil",
+      "rating": 1,
+      "scryfallId": "ad5ba7ee-d6df-4b62-a8a1-c81e6fca392a",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-09-05T08:13:27.1364751+00:00"
     },
     "7e162cc1-9482-4812-8897-209ec2927ec0": {
       "name": "Lesser Gargadon",
@@ -95415,6 +95620,16 @@
       "effects": [],
       "reviewedAt": "2026-09-11T10:51:02.4241252+00:00"
     },
+    "256d884f-5dea-4906-a53d-cf14d43e6bc8": {
+      "name": "Memory Leak",
+      "rating": 1,
+      "scryfallId": "3b45a493-a1c2-430e-a45c-abc1ba554877",
+      "effects": [
+        "Discard",
+        "GraveyardHate"
+      ],
+      "reviewedAt": "2026-11-27T15:33:37.6829577+00:00"
+    },
     "a30b659e-ae2b-4736-9b4f-a9805905bf75": {
       "name": "Memory Sluice",
       "rating": 1,
@@ -96785,6 +97000,15 @@
       ],
       "reviewedAt": "2026-12-10T10:24:24.6677391+00:00"
     },
+    "3212e47a-5492-4c50-9d4a-6ea562f1a6e1": {
+      "name": "Millstone",
+      "rating": 1,
+      "scryfallId": "107646bc-2181-49f4-8821-1eaa46291855",
+      "effects": [
+        "Mill"
+      ],
+      "reviewedAt": "2026-09-04T23:15:26.9263129+00:00"
+    },
     "2b8c2882-dbca-466a-a0af-dd1d65edfe7c": {
       "name": "Mimeoplasm, Revered One",
       "rating": 1,
@@ -96880,6 +97104,15 @@
       ],
       "reviewedAt": "2026-11-15T20:48:10.0666489+00:00"
     },
+    "0a88d1b1-ac3c-41da-b3f5-b689af0e45d7": {
+      "name": "Mind Drain",
+      "rating": 1,
+      "scryfallId": "0683d586-a54b-425a-a24d-2efb2342f150",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-14T20:17:29.6934904+00:00"
+    },
     "3b10ab39-3050-475c-af8b-f293794d498c": {
       "name": "Mind Drill Assailant",
       "rating": 1,
@@ -96959,6 +97192,15 @@
       ],
       "reviewedAt": "2026-12-06T20:07:40.176656+00:00"
     },
+    "1d8e0d40-ab2c-46e2-80c2-69dfdd47aefc": {
+      "name": "Mind Rake",
+      "rating": 1,
+      "scryfallId": "682ccb0a-5e73-462e-a035-87d4dac59779",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-10-20T19:54:18.1556318+00:00"
+    },
     "060076e7-3705-4f8e-8fac-59402835902b": {
       "name": "Mind Raker",
       "rating": 1,
@@ -96976,6 +97218,15 @@
         "Discard"
       ],
       "reviewedAt": "2026-09-04T23:17:33.1369501+00:00"
+    },
+    "ad44cf74-b717-48fb-9fa2-77512024d76a": {
+      "name": "Mind Rot",
+      "rating": 1,
+      "scryfallId": "b91d355d-8409-4f0b-87ce-7590a8b9ebc0",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-09-08T12:27:46.841609+00:00"
     },
     "47e79913-322e-4ba6-9bf8-3b4c1c82a6c4": {
       "name": "Mind Slash",
@@ -104921,6 +105172,16 @@
       ],
       "reviewedAt": "2026-12-06T20:15:38.5971321+00:00"
     },
+    "8cbbb1f4-4654-4865-a14c-0c94cd5d8b19": {
+      "name": "No Way Out",
+      "rating": 1,
+      "scryfallId": "d9ef6a68-60a4-4a20-8b57-8b7a7c5ed0c6",
+      "effects": [
+        "Tokens",
+        "Discard"
+      ],
+      "reviewedAt": "2026-11-11T20:53:44.0655825+00:00"
+    },
     "0639bd82-084f-47d5-b158-05dfc29efa40": {
       "name": "No Witnesses",
       "rating": 1,
@@ -105053,6 +105314,14 @@
         "Bounce"
       ],
       "reviewedAt": "2026-12-06T20:10:41.5784173+00:00"
+    },
+    "c637fedc-b7b9-4da8-bab4-0488e7c1fac1": {
+      "name": "Noggin Whack",
+      "rating": 1,
+      "scryfallId": "932649ab-ed5e-405f-986f-855d8a7c8eb2",
+      "effects": [
+        "Discard"
+      ]
     },
     "d7e127e4-56fd-4116-9c1a-421beab58e5c": {
       "name": "Noggle Bridgebreaker",
@@ -109260,6 +109529,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-10-09T14:34:33.823683+00:00"
+    },
+    "98799336-a61e-4e35-ac30-51edb81301f6": {
+      "name": "Ovinize",
+      "rating": 1,
+      "scryfallId": "a985cfb0-6bae-4b1c-902e-d9d7a1aeec61",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-25T02:01:05.4752284+00:00"
     },
     "98026d30-a29f-4590-968f-b1b36926a275": {
       "name": "Ovinomancer",
@@ -115468,6 +115746,15 @@
       ],
       "reviewedAt": "2026-10-22T22:45:18.7481373+00:00"
     },
+    "31caa417-12f7-468b-9f3a-ccfb80e5bc2f": {
+      "name": "Prison Term",
+      "rating": 1,
+      "scryfallId": "c5ceb21d-6b51-4634-a2cf-13ef8f559287",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-25T01:46:08.9146811+00:00"
+    },
     "de80c742-4da0-4d67-9711-2b4e6452e2d0": {
       "name": "Pristine Skywise",
       "rating": 1,
@@ -116436,6 +116723,15 @@
       ],
       "reviewedAt": "2026-09-08T12:23:49.0732177+00:00"
     },
+    "3df4eb80-e8dd-4a9e-bd8a-b4b23fb9de6c": {
+      "name": "Psychic Whorl",
+      "rating": 1,
+      "scryfallId": "df900308-8432-4a0a-be21-17482026012b",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-09-29T09:26:44.7725471+00:00"
+    },
     "1beb81a8-b4aa-4964-93d2-2b5414fc6ce3": {
       "name": "Psychogenic Probe",
       "rating": 1,
@@ -116796,6 +117092,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-17T14:59:09.9365339+00:00"
+    },
+    "eb810d5c-903e-4ab4-874c-e49a686ca367": {
+      "name": "Puppet Strings",
+      "rating": 1,
+      "scryfallId": "92b55586-9ea3-403e-96ec-2604f91c79cc",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-09-08T10:28:17.8017646+00:00"
     },
     "e07a7c75-b7b7-4c2d-bd7d-5f056cde871d": {
       "name": "Puppet's Verdict",
@@ -119230,6 +119535,15 @@
       ],
       "reviewedAt": "2026-12-06T21:04:50.1654732+00:00"
     },
+    "e753f50d-64ed-4822-a301-57659ee378b6": {
+      "name": "Rakshasa's Secret",
+      "rating": 1,
+      "scryfallId": "ae62a43e-36ce-471e-93f1-21fe674858b5",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-12-25T20:13:42.3263521+00:00"
+    },
     "3affd37a-d4f6-488a-b30f-8e824b640687": {
       "name": "Ral and the Implicit Maze",
       "rating": 1,
@@ -120296,6 +120610,15 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-09-23T14:47:49.2907076+00:00"
+    },
+    "a21c85f3-482b-47e5-9321-0ca21e110bd8": {
+      "name": "Raven's Crime",
+      "rating": 1,
+      "scryfallId": "7ced5797-5de0-43ca-9dc9-e48912333a70",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-12-26T18:23:17.5963517+00:00"
     },
     "6c4ac289-edca-4dce-8572-817efbdd08b2": {
       "name": "Ravener",
@@ -121452,6 +121775,15 @@
       ],
       "reviewedAt": "2026-09-11T12:25:57.392933+00:00"
     },
+    "15159091-84ec-4b8c-8d84-8a8bb8baf27d": {
+      "name": "Reckoner Shakedown",
+      "rating": 1,
+      "scryfallId": "cf57666f-366b-43bf-95c7-39c1f7f061e2",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-10-10T19:49:59.0719301+00:00"
+    },
     "797155cd-faf4-4321-8629-c8c352392748": {
       "name": "Reclaim",
       "rating": 1,
@@ -122029,6 +122361,16 @@
       "scryfallId": "614782c2-a38a-4b3e-9716-7f5c09c4ad43",
       "effects": [],
       "reviewedAt": "2026-12-06T20:43:12.5385803+00:00"
+    },
+    "ece854f8-8c60-4f30-894f-2286d3dd61b9": {
+      "name": "Reforge the Soul",
+      "rating": 1,
+      "scryfallId": "36506caa-2630-46ec-9aa0-e1885749ad90",
+      "effects": [
+        "Discard",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-12-27T17:10:18.8703509+00:00"
     },
     "0fc0554d-da45-49d2-941b-3f6c6458e823": {
       "name": "Refraction Trap",
@@ -137059,6 +137401,16 @@
       ],
       "reviewedAt": "2026-11-28T13:45:23.1282157+00:00"
     },
+    "5dd31fcd-72db-4daf-b127-ceb27bf25a94": {
+      "name": "Shredder's Revenge",
+      "rating": 1,
+      "scryfallId": "72fadf47-2e0b-4b24-b1bc-7c86780716b6",
+      "effects": [
+        "Discard",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-28T14:48:50.0065666+00:00"
+    },
     "59d96fc0-6580-43c2-8c6a-dcf983644561": {
       "name": "Shredder, Unrelenting",
       "rating": 1,
@@ -139550,6 +139902,16 @@
       ],
       "reviewedAt": "2026-12-13T11:36:19.6105111+00:00"
     },
+    "7d22c7ed-2f45-42af-b999-b921f4f4db25": {
+      "name": "Skull Raid",
+      "rating": 1,
+      "scryfallId": "4589c520-4db3-47bf-bfb2-5d7e02ede4bf",
+      "effects": [
+        "Discard",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-10T18:11:11.2433247+00:00"
+    },
     "c73839bf-7500-4fd4-aa2b-e2e2e157784d": {
       "name": "Skull Skaab",
       "rating": 1,
@@ -141297,6 +141659,14 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-12-17T14:32:11.8447222+00:00"
+    },
+    "76ae07ce-ca0c-4308-b8bd-d999eea0a65f": {
+      "name": "Snakeform",
+      "rating": 1,
+      "scryfallId": "7d96d4f2-7f19-4687-927a-5b840254a4f9",
+      "effects": [
+        "Pacify"
+      ]
     },
     "1e6a24be-8281-41c1-a5ba-b68f0ef1d7b8": {
       "name": "Snakeskin Veil",
@@ -146340,6 +146710,16 @@
       ],
       "reviewedAt": "2026-10-06T14:51:12.4306703+00:00"
     },
+    "d7888719-647d-4022-a211-822fa09f0791": {
+      "name": "Staff of Domination",
+      "rating": 1,
+      "scryfallId": "7980fc3b-71d5-427d-bd42-087256fd2059",
+      "effects": [
+        "CardAdvantage",
+        "Pacify",
+        "LifeGain"
+      ]
+    },
     "c4fe63e7-bb4c-4aff-b74f-d385d0128def": {
       "name": "Staff of Eden, Vault's Key",
       "rating": 1,
@@ -149965,6 +150345,15 @@
       "effects": [
         "Pacify"
       ]
+    },
+    "32e915fb-3836-4bed-93b1-61c9c3951ad1": {
+      "name": "Sudden Storm",
+      "rating": 1,
+      "scryfallId": "6beffc33-58fd-4364-b87b-d4573ecaf4bd",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-24T11:08:15.7058601+00:00"
     },
     "8df51012-b334-475f-b70d-af4f2b3840a0": {
       "name": "Sudden Strength",
@@ -160776,6 +161165,16 @@
       "effects": [],
       "reviewedAt": "2026-10-09T12:40:15.6364996+00:00"
     },
+    "9a63f6fc-dcf8-4529-a598-ca3d511f29e2": {
+      "name": "Time Reversal",
+      "rating": 1,
+      "scryfallId": "1468c851-b20e-4c78-9fcb-45e60b7149db",
+      "effects": [
+        "Discard",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-12-25T20:02:11.5318053+00:00"
+    },
     "72e56963-a9dd-44dc-a4d3-992b4d89dd28": {
       "name": "Time Stretch",
       "rating": 1,
@@ -163147,6 +163546,15 @@
         "ManaFixing"
       ]
     },
+    "e2ea7d01-6564-4a7f-b935-49a5e3978dac": {
+      "name": "Traumatize",
+      "rating": 1,
+      "scryfallId": "4cad8762-ff91-4971-84be-f643c7795679",
+      "effects": [
+        "Mill"
+      ],
+      "reviewedAt": "2026-12-15T14:55:05.7407806+00:00"
+    },
     "61e3709e-7ecd-4a59-bca1-019d16795740": {
       "name": "Travel the Overworld",
       "rating": 1,
@@ -163756,6 +164164,15 @@
         "Buff"
       ]
     },
+    "a5425d4f-cd6c-4240-89a4-dd13e0e1a95f": {
+      "name": "Trial of a Time Lord",
+      "rating": 1,
+      "scryfallId": "52b68ed3-0d26-4334-8d0c-2d28ced8ee4c",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-10-06T18:32:58.6174421+00:00"
+    },
     "6d4daf9c-e2f4-4d0e-b2e4-ded04d644b11": {
       "name": "Triangle of War",
       "rating": 1,
@@ -163994,6 +164411,15 @@
         "Tutor"
       ],
       "reviewedAt": "2026-12-27T16:13:15.4179045+00:00"
+    },
+    "456f2991-ab64-41bc-9bd1-a1b1e7993ed6": {
+      "name": "Trip Noose",
+      "rating": 1,
+      "scryfallId": "1b2b3dd8-cedb-4577-8897-967952dd3c13",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-25T11:21:48.0340868+00:00"
     },
     "5751df7a-aa9a-4a27-b7ab-445ec4bcbdee": {
       "name": "Trip Wire",
@@ -164726,6 +165152,15 @@
       "effects": [],
       "reviewedAt": "2026-12-17T07:51:05.3386306+00:00"
     },
+    "74c4c1e2-c50d-4c8f-889a-0d5674dc6d67": {
+      "name": "Turn to Frog",
+      "rating": 1,
+      "scryfallId": "b43d9a1e-0767-4a9b-81b4-4ff2f3dde1d5",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-25T11:29:05.9960765+00:00"
+    },
     "4339f621-8502-4433-a37a-654591ca1b43": {
       "name": "Turn to Slag",
       "rating": 1,
@@ -165301,6 +165736,16 @@
         "Buff"
       ],
       "reviewedAt": "2026-10-10T19:25:50.7601144+00:00"
+    },
+    "27da0af7-85d3-42aa-9426-b86c5e464f81": {
+      "name": "Tyrannize",
+      "rating": 1,
+      "scryfallId": "69b7428b-8fff-4839-8b59-b268af0699c2",
+      "effects": [
+        "Discard",
+        "Burn"
+      ],
+      "reviewedAt": "2026-12-18T20:14:41.4469679+00:00"
     },
     "560e6fd6-c061-44ba-b5c5-814d6a14e469": {
       "name": "Tyrant Guard",
@@ -165976,6 +166421,15 @@
       "effects": [
         "ManaFixing"
       ]
+    },
+    "97acd3aa-ae4a-4e9d-a5b9-36eaba158735": {
+      "name": "Unburden",
+      "rating": 1,
+      "scryfallId": "bd5fc0e0-4ee5-40eb-a9f0-9b1fff2adefc",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-12-17T08:22:50.6471613+00:00"
     },
     "75da657e-0e36-4f2a-9b81-b7eba7d8e050": {
       "name": "Unburied Earthcarver",
@@ -167085,6 +167539,16 @@
         "Buff"
       ],
       "reviewedAt": "2026-12-17T14:11:40.809235+00:00"
+    },
+    "b3ea71d2-6298-452a-9c54-7c880b7e9cc0": {
+      "name": "Unseal the Necropolis",
+      "rating": 1,
+      "scryfallId": "9f9825ac-c186-4a10-b9e3-e73b10f75ed9",
+      "effects": [
+        "Mill",
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-12-29T09:14:18.3860793+00:00"
     },
     "f1768dd5-c5c8-4059-9695-55b8a11eeffd": {
       "name": "Unseen Walker",
@@ -168679,6 +169143,16 @@
         "Removal"
       ],
       "reviewedAt": "2026-09-12T10:08:24.9182257+00:00"
+    },
+    "bc9d75e7-1f64-4376-8e19-f6622ffbeb28": {
+      "name": "Vault 12: The Necropolis",
+      "rating": 1,
+      "scryfallId": "144cd9eb-9b15-40ce-8a48-919e72dbaa67",
+      "effects": [
+        "Tokens",
+        "Mill"
+      ],
+      "reviewedAt": "2026-10-27T15:03:32.2165723+00:00"
     },
     "586fb987-cd77-420f-978c-2ce140bcdcfb": {
       "name": "Vault 13: Dweller's Journey",
@@ -172660,6 +173134,15 @@
       ],
       "reviewedAt": "2026-10-20T19:39:27.7122939+00:00"
     },
+    "f3f34ef2-1255-4da2-9f29-8c79fee7a2c5": {
+      "name": "Waking Nightmare",
+      "rating": 1,
+      "scryfallId": "1b892f31-816e-47c0-98b9-d71008bb6af4",
+      "effects": [
+        "Discard"
+      ],
+      "reviewedAt": "2026-12-27T16:10:20.7642008+00:00"
+    },
     "c8cdabc4-e147-491b-9c44-96e57f6ec3b4": {
       "name": "Waking the Trolls",
       "rating": 1,
@@ -176174,6 +176657,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-25T13:08:40.5372928+00:00"
+    },
+    "5b27b794-580c-472d-b63e-99b271eb115d": {
+      "name": "Wicked Slumber",
+      "rating": 1,
+      "scryfallId": "140cd8bd-b74d-4cb1-b78f-8de3cbd878ff",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-10-09T14:54:00.7787969+00:00"
     },
     "10330a79-a416-40da-bf5a-8b7cbd9a0498": {
       "name": "Wicked Visitor",

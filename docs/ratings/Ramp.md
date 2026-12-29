@@ -94,7 +94,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | carte | voto | esempi |
 |---|---|---|
 | tre mana incolori ogni turno: "CCC ogni turno è potere forte" anche senza scelta di colori | 4 | Thran Dynamo |
-| due mana incolori, più un bonus ripetibile che usa il mana a vuoto ({2}: tappa un permanente) | 2 | Ring of the Lucii |
+| due mana incolori, più un bonus ripetibile che usa il mana a vuoto ({2}: tappa un permanente) | 3 | Ring of the Lucii |
 | entra come copia di una creatura, ma senza essere una creatura: "il potere è essere un clone, non un sasso" | 2 | Machine God's Effigy |
 | quattro mana, ma solo per magie monocolori del colore scelto: vincolo doppio | 1 | Throne of Eldraine |
 
