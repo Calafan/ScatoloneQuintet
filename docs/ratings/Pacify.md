@@ -53,6 +53,7 @@ per tutte le carte sono nel [README](README.md).
 | Pacifism, o non stappa, a 3 mana | 1 | Bound in Silence, Pillory of the Sleepless, Encrust |
 | qualunque aura che ferma, a 4 o più mana, anche con un bonus | 1 | Faith's Fetters, Suppression Bonds, Capture Sphere, Eternity Snare |
 | entra tappando e non stappa, 3 mana con UU | 1 | Claustrophobia |
+| 3 mana, ferma una creatura, una terra o un planeswalker e la fa diventare una terra: non resta un corpo, ma lascia un mana | 3 | Imprisoned in the Moon |
 
 ## Altri permanenti
 

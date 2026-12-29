@@ -169,6 +169,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, legame vitale, che più avanti distrugge una creatura grande | 3 | Hidden Dragonslayer |
 | 2 mana, 2/2 che cresce colpendo e allora prende un Equipaggiamento | 3 | Relic Seeker |
 | 2 mana, 2/2 che entrando prende una Pianura per ogni giocatore con più terre di te | 3 | Oreskos Explorer |
+| 2 mana, attacco improvviso, e una Pianura stappata se un avversario ha più terre | 4 | Knight of the White Orchid |
 
 ### 3 e 4 mana
 
@@ -202,6 +203,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, difensore con estorsione | 3 | Basilica Guards |
 | 3 mana, toglie 1 vita pagando 3 mana, in un altro colore | 1 | Scholar of Athreos |
 | 3 mana, 3/3 con raggiungere e vigilanza che a volte cresce; 2/3 con vigilanza che cerca una creatura piccola tra 4 carte | 3 | Hawkeye, Bowslinger, Militia Bugler |
+| 3 mana, 2/2 con attacco improvviso, cautela e legame vitale | 2 | Danitha Capashen, Paragon |
+| 3 mana, volante, prende Pianure solo quando lascia il campo e se sei indietro di terre | 1 | Boreas Charger |
 
 ### 5 mana e più
 
@@ -339,6 +342,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, 1/1 con minacciare che si sacrifica per cambiare una carta | 1 | Insolent Neonate |
 | 2 mana, 2/2 che per {R} dà anche un Tesoro | 3 | Goblin Glasswright // Craft with Pride |
 | {R}{R}, 1/1 con un Tesoro quando entra | 1 | Wily Goblin |
+| 1 mana, con altri due mana fa un Tesoro a turno | 2 | Stark Industries Executive |
+| 2 mana, cresce solo con altre magie rosse, e rende tre mana rossi | 1 | Runaway Steam-Kin |
 
 ### 3 e 4 mana
 
@@ -389,6 +394,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 2/2 con un 1/1 volante, e due modi per far passare gli attacchi | 3 | Pia Nalaar |
 | 3 mana, rapidità e un Tesoro a ogni attacco | 4 | Captain Lannery Storm |
 | 4 mana, entrando dà due mana una volta sola | 1 | Stadium Vendors |
+| 3 mana, 3/2 che a ogni attacco fa costare 1 in meno la magia dopo: "è un pezzo che picchia anche" | 3 | Hardened Berserker |
 
 ### 5 mana e più
 
@@ -487,6 +493,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | {X}{G}{G}, cresce con il mana e a volte mette in campo un permanente | 1 | Genesis Hydra |
 | 4 mana, 4/3 che esplora quando colpisce un giocatore | 2 | Emperor's Vanguard |
 | 3 mana, 2/2 che entrando prende una terra base in mano | 3 | Borderland Ranger, Civic Wayfinder, District Guide |
+| 3 mana, 3/3 lampo, con pedine se le tue creature sono morte in quel turno | 3 | Vile Redeemer |
+| 4 mana, 4/3 che sconta di 2 le creature grandi e le rinforza quando attacca | 3 | Goreclaw, Terror of Qal Sisma |
 
 ### 5 mana e più
 
@@ -514,6 +522,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, grande quanto le tue terre, entrando ne cerca una | 2 | Ulvenwald Hydra |
 | 7 mana, morendo mette in campo altre creature | 2 | Protean Hulk |
 | 6 mana, grande quanto le mani di tutti, cerca terre togliendosi segnalini | 1 | Realm Seekers |
+| 6 mana, 6/5; prima, per 4 mana, è una terra stappata e una carta | 4 | Shefet Monitor |
 
 ## Oro
 
@@ -556,6 +565,7 @@ bicolore, da valutare però caso per caso".
 | 2 mana ibridi, 2/3, attaccando dà 1 vita e scry 1 | 3 | Wakandan Tusker |
 | 2 mana, 1/3 che con altri 4 dà una carta o una terra | 1 | Thrasios, Triton Hero |
 | 2 o 3 mana, cresce o si protegge solo sacrificando altre creature | 1 | Cartel Aristocrat, Edgar, Ancient Bloodlord, Scarland Thrinax, Varolz, the Scar-Striped |
+| 2 mana, blu e rosso: istantanei e stregonerie costano 1 in meno, su un 2/2 o su un 1/1 con rapidità che cresce con le magie | 2 | Goblin Electromancer, Stormcatch Mentor |
 
 ### 4 e 5 mana
 
@@ -608,6 +618,14 @@ bicolore, da valutare però caso per caso".
 | 5 mana, migliora le pescate ma da sola non dà carte | 1 | Underrealm Lich |
 | 4 mana, 4/1 volante con rapidità, indistruttibile sacrificando una creatura | 3 | Falkenrath Aristocrat |
 | 4 mana, tricolore, 5/4 volante; o {W}{W}{B}{B}, 4/4 che toglie una vita sola | 1 | Butcher of the Horde, Ghost Council of Orzhova |
+| 4 mana, sconta le tue magie dei due colori e rincara quelle avversarie | 3 | Grand Arbiter Augustin IV |
+| 4 mana, 6/6 volante, ma solo se un avversario ha perso vita nel turno | 3 | Rakdos, Lord of Riots |
+| 4 mana, scarta una terra e la mette in campo, e più avanti torna in mano | 3 | Silvan Reveler |
+| 4 mana, 3/4 con rapidità che rende un mana per ogni attaccante | 2 | Grand Warlord Radha |
+| 4 mana, entra come terra e diventa un 12/12 solo dopo cinque magie | 1 | Arixmethes, Slumbering Isle |
+| 4 mana, una terra in più a turno, su un 4/4 | 1 | Mina and Denn, Wildborn |
+| 5 mana, 3/3 con doppio attacco che cresce a ogni terra | 3 | Chani, Blade of Sietch Tabr |
+| 5 mana, 4/4 con travolgere e legame vitale, scomodo da bersagliare | 3 | Elderwood Scion |
 
 ### 6 mana e più
 
