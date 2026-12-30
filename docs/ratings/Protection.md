@@ -87,6 +87,7 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | carte | voto | esempi |
 |---|---|---|
 | 1 mana, istantaneo: quando la creatura muore torna tappata con un segnalino +1/+1 | 4 | Feign Death, Undying Malice |
+| 1 mana, istantaneo: torna tappata con un piccolo bonus, ma vale solo sulle tue creature, non su quelle del socio | 3 | Not Dead After All |
 | 2 mana, +2/+0: quando la creatura muore torna in campo, stappata o con un Tesoro | 3 | Demonic Gifts, Fake Your Own Death |
 | la stessa, ma la creatura che torna non può bloccare: "è un problema" | 1 | Presumed Dead |
 | 1 mana, istantaneo: torna stappata con un segnalino +1/+1 | 4 | Undying Evil |

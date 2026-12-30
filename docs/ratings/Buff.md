@@ -43,7 +43,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | lo stesso, ma perdi 2 vite | 1 | Boon of Erebos |
 | +4/+2 e travolgere per 2 mana di due colori | 2 | Colossal Might |
 | doppio attacco per un turno, senza altro | 1 | Double Cleave |
-| +2/+2 e legame vitale per un turno, a 2 mana | 3 | Moment of Heroism, Give In to Violence |
+| +2/+2 o +3/+1 e legame vitale per un turno, a 2 mana | 3 | Moment of Heroism, Give In to Violence, Grotesque Mutation |
 | doppio attacco per un turno, a 2 mana, e anche travolgere a una condizione | 3 | Temur Battle Rage, Team Tactics |
 | +1/+1 e doppio attacco per un turno, a 3 mana, senza presagio | 2 | Uncaged Fury |
 | +3/+0, legame vitale e rigenera la creatura, a 3 mana | 2 | Butcher's Glee |

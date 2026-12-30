@@ -23,7 +23,8 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | carte | voto | esempi |
 |---|---|---|
 | 3 danni con {R}, anche in stregoneria | 5 | Lightning Bolt, Chain Lightning |
-| stregoneria: sacrifichi una creatura e fai danni pari alla sua forza | 2 | Thud |
+| stregoneria: sacrifichi una creatura e fai danni pari alla sua forza: "c'è solo per fare un doppio colpo con un ciccione" | 2 | Thud |
+| la stessa, ma con 4 danni fissi: "non sono abbastanza" | 1 | Reckless Abandon |
 
 ### 2 mana
 
@@ -42,6 +43,8 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | {X}{R}, stregoneria | 4 | Disintegrate, Lava Burst, Blaze |
 | {X}{R}, stregoneria, flash pagando {2} in più | 4 | Ghitu Fire |
 | {X}{R}{R}, istantaneo (anche con il lancio gratis di una magia) | 3 | Volcanic Geyser, Electrodominance |
+| {X}{R}{R}, stregoneria: divide i danni come vuoi, oppure ha un piccolo extra | 3 | Rolling Thunder, Titan's Revenge, Choco-Comet |
+| {X}{R}{R}, stregoneria che torna in mano pagando {3}: "paghi 6 mana per 1 danno" | 1 | Fanning the Flames |
 | {X} oro, stregoneria, e riprendi la vita che togli | 3 | Death Grasp |
 | la stessa, ma la X si paga solo con mana nero: "non è a livello" | 1 | Consume Spirit, Drain Life |
 

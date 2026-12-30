@@ -24,6 +24,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, istantaneo: scegli nuovi bersagli per una magia, poi la copi | 5 | Wild Ricochet |
 | come Fork, ma a 4 mana, o dal cimitero, o su una creatura da far salire di livello | 1 | Fury Storm, Refuse // Cooperate, Echo Mage |
 | {U}{U}: come Fork, e l'originale torna in mano al proprietario, come Memory Lapse | 4 | Narset's Reversal |
+| {1}{U}, si vota se annullare la magia o copiarla: "è un Fork a costo 2 mono vincolato" | 4 | Split Decision |
 | 3 mana, istantaneo: prendi il controllo di una magia con un solo bersaglio e la copi; i nuovi bersagli sono a caso, in 2v2 possono cadere sul socio | 3 | Chef's Kiss |
 
 ## Cambiare il bersaglio

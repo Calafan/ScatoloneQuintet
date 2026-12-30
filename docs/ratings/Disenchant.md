@@ -22,6 +22,7 @@ sono nel [README](README.md).
 | distruggi un artefatto o un incantesimo, senza altro | 4 | Disenchant, Nature's Chant, Naturalize, Wilt |
 | modale, con un secondo modo: vale quanto il Disenchant secco | 4 | Return to Nature, Tear Asunder, Untimely Malfunction |
 | modale con un terzo modo che pesca: "= Return to Nature 4" | 4 | Heritage Reclamation |
+| rimescola un artefatto o un incantesimo nel mazzo: "spesso toglie un problema ma potrebbe tornare, abbiamo già tanti disenchant, questa famiglia la teniamo di riserva" | 2 | Deglamer, Unravel the Aether |
 | solo un incantesimo, a 1 o 2 mana, anche se esilia o fa pescare | 1 | Erase, Demystify, Aura Blast, Serene Offering, Wipe Clean |
 | lo stesso con il flashback verde | 1 | Ray of Revelation |
 | 1 mana: senza limiti 4, solo i permanenti piccoli 1 | 4 / 1 | Nature's Claim 4, Natural State 1, Fragmentize 1 |

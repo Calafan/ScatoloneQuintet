@@ -12,7 +12,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 - Una rimozione che prende anche i planeswalker sta un gradino sopra: "i planeswalker valgono la differenza"
   (Annihilating Glare 3, Stir Up Trouble 1).
 - Le rimozioni situazionali e care stanno a 1: "situazionale, molto costosa" (Seized from Slumber, Luminous Rebuke,
-  Ajani's Response).
+  Ajani's Response), anche se esiliano e prendono i veicoli (Ride's End).
 
 ## Distruggere
 
@@ -62,6 +62,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | un solo avversario sacrifica una creatura scelta da lui, con al massimo un po' di vita per te | 1 | Undercity's Embrace, Tribute to Hunger, Foul-Tongue Invocation |
 | la stessa, anche un artefatto, con danni pari al suo costo | 3 | Hit // Run |
 | solo creature attaccanti: come Immolating Glare, un mana in più | 1 | Rebuke, Kill Shot |
+| creature che attaccano o bloccano, con convocare | 3 | Protective Response, Devouring Light |
 | terra con canalizza: scarti la terra e fai danno a una creatura; si vota anche come la magia che fa | 4 | Eiganjo, Seat of the Empire |
 
 ### 3 mana, stregoneria

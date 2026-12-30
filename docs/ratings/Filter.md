@@ -38,6 +38,7 @@ Le regole che valgono per tutte le carte sono nel [README](README.md).
 | a 2 mana in istantaneo o lampo, scry 2 e pesca: Omen of the Sea è Deliberate con un secondo scry | 3 / 2 | Omen of the Sea 3, Deliberate 2 |
 | stregoneria a 1 mana che guarda due o tre carte e poi pesca | 4 | Ponder, Preordain |
 | stregoneria a 1 mana che pesca e poi fa scry 2 | 3 | Serum Visions |
+| stregoneria a 1 mana che sistema tre carte, tue o di un altro giocatore, ma pesca solo al turno dopo | 3 | Portent |
 
 ## Scartare e pescare
 

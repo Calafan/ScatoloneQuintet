@@ -15,7 +15,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | carte | voto | esempi |
 |---|---|---|
 | 1 mana, qualunque carta non terra | 5 | Thoughtseize |
-| 1 mana, con un limite sul costo o sul tipo | 3 | Inquisition of Kozilek, Despise, Divest, Appetite for Brains |
+| 1 mana, con un limite sul costo o sul tipo | 3 | Inquisition of Kozilek, Duress, Despise, Divest, Appetite for Brains |
 | 1 mana, solo creature o solo artefatti | 1 | Harsh Scrutiny, Shattered Dreams |
 | 2 mana, quasi qualunque carta | 3 | Thought Erasure, Lay Bare the Heart, Transgress the Mind, Distress |
 | la stessa a 3 mana; con un segnalino +1/+1 o una Powerstone 2, con una pedina 3 | 1 / 2 / 3 | Dark Inquiry 1, Night Terrors 1, Never Happened 1, Memory Leak 1, Aggressive Negotiations 2, Gix's Caress 2, Toll of the Invasion 3 |
@@ -51,7 +51,9 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | 4 mana, tutte le carte di un colore | 2 | Persecute |
 | 6 mana, ogni avversario scarta due carte e tu ne peschi due | 3 | Bad Deal |
 | cambi tutta la mano di un avversario con carte scelte da te: magia a 6 mana 2, artefatto più lento 1 | 2 / 1 | Head Games 2, Jester's Mask 1 |
-| quattro carte o tutta la mano, a 5-6 mana: a quel turno un giocatore solo rischia di non averle più | 1 | Haunting Hymn, Identity Crisis, Tyrannize |
+| tutta la mano di un giocatore tranne una carta, a 5 mana | 4 | Monomania |
+| tutta la mano a 6 mana e in due colori: "costa uno in più ed è bicolore" | 2 | Identity Crisis |
+| quattro carte a 6 mana, oppure tutta la mano ma lui può evitarlo pagando 7 vite | 1 | Haunting Hymn, Tyrannize |
 | due carte a un giocatore a 4 mana, con un bonus piccolo | 1 | Mental Agony, Fill with Fright, Purge the Profane |
 | nomini una carta e la cerchi ovunque | 1 | Cranial Extraction, Memoricide, Slaughter Games |
 

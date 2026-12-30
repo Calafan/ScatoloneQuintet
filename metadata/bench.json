@@ -73,6 +73,12 @@
       ],
       "reviewedAt": "2026-11-15T21:00:11.120771+00:00"
     },
+    "f1c3d749-5cdb-4af2-967f-6413d6cb04fe": {
+      "name": "Acquire",
+      "rating": 2,
+      "scryfallId": "993957c7-5d61-4c98-826d-b657aed667e1",
+      "effects": []
+    },
     "234ff22f-2ff1-4a73-a7c5-e9c53557c4c6": {
       "name": "Acquisition Octopus",
       "rating": 2,
@@ -1173,6 +1179,12 @@
       ],
       "reviewedAt": "2026-10-27T15:14:35.7505242+00:00"
     },
+    "0dd95516-893d-477e-a38c-3cc37c6e7ae0": {
+      "name": "Bile Blight",
+      "rating": 2,
+      "scryfallId": "3ca11057-e50a-4817-924a-5bb504d0780f",
+      "effects": []
+    },
     "a4fc174e-7fa6-41a8-ae03-255f226840f9": {
       "name": "Billiard Room",
       "rating": 2,
@@ -1716,15 +1728,6 @@
         "Buff"
       ],
       "reviewedAt": "2026-11-03T15:20:42.8009901+00:00"
-    },
-    "89aa65d9-2502-40b0-90b6-b25a8e9f6155": {
-      "name": "Capture of Jingzhou",
-      "rating": 2,
-      "scryfallId": "d2df84f2-08e8-43e4-825f-dccfe096d92b",
-      "effects": [
-        "ExtraTurn"
-      ],
-      "reviewedAt": "2026-12-13T11:33:51.0890741+00:00"
     },
     "2b34b361-7b0e-4464-874c-ceb501bc5ecc": {
       "name": "Careful Consideration",
@@ -2706,6 +2709,12 @@
         "LifeGainAffinity"
       ],
       "reviewedAt": "2026-12-20T11:22:44.0449663+00:00"
+    },
+    "049d2e18-8fa9-44d9-8618-f675592cb624": {
+      "name": "Deglamer",
+      "rating": 2,
+      "scryfallId": "985b43aa-58f0-42fc-9ef0-a7925727d58f",
+      "effects": []
     },
     "362fc643-ab76-4160-a73e-73397464db40": {
       "name": "Deliberate",
@@ -5496,6 +5505,16 @@
       ],
       "reviewedAt": "2026-12-25T20:23:29.6962742+00:00"
     },
+    "0abe0584-d876-4827-972b-589da53dbe96": {
+      "name": "Identity Crisis",
+      "rating": 2,
+      "scryfallId": "930d0de1-39af-4b08-81a3-2cca8aae5d40",
+      "effects": [
+        "Discard",
+        "GraveyardHate"
+      ],
+      "reviewedAt": "2026-12-25T20:24:31.5369263+00:00"
+    },
     "915aa871-4c5e-4799-9a07-d7b855df4e7a": {
       "name": "Ignite the Future",
       "rating": 2,
@@ -7997,6 +8016,12 @@
       ],
       "reviewedAt": "2026-12-24T11:21:54.7961335+00:00"
     },
+    "e4ecd56c-216d-4c3a-9dfa-09ae1be03e4f": {
+      "name": "Niveous Wisps",
+      "rating": 2,
+      "scryfallId": "bea1e2c4-1671-4322-b8ba-e4e1a879cf37",
+      "effects": []
+    },
     "f71bbaf2-02ea-4fc0-9a39-49d6689b36cd": {
       "name": "Nocturnal Feeder",
       "rating": 2,
@@ -8610,6 +8635,12 @@
       "effects": [
         "Regrowth"
       ]
+    },
+    "6d56aeb1-0a50-46b6-abdb-cd6575a98dc3": {
+      "name": "Praetor's Grasp",
+      "rating": 2,
+      "scryfallId": "9588be49-d9b5-4491-a5a0-10bcadc9f8b3",
+      "effects": []
     },
     "3c75234b-e367-46da-8454-be4315f9b9de": {
       "name": "Precinct Captain",
@@ -11136,15 +11167,6 @@
       ],
       "reviewedAt": "2026-10-23T11:56:02.2816495+00:00"
     },
-    "6b6ac99a-7548-4cad-9fe5-ea611618ab9e": {
-      "name": "Temporal Manipulation",
-      "rating": 2,
-      "scryfallId": "b3964160-79d6-4cdd-8b43-7a8f5dde9da7",
-      "effects": [
-        "ExtraTurn"
-      ],
-      "reviewedAt": "2026-11-25T09:55:28.678293+00:00"
-    },
     "8a35f23d-f59a-4677-9736-035c60c22a2b": {
       "name": "Temur Banner",
       "rating": 2,
@@ -11746,6 +11768,12 @@
       ],
       "reviewedAt": "2026-09-23T10:26:01.1865271+00:00"
     },
+    "f44f2d2d-7899-4cf4-baf0-64d5bef60006": {
+      "name": "Treacherous Urge",
+      "rating": 2,
+      "scryfallId": "22563bcd-1f29-4544-ba43-173ead61e62a",
+      "effects": []
+    },
     "0b55eac6-a745-4bf4-8926-5ce83bc38d7d": {
       "name": "Treasure Map // Treasure Cove",
       "rating": 2,
@@ -12008,6 +12036,12 @@
         "Ramp"
       ],
       "reviewedAt": "2026-09-11T21:55:42.5848767+00:00"
+    },
+    "128e0bd1-ed1d-4f53-8dae-83ee95f6fa2a": {
+      "name": "Unravel the Aether",
+      "rating": 2,
+      "scryfallId": "5584c26f-62ac-4d0b-9142-5159f2a05734",
+      "effects": []
     },
     "de5c6c9d-04a2-4287-8c6e-fdf56c411507": {
       "name": "Unrooted Ancestor",

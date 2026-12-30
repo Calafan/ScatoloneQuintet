@@ -96,7 +96,10 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - "Each opponent" vale più di "target opponent".
 - Si attacca sempre il giocatore di fronte: i danni da combattimento a te sono certi, non situazionali.
 - Una magia che puoi lanciare sul socio vale anche per il socio. Stappare le terre del socio conta (Candelabra of
-  Tawnos 5). Un'aura che anima una terra si può mettere sulla terra del socio.
+  Tawnos 5). Un'aura che anima una terra si può mettere sulla terra del socio. Un turno in più a 5 mana vale 3
+  (Temporal Manipulation, Capture of Jingzhou), ma 4 se puoi darlo anche al socio (Time Warp).
+- Impedire agli avversari di lanciare magie per un turno solo vale 1: "ci sono 4 turni, farà le sue cose in uno degli
+  altri 3" (Silence).
 - Un effetto che dipende dai colori di un avversario funziona quasi sempre.
 - Snow: le tue terre possono sempre esserlo, quelle avversarie no ("non decido io per loro").
 - I permanenti con un effetto continuo uguale per tutti, che colpisce anche te e il socio, valgono 1 (Mana Flare,
