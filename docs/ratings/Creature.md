@@ -358,6 +358,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 6/6 che potenzia la squadra solo pagando altri 6 mana, anche dal cimitero | 1 | Soul of Theros |
 | 5 mana, 4/4 volante con vigilanza che attacca tutti e due gli avversari | 3 | Herald of the Host |
 | 5 mana, 3/3 con tre pedine 1/1 quando entra | 3 | Cloudgoat Ranger |
+| 5 mana, 2/2 con due pedine 1/1 quando entra, da sacrificare per una nebbia | 2 | Knight-Captain of Eos |
 | 5 mana, 3/4 volante con legame vitale, e un 2/2 solo se hai già attaccato nel turno | 2 | Militant Angel |
 | 6 mana, quattro corpi con vigilanza, 9 di forza in tutto | 4 | Captain of the Watch |
 | 6 mana, volante 5/5 che non fa niente quando entra | 1 | Requiem Angel |
@@ -600,6 +601,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, si scarta per aiutare chi attacca, o dà un piccolo bonus entrando o a ogni turno | 1 | Rubblebelt Maaka, Scorchwalker, Viashino Shanktail, Rubblebelt Boar, Battle-Rattle Shaman |
 | 3 mana, un Goblin 1/1 a ogni turno, già da subito | 4 | Goblin Rabblemaster, Legion Warboss |
 | 3 mana, due pedine 1/1 a ogni attacco, ma deve sopravvivere attaccando | 3 | Hanweir Garrison |
+| 3 mana, una pedina attaccante per ogni Guerriero che attacca, e le pedine sono Guerrieri: "un pezzo carino a 3" | 3 | Najeela, the Blade-Blossom |
 | 4 mana, raddoppia i Goblin a ogni turno, ma il primo arriva un turno dopo | 3 | Krenko, Mob Boss |
 | 4 mana, rapidità, per un mana a turno un 3/1 che attacca subito | 3 | Rakka Mar |
 | 4 mana, 3/3 volante con rapidità senza altro di utile | 2 | Skyfire Phoenix |
@@ -612,6 +614,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | 5 mana, seconda fase d'attacco subito | 5 | Karlach, Fury of Avernus |
+| 6 mana, volante con una seconda fase d'attacco: con rapidità 3, senza 2 | 3 / 2 | Hellkite Charger 3, Scourge of the Throne 2, Bloodthirster 2 |
 | 5 mana, rapidità anche al socio | 4 | Frenzied Saddlebrute |
 | 5 mana, danno subito e statistiche migliori a parità di rapidità | 4 / 3 | Nova Hellkite 4, Skarrgan Hellkite 3 |
 | 5 mana, rimozione ripetibile su un 4/4: "troppo piccolo per il costo" | 1 | Tahngarth, Talruum Hero, Karplusan Yeti |

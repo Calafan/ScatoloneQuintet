@@ -87,6 +87,7 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - Meccaniche che qui valgono poco: "il Commander non esiste nel nostro 2v2"; "Station non si attiva praticamente
   mai"; i veicoli lenti ("veicolo 5 mana + equipaggio 2 è troppo lento"; "equipaggio 3 è un problema",
   Nautiloid Ship 1); "le Powerstone sono quasi inutili".
+- Conspiracy che non rientrano in una funzione: Advantageous Proclamation 5, Power Play 1.
 - "Bonus a caso = nessun bonus": energia, dominio, tempesta, condizioni rare o sul bersaglio non sono affidabili.
 - La casualità dipende dall'effetto: contro l'avversario può essere forte ("lo scarto a caso è forte", Hymn to
   Tourach 5); su ciò che prendi tu tende al 2 (Gamble 1).
@@ -97,7 +98,11 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - Si attacca sempre il giocatore di fronte: i danni da combattimento a te sono certi, non situazionali.
 - Una magia che puoi lanciare sul socio vale anche per il socio. Stappare le terre del socio conta (Candelabra of
   Tawnos 5). Un'aura che anima una terra si può mettere sulla terra del socio. Un turno in più a 5 mana vale 3
-  (Temporal Manipulation, Capture of Jingzhou), ma 4 se puoi darlo anche al socio (Time Warp).
+  (Temporal Manipulation, Capture of Jingzhou), ma 4 se puoi darlo anche al socio (Time Warp). A 6 mana vale 3 se puoi
+  darlo al socio (Walk the Aeons), 2 se è solo per te (Part the Waterveil). A 7 mana vale 3 se è istantaneo (Nexus of
+  Fate), 2 se è stregoneria (Temporal Mastery).
+- Una magia che dà un combattimento in più vale 1 (Relentless Assault, Fury of the Horde), 2 se ne dà un altro il turno
+  dopo (World at War).
 - Impedire agli avversari di lanciare magie per un turno solo vale 1: "ci sono 4 turni, farà le sue cose in uno degli
   altri 3" (Silence).
 - Un effetto che dipende dai colori di un avversario funziona quasi sempre.

@@ -121,6 +121,8 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | entrando pesca, poi {1}, {t}: un mana di qualsiasi colore; non si sacrifica, "fixa ogni turno" | 4 | Prophetic Prism, Arcum's Astrolabe |
 | usa-e-getta a 2 mana che fixano: "gli usa-e-getta che fixano stanno a 1" | 1 | Kaleidostone, Golden Egg, Omni-Cheese Pizza |
 | Conspiracy: tutte le terre fanno ogni colore, se giochi tutte le carte del tuo pool | 5 | Worldknit |
+| Conspiracy: lanci una carta scelta con mana di ogni colore: "funziona su tutto e la giochi sempre, prendi una bomba in più nel mazzo" | 5 | Unexpected Potential |
+| Conspiracy: lo stesso per le creature di un costo scelto: "devi costruirci il mazzo più attorno" | 4 | Emissary's Ploy |
 | aura a 1 mana: peschi una carta, e la terra fa ogni colore; a 2 mana, o se per pescare la perdi, 1 | 3 / 1 | Abundant Growth 3, Urban Utopia 1, Unbridled Growth 1 |
 | usa-e-getta a 1 mana: dà mana di ogni colore una volta e pesca subito una carta | 3 | Chromatic Star, Chromatic Sphere, Terrarion, Wizard's Rockets |
 | sistema i colori e basta | 1 | Prismatic Omen, Convincing Mirage, Navigator's Compass |

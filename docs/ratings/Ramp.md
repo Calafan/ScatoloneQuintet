@@ -241,6 +241,7 @@ Le terre deposito bicolori sono in [Colori](ManaFixing.md).
 | Tesori solo se le creature colpiscono o quando muoiono, o tanti insieme a 7 mana | 1 | Prying Blade, Storm the Vault // Vault of Catlacan, Revel in Riches, Brass's Bounty |
 | Conspiracy: la prima creatura di ogni turno costa 1 in meno, ma niente istantanei e stregonerie | 5 | Hymn of the Wilds |
 | Conspiracy che aiutano una carta sola: "non spostano ma sono carine" | 3 | Brago's Favor, Secrets of Paradise |
+| Conspiracy che dà rapidità a una creatura scelta: "haste è più forte" | 4 | Immediate Action |
 | planeswalker che fa mana o stappa terre, e fa una creatura a ogni turno | 4 | Xenagos, the Reveler, Nissa, Worldwaker |
 | planeswalker che stappa due terre, o fa una creatura consumando segnalini | 3 | Garruk Wildspeaker |
 | planeswalker che cerca una Palude a turno, e la cui rimozione conta le Paludi | 2 | Liliana of the Dark Realms |

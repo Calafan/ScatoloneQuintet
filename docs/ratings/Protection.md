@@ -109,6 +109,11 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | lo stesso a 2 mana, senza altro | 1 | Siren's Ruse, Justiciar's Portal |
 | 2 mana, previene 3 danni a una creatura e la fa crescere di altrettanto | 2 | Test of Faith |
 | previene pochi danni, o i danni a una creatura sola | 1 | Healing Leaves, Mending Hands, Hold at Bay, Djeru's Resolve |
+| nebbia: previene i danni da combattimento del turno, da sola, col ciclo o su un corpo piccolo | 1 | Fog, Holy Day, Lull, Angelsong, Kami of False Hope |
+| nebbia che si rilancia dal cimitero, o che può tenere tappate le creature avversarie | 3 | Moment's Peace, Pollen Lullaby |
+| nebbia che tiene sempre tappate le creature che attaccano | 4 | Tangle |
+| 4 mana, previene tutti i danni a te e li rimanda a chi li fa | 3 | Comeuppance |
+| 3 mana, previene tutti i danni a te, ma li rimanda solo con i comandanti | 1 | Judgment of Alexander |
 | 3 mana, blink di due carte: anche terre e artefatti, oppure solo creature | 3 / 2 | Ghostly Flicker 3, Displace 2 |
 | 4 mana, blink di due creature con una carta in più | 1 | Illusionist's Stratagem |
 | 3 mana, blink di una creatura con una carta in più | 3 | Acrobatic Maneuver |
