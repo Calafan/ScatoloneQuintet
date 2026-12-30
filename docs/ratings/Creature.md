@@ -105,6 +105,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 1 vita a ogni avversario solo se attaccano Vampiri | 1 | Sanctum Seeker |
 | 3 mana, morendo lascia una pedina grande quanto lui | 3 | Flesh Carver, Rhovanion Rampager |
 | 3 mana, 2/2 con rapidità che cresce a ogni creatura avversaria che muore | 3 | Yahenni, Undying Partisan |
+| 4 mana, cresce quando muoiono altre creature, senza altro o volando | 1 | Gavony Unhallowed, Venomcrawler, Scavenger Drake |
+| costa 3 in meno se una creatura è morta nel turno, volante con tocco letale | 1 | Bone Picker, Dreaded Bat-Cloud |
 | 3 mana, 4/3 volante, ma a ogni turno sacrifichi un'altra creatura | 2 | Demonic Taskmaster |
 | 3 o 4 mana, cresce solo sacrificando altre creature | 1 | Blood Bairn, Bloodflow Connoisseur, Ravenous Harpy, Voracious Null, Undercity Necrolisk |
 | 4 mana, un Tesoro quando muore un'altra tua creatura | 1 | Pitiless Plunderer |
@@ -418,7 +420,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, quando entra ferma una creatura per un turno intero | 3 | Rowdy Snowballers, Frost Lynx, Watertrap Weaver |
 | la stessa che tappa soltanto, su un corpo piccolo, o che entra tappata | 1 | Pestermite, Deceiver Exarch, Stitched Mangler |
 | 3 mana, 5/5 volante indistruttibile che si muove solo con sette carte in mano, e pesca pagando | 3 | Kefnet the Mindful |
-| 4 mana, Clone con un bonus piccolo | 3 | Undercover Operative |
+| 4 mana, copia una creatura qualsiasi, da sola o con un bonus piccolo | 3 | Clone, Undercover Operative, Stunt Double, Sakashima's Student |
+| 4 mana, copia anche altri permanenti, o torna una seconda volta dal cimitero | 4 | Clever Impersonator, Phyrexian Metamorph, Vizier of Many Faces |
+| copia una creatura, ma solo tra le tue o solo se hai attaccato, senza un altro pregio (il retro terra di Glasspool Mimic 3, il segnalino di Spark Double 2) | 1 | Mirror Image, Mercurial Pretender, Protean Raider |
 | 4 mana, clone con disturb o lampo, con volare | 4 | Mirrorhall Mimic // Ghastly Mimicry, Malleable Impostor |
 | 4 mana, copia con blocco dell'originale | 4 | Wall of Stolen Identity |
 | 4 mana, 3/5 e 3/4 volanti: "sono peggio" di un 4/4 volante | 1 | Tekuthal, Inquiry Dominus, Zephyr Singer |
@@ -749,6 +753,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 3/3 lampo con +3/+3 a una creatura, che a 2 mana si gioca anche come solo trucco: 3; con +2/+2 e senza lo sconto: 2 | 3 / 2 | Briarhorn 3, Briarpack Alpha 2 |
 | 4 mana, 6/6 indistruttibile che si muove solo con devozione cinque, e dà travolgere alla squadra | 2 | Nylea, God of the Hunt |
 | 4 mana, 3/3 con travolgere, che a 6 mana dà +3/+3 come aura (bestow) | 2 | Nylea's Emissary |
+| 4 mana, 1/1 che cresce a ogni creatura che muore e non si può prendere di mira | 2 | Lumberknot, Algae Gharial |
 | 4 mana, fa crescere i compagni entrando, attaccando o in coppia, senza altro | 1 | Jadecraft Artisan, Saddleback Lagac, Fangren Firstborn, Druid's Familiar |
 | 4 mana, potenzia solo le creature verdi, gli Elfi o chi ha già segnalini | 1 | Paragon of Eternal Wilds, Ivy Lane Denizen, Immaculate Magistrate, Cytoplast Root-Kin |
 | X mana, si può giocare coperta, e morendo lascia una pedina 1/1 per segnalino | 3 | Hooded Hydra |

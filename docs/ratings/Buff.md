@@ -101,7 +101,8 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | a {2}, +2/+0 e velo, con equip {3} | 1 | Cloak and Dagger |
 | a {2}, +2/+2 con equip {2}, senza altro | 1 | Vulshok Morningstar |
 | a {2}, +2/+0 con equip {2} o {B}, e pesca una carta quando la creatura muore | 3 | Transmogrant's Crown |
-| rapidità e un bonus di +1, con equip {1}, a 2 o 3 mana | 3 | Strider Harness, Crystal Slipper |
+| rapidità e un bonus di +1, con equip {1}: a 2 mana 3, a 3 mana 2 | 3 / 2 | Crystal Slipper 3, Strider Harness 2 |
+| 3 mana, equip {1}: travolgere, rapidità e una terza abilità | 2 | Haunted Cloak, Chariot of Victory |
 | a {3}, +3/+2 con equip {0}, ma se lo sposti perdi la creatura | 3 | Grafted Wargear |
 | a {3}, +3/+1 con equip {1}, e quando la creatura muore ne trovi un'altra dello stesso tipo | 3 | Heirloom Blade |
 | a {3}, +2/+2 con equip {1}, e anti-bersaglio alle leggendarie | 2 | Champion's Helm |
@@ -139,6 +140,9 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | terra di un colore con un'abilità attivata che aiuta una creatura: una terra senza fix prende il voto solo dalla sua abilità | 2 | Pendelhaven |
 | terra incolore che per 4 mana di due colori mette un segnalino +1/+1 su ogni tua creatura | 2 | Gavony Township |
 | terra incolore che per 2 mana di due colori, o per X, dà forza e un'abilità a una creatura | 2 | Slayers' Stronghold, Skarrg, the Rage Pits, Kessig Wolf Run |
+| terra che per {R} dà rapidità a una creatura qualsiasi | 2 | Hanweir Battlements, Flamekin Village |
+| terra incolore che per 4 mana di due colori dà tocco letale e legame vitale alla squadra | 2 | Vault of the Archangel |
+| terra che aiuta solo creature leggendarie, o una sola volta quando entra | 1 | Shizo, Death's Storehouse, Okina, Temple to the Grandfathers, Teetering Peaks |
 | terra incolore che dà doppio attacco a una creatura, ma per 4 mana di due colori | 1 | Sunhome, Fortress of the Legion |
 | terra verde che entra tappata e, senza altro mana, mette un segnalino +1/+1 sulle creature verdi entrate nel turno | 2 | Oran-Rief, the Vastwood |
 | terra che si sacrifica, o sacrifica un Deserto, per un bonus di un turno | 1 | Hashep Oasis, Shefet Dunes, Centaur Garden |

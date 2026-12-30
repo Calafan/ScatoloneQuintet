@@ -930,6 +930,14 @@
       ],
       "reviewedAt": "2026-12-17T07:47:12.5069163+00:00"
     },
+    "7c35f3fd-c64e-4944-a4d5-37ce916d23c3": {
+      "name": "Altered Ego",
+      "rating": 3,
+      "scryfallId": "c05da08d-8fac-47bc-80d8-78a80d1463d2",
+      "effects": [
+        "Clone"
+      ]
+    },
     "322d2407-fa9f-48d0-bdf0-88f6d24cf865": {
       "name": "Amarant Coral",
       "rating": 3,
@@ -2346,6 +2354,14 @@
         "Burn"
       ],
       "reviewedAt": "2026-12-27T16:13:36.5842994+00:00"
+    },
+    "af206aed-1f58-4f5a-ba42-0e0d1f282940": {
+      "name": "Athreos, God of Passage",
+      "rating": 3,
+      "scryfallId": "52705c53-883e-4b6a-9c08-3fa35f6f17d5",
+      "effects": [
+        "DeathAffinity"
+      ]
     },
     "4b457bc2-2d8c-42cb-9a63-bb4c459d14e3": {
       "name": "Atomize",
@@ -7743,6 +7759,14 @@
       ],
       "reviewedAt": "2026-10-06T18:28:21.6814173+00:00"
     },
+    "d4ec0df9-a4a3-48cf-a0aa-b1aea5c49142": {
+      "name": "Clever Impersonator",
+      "rating": 4,
+      "scryfallId": "cd8fffd3-81ad-47e3-a27b-d8059f2b506f",
+      "effects": [
+        "Clone"
+      ]
+    },
     "1999b5ac-21fb-4d99-ad72-58bf507f9a59": {
       "name": "Cliffgate",
       "rating": 4,
@@ -9706,6 +9730,14 @@
       "effects": [
         "Filter",
         "Steal"
+      ]
+    },
+    "724767ca-bd84-4137-9133-4ad2e96b8428": {
+      "name": "Dack's Duplicate",
+      "rating": 3,
+      "scryfallId": "c5cd963b-08bd-40a3-be1c-01e20aa41424",
+      "effects": [
+        "Clone"
       ]
     },
     "5591efbc-1b2c-489a-b4f3-935c9b6bd71a": {
@@ -16201,6 +16233,12 @@
       "effects": [],
       "reviewedAt": "2026-11-11T20:56:40.8222682+00:00"
     },
+    "7b6b9c5a-d2ba-48b9-8efc-a3003c610130": {
+      "name": "Fleetwheel Cruiser",
+      "rating": 3,
+      "scryfallId": "5fdaca1e-5741-456e-ae98-e2c45fd1731b",
+      "effects": []
+    },
     "8fcaaf1c-c99b-4f28-bf95-7115a11e803d": {
       "name": "Flesh Carver",
       "rating": 3,
@@ -17938,6 +17976,14 @@
       "scryfallId": "7d6ece3d-8e7a-41ad-974f-3c9748de4825",
       "effects": [],
       "reviewedAt": "2026-12-09T20:31:06.2177144+00:00"
+    },
+    "52fdfe4b-10a7-421d-80ea-f6c39013062b": {
+      "name": "Gigantoplasm",
+      "rating": 3,
+      "scryfallId": "27163b43-61e2-495c-b544-55c349eba99c",
+      "effects": [
+        "Clone"
+      ]
     },
     "ca02cb31-9850-48bf-bc8d-ed86a4d4d4f7": {
       "name": "Giggling Skitterspike",
@@ -29178,6 +29224,12 @@
       ],
       "reviewedAt": "2026-12-27T16:32:12.0232775+00:00"
     },
+    "d7e1d4eb-1d4e-460e-9304-7db9ab50ccb5": {
+      "name": "Nimbus Maze",
+      "rating": 3,
+      "scryfallId": "80d1f953-9403-4e0a-b8e1-3f7d928a2834",
+      "effects": []
+    },
     "58c615f3-8c3b-47bf-8032-809fc4232ccb": {
       "name": "Ninja Pizza",
       "rating": 3,
@@ -31264,6 +31316,14 @@
         "LifeGain"
       ]
     },
+    "2348f3d4-02cc-4611-a7e0-b77604d5f2e8": {
+      "name": "Pelt Collector",
+      "rating": 3,
+      "scryfallId": "bee125cb-12b9-4f78-8e1d-6018d9c52275",
+      "effects": [
+        "DeathAffinity"
+      ]
+    },
     "295fe873-ecb5-4d5e-a73c-3af6c478afc5": {
       "name": "Perch Protection",
       "rating": 4,
@@ -31486,6 +31546,14 @@
       "effects": [],
       "reviewedAt": "2026-11-06T15:53:02.7959331+00:00"
     },
+    "bde94af8-faea-41ff-8eed-ba642eac9968": {
+      "name": "Phantasmal Image",
+      "rating": 3,
+      "scryfallId": "98e7bf8f-dba7-4005-8cee-634c9153931d",
+      "effects": [
+        "Clone"
+      ]
+    },
     "8e514bc9-7c8c-4257-9dbc-19a78f61df05": {
       "name": "Phantasmal Shieldback",
       "rating": 3,
@@ -31622,6 +31690,14 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-26T18:23:24.2522585+00:00"
+    },
+    "340bbe8b-e987-4c3e-ab4e-9dee63e57d4f": {
+      "name": "Phyrexian Metamorph",
+      "rating": 4,
+      "scryfallId": "d2e27911-87cb-49a0-a34f-6afe4bddd592",
+      "effects": [
+        "Clone"
+      ]
     },
     "be04f54f-59fa-4f0a-b8b5-790d568932b6": {
       "name": "Phyrexian Missionary",
@@ -36438,6 +36514,22 @@
         "Protection"
       ],
       "reviewedAt": "2026-10-06T14:16:19.2999941+00:00"
+    },
+    "a7243d25-22a2-4df5-adaf-1f40f5330ec1": {
+      "name": "Sakashima the Impostor",
+      "rating": 3,
+      "scryfallId": "61dc2f54-3637-4caa-9741-36ff14dc5527",
+      "effects": [
+        "Clone"
+      ]
+    },
+    "afcc68e2-3634-43ce-ae99-dd2ec735d146": {
+      "name": "Sakashima's Student",
+      "rating": 3,
+      "scryfallId": "8c3d4d71-c750-4146-80fb-7cfd2427c62f",
+      "effects": [
+        "Clone"
+      ]
     },
     "2c3c3bec-00f0-4de2-b929-73f1c9276ec4": {
       "name": "Sakashima's Will",
@@ -41546,14 +41638,6 @@
       ],
       "reviewedAt": "2026-11-13T11:38:21.2149689+00:00"
     },
-    "bd4ad383-8c40-4dda-bc9c-ba8a001d6882": {
-      "name": "Strider Harness",
-      "rating": 3,
-      "scryfallId": "9d7b9e54-b3ef-44fb-9240-0d67c1c4b7f6",
-      "effects": [
-        "Buff"
-      ]
-    },
     "23985249-c54e-4bfa-b69a-512422a46a77": {
       "name": "String of Disappearances",
       "rating": 4,
@@ -41650,6 +41734,14 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-12T10:27:01.0783863+00:00"
+    },
+    "a7ff1b64-8eab-4309-892c-17a619cd302e": {
+      "name": "Stunt Double",
+      "rating": 3,
+      "scryfallId": "3344c1ea-e8b2-481e-b9eb-604c87e34925",
+      "effects": [
+        "Clone"
+      ]
     },
     "e3480c8f-15ad-451b-bb34-b129805569e1": {
       "name": "Stunted Growth",
@@ -42638,6 +42730,12 @@
         "Removal"
       ],
       "reviewedAt": "2026-11-15T20:48:51.104368+00:00"
+    },
+    "c8b143ad-43ec-4e0d-a440-e348daa31391": {
+      "name": "Swiftfoot Boots",
+      "rating": 3,
+      "scryfallId": "8b82753b-284c-44ba-9d48-d28913f02a5f",
+      "effects": []
     },
     "0b1f6e77-55db-4638-9030-3f4e4d37eb1b": {
       "name": "Swooping Pteranodon",
@@ -44935,6 +45033,14 @@
       ],
       "reviewedAt": "2026-09-05T12:04:49.3538597+00:00"
     },
+    "b01e698b-608a-4fc7-8073-b01d044743ec": {
+      "name": "Thespian's Stage",
+      "rating": 3,
+      "scryfallId": "b6f27909-e5cd-44c0-91c4-21624f692fd9",
+      "effects": [
+        "Clone"
+      ]
+    },
     "47951720-9584-4ca3-a73d-3d259102b2f8": {
       "name": "They Went This Way",
       "rating": 4,
@@ -46878,6 +46984,14 @@
         "LifeGain"
       ]
     },
+    "eff736bc-d311-4bef-9c7e-de4ebe32e46f": {
+      "name": "Twilight Shepherd",
+      "rating": 3,
+      "scryfallId": "119c24ba-4d1d-48ca-bc1c-ea0ed087de80",
+      "effects": [
+        "DeathAffinity"
+      ]
+    },
     "970dc070-3668-4584-9904-2897b27bb806": {
       "name": "Twin Bolt",
       "rating": 3,
@@ -48531,6 +48645,14 @@
       ],
       "reviewedAt": "2026-09-29T13:47:20.5301905+00:00"
     },
+    "4001b868-ada1-43f4-92e2-27ab0e80c913": {
+      "name": "Vesuva",
+      "rating": 3,
+      "scryfallId": "82fc9498-7397-4857-87fe-7c9010944ed8",
+      "effects": [
+        "Clone"
+      ]
+    },
     "727ef984-1643-4a09-8283-a665508e85dd": {
       "name": "Vesuvan Drifter",
       "rating": 3,
@@ -48975,6 +49097,14 @@
       ],
       "reviewedAt": "2026-11-14T20:19:42.8945626+00:00"
     },
+    "55bceb83-bbba-477f-98ce-6e0a80b91080": {
+      "name": "Vizier of Many Faces",
+      "rating": 4,
+      "scryfallId": "b2781c44-aa90-4a37-a812-33c643ba4deb",
+      "effects": [
+        "Clone"
+      ]
+    },
     "4f890d42-e4f1-4eed-aa6c-718865de8927": {
       "name": "Vizier of the Menagerie",
       "rating": 3,
@@ -49068,6 +49198,14 @@
         "Burn"
       ],
       "reviewedAt": "2026-11-05T11:36:26.6777047+00:00"
+    },
+    "f343e5c8-7c43-4c97-b922-2002c7ab51ab": {
+      "name": "Volatile Chimera",
+      "rating": 3,
+      "scryfallId": "f6d3334c-7cf6-4e50-bece-d1ce462cfce8",
+      "effects": [
+        "Clone"
+      ]
     },
     "96262c15-9130-409c-8242-71f84be719b7": {
       "name": "Volatile Fjord",

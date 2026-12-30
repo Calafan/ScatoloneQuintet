@@ -79,6 +79,10 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - Un'abilità che chiunque può attivare è uno svantaggio.
 - Un retro terra alza di un punto, ma da solo non salva una carta debole.
 - Una terra senza fix prende il voto solo dalla sua abilità (Pendelhaven 2).
+- Una terra che per 5 mana diventa per un turno la copia di una tua creatura vale 2 (Hall of Echoes, Shore Leave
+  Planet).
+- Una terra che copia un'altra terra in campo vale 3 (Vesuva, Thespian's Stage): "sono versatili, con 4 giocatori in
+  campo copiano quasi sempre il colore e possono esserci terre interessanti da copiare".
 - Una terra con canalizza si vota anche come la magia che fa (Boseiju, Who Endures, Eiganjo, Seat of the Empire,
   Otawara, Soaring City 4).
 - Il ciclo da solo non basta: una creatura da 6 mana col solo ciclo vale 1 (Shepherding Spirits). Rende interessante
@@ -87,6 +91,9 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - Meccaniche che qui valgono poco: "il Commander non esiste nel nostro 2v2"; "Station non si attiva praticamente
   mai"; i veicoli lenti ("veicolo 5 mana + equipaggio 2 è troppo lento"; "equipaggio 3 è un problema",
   Nautiloid Ship 1); "le Powerstone sono quasi inutili".
+- Un veicolo da 3-4 mana che è soprattutto un corpo vale 1, anche se vola o ha equipaggio 1 (Air Response Unit,
+  Aethersphere Harvester, Untethered Express). Vale 3 se dà anche carte o terre (The Lunar Whale, The Regalia) o se
+  attacca da solo nel turno in cui entra (Fleetwheel Cruiser, Gastal Thrillroller).
 - Conspiracy che non rientrano in una funzione: Advantageous Proclamation 5, Power Play 1.
 - "Bonus a caso = nessun bonus": energia, dominio, tempesta, condizioni rare o sul bersaglio non sono affidabili.
 - La casualità dipende dall'effetto: contro l'avversario può essere forte ("lo scarto a caso è forte", Hymn to
