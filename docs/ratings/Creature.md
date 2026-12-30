@@ -97,6 +97,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana {B}{B}{B}, 3/2 che torna una volta e toglie 2 vite ogni volta che entra | 3 | Geralf's Messenger |
 | 3 mana, può attaccare subito e tornare in mano: una pedina a ogni attacco, o un 5/3 che costa 2 vite a turno | 3 | Mardu Strike Leader, Pitiless Horde |
 | 3 mana, tocco letale, e colpendo toglie una vita per ogni creatura nel tuo cimitero | 3 | Graveblade Marauder |
+| 3 mana, 3/3 con tocco letale che colpendo dà una carta: 3 se è gratis, 2 se devi sacrificare un permanente | 3 / 2 | Klaw, Master of Sound 3, Shadow, Mysterious Assassin 2 |
 | 3 mana, 5/5 che rimpicciolisce a ogni magia avversaria | 2 | Ammit Eternal |
 | costo X più {B}{B}{B}, toglie tante vite quanto è grande | 1 | Maga, Traitor to Mortals |
 | 3 mana, toglie vite solo morendo, pagando tanto o con un mazzo apposta | 1 | Infectious Host, Blistergrub, Bloodrite Invoker, Thief of Hope, Grim Guardian |
@@ -290,6 +291,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, difensore con estorsione | 3 | Basilica Guards |
 | 3 mana, toglie 1 vita pagando 3 mana, in un altro colore | 1 | Scholar of Athreos |
 | 3 mana, 3/3 con raggiungere e vigilanza che a volte cresce; 2/3 con vigilanza che cerca una creatura piccola tra 4 carte | 3 | Hawkeye, Bowslinger, Militia Bugler |
+| 3 mana, 3/3 che riprende in mano una tua creatura: 2 se poi peschi, o se per {W} entra al suo posto | 2 | Miles O'Brien, Transporter Ops, Spider-Man, Web-Slinger |
 | 3 mana, 2/2 con attacco improvviso, cautela e legame vitale | 2 | Danitha Capashen, Paragon |
 | 3 mana, volante, prende Pianure solo quando lascia il campo e se sei indietro di terre | 1 | Boreas Charger |
 | 3 mana, volante lampo che riprende in mano una creatura | 3 | Stonecloaker, Loyal Gryff |
@@ -318,6 +320,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, volante con squad che fa solo attaccare meglio gli altri: con squad vale di più chi pesca o distrugge subito un artefatto | 2 | Imperial Hullbreachers |
 | 3 mana, un 2/2 a turno, ma solo con un equipaggiamento addosso | 2 | Kemba, Kha Regent |
 | 3 mana, una pedina 1/1 per 4 mana ogni volta | 1 | Master Trinketeer |
+| 3 mana, 3/3 che per 4 mana a turno fa un veicolo 5/5 volante | 2 | Lita, Mechanical Engineer |
+| 3 mana, 3/3 che dopo ogni attacco dà prima una pedina 1/1, poi una carta | 2 | Glimmer Seeker |
+| 3 mana, cresce solo quando le tue creature muoiono o lasciano il campo, anche su un 3/3 | 1 | Vengeful Townsfolk, Flaming Fist Officer |
 | 4 mana, due pedine a ogni attacco, e tutti gli attaccanti colpiscono più forte | 5 | Hero of Bladehold |
 | 4 mana, 4/4 con due pedine 1/1 con legame vitale a ogni attacco | 4 | Leonin Warleader |
 | 4 mana, 3/3 volante, un volante 1/1 per ogni terra | 3 | Emeria Angel |
@@ -617,6 +622,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 3/2 che a ogni attacco fa costare 1 in meno la magia dopo: "è un pezzo che picchia anche" | 3 | Hardened Berserker |
 | 3 mana, si scarta per aiutare chi attacca, e torna in mano pagando quando colpisci un giocatore | 2 | Pyrewild Shaman |
 | 3 mana, rapidità o un piccolo bonus solo quando entra | 1 | Reckless Bushwhacker, Inner-Flame Acolyte, Vulshok Heartstoker |
+| 3 mana, 2/2 con rapidità che entrando dà +2/+0; un punto meno se bivincolo {R}{R} | 2 / 1 | Minotaur Skullcleaver 2, Daybreak Combatants 2, Inner-Flame Acolyte 1 |
+| 3 mana, 3/3 con rapidità senza altro, bivincolo {R}{R} | 1 | Brazen Scourge, Hulking Bugbear |
+| 3 mana, 3/3 con rapidità, monovincolato: 3 se l'effetto serve in ogni mazzo, 2 se vuole certe carte | 3 / 2 | Charging Strifeknight 3, Krenko, Baron of Tin Street 3, Fíli and Kíli, Joyous 2 |
+| 3 mana, 3/3 che attaccando dà una carta da giocare subito, ma fa danni anche a te | 2 | Daredevil, Fearless Fighter |
+| 3 mana, 2/2 che rende tutte le terre non base Montagne, o Isole: come Blood Moon, anche bivincolo | 2 | Magus of the Moon, Harbinger of the Seas |
 | 4 mana, 3/3 che dà +2/+0 e rapidità a ogni tua creatura che entra | 3 | Ogre Battledriver |
 | 4 mana, 2/3 che dà +1/+0 agli attaccanti, e +3/+0 quando si trasforma | 2 | Instigator Gang // Wildblood Pack |
 | 4 mana, 3/3 con minacciare, che a 7 mana dà +3/+3 come aura (bestow) | 2 | Purphoros's Emissary |
@@ -761,6 +771,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 4/4 con tocco letale, e più tardi una creatura in campo | 3 | Vastlands Scavenger // Bind to Life |
 | {X}{G}{G}, cresce con il mana e a volte mette in campo un permanente | 1 | Genesis Hydra |
 | 4 mana, 4/3 che esplora quando colpisce un giocatore | 2 | Emperor's Vanguard |
+| 3 mana, 3/3 che esplora a ogni attacco, anche se non colpisce | 3 | Lieutenant Hikaru Sulu |
+| 3 mana, 3/3 travolgente che colpendo mette in campo le terre macinate | 2 | Rampant Frogantua |
+| 3 mana, 3/3 con raggiungere e vigilanza che morendo diventa un'aura da tre mana a turno | 2 | Harold and Bob, First Numens |
+| 3 mana, 3/3 con un effetto che conta solo contro chi ha otto terre | 1 | Owlbear Cub |
 | 3 mana, 2/2 che entrando prende una terra base in mano | 3 | Borderland Ranger, Civic Wayfinder, District Guide |
 | 3 mana, 3/3 lampo, con pedine se le tue creature sono morte in quel turno | 3 | Vile Redeemer |
 | 4 mana, 4/3 che sconta di 2 le creature grandi e le rinforza quando attacca | 3 | Goreclaw, Terror of Qal Sisma |
@@ -794,6 +808,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, pesca quando colpisce e uccide chi la combatte; se per pescare deve prima trasformarsi, 2 | 3 / 2 | Ohran Viper 3, Lambholt Elder // Silverpelt Werewolf 2 |
 | 3 mana, pesca solo con un tipo di magia o di creatura, o con una condizione difficile | 1 | Reki, the History of Kamigawa, Kithkin Mourncaller, Abzan Beastmaster, Heartwood Storyteller |
 | 3 mana, 2/2 che le creature piccole non bloccano e che pesca se colpisce | 2 | Legolas Greenleaf |
+| 3 mana, 3/3 che le creature piccole non bloccano e che colpendo fa crescere un compagno | 2 | Prowler, Misguided Mentor |
 | 4 mana, una terra in più a turno, e le terre si giocano anche dalla cima del mazzo | 4 | Oracle of Mul Daya |
 | 4 mana, 4/5 che pesca ogni volta che subisce danni | 4 | Ripjaw Raptor |
 | 4 mana, 3/4 che fa lanciare le creature dalla cima del mazzo | 3 | Vizier of the Menagerie |
