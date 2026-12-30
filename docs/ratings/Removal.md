@@ -37,6 +37,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | solo un colore, con una pescata | 3 | Soul Rend |
 | solo creature tappate | 3 | Swift Response |
 | solo creature volanti | 1 | Plummet, Fowl Strike |
+| {B}{B}, qualunque creatura, ma perdi vita pari alla sua costituzione | 3 | Devour in Shadow |
 
 ### 2 mana, stregoneria
 

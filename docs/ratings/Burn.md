@@ -23,6 +23,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | carte | voto | esempi |
 |---|---|---|
 | 3 danni con {R}, anche in stregoneria | 5 | Lightning Bolt, Chain Lightning |
+| stregoneria: sacrifichi una creatura e fai danni pari alla sua forza | 2 | Thud |
 
 ### 2 mana
 

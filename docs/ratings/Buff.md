@@ -104,7 +104,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | a {3}, +3/+2 con equip {0}, ma se lo sposti perdi la creatura | 3 | Grafted Wargear |
 | a {3}, +3/+1 con equip {1}, e quando la creatura muore ne trovi un'altra dello stesso tipo | 3 | Heirloom Blade |
 | a {3}, +2/+2 con equip {1}, e anti-bersaglio alle leggendarie | 2 | Champion's Helm |
-| a 3 mana con equip {3} o {4}, anche con volare, travolgere o legame vitale | 1 | Behemoth Sledge, Loxodon Warhammer, Sword of Vengeance, Angelic Armaments, Brawler's Plate |
+| a 3 mana con equip {3} o {4}, anche con volare, travolgere, legame vitale o l'esilio di chi combatte | 1 | Behemoth Sledge, Godsend, Loxodon Warhammer, Sword of Vengeance, Angelic Armaments, Brawler's Plate |
 
 ## Inni (anthem)
 
@@ -129,6 +129,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | 4 mana in due colori, +1/+0 e minaccia a chi attacca | 2 | Gruul War Chant |
 | da 4 mana in su, doppio attacco alla squadra o a una creatura per turno | 1 | Berserkers' Onslaught, True Conviction, Rage Reflection, Blood Mist |
 | planeswalker a 4 mana che fa crescere la squadra, ma non si difende | 2 | Ajani Steadfast |
+| 3 mana, solo rapidità alla squadra | 2 | Fervor, Rising of the Day |
 
 ## Terre
 

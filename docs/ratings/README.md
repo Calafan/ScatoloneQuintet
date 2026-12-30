@@ -75,6 +75,7 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 ## Tipo di carta e meccaniche
 
 - Il tipo artefatto su una creatura è uno svantaggio: "l'artefatto è un punto debole".
+- Improvvisare non è uno sconto: gli artefatti qui spesso danno già mana (Synth Infiltrator 1, Copycrook 3).
 - Un'abilità che chiunque può attivare è uno svantaggio.
 - Un retro terra alza di un punto, ma da solo non salva una carta debole.
 - Una terra senza fix prende il voto solo dalla sua abilità (Pendelhaven 2).
@@ -84,7 +85,8 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
   una carta altrimenti da 1 (Choking Tethers 2), ed è un bonus vero solo se la carta fa già abbastanza. Cercare terre
   a poco prezzo vale più di una carta pescata.
 - Meccaniche che qui valgono poco: "il Commander non esiste nel nostro 2v2"; "Station non si attiva praticamente
-  mai"; i veicoli lenti ("veicolo 5 mana + equipaggio 2 è troppo lento"); "le Powerstone sono quasi inutili".
+  mai"; i veicoli lenti ("veicolo 5 mana + equipaggio 2 è troppo lento"; "equipaggio 3 è un problema",
+  Nautiloid Ship 1); "le Powerstone sono quasi inutili".
 - "Bonus a caso = nessun bonus": energia, dominio, tempesta, condizioni rare o sul bersaglio non sono affidabili.
 - La casualità dipende dall'effetto: contro l'avversario può essere forte ("lo scarto a caso è forte", Hymn to
   Tourach 5); su ciò che prendi tu tende al 2 (Gamble 1).
@@ -110,6 +112,7 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - "2 vite a carta non sono poche e ti uccidono".
 - "Riutilizzabile è un vantaggio": "qui le carte le puoi riprendere".
 - "La versatilità conta molto".
+- Far entrare tappate anche le terre avversarie è la parte forte: Kismet 4, Uphill Battle, solo creature, 1.
 - "Il potere forte conta", "il potenziale forte conta".
 - "Il controllo sulla carta scelta e nessun limite di costo valgono più dell'automatismo".
 - Niente sinergie di sacrificio nello scatolone: i motori di sacrificio si valutano da soli (Yawgmoth, Thran

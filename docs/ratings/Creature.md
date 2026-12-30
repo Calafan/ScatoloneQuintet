@@ -20,7 +20,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | tre corpi all'ingresso a 6 o 7 mana | 2 | Guarded Heir, Darksteel Splicer, Howling Giant |
 | creatura che si ripaga a 3 mana con 2 di forza: "un 2/2 è molto meglio di un 1/1" | 3 | Roving Harper, Woodland Acolyte // Mend the Wilds, Cloudkin Seer |
 | creatura che si ripaga a 4 mana: "deve anche essere minacciosa" | 1 | Micromancer, Organ Hoarder, Master of Winds |
-| corpo a 6 mana con ciclo terre: a {1} "è valido per tutti"; a {2} "la valutazione è in base al corpo", e cercare una terra base tiene il 2 | 4 / 1 / 2 | Oliphaunt 4, Bedhead Beastie 1, Topiary Panther 2 |
+| corpo a 6 mana con ciclo terre: a {1} "è valido per tutti"; a {2} "la valutazione è in base al corpo", e cercare una terra base tiene il 2 | 4 / 1 / 2 | Oliphaunt 4, Bedhead Beastie 1, Topiary Panther 2, Savage Land Dinosaur 2 |
 
 ## Nero
 
@@ -57,6 +57,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 o 2 mana, un corpo piccolo che cresce o si protegge solo sacrificando altre creature | 1 | Indulgent Aristocrat, Bloodthrone Vampire, Syndicate Trafficker |
 | 2 mana, trasforma le carte di troppo in altre copie che crescono insieme | 4 | Pack Rat |
 | 2 mana, 3/2, che più avanti trasforma in 2/2 le creature del tuo cimitero | 3 | Graveyard Marshal |
+| 2 mana, 2/1 o 3/1 che pesca a turno perdendo vita, senza dover attaccare o con poche condizioni | 3 | Dark Confidant, Asylum Visitor, Glint-Sleeve Siphoner |
+| 1 mana, ogni carta scartata diventa un 2/2 per due mana | 3 | Cryptbreaker |
+| 2 mana, pesca solo con una condizione rara, o quando si stappa | 1 | Blood Scrivener, Pain Seer, Mindblade Render |
 
 ### 3 e 4 mana
 
@@ -116,6 +119,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 3/4 con legame vitale, e ogni creatura avversaria che muore diventa un tuo 2/2 | 3 | Kalitas, Traitor of Ghet |
 | 4 mana, 4/5 con minacciare; gli otto 2/2 a 10 mana arrivano di rado | 3 | Josu Vess, Lich Knight |
 | 4 mana, 4/3 che lascia una pedina 1/1 quando muore un'altra tua creatura | 2 | Sifter of Skulls |
+| 3 mana, pesca quando muoiono le tue creature, o quando muore lui dopo aver combattuto | 3 | Midnight Reaper, Dusk Urchins |
+| 3 mana, pesca quando muoiono le altre tue creature, ma non quando muore lui | 2 | Grim Haruspex |
+| 3 mana, pesca a fine turno se hai attaccato, perdendo vita pari al costo della carta | 2 | Ruin Raider |
+| 4 mana, entrando ti fa monarca | 4 | Thorn of the Black Rose |
+| 4 mana, ogni carta si paga con mana e vite, oppure con una creatura | 1 | Erebos, God of the Dead, Bloodtracker, Disciple of Bolas, Vulturous Aven |
 
 ### 5 mana e più
 
@@ -209,6 +217,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, 2/2 con attacco improvviso, che fa una pedina 1/1 solo quando colpisce | 2 | Precinct Captain |
 | 1 mana, per 3 mana a turno cresce e fa una pedina 1/1, ma solo come stregoneria | 1 | Herald of Anafenza |
 | 2 mana, fa una pedina 1/1 ogni due turni tappandosi | 1 | Steward of Solidarity |
+| 1 mana, 2/2 che entra tappato | 3 | Winter Soldier, Bucky Barnes, Wolf Cove Villager |
+| 2 mana, pesca con gli equipaggiamenti; con le sole aure 1 | 2 / 1 | Puresteel Paladin 2, Kíli the Resourceful 2, Sram, Senior Edificer 2, Stone Haven Outfitter 2, Kor Spiritdancer 1 |
 
 ### 3 e 4 mana
 
@@ -274,6 +284,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/4 con due pedine 1/1 con legame vitale a ogni attacco | 4 | Leonin Warleader |
 | 4 mana, 3/3 volante, un volante 1/1 per ogni terra | 3 | Emeria Angel |
 | 4 mana, indistruttibile, una pedina 2/1 per 4 mana ogni volta | 3 | Heliod, God of the Sun |
+| 2/2 volante a 3 mana, attaccando fa volare un altro attaccante | 2 | Trusted Pegasus, Phyrexian Pegasus |
+| 3 mana, attacco improvviso, pesca una volta a turno con un Equipaggiamento o una magia su una tua creatura | 2 | Danitha, Sword of Hope |
+| 3 mana, dà una carta o un indizio per ogni creatura piccola, pagando mana | 3 | Bygone Bishop, Mentor of the Meek |
+| 4 mana, entrando ti fa monarca | 4 | Palace Sentinels |
 
 ### 5 mana e più
 
@@ -312,6 +326,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, 3/4 volante con legame vitale, e un 2/2 solo se hai già attaccato nel turno | 2 | Militant Angel |
 | 6 mana, quattro corpi con vigilanza, 9 di forza in tutto | 4 | Captain of the Watch |
 | 6 mana, volante 5/5 che non fa niente quando entra | 1 | Requiem Angel |
+| 5 mana, volante che ha legame vitale, sempre o attaccando da solo, e un altro potere | 4 | Boon-Bringer Valkyrie, Battlegrace Angel |
+| 7 mana, 6/6 volante lampo con cui non puoi perdere finché resta in campo | 1 | Herald of Eternal Dawn |
 
 ## Blu
 
@@ -341,6 +357,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, volante 2/2 lampo che deve riprendere in mano un'altra creatura | 3 | Quickling |
 | 1 o 2 mana, riprende o protegge una creatura a turno, pagando ogni volta | 1 | Nephalia Smuggler, Vedalken Mastermind, Hisoka's Guard |
 | 2 mana, 2/2 lampo che protegge la squadra, ma resta in campo solo con il verde | 1 | Plaxmanta |
+| 2 mana, 1/3 volante che entrando prende un artefatto tra 4 carte | 2 | Glint-Nest Crane |
+| 2 mana, 2/1 che più avanti pesca due carte per 5 mana | 3 | Mystic Archaeologist |
+| 1 o 2 mana, pesca una carta per 4 mana, o cambia una carta salendo di livello | 2 | Azure Mage, Enclave Cryptologist |
+| 1 o 2 mana, pesca con tanto mana, una volta sola, o con un mazzo apposta | 1 | Jushi Apprentice // Tomoya the Revealer, Bold Biochemist, Shore Keeper, Prophet of Distortion, Erdwal Illuminator |
 
 ### 3 e 4 mana
 
@@ -379,6 +399,14 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, volante che copia ogni creatura giocata dagli avversari, tenendo solo l'ultima copia | 4 | Faerie Artisans |
 | 4 mana, un volante per ogni istantaneo o stregoneria: 2/2 vale 3, 1/1 vale 2 | 3 / 2 | Talrand, Sky Summoner 3, Murmuring Mystic 2 |
 | 4 mana, pedine solo con un mazzo pieno di blu | 1 | Master of Waves |
+| 3 mana, 2/2 che pesca se colpisce, senza niente che lo aiuti a passare | 2 | Stealer of Secrets, Nine-Tail White Fox, Thieving Otter, Acquisition Octopus |
+| 3 mana, 1/3 che pesca se colpisce: sale solo con un potere vero; i Varchi in pratica non ci sono, e nemmeno due magie nello stesso turno | 1 | Scroll Thief, Gateway Sneak, Illvoi Infiltrator |
+| 3 mana, pesca se colpisce e in più ha un potere che lo fa crescere o lo protegge | 3 | Jhessian Thief, Mondo Gecko |
+| 3 mana, entrando pesca due carte e ne scarta due, e più avanti torna come 4/4 | 3 | Champion of Wits |
+| 3 mana, pesca se colpisce, ma da solo fa poco danno o passa a fatica | 1 | Neurok Commando, Ray Fillet, Wave Warrior, Marchesa's Infiltrator, Tandem Lookout |
+| 3 mana, 4/4 volante che ogni turno fa scartare una carta in più | 1 | Vexing Sphinx |
+| 4 mana, 2/2 che a 2 mana prende il posto di un attaccante non bloccato, e pesca a ogni colpo | 3 | Ninja of the Deep Hours |
+| 4 mana, dà due o più carte solo quando muore, se ne va o colpisce | 1 | Youthful Scholar, Toothy, Imaginary Friend, Impaler Shrike |
 
 ### 5 mana e più
 
@@ -454,6 +482,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, una pedina 1/1 per ogni istantaneo o stregoneria | 3 | Young Pyromancer |
 | 2 mana, 2/2 che pagando vola e cresce | 3 | Dragon Whisperer |
 | 2 mana, a ogni attacco X pedine 1/1 che attaccano e poi spariscono | 3 | Tilonalli's Summoner |
+| 1 mana, 2/1 che pesca pagando e sacrificando un artefatto o una terra | 2 | Marwyn, the Clearcutter |
+| 2 mana {R}{R}, a ogni colpo delle tue creature provoca o prende una carta avversaria | 2 | Grenzo, Havoc Raiser |
 
 ### 3 e 4 mana
 
@@ -515,6 +545,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, due pedine 1/1 a ogni attacco, ma deve sopravvivere attaccando | 3 | Hanweir Garrison |
 | 4 mana, raddoppia i Goblin a ogni turno, ma il primo arriva un turno dopo | 3 | Krenko, Mob Boss |
 | 4 mana, rapidità, per un mana a turno un 3/1 che attacca subito | 3 | Rakka Mar |
+| 4 mana, 3/3 volante con rapidità senza altro di utile | 2 | Skyfire Phoenix |
+| 3 mana, 3/2 travolgente che a ogni colpo dà una carta da giocare nel turno | 3 | Stromkirk Occultist |
+| 4 mana, 4/2 con rapidità che cresce a ogni colpo, e fa crescere anche gli altri | 3 | Shaman of the Great Hunt |
+| 4 mana, 4/4 volante che pesca una carta in più, ma a fine turno scarta la mano | 2 | Avaricious Dragon |
 
 ### 5 mana e più
 
@@ -597,6 +631,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, con 4 mana di livelli fa un 3/3 a ogni turno | 3 | Kazandu Tuskcaller |
 | 2 mana, 2/3, lascia una pedina se la bersagliano e più avanti diventa 6/7 | 3 | Thorn Lieutenant |
 | 1 o 2 mana, una pedina 1/1 per 3 mana ogni volta | 2 | Jade Mage, Oviya Pashiri, Sage Lifecrafter |
+| 2 mana, per 3 mana prende una creatura tra le prime tre carte | 3 | Duskwatch Recruiter // Krallenhorde Howler |
+| 2 mana, si tappa e prende la prima carta se è una terra | 2 | Dryad Greenseeker |
+| 1 o 2 mana, si tappa per pescare, ma scarta ciò che non è una terra, o vuole una mano o un mazzo apposta | 1 | Fa'adiyah Seer, Magus of the Library, Portcullis Vine |
 
 ### 3 e 4 mana
 
@@ -655,6 +692,16 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/4, e ogni mana in più è un 2/2 | 3 | Wolfbriar Elemental |
 | 4 mana, copia a ogni turno la creatura messa da parte al draft, pagandone il costo | 3 | Caller of the Untamed |
 | 4 mana, trasforma una terra in creatura per sempre: se muore perdi la terra | 1 | Waker of the Wilds |
+| 3 mana, ogni terra che entra lascia un indizio, o entrando prende una terra e più avanti diventa un planeswalker | 4 | Tireless Tracker, Nissa, Vastwood Seer // Nissa, Sage Animist |
+| 3 mana, corpo che blocca bene e dà carte con le terre o con le attivazioni degli avversari | 3 | Courser of Kruphix, Runic Armasaur |
+| 3 mana, entrando pesca due carte solo se metti i segnalini sulle creature del socio | 3 | Generous Patron |
+| 3 mana, pesca quando colpisce e uccide chi la combatte; se per pescare deve prima trasformarsi, 2 | 3 / 2 | Ohran Viper 3, Lambholt Elder // Silverpelt Werewolf 2 |
+| 3 mana, pesca solo con un tipo di magia o di creatura, o con una condizione difficile | 1 | Reki, the History of Kamigawa, Kithkin Mourncaller, Abzan Beastmaster, Heartwood Storyteller |
+| 3 mana, 2/2 che le creature piccole non bloccano e che pesca se colpisce | 2 | Legolas Greenleaf |
+| 4 mana, una terra in più a turno, e le terre si giocano anche dalla cima del mazzo | 4 | Oracle of Mul Daya |
+| 4 mana, 4/5 che pesca ogni volta che subisce danni | 4 | Ripjaw Raptor |
+| 4 mana, 3/4 che fa lanciare le creature dalla cima del mazzo | 3 | Vizier of the Menagerie |
+| 4 mana, pesca quando lanci una creatura, o solo se ne hai già di grandi o con segnalini | 1 | Beast Whisperer, Drumhunter, Armorcraft Judge |
 
 ### 5 mana e più
 
@@ -690,7 +737,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, corpo piccolo con uno o due segnalini quando entra, o un bonus solo per certi tipi | 1 | Cultivator of Blades, Sandsteppe Scavenger, Tajuru Warcaller, Broodwarden |
 | 7 o 8 mana con rapidità, che nello stesso turno potenzia tutta la squadra: chiude la partita | 3 | Craterhoof Behemoth, Leatherhead, Iron Gator |
 | 6 mana, 5/5 volante che quando muore lascia cinque segnalini | 3 | Jugan, the Rising Star |
-| 8 mana, 9/9 con travolgere, che a 7 si scarta per un +9/+9 a chi attacca | 2 | Skarrg Goliath |
+| 7-8 mana, solo un corpo grande con travolgere, anche se morendo ne lascia un altro o si può scartare per un +9/+9 | 1 | Skarrg Goliath, Penumbra Wurm |
 | 6 mana o più, potenzia la squadra senza rapidità, o fa crescere solo qualche compagno | 1 | Pathbreaker Ibex, Primeval Protector, Gladehart Cavalry, Sandsteppe Mastodon, Vigorspore Wurm |
 | 5 mana, una pedina 1/1 nel mantenimento di ogni giocatore | 4 | Tendershoot Dryad |
 | 5 mana, 5/5 che fa una pedina 1/1 ogni 2 mana | 4 | Ant Queen |
@@ -705,6 +752,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 11 mana, 15/15 travolgente che morendo lascia tre 5/5 | 3 | Worldspine Wurm |
 | 7 o 8 mana, corpo grande che rende solo se colpisce | 2 | Giant Adephage, Liege of the Tangle |
 | 6 mana, 6/6 che fa un 3/3 solo pagando altri 5 mana | 1 | Soul of Zendikar |
+| 7 mana, 6/5 che porta con sé un'altra carta gratis | 2 | Annoyed Altisaur |
 
 ## Oro
 
@@ -763,6 +811,13 @@ bicolore, da valutare però caso per caso".
 | 1 mana ibrido, una pedina 1/1 per 3 mana a turno | 2 | Rhys the Redeemed |
 | 2 mana, i maghi delle gilde: 3 mana o più per ogni pedina | 1 | Selesnya Guildmage, Vitu-Ghazi Guildmage, Sunhome Guildmage, Skarrg Guildmage |
 | 3 mana, 2/2 che non si può bersagliare, con un 4/4 volante a ogni attacco | 3 | Geist of Saint Traft |
+| 3 mana, 3/3 che si sacrifica per salvare tutta la squadra | 3 | Dauntless Escort |
+| 3 mana, 5/5 che dai a un avversario: attacca gli altri, e chiunque paga 3 per pescare | 3 | Xantcha, Sleeper Agent |
+| 3 mana, 2/2 con legame vitale che pesca una carta per avversario colpito, pagando vita | 2 | Tymna the Weaver |
+| 3 mana, volante o difficile da bloccare, a ogni colpo dà una carta avversaria | 3 | Nightveil Specter, Daxos of Meletis |
+| 3 mana, lampo, pesca quando un giocatore pesca la seconda carta del turno | 3 | King T'Challa // Black Panther, Hope Enduring |
+| 3 mana ibrido, 2/2 che pesca se colpisce, senza niente che lo aiuti a passare | 2 | Augury Adept |
+| 3 mana, tre colori, con ombra, pesca a ogni colpo | 1 | Lyna, Veil of Vengeance |
 
 ### 4 e 5 mana
 
@@ -845,6 +900,9 @@ bicolore, da valutare però caso per caso".
 | 4 mana, cresce a ogni creatura che muore, e morendo lascia altrettante pedine | 3 | Elenda, the Dusk Rose |
 | 4 mana, {G}{G}{W}{W}, copia pedine che devi già avere | 2 | Trostani, Selesnya's Voice |
 | 5 mana, 4/5 volante che fa pedine 1/1 esiliando il cimitero | 2 | Sigarda, Heron's Grace |
+| 4 mana, tre colori: 3/3 con rapidità e tocco letale, entrando ti fa monarca | 3 | Queen Marchesa |
+| 4 mana, due colori: la prima magia di ogni turno dà una carta, a volte già lanciata | 3 | Rashmi, Eternities Crafter |
+| 4 mana, tre o quattro colori, pesca solo con un mazzo costruito intorno o dopo aver colpito | 1 | Arcades, the Strategist, Kestia, the Cultivator, Varina, Lich Queen, Yidris, Maelstrom Wielder, Glint-Eye Nephilim |
 
 ### 6 mana e più
 
@@ -931,3 +989,4 @@ bicolore, da valutare però caso per caso".
 | 10 mana, o 9 meno il costo di una creatura sacrificata: 7/7 con rapidità che al lancio potenzia la squadra | 3 | Decimator of the Provinces |
 | 8 mana, fa crescere solo le creature con i segnalini modulari | 1 | Arcbound Overseer |
 | 6 mana, volante che lascia le pedine solo tornando in mano al turno dopo | 1 | Thopter Assembly |
+| 7 mana, volante con cui non puoi perdere finché resta in campo | 1 | Platinum Angel |

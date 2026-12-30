@@ -86,6 +86,7 @@ o che resta. Senza, vale 1.
 | 3 danni a 4 mana, con un bonus che decide il dado | 1 | Thunderwave |
 | 4 mana, il danno dipende da quante creature ci sono | 3 | Chain Reaction |
 | Wildfire a 7 mana | 1 | Destructive Force |
+| 1 mana, 1 danno agli avversari e alle loro creature: 2 se colpisce anche i planeswalker | 2 / 1 | End the Festivities 2, Tectonic Hazard 1 |
 
 ## Meno N/meno N a tutte
 
