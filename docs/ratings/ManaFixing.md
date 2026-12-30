@@ -90,7 +90,8 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | stappata, tre colori scelti durante il draft, due dagli altri giocatori | 4 | Paliano, the High City |
 | qualsiasi colore, ma ogni volta regala un 1/1 a un avversario | 1 | Forbidden Orchard |
 | vuole un comandante | 1 | Command Tower, Opal Palace |
-| il colore solo una volta, un turno sì e uno no, o con una creatura o un artefatto in campo | 1 | Aether Hub, Tendo Ice Bridge, Mirrodin's Core, Holdout Settlement, Spire of Industry |
+| il colore solo una volta, o un turno sì e uno no | 2 | Aether Hub, Tendo Ice Bridge, Mirrodin's Core |
+| il colore solo con una creatura o un artefatto in campo | 1 | Holdout Settlement, Spire of Industry |
 | il colore solo per un tipo di creatura o di magia | 1 | Cavern of Souls, Unclaimed Territory, Pillar of the Paruns |
 
 ### Terre che cercano terre

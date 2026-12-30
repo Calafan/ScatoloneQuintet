@@ -17,7 +17,7 @@ Togliere le terre agli avversari: una sola, tutte, o quelle di un tipo. Cosa ent
 | carte | voto | esempi |
 |---|---|---|
 | terra: {c}; {t}, sacrifica: distrugge una terra (Wasteland: non base) | 5 | Strip Mine, Wasteland |
-| lo stesso, ma con una condizione; se restituisce una base 2; se attivarla costa 4 o più mana 1 | 3 / 2 / 1 | Tectonic Edge 3, Ghost Quarter 2, Encroaching Wastes 1 |
+| lo stesso, ma con una condizione; se restituisce una base, o se attivarla costa 4 o più mana, 1 | 3 / 1 | Tectonic Edge 3, Ghost Quarter 1, Encroaching Wastes 1 |
 | 3 mana, distruggi una terra | 4 | Stone Rain, Ice Storm |
 | 3 mana con pip doppio ({1}{B}{B} o {1}{G}{G}): il bonus "se era snow", dove c'è, non cambia il voto | 3 | Icequake, Thermokarst, Rain of Tears, Winter's Grasp |
 | 3 mana con pip doppio, e 2 danni al controllore se la terra era non base | 4 | Molten Rain, Choking Sands |

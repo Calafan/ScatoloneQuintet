@@ -86,5 +86,5 @@ Riprendere in mano dal proprio cimitero una o più carte, senza metterle in camp
 | incantesimo che riprende creature solo dopo tre terre, con un cimitero vario o se colpisci | 1 | Soul Stair Expedition, Crop Sigil, Necromantic Thirst |
 | vuole un mazzo apposta: ciclo, flashback, copie, molti istantanei | 1 | Abandoned Sarcophagus, Altar of the Lost, Harness the Storm, Metallurgic Summonings |
 | artefatto che fa tante cose piccole, pagando ogni volta | 1 | Trading Post |
-| terra che riprende solo artefatti | 1 | Academy Ruins, Buried Ruin |
+| terra che riprende solo artefatti: a ogni turno 2, una volta sola 1 | 2 / 1 | Academy Ruins 2, Buried Ruin 1 |
 | planeswalker a 5 mana che cambia le carte in mano | 1 | Jaya Ballard |

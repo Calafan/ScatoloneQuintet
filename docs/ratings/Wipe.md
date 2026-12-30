@@ -84,7 +84,8 @@ o che resta. Senza, vale 1.
 | un danno a tutte; se pesca una carta 3 | 1 / 3 | Yamabushi's Storm, Rain of Embers; Shake the Foundations 3 |
 | danno fisso, magia da 4 o più mana: il minimo garantito (3 a tutte a 4 mana), o un effetto in più | 3 / 4 | Wildfire 3, Megaton's Fate 3, Sulfurous Blast 3, Burn Down the House 4, Hour of Devastation 4, Fiery Confluence 4 |
 | 3 danni a 4 mana, con un bonus che decide il dado | 1 | Thunderwave |
-| il danno dipende da quante creature ci sono, oppure Wildfire a 7 mana | 1 | Chain Reaction, Destructive Force |
+| 4 mana, il danno dipende da quante creature ci sono | 3 | Chain Reaction |
+| Wildfire a 7 mana | 1 | Destructive Force |
 
 ## Meno N/meno N a tutte
 

@@ -133,7 +133,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 7 mana, volante: ogni avversario scarta a ogni tuo turno | 3 | Herald of Anguish |
 | 6 o 7 mana, uccide solo quando muoiono creature | 1 | Vengeant Vampire, Noxious Dragon, Butcher of Malakir |
 | 5 mana, volante che prende per un attacco una creatura dal cimitero di un avversario, e torna una volta | 4 | Puppeteer Clique |
-| 5 mana, volante che lascia un 2/2 quando entra e a ogni attacco | 4 | Ultron the Annihilator |
+| 5 mana, volante che lascia un 2/2 quando entra e a ogni attacco | 3 | Ultron the Annihilator |
 | 5 mana, vite a ogni avversario quando entra, almeno 2, di più con altri permanenti neri | 3 | Gray Merchant of Asphodel |
 | 5 mana, 4/4 volante con protezione dal bianco | 3 | Malakir Bloodwitch |
 | 5 mana, a ogni terra 3 vite e tre segnalini +1/+1 | 3 | Ob Nixilis, the Fallen |
@@ -146,7 +146,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 o 7 mana, toglie vite solo con artefatti, vita guadagnata o mani vuote | 1 | Marionette Master, Defiant Bloodlord, Hollowborn Barghest |
 | 5 o 6 mana, un corpo normale che entrando riprende una creatura | 1 | Warren Pilferers, Midnight Scavengers, Exhumer Thrull |
 | 6 mana, 6/6 con tocco letale, che per 5 mana riprende tre creature, anche dal cimitero | 2 | Soul of Innistrad |
-| 5 mana o più, entrando cerca una carta qualsiasi, anche sacrificando una creatura | 1 | Sidisi, Undead Vizier, Rune-Scarred Demon |
+| 7 mana, 6/6 volante che entrando cerca una carta qualsiasi | 2 | Rune-Scarred Demon |
+| 5 mana, entrando cerca una carta qualsiasi, ma solo sacrificando una creatura | 1 | Sidisi, Undead Vizier |
 | 5 mana, deve colpire un avversario scelto a caso | 1 | Raving Dead |
 | 6 mana, dà estorsione alle altre creature | 1 | Pontiff of Blight |
 | 6 mana meno le carte esiliate dal cimitero, 4/5; la carta che torna la sceglie l'avversario | 1 | Tasigur, the Golden Fang |
@@ -260,7 +261,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 4/6 che tappa una creatura nel turno di ogni avversario | 3 | Sentinel of the Eternal Watch |
 | 6 mana, 5/5 volante che, se muore, toglie lo stappo a un avversario | 3 | Yosei, the Morning Star |
 | 7 mana, un bel corpo che ritorna | 3 | Eternal Dragon |
-| 7 mana, 6/6 volante che esilia una creatura quando entra e a ogni attacco | 5 | Captain Marvel, Shooting Star |
+| 7 mana, 6/6 volante che esilia una creatura quando entra e a ogni attacco | 4 | Captain Marvel, Shooting Star |
 | 7 mana, esilia una creatura di ogni avversario | 4 | Luminate Primordial |
 | 7 mana, 4/4 volante che riprende permanenti giocando terre | 1 | Emeria Shepherd |
 | 5 mana, attacco improvviso, entrando cerca una carta leggendaria | 3 | Thalia's Lancers |
@@ -387,7 +388,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, doppio attacco che pesca due carte | 3 | Moria Marauder |
 | 2 mana, "non blocca e la magia ha un effetto trascurabile" | 1 | Rimrock Knight // Boulder Rush |
 | 2 mana, si sacrifica per 2 danni a una creatura o per distruggere un permanente incolore | 3 | Goblin Cratermaker |
-| la stessa, {R}{R} e solo danni | 1 | Ember Hauler |
+| la stessa, {R}{R} e solo danni | 2 | Ember Hauler |
 | 2 mana, cambia una carta a ogni turno e poi si sacrifica per 4 danni | 2 | Dismissive Pyromancer |
 | 2 mana, attacco improvviso, con un Lightning Bolt alla terza magia del turno | 3 | Emeritus of Conflict // Lightning Bolt |
 | 2 mana, un danno a turno a ogni avversario, e uno in più per ogni istantaneo o stregoneria | 4 | Thermo-Alchemist |
@@ -485,7 +486,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 4 danni all'ingresso: su un volante 4/5 e su un 4/4 di terra | 3 / 1 | Tyrant of Kher Ridges 3, Skoa, Embermage 1 |
 | 7 mana, wipe dei non volanti su un 5/5 volante: "un mana in più, un danno in meno: troppo lento" | 1 | Thunder Dragon |
 | 7 mana o più senza ingresso, ma con un corpo da far entrare senza pagarlo | 2 | Drakuseth, Maw of Flames |
-| 6 mana, 6/6 con 3 danni divisi quando entra e a ogni attacco | 5 | Inferno Titan |
+| 6 mana, 6/6 con 3 danni divisi quando entra e a ogni attacco | 4 | Inferno Titan |
 | 8 mana, 3 danni nel mantenimento di ogni giocatore | 4 | Magmatic Force |
 | 6 mana, 6/6 con 3 danni all'avversario e 3 a una creatura; 6 danni a una creatura per 3 mana | 3 | Burning Sun's Avatar, Spitebellows |
 | 8 mana, 5/5 volante con lampo e 5 danni divisi | 3 | Bogardan Hellkite |
@@ -641,7 +642,8 @@ bicolore, da valutare però caso per caso".
 | 3 mana, monovincolato e indistruttibile: "quasi sempre meglio di hexproof" | 4 | Spider-Man, To the Rescue |
 | 3 mana, volante 3/3 con un potere vero | 3 | Linvala, Shield of Sea Gate |
 | 3 mana, volante che ferma un permanente quando entra | 3 | Lyev Skyknight |
-| 3 mana, tappa o stappa una creatura, anche con lampo o a ogni colpo | 1 | Bounding Krasis, Derevi, Empyrial Tactician |
+| 3 mana, 3/3 lampo che entrando tappa o stappa una creatura | 2 | Bounding Krasis |
+| 3 mana in tre colori, 2/3 volante che tappa o stappa un permanente entrando e a ogni colpo | 1 | Derevi, Empyrial Tactician |
 | 3 mana, "piccolo e non evasivo" | 1 | Mistmeadow Vanisher |
 | 3 mana, tricolore: funziona anche sul socio | 3 | Squall, Gunblade Duelist |
 | 3 mana, sacrifica creature per danni e carte | 3 | Lyzolda, the Blood Witch |

@@ -70,7 +70,8 @@ In Intuition le carte non scelte vanno anche al cimitero, e riempirsi il cimiter
 | una sola terra base in mano, a 1 mana o con un artefatto da 1 mana | 1 | Attune with Aether, Caravan Vigil, Safewright Quest, Traveler's Amulet, Wanderer's Twig, Renegade Map |
 | una terra base in mano per 3 mana a ogni turno, senza altro | 1 | Journeyer's Kite |
 | 4 mana, tre o quattro terre in mano e nessuna in campo | 1 | Seek the Horizon, Shard Convergence |
-| una terra base in mano, oppure un effetto più avanti | 1 | Flower // Flourish, Migratory Route |
+| una terra base in mano, oppure più avanti quattro 1/1 volanti | 2 | Migratory Route |
+| una terra base in mano, oppure più avanti un +2/+2 alla squadra | 1 | Flower // Flourish |
 
 ## Un tipo di carta in mano o in campo
 
