@@ -100,6 +100,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | pedine 1/1 per 2 mana, finché ci sono creature nei cimiteri | 2 | Necrogenesis |
 | terra incolore che per {1} diventa una creatura fino a fine turno | 2 | Mutavault, Blinkmoth Nexus, Inkmoth Nexus |
 | terra incolore che crea una pedina 0/1 per 2 mana, quante volte vuoi | 2 | Kher Keep |
+| terra nera, stappata con una base in campo, che per 4 mana crea a ogni turno un 1/1 quasi imbloccabile | 2 | Realm of Koh |
 | terra incolore che si sacrifica, o chiede tanto mana, per le pedine | 1 | Gargoyle Castle, Foundry of the Consuls, Cradle of the Accursed, Urza's Factory |
 | una pedina a ogni turno a 3 mana che blocca o diventa mana | 3 | Awakening Zone |
 | un 1/1 con rapidità a ogni turno a 3 mana, ma deve sempre attaccare | 2 | Goblin Assault |
