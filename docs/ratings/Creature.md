@@ -100,6 +100,12 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 4/3 volante, ma a ogni turno sacrifichi un'altra creatura | 2 | Demonic Taskmaster |
 | 3 o 4 mana, cresce solo sacrificando altre creature | 1 | Blood Bairn, Bloodflow Connoisseur, Ravenous Harpy, Voracious Null, Undercity Necrolisk |
 | 4 mana, un Tesoro quando muore un'altra tua creatura | 1 | Pitiless Plunderer |
+| 3 mana, volante con attacco improvviso, che a ogni colpo fa crescere tutti gli attaccanti | 4 | Drana, Liberator of Malakir |
+| 3 mana, cresce per ogni creatura in tutti i cimiteri, e più avanti dà lo stesso bonus come aura (bestow) | 4 | Nighthowler |
+| 3 mana, potenzia solo certi tipi di creature | 1 | Death Baron |
+| 3 mana, 3/3 volante, ma bivincolato {B}{B}, incantesimo, e ti toglie una vita a ogni turno | 1 | Herald of Torment |
+| 4 mana, potenzia solo le creature nere, i Vampiri o quelle con infettare | 1 | Paragon of Open Graves, Vampire Nocturnus, Hand of the Praetors |
+| 4 mana, 2/2 con intimidire o 3/3 senza evasione, che a 6 mana si gioca come aura (bestow) | 1 | Erebos's Emissary, Cavern Lampad |
 
 ### 5 mana e più
 
@@ -149,6 +155,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 7 mana, volante grande, ma a ogni turno sacrifichi una creatura | 1 | Abhorrent Overlord, Archdemon of Unx |
 | 6 mana, 5/5 che potenzia le creature non Umane e le fa tornare una volta | 3 | Mikaeus, the Unhallowed |
 | 8 mana, 8/8 volante che torna sempre, insieme alle altre creature | 3 | Avacyn, Angel of Horror |
+| 5 mana, potenzia solo un Vampiro a turno | 1 | Anointed Deacon |
+| 6 mana, 3/4 volante che potenzia la squadra solo giocando terre | 1 | Guul Draz Overseer |
 
 ## Bianco
 
@@ -180,6 +188,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, si sacrifica per salvare una creatura: su un 2/1 che la sceglie entrando 2, su un 1/1 1 | 2 / 1 | Dauntless Bodyguard 2, Selfless Savior 1 |
 | 1 o 2 mana, ferma uno o due danni a turno, o salva solo artefatti | 1 | Abuna Acolyte, Split-Tail Miko, Metallurgeon, Pteron Ghost |
 | 2 mana, 0/4 lampo che non attacca e riprende in mano una creatura | 1 | Jeskai Barricade |
+| costo X, cresce da solo e fa crescere la squadra a ogni turno | 3 | Mikaeus, the Lunarch, Guiding Hydra |
+| 2 mana {W}{W}, 2/2 o 2/1 che da solo fa crescere la squadra con le creature che entrano o attaccando | 2 | Anafenza, Kin-Tree Spirit, Consul's Lieutenant |
+| 1 o 2 mana, potenzia la squadra solo pagando, sacrificandosi, o con un tipo o un mazzo apposta | 1 | Selfless Cathar, Encampment Keeper, Phalanx Leader, Paliano Vanguard, Veteran Armorer |
+| 1 o 2 mana, corpo piccolo che più avanti si gioca come aura (bestow) | 1 | Hopeful Eidolon, Nyxborn Shieldmate, Sightless Brawler |
 
 ### 3 e 4 mana
 
@@ -220,6 +232,19 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 3/4 volante lampo che fa un blink quando entra | 4 | Restoration Angel |
 | 4 mana, 3/4 volante che protegge te e il resto della squadra | 3 | Shalai, Voice of Plenty |
 | 4 mana, ferma uno o due danni a turno | 1 | Loxodon Anchorite, Kitsune Healer, Wojek Apothecary |
+| 3 mana, 2/2 con doppio attacco e un bonus solo per i Guerrieri | 3 | Arashin Foremost |
+| 3 mana, trivincolo {W}{W}{W}, 3/3 che dà +1/+1 a tutta la squadra | 2 | Benalish Marshal |
+| 3 mana, cresce solo se hai già tante creature, o aiuta la squadra solo in casi rari | 1 | Eidolon of Countless Battles, Gavony Ironwright |
+| 4 mana, 2/4 con doppio attacco, e un bonus solo per chi gioca aure | 2 | Rashel, Fist of Torm |
+| 4 mana, 3/4 volante che cresce con i compagni potenziati e dà segnalini pagando | 4 | High Sentinels of Arashin |
+| 4 mana, 4/4 con attacco improvviso, che a 5 mana ingrandisce tutti gli attaccanti | 3 | Jazal Goldmane |
+| 4 mana, 3/3 volante che dà +1/+1 alla squadra non nera, trivincolo {W}{W}{W} | 3 | Angel of Jubilation |
+| 4 mana, a ogni turno fa crescere la più debole per ogni creatura che hai tappato | 2 | Dragonscale General |
+| 4 mana, volante 2/2 con un bonus alla squadra piccolo o solo per i bianchi | 1 | Celestial Crusader, Tah-Crop Elite, Abzan Skycaptain |
+| 4 mana, potenzia la squadra su un corpo che non vola | 1 | Paragon of New Dawns, Goldnight Commander, Kabira Vindicator, Odric, Lunarch Marshal |
+| 4 mana, un bonus alla squadra solo entrando o quando lascia il campo | 1 | Relief Captain, Ampryn Tactician, Meadowboon |
+| 4 mana, 2/2 con doppio attacco senza altro di utile | 1 | Kwende, Pride of Femeref |
+| 4 mana, 3/3 che a ogni attacco tappa una creatura avversaria, e a 7 mana dà +3/+3 come aura (bestow) | 2 | Heliod's Emissary |
 
 ### 5 mana e più
 
@@ -244,6 +269,15 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 4/5 volante che fa tornare una creatura se muore nel turno | 2 | Adarkar Valkyrie |
 | 8 mana, 8/8 volante indistruttibile, come tutto il tuo campo | 3 | Avacyn, Angel of Hope |
 | 8 mana, 5/5 volante, anche se le creature aiutano a pagarlo | 1 | Angel of Salvation |
+| 5 mana, volante con cautela e legame vitale, +1/+1 alla squadra e due 1/1, oppure più grande da solo | 5 | Angel of Invention |
+| 5 mana, 3/4 volante con legame vitale, che fa crescere la squadra ogni volta che guadagni vita | 4 | Archangel of Thune |
+| 5 mana, 4/4 volante con attacco improvviso, che a 7 mana dà +4/+4 e volare come aura (bestow) | 2 | Celestial Archon |
+| 5 mana, volante con un bonus alla squadra solo entrando | 1 | Angel of the Dawn, Dawnfeather Eagle, Patron of the Valiant, Battleflight Eagle |
+| 5 mana, non vola, e aiuta un compagno o la squadra attaccando, scartando o con altre magie | 1 | Venerated Loxodon, Strongarm Monk, Bazaar Krovod, Ghost Tactician |
+| 6 mana, 5/5 volante che a ogni attacco fa crescere un compagno, e altri quando muore | 3 | Light of the Legion |
+| 6 mana, 3/6 volante con doppio attacco; il resto vuole equipaggiamenti o aure | 2 | Heavenly Blademaster |
+| 6 o 7 mana, potenzia la squadra, ma attaccando, subendo danni, o anche per gli avversari | 1 | Goring Ceratops, Bellowing Aegisaur, Oathsworn Giant, Archangel of Strife |
+| 6 mana, 6/6 che potenzia la squadra solo pagando altri 6 mana, anche dal cimitero | 1 | Soul of Theros |
 
 ## Blu
 
@@ -304,6 +338,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 1/4 con un Tesoro quando entra | 1 | Sailor of Means |
 | 3 mana, volante lampo che aiuta solo le altre Fate | 1 | Scion of Oona |
 | 4 mana, volante che protegge o riprende una creatura solo pagando o scartando | 1 | Mistfire Weaver, Tolarian Sentinel |
+| 3 mana, 4/4 che più avanti dà +4/+4 come aura (bestow); si sacrifica se lo prendono di mira, ma quasi tutto quello che lo fa è già una rimozione | 3 | Crystalline Nautilus |
+| 3 mana, potenzia solo le creature artefatto | 1 | Master of Etherium |
+| 4 mana, potenzia solo le creature blu | 1 | Paragon of Gathering Mists |
 
 ### 5 mana e più
 
@@ -327,6 +364,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, 3/5 volante che si protegge scartando, e attaccando fa scry 3 | 2 | Prognostic Sphinx |
 | 5 mana, 3/4 volante con un 1/1 volante | 1 | Falcon, Winged Wonder |
 | 5 mana, volante che cambia o sceglie carte senza darne in più | 1 | Murder of Crows, Prescient Chimera, Windrider Patrol |
+| 5 mana, 4/3 volante che potenzia la squadra solo con magie non creatura | 1 | Soulblade Djinn |
 
 ## Rosso
 
@@ -368,6 +406,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | {R}{R}, 1/1 con un Tesoro quando entra | 1 | Wily Goblin |
 | 1 mana, con altri due mana fa un Tesoro a turno | 2 | Stark Industries Executive |
 | 2 mana, cresce solo con altre magie rosse, e rende tre mana rossi | 1 | Runaway Steam-Kin |
+| 1 mana, 1/1 che con un altro mana dà +1/+0 e rapidità a tutta la squadra | 2 | Goblin Bushwhacker |
+| 2 mana, corpo piccolo che più avanti si gioca come aura (bestow), o potenzia solo gli Alleati | 1 | Mogis's Warhound, Everflame Eidolon, Akoum Battlesinger |
 
 ### 3 e 4 mana
 
@@ -419,6 +459,12 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, rapidità e un Tesoro a ogni attacco | 4 | Captain Lannery Storm |
 | 4 mana, entrando dà due mana una volta sola | 1 | Stadium Vendors |
 | 3 mana, 3/2 che a ogni attacco fa costare 1 in meno la magia dopo: "è un pezzo che picchia anche" | 3 | Hardened Berserker |
+| 3 mana, si scarta per aiutare chi attacca, e torna in mano pagando quando colpisci un giocatore | 2 | Pyrewild Shaman |
+| 3 mana, rapidità o un piccolo bonus solo quando entra | 1 | Reckless Bushwhacker, Inner-Flame Acolyte, Vulshok Heartstoker |
+| 4 mana, 3/3 che dà +2/+0 e rapidità a ogni tua creatura che entra | 3 | Ogre Battledriver |
+| 4 mana, 2/3 che dà +1/+0 agli attaccanti, e +3/+0 quando si trasforma | 2 | Instigator Gang // Wildblood Pack |
+| 4 mana, 3/3 con minacciare, che a 7 mana dà +3/+3 come aura (bestow) | 2 | Purphoros's Emissary |
+| 4 mana, si scarta per aiutare chi attacca, o dà un piccolo bonus entrando o a ogni turno | 1 | Rubblebelt Maaka, Scorchwalker, Viashino Shanktail, Rubblebelt Boar, Battle-Rattle Shaman |
 
 ### 5 mana e più
 
@@ -456,6 +502,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, slancio a 4, attaccando copia un altro attaccante | 3 | Flamerush Rider |
 | 5 mana, slancio a 4, deve sempre attaccare | 1 | Sprinting Warbrute |
 | 10 mana, ma si sospende per {R}: 9/7 con rapidità che arriva prima sacrificando creature, artefatti o terre: "è un generatore di combo" | 5 | Greater Gargadon |
+| 5 mana, 3/3 con doppio attacco, che si può scartare per dare +3/+3 e doppio attacco a chi attacca | 3 | Wrecking Ogre |
+| 5 mana, potenzia solo certi tipi, o poco e solo attaccando | 1 | Lovisa Coldeyes, Iizuka the Ruthless, Trueheart Twins, Barging Sergeant |
+| 6 mana, volante che dà +1/+0 alla squadra solo pagando ogni volta | 1 | Moonveil Dragon, Warmonger Hellkite, Screeching Phoenix |
+| 6 mana, potenzia la squadra quando attacca o dopo che è morta | 1 | Patron of the Akki, Homura, Human Ascendant // Homura's Essence |
 
 ## Verde
 
@@ -484,6 +534,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, un corpo piccolo che entrando prende una terra base in mano, anche se è un difensore | 3 | Sylvan Ranger, Gatecreeper Vine |
 | 2 mana, la terra va in cima al mazzo, o si prende solo tra le prime quattro carte | 1 | Loam Larva, Ainok Guide, Satyr Wayfinder |
 | 1 o 2 mana, sistema solo i colori | 1 | Orochi Leafcaller, Joiner Adept |
+| 1 mana, tocco letale, che più avanti si scarta per aiutare chi attacca | 2 | Wasteland Viper |
+| 2 mana, 2/3 con vigilanza che con sei terre diventa 4/5, terre animate comprese | 3 | Sylvan Advocate |
+| 2 mana, 2/2 che entrando dà un piccolo bonus, e torna dal cimitero a 6 mana | 2 | Resilient Khenra |
+| 1 o 2 mana, segnalini che passano a un compagno alla morte, o un bonus solo pagando | 1 | Servant of the Scale, Vastwood Hydra, Seedcradle Witch |
 
 ### 3 e 4 mana
 
@@ -521,6 +575,15 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/3 che sconta di 2 le creature grandi e le rinforza quando attacca | 3 | Goreclaw, Terror of Qal Sisma |
 | 3 mana, 3/3 lampo che protegge solo un Tritone | 1 | Swift Warden |
 | 4 mana, 4/3 che riprende in mano le altre creature pagando ogni volta | 1 | Temur Sabertooth |
+| 3 mana, 4/2 lampo che più avanti dà +4/+2 come aura (bestow), sempre all'improvviso | 3 | Boon Satyr |
+| 3 mana, 3/3 lampo senza altro | 2 | Spirit of the Hunt |
+| 3 mana, potenzia un compagno entrando, in coppia, o pagando ogni volta | 1 | Yeva's Forcemage, Trusted Forcemage, Elder of Laurels |
+| 3 mana, si scarta per un +3/+2 a chi attacca, senza altro | 1 | Slaughterhorn |
+| 4 mana, 3/3 lampo con +3/+3 a una creatura, che a 2 mana si gioca anche come solo trucco: 3; con +2/+2 e senza lo sconto: 2 | 3 / 2 | Briarhorn 3, Briarpack Alpha 2 |
+| 4 mana, 6/6 indistruttibile che si muove solo con devozione cinque, e dà travolgere alla squadra | 2 | Nylea, God of the Hunt |
+| 4 mana, 3/3 con travolgere, che a 6 mana dà +3/+3 come aura (bestow) | 2 | Nylea's Emissary |
+| 4 mana, fa crescere i compagni entrando, attaccando o in coppia, senza altro | 1 | Jadecraft Artisan, Saddleback Lagac, Fangren Firstborn, Druid's Familiar |
+| 4 mana, potenzia solo le creature verdi, gli Elfi o chi ha già segnalini | 1 | Paragon of Eternal Wilds, Ivy Lane Denizen, Immaculate Magistrate, Cytoplast Root-Kin |
 
 ### 5 mana e più
 
@@ -550,6 +613,14 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, grande quanto le mani di tutti, cerca terre togliendosi segnalini | 1 | Realm Seekers |
 | 6 mana, 6/5; prima, per 4 mana, è una terra stappata e una carta | 4 | Shefet Monitor |
 | 7 o 8 mana, protegge le altre creature ma non fa nulla quando entra | 1 | Archetype of Endurance, Spearbreaker Behemoth |
+| 5 mana, 8/8 con travolgere, o i segnalini divisi tra i compagni già in campo | 4 | Verdurous Gearhulk |
+| 5 mana, 4/4 che in coppia dà +4/+4 a tutte e due | 4 | Wolfir Silverheart |
+| 5 mana, 4/4 con travolgere che raddoppia i segnalini quando attacca, ma non fa niente quando entra | 3 | Kalonian Hydra |
+| 5 mana, corpo piccolo con uno o due segnalini quando entra, o un bonus solo per certi tipi | 1 | Cultivator of Blades, Sandsteppe Scavenger, Tajuru Warcaller, Broodwarden |
+| 7 o 8 mana con rapidità, che nello stesso turno potenzia tutta la squadra: chiude la partita | 3 | Craterhoof Behemoth, Leatherhead, Iron Gator |
+| 6 mana, 5/5 volante che quando muore lascia cinque segnalini | 3 | Jugan, the Rising Star |
+| 8 mana, 9/9 con travolgere, che a 7 si scarta per un +9/+9 a chi attacca | 2 | Skarrg Goliath |
+| 6 mana o più, potenzia la squadra senza rapidità, o fa crescere solo qualche compagno | 1 | Pathbreaker Ibex, Primeval Protector, Gladehart Cavalry, Sandsteppe Mastodon, Vigorspore Wurm |
 
 ## Oro
 
@@ -597,6 +668,11 @@ bicolore, da valutare però caso per caso".
 | 2 mana, lampo, riprende in mano una creatura | 1 | Deputy of Acquittals |
 | 3 mana, protegge una creatura entrando o pagando, senza altro | 1 | Void Grafter, Plaxcaster Frogling |
 | 2 o 3 mana, protegge solo i Tritoni o le creature artefatto | 1 | Sygg, River Guide, Ethersworn Shieldmage |
+| 2 mana, attaccando dà +1/+0 agli altri attaccanti, senza pagare | 2 | Honored Crop-Captain |
+| 2 mana, potenzia la squadra pagando 5, o solo con un Equipaggiamento | 1 | Swarm Guildmage, Weapons Trainer |
+| 3 mana, volante, che dà un segnalino e rapidità alle creature che entrano scartando una carta | 3 | Olivia, Mobilized for War |
+| 3 mana, tricolore, 4/4 che attaccando fa crescere un compagno | 1 | Anafenza, the Foremost |
+| 3 mana, potenzia solo certi tipi, o solo con magie che prendono di mira | 1 | Immerwolf, Anax and Cymede |
 
 ### 4 e 5 mana
 
@@ -658,6 +734,23 @@ bicolore, da valutare però caso per caso".
 | 5 mana, 3/3 con doppio attacco che cresce a ogni terra | 3 | Chani, Blade of Sietch Tabr |
 | 5 mana, 4/4 con travolgere e legame vitale, scomodo da bersagliare | 3 | Elderwood Scion |
 | 4 mana, 4/4 con 4 vite quando entra, e si sacrifica per rigenerare la squadra | 2 | Loxodon Hierarch |
+| 4 mana, 4/4 con travolgere, che a 2 mana si scarta per un +4/+4 a chi attacca | 3 | Ghor-Clan Rampager |
+| 4 mana, ogni tua creatura entra con almeno due segnalini in più | 3 | Master Biomancer |
+| 4 mana, fa crescere un compagno solo con creature piccole, o pagando a ogni turno | 1 | Ezuri, Claw of Progress, Skyrider Patrol |
+| 4 mana ibridi, +1/+1 alle altre creature di due colori, con un corpo discreto o volante | 3 | Boartusk Liege, Glen Elendra Liege |
+| 4 mana, 2/5 volante che a ogni turno dà +2/+0 a una creatura, anche a se stessa, e fa crescere un compagno | 4 | Aurelia, Exemplar of Justice |
+| 4 mana ibridi, 4/4 che dà +1/+1 alle altre creature di due colori | 4 | Wilt-Leaf Liege |
+| la stessa su un 1/3 lampo, o solo per i volanti o per le creature multicolori | 1 | Thistledown Liege, Thunderclap Wyvern, Knight of New Alara |
+| 4 mana, un bonus alla squadra solo entrando, o un segnalino a un attaccante più debole | 1 | Leonin Armorguard, Flame-Kin Zealot, Hammer Dropper |
+| 5 mana, indistruttibile, a ogni turno raddoppia una creatura e le dà rapidità | 4 | Xenagos, God of Revels |
+| 5 mana, 5/5 volante che a ogni attacco fa crescere una creatura di due segnalini | 3 | Dromoka, the Eternal |
+| 5 mana, +1/+1 alla squadra e due 1/1 con legame vitale | 3 | Trostani Discordant |
+| 5 mana ibridi, 4/4 che dà +1/+1 a due colori e li stappa nel turno altrui, o 3/4 volante che dà +2/+0 agli attaccanti | 3 | Murkfiend Liege, Nobilis of War |
+| 5 mana, pentacolore, 4/4 con cinque abilità, che più avanti le dà come aura (bestow) | 3 | Chromanticore |
+| 5 mana in tre colori, 4/4 che dà +2/+0 a chiunque attacchi un avversario | 3 | Gahiji, Honored One |
+| 5 mana in tre colori, copia una creatura dai cimiteri e la ingrandisce con un'altra | 3 | The Mimeoplasm |
+| 5 mana, potenzia solo certi tipi, o poco e solo attaccando, o vuole un mazzo apposta | 1 | Agrus Kos, Wojek Veteran, Arvad the Cursed, Stonebrow, Krosan Hero, Jor Kadeen, the Prevailer, Mazirek, Kraul Death Priest |
+| 5 mana, volante con un piccolo bonus agli altri | 1 | Boltwing Marauder, Jelenn Sphinx |
 
 ### 6 mana e più
 
@@ -689,6 +782,8 @@ bicolore, da valutare però caso per caso".
 | 6 mana, 4/4 volante che crea un 1/1 volante a ogni pescata, e se muore torna in mano | 2 | The Locust God |
 | 6 mana, tricolore, 5/5 volante con sei pedine 0/1 | 1 | Prossh, Skyraider of Kher |
 | 6 mana, un corpo normale con ciclo terre a {2} in due tipi | 1 | Igneous Pouncer, Jhessian Zombies, Valley Rannet, Pale Recluse, Sanctum Plowbeast |
+| 6 mana, tricolore, che entrando e a ogni attacco ti dà una creatura dal mazzo di un avversario | 3 | The Borg Queen |
+| 6 o 7 mana, potenzia o fa crescere la squadra piano, o solo se colpisce | 1 | Experiment Kraj, Bifur, Melodic Rider, Borborygmos, Rubblehulk |
 
 ## Incolore
 
@@ -711,6 +806,7 @@ bicolore, da valutare però caso per caso".
 | 3 mana, 2/3 che con {T} pesca e scarta | 3 | Deal Broker |
 | 3 mana, un corpo piccolo che entrando prende una terra base in mano | 3 | Pilgrim's Eye, Skittering Surveyor |
 | 3 mana, difensore che si sacrifica pagando {2} per due terre base in mano | 1 | Wild-Field Scarecrow |
+| 2 mana, fa crescere solo le creature artefatto, o solo quelle di un tipo | 1 | Steel Overseer, Metallic Mimic |
 
 ### 5 mana e più
 
@@ -730,3 +826,5 @@ bicolore, da valutare però caso per caso".
 | 7 mana, cinque corpi, che attaccando insieme fanno danni | 3 | Myr Battlesphere |
 | 11 mana, costa meno solo con tanti artefatti | 1 | Metalwork Colossus |
 | 6 mana, 6/6 con travolgere; lo scudo a tutto il campo costa altri 5, anche dal cimitero | 2 | Soul of New Phyrexia |
+| 10 mana, o 9 meno il costo di una creatura sacrificata: 7/7 con rapidità che al lancio potenzia la squadra | 3 | Decimator of the Provinces |
+| 8 mana, fa crescere solo le creature con i segnalini modulari | 1 | Arcbound Overseer |

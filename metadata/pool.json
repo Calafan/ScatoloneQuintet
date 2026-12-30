@@ -1128,6 +1128,24 @@
       ],
       "reviewedAt": "2026-10-26T21:12:10.9439575+00:00"
     },
+    "28c7f2b6-ba67-4ccf-9e1b-99c89a9d1f72": {
+      "name": "Angel of Invention",
+      "rating": 5,
+      "scryfallId": "f3920f7d-8559-40f8-95be-860c16bf7700",
+      "effects": [
+        "Buff",
+        "LifeGain"
+      ]
+    },
+    "36c2fc4c-7d8b-47c2-91c3-e356df60b219": {
+      "name": "Angel of Jubilation",
+      "rating": 3,
+      "scryfallId": "16c5dfed-4dee-4e48-a445-89f03d7794e6",
+      "effects": [
+        "Buff",
+        "Tax"
+      ]
+    },
     "3c49e98d-d33b-47fa-8b07-b38b367de2c7": {
       "name": "Angel of Sanctions",
       "rating": 3,
@@ -1525,6 +1543,12 @@
       ],
       "reviewedAt": "2026-10-09T13:37:04.4947132+00:00"
     },
+    "581c2fb6-fcce-42c1-b198-1f8d62e862b1": {
+      "name": "Arashin Foremost",
+      "rating": 3,
+      "scryfallId": "1f88ecc5-df1d-47e6-8cf3-1d708e2389e4",
+      "effects": []
+    },
     "695eea46-1535-48c5-bbb6-0b8379e77bfc": {
       "name": "Arasta of the Endless Web",
       "rating": 4,
@@ -1657,6 +1681,16 @@
         "Buff"
       ],
       "reviewedAt": "2026-10-08T10:23:46.7907642+00:00"
+    },
+    "4f2d4538-dc1d-4c09-964b-b0d7c240fb7d": {
+      "name": "Archangel of Thune",
+      "rating": 4,
+      "scryfallId": "531cba81-afd7-4be4-adec-87edb77ba2a9",
+      "effects": [
+        "Buff",
+        "LifeGain",
+        "LifeGainAffinity"
+      ]
     },
     "ff5caed4-0276-476d-8fae-edae2536df7f": {
       "name": "Archangel of Tithes",
@@ -2351,6 +2385,14 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-09-12T09:23:29.9161458+00:00"
+    },
+    "2e1e0385-1537-4cb6-9d24-e4593d9a8f4a": {
+      "name": "Aurelia, Exemplar of Justice",
+      "rating": 4,
+      "scryfallId": "a8e9f4d2-bba5-4061-8ae7-a68b912f2c11",
+      "effects": [
+        "Buff"
+      ]
     },
     "2a800427-ff8c-4b3c-baee-85211b70656d": {
       "name": "Aurelia, the Law Above",
@@ -4369,6 +4411,14 @@
       "effects": [],
       "reviewedAt": "2026-10-20T18:31:18.9407706+00:00"
     },
+    "4fcffb56-5ab6-44e2-804e-8b3c55cc5415": {
+      "name": "Boartusk Liege",
+      "rating": 3,
+      "scryfallId": "318338f8-f52b-4b9a-8d38-08291bcc2e98",
+      "effects": [
+        "Buff"
+      ]
+    },
     "699bc130-2f1f-4bc8-a25f-9329e40efbb1": {
       "name": "Bogardan Hellkite",
       "rating": 3,
@@ -4549,6 +4599,14 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-12-20T14:51:28.8911661+00:00"
+    },
+    "aedcd2fb-813a-4915-b7b9-ac7479863462": {
+      "name": "Boon Satyr",
+      "rating": 3,
+      "scryfallId": "f50c12c4-5565-449a-b30e-7cd896da7735",
+      "effects": [
+        "Buff"
+      ]
     },
     "34f0beae-a8e2-4474-9f7f-4735d3f26863": {
       "name": "Boon of Safety",
@@ -5085,6 +5143,14 @@
       "scryfallId": "e215a7bd-112f-4228-a99e-5a8cb4be5cee",
       "effects": [],
       "reviewedAt": "2026-11-05T11:36:39.4610269+00:00"
+    },
+    "fcc7dd32-2198-446c-9144-e50d56ef53ed": {
+      "name": "Briarhorn",
+      "rating": 3,
+      "scryfallId": "b734a0a8-aa21-4fc0-b20d-5fea172884f6",
+      "effects": [
+        "Buff"
+      ]
     },
     "6d194882-ca37-49bb-ac9f-a751c53850a8": {
       "name": "Bribery",
@@ -7003,6 +7069,15 @@
       ],
       "reviewedAt": "2026-11-29T11:04:32.093644+00:00"
     },
+    "695ee4fe-356d-47fb-9442-d171b618151c": {
+      "name": "Chromanticore",
+      "rating": 3,
+      "scryfallId": "8d171b46-69e7-4e39-b3b2-97ed022cd933",
+      "effects": [
+        "Buff",
+        "LifeGain"
+      ]
+    },
     "539f5396-d99a-417d-a84c-dff7930b5900": {
       "name": "Chromatic Lantern",
       "rating": 3,
@@ -8532,6 +8607,14 @@
       ],
       "reviewedAt": "2026-12-23T13:14:13.9598966+00:00"
     },
+    "8c52bd39-0586-48ca-b263-17210cf9feb6": {
+      "name": "Craterhoof Behemoth",
+      "rating": 3,
+      "scryfallId": "a249be17-73ed-4108-89c0-f7e87939beb8",
+      "effects": [
+        "Buff"
+      ]
+    },
     "0bdddaf9-579a-4588-b5b3-faa189d4bdcc": {
       "name": "Creeping Bloodsucker",
       "rating": 4,
@@ -8832,6 +8915,14 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-11-15T21:06:20.6570186+00:00"
+    },
+    "77661282-1c98-4f70-b617-c75633ab04c8": {
+      "name": "Crystalline Nautilus",
+      "rating": 3,
+      "scryfallId": "88a60d25-b97f-40e7-a5ac-c456cee02aeb",
+      "effects": [
+        "Buff"
+      ]
     },
     "20f3388f-0931-4a09-bcda-96deb01e1787": {
       "name": "Cuboid Colony",
@@ -9785,6 +9876,14 @@
       "scryfallId": "fa1fe29f-cf84-45d3-b8fe-e4de1d2bebbf",
       "effects": [
         "Burn"
+      ]
+    },
+    "7f522ded-09fd-457e-9efe-0a6324925e4c": {
+      "name": "Decimator of the Provinces",
+      "rating": 3,
+      "scryfallId": "587cb384-db24-4e3d-a338-230e50305d31",
+      "effects": [
+        "Buff"
       ]
     },
     "2d0bd780-b754-44a3-894c-a9c8aa711f05": {
@@ -11373,6 +11472,14 @@
         "Removal"
       ]
     },
+    "89b24b5f-d837-4274-8877-8ff7dc2708ba": {
+      "name": "Drana, Liberator of Malakir",
+      "rating": 4,
+      "scryfallId": "d3f6ed18-eb6f-4d07-8660-cf7c074c87cd",
+      "effects": [
+        "Buff"
+      ]
+    },
     "3ae3b901-4d36-40e2-b861-26209fa1e823": {
       "name": "Drana, the Last Bloodchief",
       "rating": 4,
@@ -11603,6 +11710,14 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-12-24T11:23:28.7318496+00:00"
+    },
+    "73520b5a-3d55-40c9-af60-90fdd811934f": {
+      "name": "Dromoka, the Eternal",
+      "rating": 3,
+      "scryfallId": "10a10e86-d2cd-4193-85f5-5e4908c30e7f",
+      "effects": [
+        "Buff"
+      ]
     },
     "383e9005-5869-4d1d-917d-30e5f214fbd9": {
       "name": "Drop of Honey",
@@ -16086,6 +16201,14 @@
       ],
       "reviewedAt": "2026-12-09T20:16:20.7830905+00:00"
     },
+    "110d5d45-7174-4d1b-9e9c-e1ccd950ee3b": {
+      "name": "Gahiji, Honored One",
+      "rating": 3,
+      "scryfallId": "573efd66-afe0-4555-b064-1528fd84c577",
+      "effects": [
+        "Buff"
+      ]
+    },
     "86d2a45a-e452-4241-8ab4-28a2bb808ffa": {
       "name": "Gaius van Baelsar",
       "rating": 4,
@@ -16711,6 +16834,14 @@
       ],
       "reviewedAt": "2026-12-13T11:37:54.8247444+00:00"
     },
+    "ec7a9e7f-742b-4344-983e-73372c6a1760": {
+      "name": "Ghor-Clan Rampager",
+      "rating": 3,
+      "scryfallId": "382048ec-0bf5-49a5-90d5-f80fbda08962",
+      "effects": [
+        "Buff"
+      ]
+    },
     "4ef583ab-e0a0-4e4b-bd65-af766038b1fd": {
       "name": "Ghost Vacuum",
       "rating": 3,
@@ -17144,6 +17275,14 @@
         "Counter"
       ],
       "reviewedAt": "2026-12-20T13:30:26.7238662+00:00"
+    },
+    "946bba74-0951-408c-b06f-167739b10934": {
+      "name": "Glen Elendra Liege",
+      "rating": 3,
+      "scryfallId": "94cc72b7-b593-438f-a07a-35f2452e1c48",
+      "effects": [
+        "Buff"
+      ]
     },
     "bb7cebb7-a979-4879-b834-deab13f2a22c": {
       "name": "Glimmer Lens",
@@ -18368,7 +18507,7 @@
     },
     "24f1445c-16c9-45c0-be56-0266e6c78cdb": {
       "name": "Guiding Hydra",
-      "rating": 4,
+      "rating": 3,
       "scryfallId": "a53eb840-039d-4c45-b701-d58cb26b1a6c",
       "effects": [
         "Buff"
@@ -19358,6 +19497,14 @@
         "Tax"
       ],
       "reviewedAt": "2026-09-12T10:35:11.9764509+00:00"
+    },
+    "f0e7d147-379e-45b7-bfc4-d926637e060d": {
+      "name": "High Sentinels of Arashin",
+      "rating": 4,
+      "scryfallId": "db5f4bab-f918-4b42-b82c-cfcf5ff0c58a",
+      "effects": [
+        "Buff"
+      ]
     },
     "43296f8b-58d9-446e-a538-1c4921552c41": {
       "name": "Highcliff Felidar",
@@ -21406,6 +21553,14 @@
       ],
       "reviewedAt": "2026-12-23T13:21:26.7271182+00:00"
     },
+    "609d13dc-c850-4877-8ad3-e84171b58069": {
+      "name": "Jazal Goldmane",
+      "rating": 3,
+      "scryfallId": "c410d530-e9fc-4dc0-a4bd-70bd70aaf0c7",
+      "effects": [
+        "Buff"
+      ]
+    },
     "b6cebf8d-37e1-42de-b3f1-1c174ab17ac8": {
       "name": "Jecht, Reluctant Guardian // Braska's Final Aeon",
       "rating": 4,
@@ -21598,6 +21753,14 @@
       ],
       "reviewedAt": "2026-11-28T13:34:22.3521416+00:00"
     },
+    "6d138115-36bf-4cf8-8033-197cea2d0208": {
+      "name": "Jugan, the Rising Star",
+      "rating": 3,
+      "scryfallId": "5c77814d-c594-45a8-845f-79f608b8cde7",
+      "effects": [
+        "Buff"
+      ]
+    },
     "2e69537c-c898-4e13-a72d-ce3957a90304": {
       "name": "Jungle Shrine",
       "rating": 3,
@@ -21777,6 +21940,14 @@
         "Buff"
       ],
       "reviewedAt": "2026-11-13T13:04:32.5541012+00:00"
+    },
+    "7bd36106-04fe-481f-b16e-e076dcbb183b": {
+      "name": "Kalonian Hydra",
+      "rating": 3,
+      "scryfallId": "438bd3c1-98f2-4fcc-8521-995c6c5c1a79",
+      "effects": [
+        "Buff"
+      ]
     },
     "4987c458-604a-4727-b360-170616e91e67": {
       "name": "Kambal, Consul of Allocation",
@@ -23219,6 +23390,14 @@
       ],
       "reviewedAt": "2026-11-29T11:03:46.8224707+00:00"
     },
+    "1e9679e8-bef1-495c-8251-0d87d971e32a": {
+      "name": "Leatherhead, Iron Gator",
+      "rating": 3,
+      "scryfallId": "c0cacd61-bdce-46c6-ac7f-b084987d9aec",
+      "effects": [
+        "Buff"
+      ]
+    },
     "ee9b606a-a1fe-43c8-84d0-9bf7b012cc75": {
       "name": "Leatherhead, Swamp Stalker",
       "rating": 4,
@@ -23489,6 +23668,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-29T18:50:22.4698587+00:00"
+    },
+    "79fc0d30-9b9b-400c-a614-c3a1f90a5380": {
+      "name": "Light of the Legion",
+      "rating": 3,
+      "scryfallId": "a2f1b831-ca55-4575-9dfa-c3163e3d789d",
+      "effects": [
+        "Buff"
+      ]
     },
     "81b90905-fbc0-426a-a084-c3300533abb4": {
       "name": "Lightning Axe",
@@ -25093,6 +25280,14 @@
       ],
       "reviewedAt": "2026-12-27T17:06:04.8406757+00:00"
     },
+    "afeba4d7-b659-4fb1-84dd-27704fbb2621": {
+      "name": "Master Biomancer",
+      "rating": 3,
+      "scryfallId": "1a47da7c-80f3-4b98-aaac-778c34a35cb6",
+      "effects": [
+        "Buff"
+      ]
+    },
     "3a16bdda-8499-47e4-b870-b9576f4c1a83": {
       "name": "Master of Death",
       "rating": 3,
@@ -25478,6 +25673,14 @@
         "Disenchant"
       ],
       "reviewedAt": "2026-10-06T14:36:15.8387441+00:00"
+    },
+    "82f3faa8-39fa-450b-843f-d60a4c36d8f7": {
+      "name": "Mikaeus, the Lunarch",
+      "rating": 3,
+      "scryfallId": "c22dc283-ea54-4344-b1ca-fd6cc05080d9",
+      "effects": [
+        "Buff"
+      ]
     },
     "5d27c63e-d1ef-48af-b51d-01ebc6daeac9": {
       "name": "Mikaeus, the Unhallowed",
@@ -26555,6 +26758,14 @@
       ],
       "reviewedAt": "2026-12-20T10:58:18.6184752+00:00"
     },
+    "61d28182-498f-4bbc-bb7a-c5e1ef872dda": {
+      "name": "Murkfiend Liege",
+      "rating": 3,
+      "scryfallId": "8d8250af-696f-4e28-86ba-29e316d01e56",
+      "effects": [
+        "Buff"
+      ]
+    },
     "7f993ac7-c2cd-413c-a106-2c051a77ebf6": {
       "name": "Murktide Regent",
       "rating": 3,
@@ -27384,6 +27595,14 @@
       "effects": [],
       "reviewedAt": "2026-12-18T20:19:54.8778159+00:00"
     },
+    "57b3f7fc-1812-4134-a645-6cef48a8aa71": {
+      "name": "Nighthowler",
+      "rating": 4,
+      "scryfallId": "2527a490-6c56-41ba-949c-c78905a128ba",
+      "effects": [
+        "Buff"
+      ]
+    },
     "2808d652-907d-4071-b386-814507a1549e": {
       "name": "Nightkin Ambusher",
       "rating": 3,
@@ -27600,6 +27819,14 @@
         "Counter"
       ],
       "reviewedAt": "2026-09-12T09:53:58.9918542+00:00"
+    },
+    "4789ac35-ca91-4046-8262-24c34e751cea": {
+      "name": "Nobilis of War",
+      "rating": 3,
+      "scryfallId": "6d54ab6e-dd56-40fe-abab-a1e67b024744",
+      "effects": [
+        "Buff"
+      ]
     },
     "98aa9424-5912-4bd6-9300-b3972a31d8af": {
       "name": "Noble Hierarch",
@@ -28075,6 +28302,14 @@
       ],
       "reviewedAt": "2026-12-06T20:58:16.3880606+00:00"
     },
+    "c834c4b5-c122-4c63-81c7-884ca4c0dc3b": {
+      "name": "Ogre Battledriver",
+      "rating": 3,
+      "scryfallId": "bff2d740-22cc-4719-ac58-28621951e68d",
+      "effects": [
+        "Buff"
+      ]
+    },
     "b99ada26-9a61-4175-9fb8-15a106960220": {
       "name": "Ohran Frostfang",
       "rating": 3,
@@ -28247,6 +28482,14 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-11-13T11:27:36.1768867+00:00"
+    },
+    "1f8d387e-e4bb-4e76-a173-f46f7b107b95": {
+      "name": "Olivia, Mobilized for War",
+      "rating": 3,
+      "scryfallId": "7297dd81-8367-42e9-abf9-9227e202e7ae",
+      "effects": [
+        "Buff"
+      ]
     },
     "3cb91696-242f-4e91-806b-61b1bb45a20c": {
       "name": "Oltec Matterweaver",
@@ -40539,6 +40782,14 @@
       ],
       "reviewedAt": "2026-11-28T14:45:14.3256755+00:00"
     },
+    "beaf7a85-426a-4a33-80c8-33ad01614ad3": {
+      "name": "Sylvan Advocate",
+      "rating": 3,
+      "scryfallId": "4ad1ff9b-306d-47c3-9334-371e4482370b",
+      "effects": [
+        "Buff"
+      ]
+    },
     "5ab5eefd-47bf-4cdf-bc29-b517e4f6adc0": {
       "name": "Sylvan Anthem",
       "rating": 3,
@@ -41795,6 +42046,14 @@
       ],
       "reviewedAt": "2026-11-28T14:17:26.2694434+00:00"
     },
+    "b03d6bc2-d9f1-4d03-b1b3-77993bec6547": {
+      "name": "The Borg Queen",
+      "rating": 3,
+      "scryfallId": "8ed939ba-bf8d-4a68-ae9f-f8ca4eb301ab",
+      "effects": [
+        "Buff"
+      ]
+    },
     "c0ad2b5f-066b-424b-bddf-d3014731e599": {
       "name": "The Celestus",
       "rating": 4,
@@ -42197,6 +42456,16 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-29T10:53:21.8710592+00:00"
+    },
+    "55123455-d435-46d4-b0cd-0c1614343be2": {
+      "name": "The Mimeoplasm",
+      "rating": 3,
+      "scryfallId": "20ffedd2-0575-4050-b687-fa1212966c46",
+      "effects": [
+        "Buff",
+        "GraveyardHate",
+        "Clone"
+      ]
     },
     "b175e826-09e8-4fae-9f2e-b902f95b282d": {
       "name": "The Mind Stone",
@@ -44091,6 +44360,14 @@
       ],
       "reviewedAt": "2026-09-04T14:26:55.9392987+00:00"
     },
+    "9a2fdc0e-e0de-47fc-95e4-04e725ddf060": {
+      "name": "Trostani Discordant",
+      "rating": 3,
+      "scryfallId": "fa1190a4-3d7e-4500-991f-e36ec3d1d9dc",
+      "effects": [
+        "Buff"
+      ]
+    },
     "5c90b951-826e-4595-aacc-958904f3f794": {
       "name": "Trostani, Three Whispers",
       "rating": 3,
@@ -45964,6 +46241,14 @@
       ],
       "reviewedAt": "2026-12-13T12:42:40.5521604+00:00"
     },
+    "3765e8bb-e70d-4503-b8dc-1e684e434c18": {
+      "name": "Verdurous Gearhulk",
+      "rating": 4,
+      "scryfallId": "0130b99e-5b2f-4482-b141-752e59b72c31",
+      "effects": [
+        "Buff"
+      ]
+    },
     "aece819e-3678-48bc-9677-d06ebfa58b4e": {
       "name": "Verge Rangers",
       "rating": 3,
@@ -47666,6 +47951,14 @@
       ],
       "reviewedAt": "2026-11-28T14:01:54.6668217+00:00"
     },
+    "2441696b-a9ba-4813-ba2e-e71f85281d05": {
+      "name": "Wilt-Leaf Liege",
+      "rating": 4,
+      "scryfallId": "e6a2881f-e771-47d7-a39e-692054ee727f",
+      "effects": [
+        "Buff"
+      ]
+    },
     "64df560a-905f-45d1-bc70-14d99e3112d3": {
       "name": "Windcrag Siege",
       "rating": 3,
@@ -47972,6 +48265,14 @@
       ],
       "reviewedAt": "2026-09-23T21:25:39.5101246+00:00"
     },
+    "dccf9497-cc7b-42df-9b46-f5ffea0c7474": {
+      "name": "Wolfir Silverheart",
+      "rating": 4,
+      "scryfallId": "8629c598-11c8-4911-acfb-0643e5feffa8",
+      "effects": [
+        "Buff"
+      ]
+    },
     "7579f57d-c76e-4703-a030-34fb7160cb23": {
       "name": "Wolfwillow Haven",
       "rating": 3,
@@ -48219,6 +48520,14 @@
       ],
       "reviewedAt": "2026-12-23T13:16:27.5615372+00:00"
     },
+    "85d03947-a39a-4f4f-97c3-6d1094c9248e": {
+      "name": "Wrecking Ogre",
+      "rating": 3,
+      "scryfallId": "87f1a27c-c576-4c34-873f-6faf020c2773",
+      "effects": [
+        "Buff"
+      ]
+    },
     "484eeb13-fe74-45fe-b089-7beec87cfcdb": {
       "name": "Wrench Mind",
       "rating": 3,
@@ -48307,6 +48616,14 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-11-03T15:49:40.4781412+00:00"
+    },
+    "cb15a8dd-57fe-466f-847e-66476b690a1f": {
+      "name": "Xenagos, God of Revels",
+      "rating": 4,
+      "scryfallId": "3184b138-1109-4195-9d96-4f190164e98b",
+      "effects": [
+        "Buff"
+      ]
     },
     "942a318e-90eb-4f10-bb30-2e10f5cc922a": {
       "name": "Xenagos, the Reveler",
