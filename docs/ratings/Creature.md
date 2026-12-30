@@ -22,6 +22,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | creatura che si ripaga a 4 mana: "deve anche essere minacciosa" | 1 | Micromancer, Organ Hoarder, Master of Winds |
 | corpo a 6 mana con ciclo terre: a {1} "è valido per tutti"; a {2} "la valutazione è in base al corpo", e cercare una terra base tiene il 2 | 4 / 1 / 2 | Oliphaunt 4, Bedhead Beastie 1, Topiary Panther 2, Savage Land Dinosaur 2, Horta 2 |
 | 1 mana, 1/1 che morendo lascia una pedina 1/1, in ogni colore; se la pedina non può bloccare 1 | 3 / 1 | Garrison Cat 3, Infestation Sage 3, Doomed Traveler 3, Hunted Witness 3, Blisterpod 3, Tukatongue Thallid 3, Nezumi Linkbreaker 3, Crawling Chorus 1, Harried Spearguard 1 |
+| 2 mana, corpo piccolo che morendo lascia uno o due corpi, o torna una volta, 3 o 4 di forza in tutto | 2 | Carrier Thrall, Martyr of Dusk, Beskir Shieldmate, Tenacious Drone, Wriggling Grub, Doomed Dissenter, Agents of HYDRA, Putrid Goblin, Butcher Ghoul, Thopter Mechanic, Brindle Shoat |
+| 1 o 2 mana, 1/1 che non si blocca o quasi, senza altro, anche se non si può bersagliare | 1 | Invisible Stalker, Silhana Ledgewalker, Metathran Soldier, Triton Shorestalker |
+| 2 mana, 3/3 o 4/3 che entrando ti fa scartare una carta | 1 | Pale Rider of Trostad, Bloodrage Brawler |
+| 2 mana, 2 di forza, fa danni alle creature come segnalini -1/-1 (wither) | 2 | Sickle Ripper, Stigma Lasher |
 | 1 mana, 2/2 senza difetti, o che si perde se lo prendono di mira | 3 | Isamaru, Hound of Konda, Phantasmal Bear |
 | 1 mana, 2/2 che ti toglie vite a ogni turno, o che non può bloccare | 1 | Vampire Lacerator, Carnophage, Forsaken Miner |
 | 1 mana, cresce per sempre pagando, a più riprese, e finisce grande | 4 | Student of Warfare, Figure of Destiny, Figure of Fable |
@@ -46,7 +50,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, una vita per ogni creatura che muore, di tutti i giocatori; solo delle tue | 3 / 1 | Blood Artist 3, Zulaport Cutthroat 1 |
 | 2 mana, una vita per ogni tua creatura o artefatto che va al cimitero, e porta un secondo pezzo | 3 | Marionette Apprentice |
 | 2 mana, toglie vite solo attaccando, pagando o con un mazzo apposta | 1 | Spiteful Returned, Kalastria Highborn, Whispering Snitch |
-| 2 mana, valore alla morte: un Tesoro o una pedina 1/1 | 1 | Crooked Custodian, Tenacious Drone |
+| 2 mana, un Tesoro quando muore | 1 | Common Crook, Dire Fleet Hoarder |
 | 2 mana, il lander che prende terra "è buono"; il 3/1 con valore alla morte "tiene il 3" | 3 | Beamsaw Prospector, Mintstrosity |
 | 1 mana, che crescendo di livello dà -2/-2 a ogni turno | 3 | Guul Draz Assassin |
 | 2 mana, che più avanti distrugge una creatura con forza 3 o meno | 3 | Silumgar Assassin |
@@ -58,6 +62,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, tocco letale; più avanti girarla toglie 2 vite | 1 | Ruthless Ripper |
 | 1 mana, 2/2 che entra tappato | 3 | Diregraf Ghoul |
 | 1 mana, 2/1 che torna dal cimitero per 2 mana 3; se non può bloccare, o costa 3 mana e vuole la mano quasi vuota, 2 | 3 / 2 | Cult Conscript 3, Gutterbones 3, Bloodsoaked Champion 2, Dread Wanderer 2 |
+| 2 mana, non può bloccare e torna dal cimitero quando giochi una terra; un punto meno se bivincolo: "BB è un problema" | 4 / 3 | Skyclave Shade 4, Bloodghast 3 |
 | 2 mana, riprende una creatura, ma pagando ancora 3 e sacrificandosi, o col cimitero pieno | 1 | Corpse Hauler, Pit Keeper |
 | 1 mana, 1/1 che sacrifica una creatura per fare scry 1, gratis | 3 | Viscera Seer |
 | 1 o 2 mana, un corpo piccolo che cresce o si protegge solo sacrificando altre creature | 1 | Indulgent Aristocrat, Bloodthrone Vampire, Syndicate Trafficker |
@@ -229,6 +234,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, volante che si sacrifica per salvare tutta la squadra | 4 | Selfless Spirit |
 | 2 mana, protegge un tuo permanente ogni volta che paghi 3 mana | 3 | Eight-and-a-Half-Tails |
 | 2 mana, 2/2 lampo che riprende in mano una creatura, anche se stesso | 3 | Whitemane Lion |
+| 2 mana, 2/3 volante che per entrare riprende in mano un tuo permanente: "troppo situazionale in uno scatolone normale" | 2 | Kor Skyfisher, Fear of Isolation |
 | 1 mana, un corpo piccolo con uno scudo a 2 mana in avventura | 2 | Bofur, Reliable Guardian // Concerted Care |
 | 1 mana, si sacrifica per salvare una creatura: su un 2/1 che la sceglie entrando 2, su un 1/1 1 | 2 / 1 | Dauntless Bodyguard 2, Selfless Savior 1 |
 | 1 o 2 mana, ferma uno o due danni a turno, o salva solo artefatti | 1 | Abuna Acolyte, Split-Tail Miko, Metallurgeon, Pteron Ghost |
@@ -331,6 +337,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, legame vitale e una carta quando entra, e cresce a ogni attacco | 2 | Operations Officer |
 | 4 mana, legame vitale su un corpo normale, anche volante | 1 | Seraph of Dawn, Dawnbringer Charioteers, Elgaud Inquisitor, Nearheath Chaplain, Rhox Faithmender |
 | 4 mana, solo qualche vita quando entra, a ogni evento o pagando | 1 | Dwarven Priest, Healer of the Pride, Student of Ojutai, Zarichi Tiger |
+| 3 mana, 2/2 con doppio attacco, anche bivincolo | 3 | Sylvia Brightspear, Blade-Blizzard Kitsune, Solemn Recruit, Fabled Hero, Mirran Crusader |
+| 3 mana, 1/1 con doppio attacco che entrando esplora | 1 | Kinjalli's Dawnrunner |
+| 1/3 volante a 3 mana, attaccando fa volare un altro attaccante: "meglio 2/1 invece che 1/3, e le pedine contano poco" | 1 | Starry-Eyed Skyrider |
 
 ### 5 mana e più
 
@@ -462,6 +471,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 4/4 volante che ogni turno fa scartare una carta in più | 1 | Vexing Sphinx |
 | 4 mana, 2/2 che a 2 mana prende il posto di un attaccante non bloccato, e pesca a ogni colpo | 3 | Ninja of the Deep Hours |
 | 4 mana, dà due o più carte solo quando muore, se ne va o colpisce | 1 | Youthful Scholar, Toothy, Imaginary Friend, Impaler Shrike |
+| 2/1 o 2/2 volante a 3 mana, attaccando fa volare un altro attaccante | 2 | Trained Condor, Aerial Guide |
 
 ### 5 mana e più
 
