@@ -888,7 +888,8 @@ bicolore, da valutare però caso per caso".
 | 2 mana, 2/2 con travolgere che diventa 4/4 con un cimitero vario | 2 | Grim Flayer |
 | 2 mana ibridi, 2/3, attaccando dà 1 vita e scry 1 | 3 | Wakandan Tusker |
 | 2 mana, 1/3 che con altri 4 dà una carta o una terra | 1 | Thrasios, Triton Hero |
-| 2 o 3 mana, cresce o si protegge solo sacrificando altre creature | 1 | Cartel Aristocrat, Edgar, Ancient Bloodlord, Scarland Thrinax, Varolz, the Scar-Striped |
+| 2 o 3 mana, cresce o si protegge solo sacrificando altre creature | 1 | Cartel Aristocrat, Scarland Thrinax, Varolz, the Scar-Striped |
+| 2 mana, 2/3, una vita per ogni altra tua creatura che muore, e cresce sacrificandole | 2 | Edgar, Ancient Bloodlord |
 | 2 mana, blu e rosso: istantanei e stregonerie costano 1 in meno, su un 2/2 o su un 1/1 con rapidità che cresce con le magie | 2 | Goblin Electromancer, Stormcatch Mentor |
 | 3 mana, 3/2 con rapidità che fa crescere chi attacca con lui e ferma i danni delle magie alle altre | 3 | Tajic, Legion's Edge |
 | 2 mana, lampo, riprende in mano una creatura | 1 | Deputy of Acquittals |
@@ -1083,6 +1084,10 @@ bicolore, da valutare però caso per caso".
 | 2 mana, fa crescere solo le creature artefatto, o solo quelle di un tipo | 1 | Steel Overseer, Metallic Mimic |
 | X mana, cresce pagando e morendo lascia un volante 1/1 per segnalino | 4 | Hangarback Walker |
 | 3 mana, copia gli altri artefatti che giochi pagando 2 ogni volta | 2 | Ultron, Artificial Malevolence |
+| 2 mana, al draft aggiunge una bustina o ti fa prendere una bustina intera | 5 | Lore Seeker, Agent of Acquisitions |
+| 4 mana, 3/3 che al draft ti fa prendere una carta in più | 4 | Cogwork Librarian |
+| 4 mana, la controlla un avversario, e a ogni suo turno tu e il socio ricevete un 1/1 | 4 | Akroan Horse |
+| 4 mana, 3/3 che morendo gioca gratis una carta da 3 mana o meno | 3 | Treasure Keeper |
 
 ### 5 mana e più
 
@@ -1090,6 +1095,8 @@ bicolore, da valutare però caso per caso".
 |---|---|---|
 | 5 mana, "non c'è molto di meglio a costo 5 per il verde" | 4 | Territory Culler |
 | 5 mana, tassa sulle magie di entrambi gli avversari su un 4/4 | 3 | Wandering Archaic // Explore the Vastlands |
+| 5 mana, grande quanto le carte già prese in quel giro di draft | 3 | Lurking Automaton |
+| 5 mana, tre corpi 3/3, ma una rimozione su uno li colpisce tutti | 1 | Precursor Golem |
 | 5 mana, senza un effetto che valga | 1 | Steel Exemplar, Canoptek Spyder, Argentum Masticore |
 | 6 mana, senza ingresso o con il warp | 1 | Goring Warplow, Triskelion, Eldrazi Ravager |
 | 7 mana, "vince le partite da solo" | 5 | Hideous Taskmaster |

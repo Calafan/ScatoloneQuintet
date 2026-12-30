@@ -22,6 +22,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 |---|---|---|
 | 0 mana, non nera, ma la paghi 3 al tuo mantenimento dopo o perdi la partita | 4 | Slaughter Pact |
 | solo le piccole (forza più costituzione 5 o meno) | 5 | Cut Down |
+| creature di tre colori scelti durante il draft, due dagli altri giocatori | 5 | Regicide |
 | senza limite o con un limite largo, ma con un prezzo | 4 | Unwanted Remake, Vendetta |
 | solo creature in combattimento | 1 | Smite, Fatal Blow |
 

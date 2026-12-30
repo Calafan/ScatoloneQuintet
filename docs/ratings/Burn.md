@@ -113,6 +113,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 |---|---|---|
 | 4 o 5 danni, istantaneo | 3 | Fiery Annihilation, Rending Flame |
 | 4 o 5 danni, istantaneo, con foretell | 4 | Demon Bolt |
+| 3 mana, istantaneo: tanti danni quante le carte già prese in quel giro di draft | 4 | Garbage Fire |
 | 5 danni a {2}{R}, stregoneria | 3 | Direct Hit |
 | 4 danni in stregoneria, o 5 con {R}{R} o a 4 mana | 1 | Bathe in Dragonfire, Engulfing Eruption, Concentrated Fire |
 | danni pari alle tue terre, stregoneria, metà di una carta doppia | 3 | Struggle // Survive, Road // Ruin |

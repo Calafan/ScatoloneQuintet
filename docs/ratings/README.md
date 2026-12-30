@@ -128,6 +128,7 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - "Riutilizzabile è un vantaggio": "qui le carte le puoi riprendere".
 - "La versatilità conta molto".
 - Far entrare tappate anche le terre avversarie è la parte forte: Kismet 4, Uphill Battle, solo creature, 1.
+  Su una creatura piccola e con due mana dello stesso colore scende: Loxodon Gatekeeper 2.
 - "Il potere forte conta", "il potenziale forte conta".
 - "Il controllo sulla carta scelta e nessun limite di costo valgono più dell'automatismo".
 - Niente sinergie di sacrificio nello scatolone: i motori di sacrificio si valutano da soli (Yawgmoth, Thran
