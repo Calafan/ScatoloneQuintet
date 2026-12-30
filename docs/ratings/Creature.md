@@ -934,6 +934,9 @@ bicolore, da valutare però caso per caso".
 | 3 mana, tre colori, con ombra, pesca a ogni colpo | 1 | Lyna, Veil of Vengeance |
 | 3 mana, si tappa per dare mana, vite e una carta, ma la carta va a tutti | 2 | Selvala, Explorer Returned |
 | 3 mana, un corpo piccolo con legame vitale, o che vuole un incantesimo o un artefatto | 1 | Windwright Mage, Blood-Cursed Knight |
+| 2 mana, 3/3 senza difetti, anche senza poteri; se deve attaccare o bloccare a ogni turno un punto meno | 3 / 2 | Watchwolf 3, Fleecemane Lion 3, Relentless Raptor 2 |
+| 2 mana, 1/1 con rapidità che cresce per sempre ogni volta che colpisce; 3 se morendo fa anche danni | 2 / 3 | Skullbriar, the Walking Grave 2, Dreadhorde Butcher 3 |
+| 3 mana, 1/1 che entrando crea un Golem 3/3: un punto sotto Blade Splicer, che è di un colore solo | 2 | Malcator, Purity Overseer |
 
 ### 4 e 5 mana
 
