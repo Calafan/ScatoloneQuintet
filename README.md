@@ -137,6 +137,7 @@ General rules:
 | **DeathAffinity** | Pays you when other permanents die or are sacrificed, whoever they belong to (Blood Artist, Mayhem Devil), or for what died this turn (morbid). Making somebody sacrifice is Sacrifice. Not what only leaves the battlefield, the sacrifice of one type (a Clue, a Treasure), a tribe's death, the card's own, or one it killed or enchants. |
 | **ExtraTurn** | One more turn (Time Walk) or one more combat phase (Relentless Assault), also if you lose the game later. Not a turn given to an opponent, an extra upkeep or end step, or a creature that only untaps. |
 | **Clone** | A copy of another permanent or card on the battlefield: it enters or becomes a copy, also for a turn (Clone, Mirrorweave), or a token copies another card (Rite of Replication; Tokens too). Not a token copy of the card itself or of a token (Esika's Chariot, populate): Tokens alone. Not a copy of a spell (Twincast). |
+| **Draft** | Works during the draft or on what happened in it: an extra pick (Cogwork Librarian), something noted or chosen as you drafted it (Garbage Fire), a card you drafted and left out of the deck (Arcane Savant). Every Conspiracy too (Backup Plan). Its other tags stay. |
 
 These are the tagger's tooltips, word for word. The full rulings — each
 boundary with the date it was decided — are in
