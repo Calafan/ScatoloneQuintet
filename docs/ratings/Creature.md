@@ -179,6 +179,12 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 6/6 con tocco letale, e due 2/2 quando entra e a ogni attacco | 5 | Grave Titan |
 | 6 mana, volante con due volanti 1/1, che per altri 5 si moltiplicano | 2 | Skeletal Vampire |
 | 6 mana, 5/5 che si rimpicciolisce per fare un 2/2 a ogni magia di chiunque, fino a cinque, senza pagare | 3 | Noosegraf Mob |
+| 5 mana, 5/4 volante che dà una carta a ogni turno | 3 | Bloodgift Demon |
+| 5 mana, pesca solo con Vampiri, Alleati o creature da sacrificare, o indebolendo le tue creature | 1 | Champion of Dusk, Malakir Soothsayer, Krav, the Unredeemed, Blighted Blackthorn |
+| 6 mana, 6/6 volante con travolgere che entrando dà almeno una carta; oppure tre corpi 3/3 e una carta a turno | 4 | Demonlord Belzenlok, Doctor Doom |
+| 8 mana, {B}{B}{B}{B}, 7/7 volante con legame vitale che cambia 7 vite con sette carte | 3 | Griselbrand |
+| 6 mana, corpo grande che dà una carta solo quando muoiono altre creature o permanenti | 2 | Harvester of Souls, Kothophed, Soul Hoarder |
+| 6 mana, volante, ma quando colpisce perdi il resto del campo e la mano; o 8 mana, una carta nel turno di ognuno | 1 | Hellcarver Demon, Baleful Force |
 
 ## Bianco
 
@@ -328,6 +334,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, volante 5/5 che non fa niente quando entra | 1 | Requiem Angel |
 | 5 mana, volante che ha legame vitale, sempre o attaccando da solo, e un altro potere | 4 | Boon-Bringer Valkyrie, Battlegrace Angel |
 | 7 mana, 6/6 volante lampo con cui non puoi perdere finché resta in campo | 1 | Herald of Eternal Dawn |
+| 6 mana, 2/5 che ti dà il monarca e prende lui i danni al posto tuo | 3 | Protector of the Crown |
 
 ## Blu
 
@@ -434,6 +441,19 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, volante che per un mana trasforma una terra in un volante 1/1 | 3 | Meloku the Clouded Mirror |
 | 5 mana, volante che fa pedine a ogni magia, o si copia a ogni attacco | 2 | Docent of Perfection // Final Iteration, Giant Space Amoeba |
 | 6 mana, volante 4/4 che fa pedine solo quando colpisce | 1 | Sharding Sphinx |
+| 5 mana, volante 2/2 che entrando pesca due carte; oppure solo le due carte per 3 mana | 4 | Mulldrifter |
+| 5 mana, 4/4 che ti dà il monarca, e finché lo resti le tue creature non si possono bloccare | 4 | Keeper of Keys |
+| 5 mana, volante che entrando cambia tre carte (a 7 mana le tiene), o che pagando ne lancia tre gratis | 3 | Sphinx of Lost Truths, Djinn of Wishes |
+| 5 mana, grande quanto la tua mano, anche se pesca | 1 | Aeon Chronicler, Sturmgeist, Body of Knowledge |
+| 5 mana, pesca solo se colpisce, se viene bloccato o se subisce danni | 1 | Illusory Ambusher, Drelnoch, Broodbirth Viper, Lone Revenant |
+| 5 mana, pesca solo con un mazzo apposta, o resta un corpo scarso da proteggere | 1 | Azami, Lady of Scrolls, Sea Gate Loremaster, River Kelpie |
+| 5 mana, {U}{U}{U}, terre e magie dalla cima del mazzo, ma con "un body e un vincolo peggiori" di Benjamin Sisko (verde, 2) | 1 | Magus of the Future |
+| 6 mana, 4/6 volante che dà due carte per ogni carta pescata dagli avversari | 5 | Consecrated Sphinx |
+| 7 mana, volante grosso che entrando dà due o più carte; o un 7/7 che sfugge alle rimozioni e pesca sulle magie avversarie | 3 | Inspired Sphinx, Sphinx of Uthuun, Nezahal, Primal Tide |
+| 6 mana, volante che pesca pagando ogni volta, o che entrando dà un mucchio fra quattro carte | 2 | Sphinx of Magosi, Unesh, Criosphinx Sovereign |
+| 6 mana, ti dà il monarca su un 3/5 che non aiuta a restarlo | 1 | Canal Courier |
+| 6 o 7 mana, un corpo normale che pesca poco, consumandosi o solo attaccando | 1 | Shinestriker, Novijen Sages, Deepfathom Skulker, Windreader Sphinx |
+| 10 mana, anche se pesca moltissimo | 1 | Jin-Gitaxias, Core Augur, Myojin of Seeing Winds |
 
 ## Rosso
 
@@ -595,6 +615,12 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, una pedina che cresce solo quando attacchi, o che arriva solo se ti attaccano | 1 | Misty Mountains Raider, Kazuul, Tyrant of the Cliffs |
 | 6 mana, {R}{R}{R}, 6/6 con rapidità | 3 | Hostility |
 | 7 o 8 mana, corpo grande senza effetto quando entra | 2 | Ignition Team, Utvara Hellkite |
+| 5 mana, 5/5 volante che dà carte solo con altri danni | 3 | Thor, Guardian of Midgard |
+| 5 mana, ti dà il monarca, ma di solito può solo bloccare | 2 | Crown-Hunter Hireling |
+| 5 mana, a ogni turno una magia gratis, ma solo se è in cima al mazzo | 1 | Galvanoth |
+| 6 mana, a ogni attacco lancia gratis dalla cima del mazzo di tutti | 4 | Etali, Primal Storm |
+| 7 mana, 5/5 volante che ti dà il monarca, e un altro 5/5 volante a ogni turno finché lo resti | 4 | Skyline Despot |
+| 7 mana, volante che dà carte solo se colpisce, o se hai già fatto danni nel turno | 1 | Dream Pillager, Knollspine Dragon |
 
 ## Verde
 
@@ -753,6 +779,13 @@ valgono per tutte le carte sono nel [README](README.md).
 | 7 o 8 mana, corpo grande che rende solo se colpisce | 2 | Giant Adephage, Liege of the Tangle |
 | 6 mana, 6/6 che fa un 3/3 solo pagando altri 5 mana | 1 | Soul of Zendikar |
 | 7 mana, 6/5 che porta con sé un'altra carta gratis | 2 | Annoyed Altisaur |
+| 5 mana, 4/4 che ti dà il monarca e blocca due creature | 3 | Entourage of Trest |
+| 5 mana, pesca solo con altre creature grandi, da sacrificare o che colpiscono | 1 | Garruk's Packleader, Skullmulcher, Venus, Torn Between Worlds |
+| 6 mana, terre e creature si giocano anche dalla cima del mazzo | 2 | Benjamin Sisko, Besieged |
+| 6 mana, 5/5 con travolgere che ti dà il monarca, e molto mana finché lo resti | 3 | Regal Behemoth |
+| 6 mana, 6/6 che dà una carta per ogni altra creatura vera che entra, o per ogni tua creatura robusta che muore | 3 | Soul of the Harvest, Ulvenwald Observer |
+| 7 mana, 7/7 con travolgere, le creature si lanciano anche dalla cima del mazzo | 2 | Garruk's Horde |
+| 6 o 7 mana, un corpo normale che pesca con le altre creature, solo lanciandole o avendole già in campo | 1 | Primordial Sage, Regal Force |
 
 ## Oro
 
@@ -903,6 +936,11 @@ bicolore, da valutare però caso per caso".
 | 4 mana, tre colori: 3/3 con rapidità e tocco letale, entrando ti fa monarca | 3 | Queen Marchesa |
 | 4 mana, due colori: la prima magia di ogni turno dà una carta, a volte già lanciata | 3 | Rashmi, Eternities Crafter |
 | 4 mana, tre o quattro colori, pesca solo con un mazzo costruito intorno o dopo aver colpito | 1 | Arcades, the Strategist, Kestia, the Cultivator, Varina, Lich Queen, Yidris, Maelstrom Wielder, Glint-Eye Nephilim |
+| 5 mana, 5/4 volante che stappato non si può bersagliare, e a ogni colpo sceglie una carta tra tre | 4 | Dragonlord Ojutai |
+| 5 mana, volante che entrando pesca due carte, o con rapidità, o che a ogni attacco dà una carta | 3 | Cloudblazer, Kraum, Ludevic's Opus, Yennett, Cryptic Sovereign |
+| 5 mana, 6/6 con tocco letale che a ogni turno cambia una terra con una carta | 3 | The Gitrog Monster |
+| 5 mana, una carta e una vita a ogni terra | 2 | Tatyova, Benthic Druid |
+| 5 mana, una carta in più solo se è una creatura, o su un corpo grande quanto la mano | 1 | Sapling of Colfenor, Sages of the Anima, Overbeing of Myth |
 
 ### 6 mana e più
 
@@ -942,6 +980,13 @@ bicolore, da valutare però caso per caso".
 | 6 mana, {R}{R}{G}{G}, una pedina 1/1 per ogni magia avversaria | 2 | Dragonlair Spider |
 | 8 mana in tre colori, un 8/8 a ogni turno | 2 | Godsire |
 | 7 mana, 4/4 che le creature non possono bloccare | 2 | Teysa, Envoy of Ghosts |
+| 8 mana in tre colori, 7/5 con rapidità che porta con sé due magie gratis | 4 | Maelstrom Wanderer |
+| 6 mana, {W}{W}{U}{U}, 6/6 volante che ferma le magie avversarie per un turno e attaccando pesca pagando | 3 | Azor, the Lawbringer |
+| la stessa, 6/4, ma pesca solo se ti attaccano | 1 | Isperia, Supreme Judge |
+| 7 mana, volante con doppio attacco e legame vitale, che a ogni colpo pesca | 3 | Drogskol Reaver |
+| 6 mana, corpo grande che colpendo lancia gratis una magia a scelta dal cimitero dell'avversario | 3 | Wrexial, the Risen Deep |
+| 6 mana, più piccolo, con ombra (quindi non blocca), e rianima solo una creatura appena macinata: meno controllo di Wrexial | 1 | The Weaver King |
+| 6 mana o più, pesca o lancia gratis solo con altre creature in campo, un mazzo apposta, o dal turno dopo | 1 | Prime Speaker Zegana, Tishana, Voice of Thunder, Narset, Enlightened Master, Damia, Sage of Stone, Gishath, Sun's Avatar |
 
 ## Incolore
 
@@ -990,3 +1035,6 @@ bicolore, da valutare però caso per caso".
 | 8 mana, fa crescere solo le creature con i segnalini modulari | 1 | Arcbound Overseer |
 | 6 mana, volante che lascia le pedine solo tornando in mano al turno dopo | 1 | Thopter Assembly |
 | 7 mana, volante con cui non puoi perdere finché resta in campo | 1 | Platinum Angel |
+| 5 mana, 5/5 che, pagando un mana di ogni colore, dà tre carte e cresce | 2 | Etched Monstrosity |
+| 10 mana, quattro carte già al lancio, su un 12/12 che distrugge il campo avversario | 3 | Kozilek, Butcher of Truth |
+| 7 mana, 4/4 volante che pesca solo se un avversario ha più carte di te | 1 | Sandstone Oracle |
