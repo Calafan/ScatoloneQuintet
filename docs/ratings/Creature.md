@@ -21,6 +21,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | creatura che si ripaga a 3 mana con 2 di forza: "un 2/2 è molto meglio di un 1/1" | 3 | Roving Harper, Woodland Acolyte // Mend the Wilds, Cloudkin Seer |
 | creatura che si ripaga a 4 mana: "deve anche essere minacciosa" | 1 | Micromancer, Organ Hoarder, Master of Winds |
 | corpo a 6 mana con ciclo terre: a {1} "è valido per tutti"; a {2} "la valutazione è in base al corpo", e cercare una terra base tiene il 2 | 4 / 1 / 2 | Oliphaunt 4, Bedhead Beastie 1, Topiary Panther 2, Savage Land Dinosaur 2, Horta 2 |
+| 1 mana, 1/1 che morendo lascia una pedina 1/1, in ogni colore; se la pedina non può bloccare 1 | 3 / 1 | Garrison Cat 3, Infestation Sage 3, Doomed Traveler 3, Hunted Witness 3, Blisterpod 3, Tukatongue Thallid 3, Nezumi Linkbreaker 3, Crawling Chorus 1, Harried Spearguard 1 |
+| 1 mana, 2/2 senza difetti, o che si perde se lo prendono di mira | 3 | Isamaru, Hound of Konda, Phantasmal Bear |
+| 1 mana, 2/2 che ti toglie vite a ogni turno, o che non può bloccare | 1 | Vampire Lacerator, Carnophage, Forsaken Miner |
+| 1 mana, cresce per sempre pagando, a più riprese, e finisce grande | 4 | Student of Warfare, Figure of Destiny, Figure of Fable |
 
 ## Nero
 
@@ -52,6 +56,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, ogni tua magia può togliere una vita a ogni avversario pagando un mana | 3 | Thrull Parasite |
 | 1 mana, toglie una vita quando attacca, sacrificandola o pagando | 1 | Pulse Tracker, Vicious Conquistador, Mardu Shadowspear, Vampire Neonate, Bile Urchin |
 | 1 mana, tocco letale; più avanti girarla toglie 2 vite | 1 | Ruthless Ripper |
+| 1 mana, 2/2 che entra tappato | 3 | Diregraf Ghoul |
+| 1 mana, 2/1 che torna dal cimitero per 2 mana 3; se non può bloccare, o costa 3 mana e vuole la mano quasi vuota, 2 | 3 / 2 | Cult Conscript 3, Gutterbones 3, Bloodsoaked Champion 2, Dread Wanderer 2 |
 | 2 mana, riprende una creatura, ma pagando ancora 3 e sacrificandosi, o col cimitero pieno | 1 | Corpse Hauler, Pit Keeper |
 | 1 mana, 1/1 che sacrifica una creatura per fare scry 1, gratis | 3 | Viscera Seer |
 | 1 o 2 mana, un corpo piccolo che cresce o si protegge solo sacrificando altre creature | 1 | Indulgent Aristocrat, Bloodthrone Vampire, Syndicate Trafficker |
@@ -509,6 +515,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, solo gli avversari, 2 danni a turno per {1} | 3 | Blisterspit Gremlin |
 | 1 mana, 4/3, a meno che un avversario scelga di prendere 4 danni | 3 | Vexing Devil |
 | 1 mana, 2/2 che più avanti attacca subito e torna in mano | 3 | Zurgo Bellstriker |
+| 1 mana, 2/2 con rapidità, ma attaccando può dare una terra all'avversario: "la terra regalata pesa tantissimo" | 2 | Goblin Guide |
+| 1 mana, 1/2 che cresce con le magie: con rapidità 3, senza 1 | 3 / 1 | Monastery Swiftspear 3, Soul-Scar Mage 1 |
 | costo X, travolgente con rapidità, per un attacco solo | 3 | Lightning Serpent |
 | 1 mana, un danno a turno a un giocatore, o un 1/1 che cresce pagando | 1 | Goblin Fireslinger, Glitterfang, Lightning Berserker |
 | 1 mana, "ogni giocatore" colpisce anche la tua squadra | 1 | Spear Spewer |
@@ -678,6 +686,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, offspring che tiene il 4 | 4 | Pawpatch Recruit |
 | 1 mana, bestow: "vale doppio" | 4 | Nyxborn Hydra |
 | 1 mana, "un 2/2 a 1 mana non è poco" | 3 | Mistbreath Elder |
+| 1 mana, 1/1 che cresce quando entra una creatura più grande: se cresce anche con quelle che muoiono 3, altrimenti 2 | 3 / 2 | Pelt Collector 3, Experiment One 2 |
+| costo X, rapidità e un altro potere | 4 | Goldvein Hydra, Mistcutter Hydra |
 | 1 mana, deathtouch e raggiungere: con vigilanza 3, senza 2 | 3 / 2 | Dragon Sniper 3, Radioactive Spider 2 |
 | 2 mana, "cosa c'è di meglio verde a costo 2 per spinta?" | 5 | Bejeweled Warg |
 | 2 mana, corpo interessante con una terra dal cimitero quando colpisce | 4 | Deeproot Wayfinder |
