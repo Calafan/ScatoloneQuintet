@@ -16,7 +16,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | volante a 2 mana con un effetto che vale una carta o un motore | 4 | Deep-Cavern Bat, Faerie Mastermind, Spectral Adversary |
-| due corpi all'ingresso a 4 mana, 7-8 di statistiche in tutto, in ogni colore | 2 | Clarion Cathars, Elderleaf Mentor, Saurian Symbiote, Outlaw Stitcher |
+| due corpi all'ingresso a 4 mana, 7-8 di statistiche in tutto, in ogni colore | 2 | Clarion Cathars, Elderleaf Mentor, Saurian Symbiote, Outlaw Stitcher, Ambassador Oak, Peema Outrider |
 | tre corpi all'ingresso a 6 o 7 mana | 2 | Guarded Heir, Darksteel Splicer, Howling Giant |
 | creatura che si ripaga a 3 mana con 2 di forza: "un 2/2 è molto meglio di un 1/1" | 3 | Roving Harper, Woodland Acolyte // Mend the Wilds, Cloudkin Seer |
 | creatura che si ripaga a 4 mana: "deve anche essere minacciosa" | 1 | Micromancer, Organ Hoarder, Master of Winds |
@@ -754,6 +754,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/5 con il potere o monovincolato | 3 | Colossadactyl, Erhnam Djinn |
 | 4 mana, 5/5 senza svantaggi | 3 | Lasyd Prowler |
 | 4 mana, 4/4 travolgere {G}{G} con Cibo | 1 | Fierce Witchstalker |
+| 4 mana, 4/4 travolgere e cautela con due colori, 5/5 con tre: "spesso si può fare a 3 colori" | 3 | Woodland Wanderer |
 | 4 mana, bicolore che spesso non prende la terra | 2 | Hiveheart Shaman |
 | cheat alla Elvish Piper: una creatura dalla mano in campo senza pagarla | 3 | Oviya, Automech Artisan, Elvish Piper, Howlpack Piper // Wildsong Howler |
 | 3 mana, colpisce i volanti a ripetizione | 2 | Trophy Hunter, Daybreak Ranger // Nightfall Predator |
