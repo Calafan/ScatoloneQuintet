@@ -105,7 +105,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 1 vita a ogni avversario solo se attaccano Vampiri | 1 | Sanctum Seeker |
 | 3 mana, morendo lascia una pedina grande quanto lui | 3 | Flesh Carver, Rhovanion Rampager |
 | 3 mana, 2/2 con rapidità che cresce a ogni creatura avversaria che muore | 3 | Yahenni, Undying Partisan |
-| 4 mana, cresce quando muoiono altre creature, senza altro o volando | 1 | Gavony Unhallowed, Venomcrawler, Scavenger Drake |
+| 4 mana, cresce quando muoiono altre creature, da sola, volante o con legame vitale | 1 | Gavony Unhallowed, Venomcrawler, Scavenger Drake |
 | costa 3 in meno se una creatura è morta nel turno, volante con tocco letale | 1 | Bone Picker, Dreaded Bat-Cloud |
 | 3 mana, 4/3 volante, ma a ogni turno sacrifichi un'altra creatura | 2 | Demonic Taskmaster |
 | 3 o 4 mana, cresce solo sacrificando altre creature | 1 | Blood Bairn, Bloodflow Connoisseur, Ravenous Harpy, Voracious Null, Undercity Necrolisk |

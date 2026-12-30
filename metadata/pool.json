@@ -854,6 +854,14 @@
       "effects": [],
       "reviewedAt": "2026-11-15T21:09:30.1164366+00:00"
     },
+    "278e51fe-3cd9-4c82-bd81-2164771f8611": {
+      "name": "Alms Collector",
+      "rating": 3,
+      "scryfallId": "9fe88f96-fd3a-44e5-aa05-3bc63581e33d",
+      "effects": [
+        "Tax"
+      ]
+    },
     "97489ef7-98c3-4700-bbe6-185215d41b25": {
       "name": "Aloe Alchemist",
       "rating": 3,
@@ -1172,6 +1180,14 @@
         "RemovePermanent"
       ],
       "reviewedAt": "2026-12-25T20:02:22.3218786+00:00"
+    },
+    "48d14b5c-711a-4f8a-9de5-55415cb7a79a": {
+      "name": "Angel of Finality",
+      "rating": 3,
+      "scryfallId": "bd3c34c9-2072-4ebb-93ef-34173015bfb8",
+      "effects": [
+        "GraveyardHate"
+      ]
     },
     "fcfcac6b-6d26-4ffe-ae9e-b0ee7fa49787": {
       "name": "Angel of Grace",
@@ -2711,6 +2727,14 @@
         "Tax"
       ],
       "reviewedAt": "2026-10-26T21:10:48.1033501+00:00"
+    },
+    "d9517c5d-66d0-4178-96fb-a8c04f311ad8": {
+      "name": "Aven Mindcensor",
+      "rating": 3,
+      "scryfallId": "5b8ede8a-5317-4662-b964-a9bd202a4aab",
+      "effects": [
+        "Tax"
+      ]
     },
     "65a64759-3a93-4542-84fc-3af5ccb741f4": {
       "name": "Avenge",
@@ -4810,6 +4834,14 @@
         "Buff"
       ],
       "reviewedAt": "2026-12-10T10:23:37.1191502+00:00"
+    },
+    "a3d048c8-e8df-4b50-a422-fc94a69f44bb": {
+      "name": "Boneyard Parley",
+      "rating": 3,
+      "scryfallId": "35989b1e-9bad-4f8d-a559-bf14d1342aa3",
+      "effects": [
+        "GraveyardHate"
+      ]
     },
     "fcb811a8-c6e6-4bc4-b64b-8963a7183669": {
       "name": "Bonny Pall, Clearcutter",
@@ -8576,6 +8608,14 @@
       ],
       "reviewedAt": "2026-10-08T10:11:46.110418+00:00"
     },
+    "8a76a9b9-3127-45fe-b20f-a8f643276281": {
+      "name": "Containment Priest",
+      "rating": 3,
+      "scryfallId": "c2c794b9-09da-49be-b258-b0e21f1663e3",
+      "effects": [
+        "Tax"
+      ]
+    },
     "ba922414-878f-4261-9bce-500c5c9e9506": {
       "name": "Contaminant Grafter",
       "rating": 3,
@@ -10401,7 +10441,7 @@
     },
     "6130f22d-7901-4f9f-b777-27bb0dacc063": {
       "name": "Debt to the Deathless",
-      "rating": 3,
+      "rating": 4,
       "scryfallId": "610e5a91-857b-4121-8b75-dbbea27aa0aa",
       "effects": [
         "LifeGain"
@@ -11338,6 +11378,14 @@
         "Bounce"
       ],
       "reviewedAt": "2026-09-23T12:41:12.0973762+00:00"
+    },
+    "7a3e50a5-c163-4c41-b62d-d52c233c55b7": {
+      "name": "Dire Fleet Daredevil",
+      "rating": 4,
+      "scryfallId": "13e3c0c5-7451-4da9-acc0-d6e4e1f2655e",
+      "effects": [
+        "GraveyardHate"
+      ]
     },
     "0c8cb2ec-5b58-497c-a6e7-2d25512d5a44": {
       "name": "Dire Tactics",
@@ -14614,7 +14662,7 @@
     },
     "8164b1e8-3350-465e-8a17-75f57d326344": {
       "name": "Exsanguinate",
-      "rating": 4,
+      "rating": 5,
       "scryfallId": "0878b541-a730-49db-b062-5a01656e269d",
       "effects": [
         "Burn",
@@ -16890,6 +16938,14 @@
       ],
       "reviewedAt": "2026-09-10T15:01:40.4642917+00:00"
     },
+    "32452ccf-88c7-41d6-93e5-15d31f29726d": {
+      "name": "Frozen Aether",
+      "rating": 4,
+      "scryfallId": "e727bb9e-3510-4c8e-ac49-6d7217667a18",
+      "effects": [
+        "Tax"
+      ]
+    },
     "3a747893-a514-4689-8486-ecccf654fecb": {
       "name": "Fry",
       "rating": 4,
@@ -17075,6 +17131,14 @@
         "Ramp"
       ],
       "reviewedAt": "2026-12-09T20:16:20.7830905+00:00"
+    },
+    "98dd6d43-cc56-4656-9e0c-240d0679b404": {
+      "name": "Gaddock Teeg",
+      "rating": 3,
+      "scryfallId": "32c16e1b-f4ce-409f-928a-42c666adac9d",
+      "effects": [
+        "Tax"
+      ]
     },
     "110d5d45-7174-4d1b-9e9c-e1ccd950ee3b": {
       "name": "Gahiji, Honored One",
@@ -18823,6 +18887,14 @@
         "DeathAffinity"
       ],
       "reviewedAt": "2026-11-27T11:58:57.5727948+00:00"
+    },
+    "c749f23c-40c0-4159-b84c-a70cbb062c14": {
+      "name": "Grand Abolisher",
+      "rating": 3,
+      "scryfallId": "67e35a40-37dd-436c-b4ac-b17b04508c1f",
+      "effects": [
+        "Tax"
+      ]
     },
     "1f8d4d5f-e82f-45f3-823e-1bb6b536eb18": {
       "name": "Grand Arbiter Augustin IV",
@@ -21149,6 +21221,14 @@
       ],
       "reviewedAt": "2026-11-11T19:59:09.6757584+00:00"
     },
+    "a0d615b3-7ee3-43d7-ad37-5f7f1544a8db": {
+      "name": "Hushwing Gryff",
+      "rating": 3,
+      "scryfallId": "7b44eb0d-5a3a-4624-aee4-11d6978fb4b0",
+      "effects": [
+        "Tax"
+      ]
+    },
     "cce328b9-6100-417e-9ddf-808bbe3e3bc5": {
       "name": "Hushwood Verge",
       "rating": 5,
@@ -21532,6 +21612,14 @@
       "scryfallId": "706fce74-fed9-4bf7-949d-7df6bef29238",
       "effects": [
         "Tokens"
+      ]
+    },
+    "4bba3663-7f3c-4589-88aa-cf0bfe36b171": {
+      "name": "Imposing Sovereign",
+      "rating": 3,
+      "scryfallId": "0f672328-3361-498e-a9f4-2d8e69a8b072",
+      "effects": [
+        "Tax"
       ]
     },
     "c8da73ed-2834-4094-8723-a4ad75660290": {
@@ -23735,6 +23823,14 @@
         "LifeGain"
       ]
     },
+    "b9243163-b726-432e-830f-86132aa7f34a": {
+      "name": "Kinjalli's Sunwing",
+      "rating": 3,
+      "scryfallId": "2b9e0b0f-651a-44e6-8fb0-e46bfda0ada9",
+      "effects": [
+        "Tax"
+      ]
+    },
     "fdf0fba8-f335-419c-b96b-e99037727c43": {
       "name": "Kinscaer Sentry",
       "rating": 4,
@@ -25255,6 +25351,14 @@
       "scryfallId": "891a92d7-9ccf-4de1-8286-aa5254f27ba9",
       "effects": [
         "Tokens"
+      ]
+    },
+    "88dadc31-dfac-41b3-bf2a-65fa89e3c16d": {
+      "name": "Linvala, Keeper of Silence",
+      "rating": 3,
+      "scryfallId": "82b80a09-7e75-4091-a60e-04aff79339a3",
+      "effects": [
+        "Tax"
       ]
     },
     "afd8ff3e-1d57-4fc5-91dc-1a8400c98787": {
@@ -29194,6 +29298,14 @@
       "scryfallId": "e3754b8c-16d2-41e3-b41b-4b2e70833e82",
       "effects": [
         "CardAdvantage"
+      ]
+    },
+    "b713e49f-1b13-42d1-91f2-cc7a579e7614": {
+      "name": "Nihil Spellbomb",
+      "rating": 3,
+      "scryfallId": "603d217b-6375-46fc-992a-8dbd779da1e5",
+      "effects": [
+        "GraveyardHate"
       ]
     },
     "ff6b52b7-ae3c-465b-b10e-901160e5230e": {
@@ -34754,6 +34866,14 @@
         "Tutor"
       ]
     },
+    "6a9c3401-570c-41cb-a605-75dfa57d6ab7": {
+      "name": "Relic of Progenitus",
+      "rating": 3,
+      "scryfallId": "90c41192-64ef-43aa-9af0-75f0d3f56688",
+      "effects": [
+        "GraveyardHate"
+      ]
+    },
     "b3a81bb1-cbd5-41a0-8dd4-faea06593f84": {
       "name": "Relic of Sauron",
       "rating": 3,
@@ -34789,6 +34909,14 @@
         "Counter"
       ],
       "reviewedAt": "2026-12-24T11:01:38.7119379+00:00"
+    },
+    "c40bc9f6-2b72-4ae1-b912-50075af59628": {
+      "name": "Remorseful Cleric",
+      "rating": 3,
+      "scryfallId": "9620716d-9be8-4ebd-80d2-679373f4f897",
+      "effects": [
+        "GraveyardHate"
+      ]
     },
     "42e07167-b490-46ad-9b5c-b483a4bb64e3": {
       "name": "Remorseless Punishment",
@@ -41902,6 +42030,14 @@
       ],
       "reviewedAt": "2026-10-20T19:09:50.4421783+00:00"
     },
+    "edf46ef0-159d-4f0b-ae14-14e0c8446382": {
+      "name": "Suffer the Past",
+      "rating": 4,
+      "scryfallId": "b7e959ec-7ba2-429d-a5b9-b5e4d97dfd4e",
+      "effects": [
+        "GraveyardHate"
+      ]
+    },
     "2a9d9433-7b0f-45a3-88aa-9fd7e410c224": {
       "name": "Suffocating Blast",
       "rating": 3,
@@ -43616,6 +43752,14 @@
         "CardAdvantage"
       ]
     },
+    "2b6cbd55-5adc-4a34-ac45-8531705a7ee1": {
+      "name": "Teferi, Mage of Zhalfir",
+      "rating": 3,
+      "scryfallId": "3c0145f6-4e27-49e7-9ef6-bac6fa3de26d",
+      "effects": [
+        "Tax"
+      ]
+    },
     "e802fb53-7cf5-46bc-8a0b-f99cf5c20f74": {
       "name": "Teferi, Master of Time",
       "rating": 4,
@@ -44105,6 +44249,22 @@
         "Tutor"
       ],
       "reviewedAt": "2026-12-27T16:39:26.6592039+00:00"
+    },
+    "9b7f1d05-707c-4ed3-9f0e-8ced1232c2ee": {
+      "name": "Thalia, Guardian of Thraben",
+      "rating": 3,
+      "scryfallId": "824423ff-6441-4be6-b754-810adf9ca6a2",
+      "effects": [
+        "Tax"
+      ]
+    },
+    "13be47e4-9da2-4f9e-baf0-db96f7777ccb": {
+      "name": "Thalia, Heretic Cathar",
+      "rating": 4,
+      "scryfallId": "ab0cee38-5e24-49d0-870c-22843ed4e101",
+      "effects": [
+        "Tax"
+      ]
     },
     "55ef129e-698e-424f-be3c-3fbba6c2cc3e": {
       "name": "Thalia, the Survivor",
@@ -47967,6 +48127,14 @@
       ],
       "reviewedAt": "2026-10-16T09:57:16.7408572+00:00"
     },
+    "5b2ffb53-86b7-4665-a5c7-b85b035b6c81": {
+      "name": "Urabrask the Hidden",
+      "rating": 4,
+      "scryfallId": "b06fcab2-891e-4fa3-8583-068ba56c2e27",
+      "effects": [
+        "Tax"
+      ]
+    },
     "7c4b2203-a937-4d91-8e39-2283fe686b45": {
       "name": "Urabrask's Forge",
       "rating": 4,
@@ -49518,6 +49686,14 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-29T14:52:50.5819498+00:00"
+    },
+    "c7c241f2-d3cc-4032-a9da-149de73c2539": {
+      "name": "Vryn Wingmare",
+      "rating": 3,
+      "scryfallId": "a34291dc-103f-493d-b217-bd1b0e946d8d",
+      "effects": [
+        "Tax"
+      ]
     },
     "6f858405-dfe4-4ca2-b2e3-80ce8cda5522": {
       "name": "Vulshok Sorcerer",

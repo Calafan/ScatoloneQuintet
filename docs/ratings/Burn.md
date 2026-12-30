@@ -47,6 +47,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | {X}{R}{R}, stregoneria che torna in mano pagando {3}: "paghi 6 mana per 1 danno" | 1 | Fanning the Flames |
 | {X} oro, stregoneria, e riprendi la vita che togli | 3 | Death Grasp |
 | la stessa, ma la X si paga solo con mana nero: "non è a livello" | 1 | Consume Spirit, Drain Life |
+| {X}{B}, togli e riprendi una vita per ogni carta che esili dal cimitero di un giocatore: "è instant" | 4 | Suffer the Past |
 
 ### 3 mana
 
@@ -138,8 +139,8 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | carte | voto | esempi |
 |---|---|---|
 | 5 mana, 5 danni a un avversario, anche in stregoneria | 3 | Lava Axe, Burning Fields, Unstable Footing |
-| danni a X a ogni avversario, e riprendi la vita che togli | 4 | Exsanguinate |
-| la stessa con il doppio di X, ma con {W}{W}{B}{B}: oro | 3 | Debt to the Deathless |
+| danni a X a ogni avversario, e riprendi la vita che togli | 5 | Exsanguinate |
+| la stessa con il doppio di X, ma con {W}{W}{B}{B}: oro | 4 | Debt to the Deathless |
 | danni a X a un avversario, che scarta altrettante carte: oro | 4 | Rakdos's Return |
 | 1 mana, 3 danni, stregoneria; in nero, con un flashback da 6 mana, vale 1 | 3 / 1 | Lava Spike 3, Bump in the Night 1 |
 | 3 mana, 4 danni in istantaneo, con un bonus vero: torna in mano, oppure peschi tre carte e la rigiochi | 3 | Pulse of the Forge, Risk Factor |
