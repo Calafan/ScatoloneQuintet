@@ -1780,6 +1780,14 @@
       ],
       "reviewedAt": "2026-12-09T21:48:29.0852695+00:00"
     },
+    "6b8c69ac-1856-4070-9489-798a6b224268": {
+      "name": "Arcane Savant",
+      "rating": 5,
+      "scryfallId": "0e7466e5-9443-4b38-a7e9-e0d615a35667",
+      "effects": [
+        "Draft"
+      ]
+    },
     "ef833546-f755-4ac5-867a-3926984e68a0": {
       "name": "Archaeomancer's Map",
       "rating": 3,
@@ -1862,6 +1870,12 @@
         "Tutor"
       ],
       "reviewedAt": "2026-10-26T21:24:46.9819391+00:00"
+    },
+    "af247e2f-b271-4f5b-ab98-4579d2c17c21": {
+      "name": "Archfiend of Depravity",
+      "rating": 3,
+      "scryfallId": "22e343b5-37d6-44f6-be24-66313f18c246",
+      "effects": []
     },
     "d412b175-2365-4b2c-a8f5-3e4e9d06280d": {
       "name": "Archive Trap",
@@ -6317,6 +6331,12 @@
       "effects": [],
       "reviewedAt": "2026-10-16T12:57:05.8529716+00:00"
     },
+    "4440e41c-042f-4e13-925a-c1e40b77e010": {
+      "name": "Canker Abomination",
+      "rating": 3,
+      "scryfallId": "00fac2e0-b65e-4b84-9d7e-2a9b2ddfe970",
+      "effects": []
+    },
     "d5b80895-621a-40df-bf48-6c7295658f21": {
       "name": "Cankerbloom",
       "rating": 3,
@@ -8514,6 +8534,12 @@
       ],
       "reviewedAt": "2026-11-28T13:37:45.3506787+00:00"
     },
+    "653de668-beb0-4be7-bb05-30de5f52a3f1": {
+      "name": "Conclave Cavalier",
+      "rating": 3,
+      "scryfallId": "b658a309-d14c-4e20-8c76-e7b3c5156bf2",
+      "effects": []
+    },
     "13c81fc5-dd35-481d-8e32-4d404fb0e4ac": {
       "name": "Conclave Evangelist",
       "rating": 3,
@@ -9859,6 +9885,12 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-12-24T11:31:31.3329654+00:00"
+    },
+    "07c7193e-f591-4aee-a3cc-3a2c52a38f9b": {
+      "name": "Custodi Squire",
+      "rating": 3,
+      "scryfallId": "a9151422-8df1-409c-a686-0cd89247eb43",
+      "effects": []
     },
     "98a5bf1a-1088-4339-9a9b-6ee5e4956cf1": {
       "name": "Cut // Ribbons",
@@ -18213,6 +18245,12 @@
       ],
       "reviewedAt": "2026-11-11T19:19:50.4908566+00:00"
     },
+    "c590c1bd-430c-4515-9343-ba818c02bc5f": {
+      "name": "Giant Solifuge",
+      "rating": 3,
+      "scryfallId": "8a83dbc9-802f-4ebf-93de-b2bf4844cc9e",
+      "effects": []
+    },
     "80433c2c-5196-42e0-b9fa-d7b12783f5fd": {
       "name": "Giant's Boulder",
       "rating": 3,
@@ -18801,6 +18839,12 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-10-10T19:15:47.447837+00:00"
+    },
+    "d22b7d4a-0ac7-4221-80fd-a47edad03b84": {
+      "name": "Glyph Keeper",
+      "rating": 3,
+      "scryfallId": "a2663738-1688-4306-be6d-6a1f94a2319c",
+      "effects": []
     },
     "e66083f0-62a9-4ff7-8bb0-3eafc6d2e95d": {
       "name": "Gnarled Professor",
@@ -23614,6 +23658,12 @@
       ],
       "reviewedAt": "2026-11-13T13:04:32.5541012+00:00"
     },
+    "e100f9fc-b6fb-42ab-b9b3-796bede6804d": {
+      "name": "Kalemne, Disciple of Iroas",
+      "rating": 3,
+      "scryfallId": "c049d734-cb1c-4c38-b276-7e5ac9c81254",
+      "effects": []
+    },
     "e1cfd1cb-44a5-429f-a5c1-e6d29bad1c71": {
       "name": "Kalitas, Traitor of Ghet",
       "rating": 3,
@@ -24825,6 +24875,12 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-11-13T13:04:10.2098741+00:00"
+    },
+    "884260cf-b3f3-43a4-82b6-4f6a0b19cc75": {
+      "name": "Kuldotha Phoenix",
+      "rating": 3,
+      "scryfallId": "6bb79b56-81f1-417f-b5ad-030ad29f904b",
+      "effects": []
     },
     "535916f8-b51a-4414-8ab0-fdccdefd9433": {
       "name": "Kumano Faces Kakkazan // Etching of Kumano",
@@ -33955,6 +34011,23 @@
       "scryfallId": "aaa47568-5668-4a9f-ad1c-9a13010ffc2b",
       "effects": []
     },
+    "35a03b0f-9dac-476a-97e9-67767c1e453e": {
+      "name": "Pyreswipe Hawk",
+      "rating": 3,
+      "scryfallId": "0cf88f89-9490-4477-b632-85c513e8c749",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-09-23T10:34:51.6425706+00:00"
+    },
+    "6ea507d3-2b8d-4f08-824c-0de0ae214da5": {
+      "name": "Pyretic Hunter",
+      "rating": 3,
+      "scryfallId": "0f17be2c-f8c7-41b3-b8fa-30b9e4e826c9",
+      "effects": [
+        "Draft"
+      ]
+    },
     "f810e185-4498-483b-ab37-0c583dae0eaf": {
       "name": "Pyretic Prankster // Glistening Goremonger",
       "rating": 3,
@@ -37063,6 +37136,12 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-09T21:48:28.5804873+00:00"
+    },
+    "82d109ea-3421-46eb-9bbf-f7f28b548ea6": {
+      "name": "Ruhan of the Fomori",
+      "rating": 3,
+      "scryfallId": "7fa40fde-2c11-4dec-b788-01f8d90198df",
+      "effects": []
     },
     "8afc00d4-a1c6-4329-af2c-a7f58a0c33e7": {
       "name": "Ruin Crab",
@@ -41336,6 +41415,12 @@
       ],
       "reviewedAt": "2026-10-09T14:05:37.4436768+00:00"
     },
+    "cba07472-7212-4411-a9f9-38a48870ad69": {
+      "name": "Spellbreaker Behemoth",
+      "rating": 3,
+      "scryfallId": "a197e3f2-e69f-4716-9979-a304a87506c3",
+      "effects": []
+    },
     "7687b2a7-816d-4416-979b-675e35e235fc": {
       "name": "Spelljack",
       "rating": 3,
@@ -42489,6 +42574,12 @@
         "RemovePermanent"
       ],
       "reviewedAt": "2026-09-10T07:21:31.8635756+00:00"
+    },
+    "72bdc7ba-2906-436d-8405-6a8a3335fdae": {
+      "name": "Stormsurge Kraken",
+      "rating": 3,
+      "scryfallId": "ed1c1121-593d-4780-a1d0-5fbd2c09a9f2",
+      "effects": []
     },
     "159098f1-172f-408e-a962-86763a29a8e1": {
       "name": "Storrev, Devkarin Lich",
@@ -46605,6 +46696,12 @@
         "Burn"
       ],
       "reviewedAt": "2026-12-23T13:11:24.3842285+00:00"
+    },
+    "30d961f7-aae2-4e5a-8f83-9dc17c7dee47": {
+      "name": "Thunderblust",
+      "rating": 3,
+      "scryfallId": "d5872624-7994-468c-9e16-4a771a0dbcfa",
+      "effects": []
     },
     "bb04f927-0348-4a14-9e74-381f18083f6a": {
       "name": "Thunderbreak Regent",
@@ -52297,6 +52394,12 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-09-25T09:31:12.9807747+00:00"
+    },
+    "7891ec87-8d1c-42fc-b00a-4c64ee5edbff": {
+      "name": "Wydwen, the Biting Gale",
+      "rating": 3,
+      "scryfallId": "ff6b558b-74a5-497d-8be4-474c375d7ca7",
+      "effects": []
     },
     "8d35cef8-a52d-45fb-8f5f-cccea26826d0": {
       "name": "Wyll's Reversal",
