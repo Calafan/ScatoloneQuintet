@@ -136,6 +136,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 |---|---|---|
 | 5 mana, 5 danni a un avversario, anche in stregoneria | 3 | Lava Axe, Burning Fields, Unstable Footing |
 | danni a X a ogni avversario, e riprendi la vita che togli | 4 | Exsanguinate |
+| la stessa con il doppio di X, ma con {W}{W}{B}{B}: oro | 3 | Debt to the Deathless |
 | danni a X a un avversario, che scarta altrettante carte: oro | 4 | Rakdos's Return |
 | 1 mana, 3 danni, stregoneria; in nero, con un flashback da 6 mana, vale 1 | 3 / 1 | Lava Spike 3, Bump in the Night 1 |
 | 3 mana, 4 danni in istantaneo, con un bonus vero: torna in mano, oppure peschi tre carte e la rigiochi | 3 | Pulse of the Forge, Risk Factor |
@@ -189,6 +190,6 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | aura che toglie vita ogni turno, o quando la creatura muore | 1 | Soul Bleed, Lust for War, Dying Wish |
 | equipaggiamento che costa 3 o più da equipaggiare | 1 | Quietus Spike, Mage Slayer, Surestrike Trident |
 | fa danni anche a te e al socio | 1 | Burning Earth, Spiteful Visions, Havoc Festival, Curse of Wizardry |
-| da 4 mana in su, un danno alla volta o solo quando succede altro | 1 | Curse of Thirst, Polluted Bonds, Sanguine Bond, Blood Reckoning |
+| da 4 mana in su, un danno alla volta o solo quando succede altro | 1 | Curse of Thirst, Polluted Bonds, Blood Reckoning |
 | 6-7 mana: scambia le vite, o danni che non sai prima quanti saranno | 1 | Soul Conduit, Axis of Mortality, Baneful Omen, Price of Knowledge |
 | copia creature per un turno, ma vuole già quelle giuste | 1 | Splinter Twin, Flameshadow Conjuring |

@@ -20,7 +20,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | tre corpi all'ingresso a 6 o 7 mana | 2 | Guarded Heir, Darksteel Splicer, Howling Giant |
 | creatura che si ripaga a 3 mana con 2 di forza: "un 2/2 è molto meglio di un 1/1" | 3 | Roving Harper, Woodland Acolyte // Mend the Wilds, Cloudkin Seer |
 | creatura che si ripaga a 4 mana: "deve anche essere minacciosa" | 1 | Micromancer, Organ Hoarder, Master of Winds |
-| corpo a 6 mana con ciclo terre: a {1} "è valido per tutti"; a {2} "la valutazione è in base al corpo", e cercare una terra base tiene il 2 | 4 / 1 / 2 | Oliphaunt 4, Bedhead Beastie 1, Topiary Panther 2, Savage Land Dinosaur 2 |
+| corpo a 6 mana con ciclo terre: a {1} "è valido per tutti"; a {2} "la valutazione è in base al corpo", e cercare una terra base tiene il 2 | 4 / 1 / 2 | Oliphaunt 4, Bedhead Beastie 1, Topiary Panther 2, Savage Land Dinosaur 2, Horta 2 |
 
 ## Nero
 
@@ -60,6 +60,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, 2/1 o 3/1 che pesca a turno perdendo vita, senza dover attaccare o con poche condizioni | 3 | Dark Confidant, Asylum Visitor, Glint-Sleeve Siphoner |
 | 1 mana, ogni carta scartata diventa un 2/2 per due mana | 3 | Cryptbreaker |
 | 2 mana, pesca solo con una condizione rara, o quando si stappa | 1 | Blood Scrivener, Pain Seer, Mindblade Render |
+| 2 mana, {B}{B}, 2/3 con tocco letale e legame vitale | 3 | Gifted Aetherborn |
+| 1 o 2 mana, legame vitale su un corpo da 1 di forza, anche se vola | 1 | Vampire Cutthroat, Nip Gwyllion, Daggerdrome Imp, Vault Skirge |
+| 1 o 2 mana, dà vite solo quando muoiono creature, o torna solo se hai guadagnato vite | 1 | Deathgreeter, Oathsworn Vampire |
 
 ### 3 e 4 mana
 
@@ -124,6 +127,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, pesca a fine turno se hai attaccato, perdendo vita pari al costo della carta | 2 | Ruin Raider |
 | 4 mana, entrando ti fa monarca | 4 | Thorn of the Black Rose |
 | 4 mana, ogni carta si paga con mana e vite, oppure con una creatura | 1 | Erebos, God of the Dead, Bloodtracker, Disciple of Bolas, Vulturous Aven |
+| 3 mana, 2/3 volante con tocco letale e legame vitale | 4 | Vampire Nighthawk |
+| 3 mana, legame vitale su un corpo piccolo, o vite solo con altre carte | 1 | Markov Patrician, Blood Operative, Farbog Revenant, Baleful Ammit, Nirkana Assassin, Urborg Syphon-Mage |
+| 3 mana, un corpo piccolo volante, che vuole vite guadagnate o ha 1 di forza | 1 | Malakir Familiar, Vampire Envoy |
+| 4 mana, 3/3 volante che dà 3 vite per ogni creatura avversaria che muore e ogni carta che gli avversari scartano | 3 | Sangromancer |
+| 4 mana, legame vitale su un corpo normale, anche volante | 1 | Insatiable Harpy, Aetherborn Marauder, Vampire Outcasts, Sidisi's Pet |
 
 ### 5 mana e più
 
@@ -185,6 +193,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 8 mana, {B}{B}{B}{B}, 7/7 volante con legame vitale che cambia 7 vite con sette carte | 3 | Griselbrand |
 | 6 mana, corpo grande che dà una carta solo quando muoiono altre creature o permanenti | 2 | Harvester of Souls, Kothophed, Soul Hoarder |
 | 6 mana, volante, ma quando colpisce perdi il resto del campo e la mano; o 8 mana, una carta nel turno di ognuno | 1 | Hellcarver Demon, Baleful Force |
+| 5 mana o più, legame vitale su un corpo normale, o qualche vita | 1 | Scrounger of Souls, Markov Crusader, Bloodline Necromancer, Queen's Agent, Rotfeaster Maggot |
 
 ## Bianco
 
@@ -225,6 +234,15 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, fa una pedina 1/1 ogni due turni tappandosi | 1 | Steward of Solidarity |
 | 1 mana, 2/2 che entra tappato | 3 | Winter Soldier, Bucky Barnes, Wolf Cove Villager |
 | 2 mana, pesca con gli equipaggiamenti; con le sole aure 1 | 2 / 1 | Puresteel Paladin 2, Kíli the Resourceful 2, Sram, Senior Edificer 2, Stone Haven Outfitter 2, Kor Spiritdancer 1 |
+| 1 o 2 mana, una vita per ogni creatura che entra, di tutti i giocatori, anche con protezione da nero e rosso | 3 | Soul's Attendant, Auriok Champion |
+| 1 mana, legame vitale: due corpi per 2 mana in tutto 3; un solo 1/1 volante, senza altro, 2 | 3 / 2 | Sacred Cat 3, Healer's Hawk 2 |
+| 2 mana, legame vitale, difficile da bloccare e da togliere, o che più avanti riprende le tue magie | 3 | Mistmeadow Skulk, Soulfire Grand Master |
+| 2 mana, {W}{W}, 2/2 con attacco improvviso e legame vitale, o con protezione dal rosso | 2 | Knight of Meadowgrain, Kor Firewalker |
+| 1 mana, 2/1 con protezione dalle carte multicolori | 2 | Soldier of the Pantheon |
+| 2 mana, 2/1 con 4 vite quando entra, o un corpo che blocca e dà una vita a turno | 2 | Lone Missionary, Nyx-Fleece Ram |
+| 2 mana, un corpo piccolo con legame vitale, anche se vola | 1 | Bishop's Soldier, Sungrace Pegasus |
+| 1 o 2 mana, poche vite su un corpo piccolo, o tante solo a certe condizioni | 1 | Soulmender, Ghost-Lit Redeemer, Pride Guardian, Martyr of Sands, Cleric of the Forward Order, Augur il-Vec |
+| 1 o 2 mana, cresce o rende solo se hai già guadagnato vite, o a 30 vite | 1 | Ajani's Pridemate, Famished Paladin, Serra Ascendant |
 
 ### 3 e 4 mana
 
@@ -294,6 +312,17 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, attacco improvviso, pesca una volta a turno con un Equipaggiamento o una magia su una tua creatura | 2 | Danitha, Sword of Hope |
 | 3 mana, dà una carta o un indizio per ogni creatura piccola, pagando mana | 3 | Bygone Bishop, Mentor of the Meek |
 | 4 mana, entrando ti fa monarca | 4 | Palace Sentinels |
+| 3 mana, 2/2 volante con cautela e legame vitale | 3 | Aerial Responder |
+| 3 mana, 3/3 che pagando 6 mana di livelli diventa un 6/6 con legame vitale | 3 | Transcendent Master |
+| 3 mana, 2/2 con attacco improvviso e legame vitale, che le magie nere e rosse avversarie non possono bersagliare | 2 | Fiendslayer Paladin |
+| 3 mana, 3/2 con 4 vite quando entra, come Lone Missionary | 2 | Inspiring Cleric |
+| 3 mana, un corpo normale con poche vite o che le dà solo a certe condizioni | 1 | Sunscourge Champion, Solitary Camel, Emissary of Hope, Pious Kitsune |
+| 4 mana, 4/3 volante con attacco improvviso e legame vitale | 4 | Gisela, the Broken Blade |
+| 4 mana, 1/6 volante che non attacca, e a ogni turno dà vite pari alla forza di una tua creatura | 3 | Wall of Reverence |
+| 4 mana, 3/3 con legame vitale che cresce la prima volta che colpisce | 3 | War Oracle |
+| 4 mana, legame vitale e una carta quando entra, e cresce a ogni attacco | 2 | Operations Officer |
+| 4 mana, legame vitale su un corpo normale, anche volante | 1 | Seraph of Dawn, Dawnbringer Charioteers, Elgaud Inquisitor, Nearheath Chaplain, Rhox Faithmender |
+| 4 mana, solo qualche vita quando entra, a ogni evento o pagando | 1 | Dwarven Priest, Healer of the Pride, Student of Ojutai, Zarichi Tiger |
 
 ### 5 mana e più
 
@@ -335,6 +364,14 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, volante che ha legame vitale, sempre o attaccando da solo, e un altro potere | 4 | Boon-Bringer Valkyrie, Battlegrace Angel |
 | 7 mana, 6/6 volante lampo con cui non puoi perdere finché resta in campo | 1 | Herald of Eternal Dawn |
 | 6 mana, 2/5 che ti dà il monarca e prende lui i danni al posto tuo | 3 | Protector of the Crown |
+| 5 mana, 5/5 volante con attacco improvviso e legame vitale | 4 | Baneslayer Angel, Lyra Dawnbringer |
+| 6 mana, 5/5 volante, che se sei indietro porta un 3/3 volante e 5 vite | 4 | Linvala, the Preserver |
+| 5 mana, volante che cresce a ogni magia avversaria, o che ne porta un altro se hai attaccato | 3 | Sunscorch Regent, Wingmate Roc |
+| 5 mana, tre corpi, due con legame vitale | 3 | Regal Caracal |
+| 6 mana, {W}{W}{W}, 6/6 volante senza effetto quando entra | 2 | Purity |
+| 5 mana o più, legame vitale su un corpo normale | 1 | Faithbearer Paladin, Dawnstrike Paladin, Caravan Hurda, Shieldhide Dragon, Felidar Sovereign, Evra, Halcyon Witness |
+| 5 mana o più, volante con qualche vita | 1 | Shattered Angel, Skystreamer, Goldnight Redeemer, Ancestor Dragon, Windbrisk Raptor, Kjeldoran Gargoyle |
+| 5 mana o più, a terra, con qualche vita | 1 | Conclave Phalanx, Jedit's Dragoons, Loxodon Restorer, Imperial Ceratops, Celestial Force |
 
 ## Blu
 
@@ -660,6 +697,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, per 3 mana prende una creatura tra le prime tre carte | 3 | Duskwatch Recruiter // Krallenhorde Howler |
 | 2 mana, si tappa e prende la prima carta se è una terra | 2 | Dryad Greenseeker |
 | 1 o 2 mana, si tappa per pescare, ma scarta ciò che non è una terra, o vuole una mano o un mazzo apposta | 1 | Fa'adiyah Seer, Magus of the Library, Portcullis Vine |
+| 2 mana, 2/2 che toglie carte dai cimiteri, e per ogni creatura cresce e dà una vita | 4 | Scavenging Ooze |
+| 1 mana, che cresce per tutta la partita pagando, anche se chiede un secondo colore | 4 | Warden of the First Tree |
+| 1 mana, una vita per ogni creatura che entra, di tutti i giocatori | 3 | Essence Warden |
+| 2 mana, entra piccola e attaccando diventa un 4/4 | 2 | Exemplar of Strength |
+| 1 o 2 mana, solo vite, o cresce solo se ne hai già guadagnate | 1 | Jaddi Offshoot, Voracious Wurm, Lifesmith |
 
 ### 3 e 4 mana
 
@@ -728,6 +770,12 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/5 che pesca ogni volta che subisce danni | 4 | Ripjaw Raptor |
 | 4 mana, 3/4 che fa lanciare le creature dalla cima del mazzo | 3 | Vizier of the Menagerie |
 | 4 mana, pesca quando lanci una creatura, o solo se ne hai già di grandi o con segnalini | 1 | Beast Whisperer, Drumhunter, Armorcraft Judge |
+| 3 mana, entrando e a ogni attacco toglie una carta da un cimitero, e cresce o dà 2 vite | 3 | Deathgorge Scavenger |
+| 3 mana, un corpo piccolo con qualche vita | 1 | Brindle Boar, Grazing Gladehart, Ravenous Daggertooth, Krosan Druid, Graf Mole |
+| 4 mana, entrando pesca una carta: su un 3/2 vale 2, su un 2/2 vale 1 | 2 / 1 | Joraga Visionary 2, Striped Bears 1, Shaman of Spring 1 |
+| 4 mana, 4/4 con raggiungere che morendo lascia due pedine 1/1 | 3 | Pestbrood Sloth |
+| 4 mana, 4/4 con 4 vite quando entra, e contro lo scarto entra gratis | 3 | Obstinate Baloth |
+| 4 mana, vite solo a certe condizioni, su un corpo normale | 1 | Nylea's Disciple, Saruli Gatekeepers, Sultai Flayer, Sophic Centaur |
 
 ### 5 mana e più
 
@@ -786,6 +834,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 6/6 che dà una carta per ogni altra creatura vera che entra, o per ogni tua creatura robusta che muore | 3 | Soul of the Harvest, Ulvenwald Observer |
 | 7 mana, 7/7 con travolgere, le creature si lanciano anche dalla cima del mazzo | 2 | Garruk's Horde |
 | 6 o 7 mana, un corpo normale che pesca con le altre creature, solo lanciandole o avendole già in campo | 1 | Primordial Sage, Regal Force |
+| 5 mana, 5/3 con 5 vite quando entra, e un 3/3 quando se ne va | 4 | Thragtusk |
+| 7 mana, 7/7 con travolgere e 7 vite quando entra, e una carta quando muore | 3 | Pelakka Wurm |
+| 5 mana, 5/4 con travolgere e 5 vite quando entra | 2 | Arborback Stomper |
+| 5 mana o più, vite ma nessun altro vantaggio quando entra | 1 | Jaddi Lifestrider, Ageless Entity, Verdant Sun's Avatar, Sifter Wurm, Engulfing Slagwurm |
 
 ## Oro
 
@@ -851,6 +903,8 @@ bicolore, da valutare però caso per caso".
 | 3 mana, lampo, pesca quando un giocatore pesca la seconda carta del turno | 3 | King T'Challa // Black Panther, Hope Enduring |
 | 3 mana ibrido, 2/2 che pesca se colpisce, senza niente che lo aiuti a passare | 2 | Augury Adept |
 | 3 mana, tre colori, con ombra, pesca a ogni colpo | 1 | Lyna, Veil of Vengeance |
+| 3 mana, si tappa per dare mana, vite e una carta, ma la carta va a tutti | 2 | Selvala, Explorer Returned |
+| 3 mana, un corpo piccolo con legame vitale, o che vuole un incantesimo o un artefatto | 1 | Windwright Mage, Blood-Cursed Knight |
 
 ### 4 e 5 mana
 
@@ -911,7 +965,7 @@ bicolore, da valutare però caso per caso".
 | 4 mana, una terra in più a turno, su un 4/4 | 1 | Mina and Denn, Wildborn |
 | 5 mana, 3/3 con doppio attacco che cresce a ogni terra | 3 | Chani, Blade of Sietch Tabr |
 | 5 mana, 4/4 con travolgere e legame vitale, scomodo da bersagliare | 3 | Elderwood Scion |
-| 4 mana, 4/4 con 4 vite quando entra, e si sacrifica per rigenerare la squadra | 2 | Loxodon Hierarch |
+| 4 mana, 4/4 con 4 vite quando entra, e si sacrifica per rigenerare la squadra: vale come Obstinate Baloth (verde, 3), perché l'abilità in più compensa il secondo colore | 3 | Loxodon Hierarch |
 | 4 mana, 4/4 con travolgere, che a 2 mana si scarta per un +4/+4 a chi attacca | 3 | Ghor-Clan Rampager |
 | 4 mana, ogni tua creatura entra con almeno due segnalini in più | 3 | Master Biomancer |
 | 4 mana, fa crescere un compagno solo con creature piccole, o pagando a ogni turno | 1 | Ezuri, Claw of Progress, Skyrider Patrol |
@@ -941,6 +995,12 @@ bicolore, da valutare però caso per caso".
 | 5 mana, 6/6 con tocco letale che a ogni turno cambia una terra con una carta | 3 | The Gitrog Monster |
 | 5 mana, una carta e una vita a ogni terra | 2 | Tatyova, Benthic Druid |
 | 5 mana, una carta in più solo se è una creatura, o su un corpo grande quanto la mano | 1 | Sapling of Colfenor, Sages of the Anima, Overbeing of Myth |
+| 4 mana in quattro colori, 4/4 volante con cautela, tocco letale e legame vitale | 3 | Atraxa, Praetors' Voice |
+| 4 mana, 5/4 che dà 5 vite quando muore una tua creatura grande, lui compreso | 3 | Mycoid Shepherd |
+| 4 mana, 3/3 lampo con legame vitale, e un bonus solo agli Umani | 2 | Heron's Grace Champion |
+| 4 mana, vite o legame vitale che non bastano a pagare i due colori | 1 | Horizon Chimera, Sunhome Enforcer |
+| 5 mana, 4/4 con legame vitale: con protezione dal bianco e dal nero, o volante a mana ibridi | 3 | Blood Baron of Vizkopa, Divinity of Pride |
+| 5 mana, 3/3 con legame vitale e rapidità, o un 3/7 che dà vite quando la squadra colpisce | 2 | Rakdos Ragemutt, Ikra Shidiqi, the Usurper |
 
 ### 6 mana e più
 
@@ -987,6 +1047,9 @@ bicolore, da valutare però caso per caso".
 | 6 mana, corpo grande che colpendo lancia gratis una magia a scelta dal cimitero dell'avversario | 3 | Wrexial, the Risen Deep |
 | 6 mana, più piccolo, con ombra (quindi non blocca), e rianima solo una creatura appena macinata: meno controllo di Wrexial | 1 | The Weaver King |
 | 6 mana o più, pesca o lancia gratis solo con altre creature in campo, un mazzo apposta, o dal turno dopo | 1 | Prime Speaker Zegana, Tishana, Voice of Thunder, Narset, Enlightened Master, Damia, Sage of Stone, Gishath, Sun's Avatar |
+| 6 mana, 5/7 volante con legame vitale, e nel tuo turno gli avversari non lanciano magie | 4 | Dragonlord Dromoka |
+| 8 mana in tre colori, 6/6 volante con tutto, ma senza effetto quando entra | 2 | Sphinx of the Steel Wind |
+| 6 mana o più, tre colori, legame vitale o vite, senza un vantaggio quando entra | 1 | Abzan Guide, Licia, Sanguine Tribune |
 
 ## Incolore
 
@@ -1038,3 +1101,5 @@ bicolore, da valutare però caso per caso".
 | 5 mana, 5/5 che, pagando un mana di ogni colore, dà tre carte e cresce | 2 | Etched Monstrosity |
 | 10 mana, quattro carte già al lancio, su un 12/12 che distrugge il campo avversario | 3 | Kozilek, Butcher of Truth |
 | 7 mana, 4/4 volante che pesca solo se un avversario ha più carte di te | 1 | Sandstone Oracle |
+| 6 mana, 6/6 con tocco letale e legame vitale, che morendo lascia due 3/3 | 5 | Wurmcoil Engine |
+| 6 o 7 mana, un corpo normale con qualche vita | 1 | Enatu Golem, Ruin Processor |

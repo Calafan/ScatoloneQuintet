@@ -65,3 +65,4 @@ Il 2 è raro: "quelle vagamente interessanti a 2, le altre a 1". La massa delle 
 | [Pedine](Tokens.md) | Inkshield 5, Raise the Alarm 2; una pedina 1/1 da sola vale 1, serve un bonus vero per salire |
 | [Potenziamenti](Buff.md) | Giant Growth 3, Mammoth Growth 1; contano i pump grossi, a costo basso e istantanei |
 | [Sacrificio](Sacrifice.md) | Altar of Dementia 4; niente sinergie di sacrificio, l'uscita si vota per ciò che dà da sola |
+| [Guadagnare vita](LifeGain.md) | Crypt Incursion 3, Angel's Mercy 1; le sole vite non bastano, serve un altro effetto che conta |

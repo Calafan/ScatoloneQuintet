@@ -92,6 +92,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | a {1}, +2/+0 o +2/+1 con equip {2} | 1 | Darksteel Axe, Trusty Machete, Vanquisher's Axe |
 | a {1}, +1/+0 o +1/+1 con equip {0} o {1}, senza un extra forte | 1 | Shuko, Leonin Scimitar, Sylvok Lifestaff |
 | a 0 mana, un bonus piccolo | 1 | Bone Saw, Accorder's Shield, Spidersilk Net |
+| a {1}, tocco letale e legame vitale con equip {2}, senza bonus | 2 | Basilisk Collar |
 | a {2}, +1/+1 e tocco letale con equip {2} | 2 | Gorgon Flail |
 | a {2}, +2/+2 con equip {3} | 1 | Cultist's Staff, Warmonger's Chariot |
 | a {2}, un bonus piccolo con attacco improvviso, travolgere o cautela | 1 | Viridian Claw, No-Dachi, Horned Helm, True-Faith Censer |

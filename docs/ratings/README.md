@@ -155,4 +155,4 @@ principi e i gradini con le carte d'esempio.
 - Carte: [Pescate](CardAdvantage.md), [Filtro](Filter.md), [Tutori](Tutor.md), [Recupero dal cimitero](Regrowth.md),
   [Rianimazione](Reanimate.md), [Giocare senza pagare](Cheat.md)
 - Mana: [Accelerazione](Ramp.md), [Colori](ManaFixing.md)
-- Tavolo: [Pedine](Tokens.md), [Potenziamenti](Buff.md), [Sacrificio](Sacrifice.md)
+- Tavolo: [Pedine](Tokens.md), [Potenziamenti](Buff.md), [Sacrificio](Sacrifice.md), [Guadagnare vita](LifeGain.md)
