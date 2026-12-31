@@ -56,6 +56,7 @@ A card can carry at most one status:
 | **Banned** | On the Banned list: kept out of the cube whatever its rating. |
 | **Reference** | Not a card you play. It is a helper card printed to track an effect during the game, such as The Ring Tempts You, The Undercity or the Monarch. |
 | **Jolly** | A wildcard. Everyone who chipped in for the cube picks one card to add, whatever its rating, and it is printed and goes in the box. |
+| **Heirloom** | Kept for its historical or sentimental value. The rating stays on merit, and the card is printed and goes in the box whatever that rating is. |
 
 A card with a status is set apart from the pool. At any rating it is left out of
 the cube analysis, and `make-list` writes it in a section of its own.
@@ -79,7 +80,7 @@ times it has been printed.
 |---|---|
 | `name` | Card name, for reading only; the key is what identifies the card. |
 | `rating` | 0–5, see above. It also decides which file the entry is in. |
-| `status` | `Banned`, `Reference` or `Jolly`; omitted for a normal card. |
+| `status` | `Banned`, `Reference`, `Jolly` or `Heirloom`; omitted for a normal card. |
 | `scryfallId` | The exact printing (the art) the card is kept in. |
 | `effects` | Effect tags from the ontology below, in the order of the table. |
 | `reviewedAt` | When a person confirmed the entry in the tagger. Without it, the tags are only the classifier's proposal. |

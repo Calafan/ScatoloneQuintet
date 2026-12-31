@@ -38,6 +38,7 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - Una carta oro vale un punto meno della carta monocolore equivalente. Le ibride contano come monocolore. Le
   tricolori sono "più deboli di una bicolore, da valutare però caso per caso".
 - Niente voti per fama: le carte storiche seguono le stesse regole delle altre (Savannah Lions e Utopia Tree a 1).
+  Una carta da tenere per il suo valore storico o affettivo riceve lo status Heirloom, non un voto più alto.
 - Istantaneo meglio di stregoneria: di regola la stregoneria vale un punto meno. Le eccezioni sono nei file delle
   funzioni (Demonic Tutor, stregoneria, resta 5).
 
