@@ -64,7 +64,7 @@ per tutte le carte sono nel [README](README.md).
 | tappa una creatura ogni turno: "Icy è versatile, Ring of Gix costa troppo, Icebind Pillar non tappa terre e costa mana colorato" | 4 / 3 / 1 | Icy Manipulator 4, Icebind Pillar 3, Pacification Array 3, Scepter of Dominance 3, Ring of the Lucii 3, Trip Noose 1, Staff of Domination 1, Ring of Gix 1, Edifice of Authority 1 |
 | ferma una creatura a ogni turno senza pagare | 4 / 3 | Citadel Siege 4, Martial Law 3 |
 | tappa usando le tue creature | 3 / 2 | Opposition 3, Glare of Subdual 2 |
-| chi ti attacca deve pagare | 2 / 1 | Propaganda 2, Ghostly Prison 2, Sphere of Safety 1 |
+| chi ti attacca deve pagare | 2 / 1 | Propaganda 2, Ghostly Prison 2, Windborn Muse 2, Sphere of Safety 1 |
 | planeswalker che ferma una o due creature a turno, e dà carte | 4 / 3 | Will Kenrith 4, Dovin Baan 3, Kiora, the Crashing Wave 3, Tamiyo, the Moon Sage 3 |
 | blocca tutti i giocatori: i simmetrici valgono 1 | 1 | Sands of Time, Mudslide |
 | l'eccezione: "bomba, permette di recuperare o in casi particolari con incantesimi o planeswalker ti permette di vincere" | 4 | Stasis |

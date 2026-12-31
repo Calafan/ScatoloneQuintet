@@ -152,6 +152,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/3 che lascia una pedina 1/1 quando muore un'altra tua creatura | 1 | Sifter of Skulls |
 | 4 mana, 1/1 volante con due pedine 1/1, che sacrificandone una diventa 3/3 per un turno: "3 pezzi" | 2 | Marsh Flitter |
 | 4 mana bivincolato {B}{B}, 4/3 con squad: entrando ognuno sacrifica una creatura | 2 | Wasteland Raider |
+| 4 mana, 4/2 con travolgere, che a 5 mana si gioca con blitz: "con blitz fa vantaggio carte" | 2 | Wave of Rats |
 | 4 mana, 4/4 che entrando pesca fino a due carte, per 3 vite l'una | 3 | Starving Revenant |
 | 3 mana, pesca quando muoiono le tue creature, o quando muore lui dopo aver combattuto | 3 | Midnight Reaper, Dusk Urchins |
 | 3 mana, pesca quando muoiono le altre tue creature, ma non quando muore lui | 1 | Grim Haruspex |
@@ -308,6 +309,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/4 con un bel potere: "essere un 4/5 più un 2/2" | 4 | Basri's Lieutenant |
 | 4 mana, 4/4 volante senza altro | 3 | Archon of the Wild Rose |
 | 4 mana, 3/5 volante che fa pagare chi attacca, trivincolo {W}{W}{W} | 3 | Archangel of Tithes |
+| 4 mana, 2/3 volante che fa pagare 2 per ogni attaccante: "come Propaganda" | 2 | Windborn Muse |
+| 4 mana, 3/3 volante che non subisce danni da combattimento: "uno stopper" | 2 | Seraph of the Sword |
 | 4 mana, 3/3 volante: che cresce e tappa attaccando 3, che esilia una creatura pagando 1 | 3 / 1 | Aetherstorm Roc 3, Angel of Condemnation 1 |
 | 4 mana, ferma due creature per un turno quando entra | 3 | Azorius Justiciar |
 | 4 mana, 3/6 indistruttibile che si muove solo con tre compagne, e le crea pagando | 4 | Oketra the True |
@@ -492,7 +495,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 5/5 volante indistruttibile che si muove solo con sette carte in mano, e pesca pagando | 3 | Kefnet the Mindful |
 | 4 mana, copia una creatura qualsiasi, da sola o con un bonus piccolo | 3 | Clone, Undercover Operative, Stunt Double, Sakashima's Student |
 | 4 mana, copia anche altri permanenti, o torna una seconda volta dal cimitero | 4 | Clever Impersonator, Phyrexian Metamorph, Vizier of Many Faces |
-| copia una creatura, ma solo tra le tue o solo se hai attaccato, senza un altro pregio (il retro terra di Glasspool Mimic 3, il segnalino di Spark Double 2) | 1 | Mirror Image, Mercurial Pretender, Protean Raider |
+| copia una creatura, ma solo tra le tue o solo se hai attaccato, anche con un segnalino in più, senza un altro pregio (il retro terra di Glasspool Mimic 3) | 1 | Mirror Image, Mercurial Pretender, Protean Raider, Spark Double |
 | 4 mana, clone con disturb o lampo, con volare | 4 | Mirrorhall Mimic // Ghastly Mimicry, Malleable Impostor |
 | 4 mana, copia con blocco dell'originale | 4 | Wall of Stolen Identity |
 | 4 mana, 3/5 e 3/4 volanti: "sono peggio" di un 4/4 volante | 1 | Tekuthal, Inquiry Dominus, Zephyr Singer |
@@ -867,7 +870,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 3/3 lampo senza altro | 1 | Spirit of the Hunt |
 | 3 mana, potenzia un compagno entrando, in coppia, o pagando ogni volta | 1 | Yeva's Forcemage, Trusted Forcemage, Elder of Laurels |
 | 3 mana, si scarta per un +3/+2 a chi attacca, senza altro | 1 | Slaughterhorn |
-| 4 mana, 3/3 lampo con +3/+3 a una creatura, che a 2 mana si gioca anche come solo trucco: 3; con +2/+2 e senza lo sconto: 2 | 3 / 2 | Briarhorn 3, Briarpack Alpha 2 |
+| 4 mana, 3/3 lampo con +3/+3 a una creatura, che a 2 mana si gioca anche come solo trucco: 3; con +2/+2 e senza lo sconto: 1 | 3 / 1 | Briarhorn 3, Briarpack Alpha 1 |
 | 4 mana, 6/6 indistruttibile che si muove solo con devozione cinque, e dà travolgere alla squadra | 1 | Nylea, God of the Hunt |
 | 4 mana, 3/3 con travolgere, che a 6 mana dà +3/+3 come aura (bestow) | 1 | Nylea's Emissary |
 | 4 mana, 1/1 che cresce a ogni creatura che muore, anche se non si può prendere di mira | 1 | Lumberknot, Algae Gharial |
@@ -1123,6 +1126,7 @@ bicolore, da valutare però caso per caso".
 | 4 mana, 4/4 con travolgere, che a 2 mana si scarta per un +4/+4 a chi attacca | 3 | Ghor-Clan Rampager |
 | 4 mana, 4/4 con raggiungere e travolgere, che quando colpisce rompe un artefatto e cresce | 3 | Wakka, Devoted Guardian |
 | 4 mana, 3/4 volante con vigilanza che attaccando distrugge un artefatto, e se è tuo pesca | 3 | Kellan, Inquisitive Prodigy // Tail the Suspect |
+| 4 mana, 3/4 volante che a ogni magia non creatura fa una pedina 1/1 volante, o un blink | 3 | Kykar, Zephyr Awakener |
 | 4 mana, 4/4 con travolgere che a ogni attacco dà +4/+4 e travolgere a un compagno | 3 | Ashroot Animist |
 | 4 mana, due colori, tanta forza quante le tue terre e 4 di costituzione | 2 | Zendikar Incarnate |
 | 4 mana, due colori, 3/4 che a ogni turno fa una pedina da un danno per ogni tua magia non creatura: "genera ciappi che fanno danni" | 2 | Kuja, Genome Sorcerer // Trance Kuja, Fate Defied |

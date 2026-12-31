@@ -1107,6 +1107,15 @@
       ],
       "reviewedAt": "2026-10-06T14:10:36.2045142+00:00"
     },
+    "d57c246f-18e5-4523-898c-1509db738363": {
+      "name": "Acolyte of Affliction",
+      "rating": 1,
+      "scryfallId": "a14afed6-ca42-442d-ba86-621179e6957c",
+      "effects": [
+        "Regrowth"
+      ],
+      "reviewedAt": "2026-11-15T21:00:11.120771+00:00"
+    },
     "38477748-bc57-449c-afe1-c5f34caf8eff": {
       "name": "Acolyte of Bahamut",
       "rating": 1,
@@ -9355,6 +9364,12 @@
         "Buff"
       ],
       "reviewedAt": "2026-12-15T14:39:39.6199726+00:00"
+    },
+    "4317f4f1-d339-4940-b46e-659641035595": {
+      "name": "Ascended Lawmage",
+      "rating": 1,
+      "scryfallId": "b1f00799-80ce-431e-97bb-8bb4e0e8ba49",
+      "effects": []
     },
     "67b4a4bc-0b02-4cef-b5c8-41c839eaf0cd": {
       "name": "Ascending Aven",
@@ -22260,6 +22275,14 @@
         "Buff"
       ]
     },
+    "5604c475-6e01-4e9d-b4e6-8e8d72874581": {
+      "name": "Briarpack Alpha",
+      "rating": 1,
+      "scryfallId": "a052e945-7535-4b0a-b580-cf76377633f3",
+      "effects": [
+        "Buff"
+      ]
+    },
     "482889f4-6cf5-457f-9f52-a3f841e038b5": {
       "name": "Bribe Taker",
       "rating": 1,
@@ -35058,6 +35081,16 @@
       "scryfallId": "33787a5b-d1d1-4d60-ba09-d9c98025e9b3",
       "effects": []
     },
+    "51c511c0-783a-456d-a7e2-959f6e8ddfc8": {
+      "name": "Coram, the Undertaker",
+      "rating": 1,
+      "scryfallId": "ab5cfb0c-8e95-4d2d-9e23-cf58c1c7e51c",
+      "effects": [
+        "CardAdvantage",
+        "Mill"
+      ],
+      "reviewedAt": "2026-11-10T08:44:21.7493941+00:00"
+    },
     "d61fb9e8-d05a-481a-a90f-5def300c9abb": {
       "name": "Cordial Vampire",
       "rating": 1,
@@ -35564,6 +35597,13 @@
       "scryfallId": "5e07d3c6-60a5-44d1-a926-6414be85bd50",
       "effects": [],
       "reviewedAt": "2026-09-11T15:01:22.3523511+00:00"
+    },
+    "603e518c-8f12-432c-ae03-790db5be77bf": {
+      "name": "Cosmos Charger",
+      "rating": 1,
+      "scryfallId": "4ec318c6-b718-436f-b9e8-e0c6154e5010",
+      "effects": [],
+      "reviewedAt": "2026-11-05T09:35:41.35448+00:00"
     },
     "ed7300f4-831a-4ba4-b5e6-ceba8d079eaa": {
       "name": "Cosmos Elixir",
@@ -39753,6 +39793,16 @@
         "CardAdvantage"
       ]
     },
+    "2e44a02f-af94-4696-b979-cdf68285c87a": {
+      "name": "Daniels, Temporal Agent",
+      "rating": 1,
+      "scryfallId": "b64dd792-7dc7-4d22-9776-9b9e25e1173d",
+      "effects": [
+        "Regrowth",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-12-09T20:32:46.2103649+00:00"
+    },
     "4b6377da-83e7-4519-9582-16a9c16b8faa": {
       "name": "Danitha Capashen, Paragon",
       "rating": 1,
@@ -43035,6 +43085,26 @@
         "Ramp"
       ],
       "reviewedAt": "2026-11-03T15:39:22.2119221+00:00"
+    },
+    "3ad002de-8be3-48d2-a0e0-865538144789": {
+      "name": "Defiler of Flesh",
+      "rating": 1,
+      "scryfallId": "61a4dd11-6166-4a54-95c0-728c623d0fbc",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-10-10T19:41:11.0919648+00:00"
+    },
+    "590137df-af61-4e93-b6f1-3a2e438b8037": {
+      "name": "Defiler of Instinct",
+      "rating": 1,
+      "scryfallId": "0e76e0cc-caff-4b15-b550-39e2324c8c95",
+      "effects": [
+        "Removal",
+        "Ramp",
+        "Burn"
+      ],
+      "reviewedAt": "2026-10-10T19:02:51.7236856+00:00"
     },
     "0decd8ea-a3d6-436b-81e9-bdd836537a1c": {
       "name": "Defiling Tears",
@@ -48609,6 +48679,15 @@
       "scryfallId": "b490e065-b54a-4015-9768-d0e62f0e2e84",
       "effects": [],
       "reviewedAt": "2026-10-22T22:45:37.9350431+00:00"
+    },
+    "7abc2a1b-b758-480b-9415-f8f5369ab52f": {
+      "name": "Drana and Linvala",
+      "rating": 1,
+      "scryfallId": "bbda000f-3cf7-48b6-96ff-c23a3a64eab5",
+      "effects": [
+        "Tax"
+      ],
+      "reviewedAt": "2026-10-06T14:13:32.4538529+00:00"
     },
     "185b3b9f-f798-4ca4-af99-b17a24fcc1c6": {
       "name": "Drana's Chosen",
@@ -106785,6 +106864,14 @@
       "effects": [],
       "reviewedAt": "2026-09-24T21:27:46.8499688+00:00"
     },
+    "861f0b1c-3b37-4d38-9232-e42565247076": {
+      "name": "Loxodon Gatekeeper",
+      "rating": 1,
+      "scryfallId": "781476a1-73a9-4f43-9f71-d29c97ecc69a",
+      "effects": [
+        "Tax"
+      ]
+    },
     "24adb147-95b2-4854-86a5-17d43f904601": {
       "name": "Loxodon Lifechanter",
       "rating": 1,
@@ -123307,6 +123394,12 @@
       "effects": [],
       "reviewedAt": "2026-12-06T20:14:33.0999159+00:00"
     },
+    "b94591b8-2e99-4983-8f36-9b52207bfd2e": {
+      "name": "Nightveil Predator",
+      "rating": 1,
+      "scryfallId": "193289c9-837d-4d18-9ef1-720e8e335e62",
+      "effects": []
+    },
     "8ac23863-0aa7-41bc-b9b7-c5f0566172cf": {
       "name": "Nightveil Sprite",
       "rating": 1,
@@ -124467,6 +124560,14 @@
       "scryfallId": "f4db287e-34c1-459b-882d-3db58f13eade",
       "effects": [
         "CardAdvantage"
+      ]
+    },
+    "f8dab16e-1d50-443e-9431-8b6f1cf61c9c": {
+      "name": "Notion Thief",
+      "rating": 1,
+      "scryfallId": "728e660b-ad8b-49d2-a7e5-6588e496519b",
+      "effects": [
+        "Tax"
       ]
     },
     "455138dd-4f76-4b40-9715-f1b1d61f8f23": {
@@ -126277,6 +126378,15 @@
       "scryfallId": "13129e63-558d-415d-87eb-616868205341",
       "effects": [],
       "reviewedAt": "2026-10-23T09:24:07.9701746+00:00"
+    },
+    "4405db13-7b36-4dc2-9a5d-1d31d568abf5": {
+      "name": "Ojutai Exemplars",
+      "rating": 1,
+      "scryfallId": "d1205482-2f9d-463e-893f-18998aaf09c6",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-25T19:56:01.9497502+00:00"
     },
     "ecc42076-5cce-4e00-a21b-34846ea41df2": {
       "name": "Ojutai Interceptor",
@@ -169592,6 +169702,15 @@
         "Protection"
       ]
     },
+    "8dcb35e5-ae44-455f-86e3-4a77d496ff34": {
+      "name": "Spark Double",
+      "rating": 1,
+      "scryfallId": "bb8a103c-b776-4501-9441-a45b90391045",
+      "effects": [
+        "Clone"
+      ],
+      "reviewedAt": "2026-11-11T19:04:58.5704021+00:00"
+    },
     "50608b7e-b6b2-40ca-91ec-db3e03dbb1af": {
       "name": "Spark Elemental",
       "rating": 1,
@@ -177667,6 +177786,15 @@
       "effects": [],
       "reviewedAt": "2026-09-25T07:48:35.9817268+00:00"
     },
+    "b6b22bac-853a-45a8-a74d-9904ec2b34fd": {
+      "name": "Summon: G.F. Cerberus",
+      "rating": 1,
+      "scryfallId": "d0e5cbd4-401b-4456-80bf-d90beadfd1f8",
+      "effects": [
+        "Redirect"
+      ],
+      "reviewedAt": "2026-09-29T09:21:53.3799416+00:00"
+    },
     "96d1bfc1-b80f-466f-b07d-df1ab361e8e0": {
       "name": "Summon: G.F. Ifrit",
       "rating": 1,
@@ -183975,6 +184103,12 @@
       "scryfallId": "dfffe235-98b1-43db-9461-1b2da5f0690e",
       "effects": [],
       "reviewedAt": "2026-11-28T13:26:49.3979183+00:00"
+    },
+    "a3bfbe1a-7831-45bd-9e42-790c28f6054c": {
+      "name": "Teyo, Diamondblade Mage",
+      "rating": 1,
+      "scryfallId": "100c3b67-0c92-4224-b5ed-67789c612df7",
+      "effects": []
     },
     "0dfdf1a1-a3a9-490f-bd9d-dcba088c6785": {
       "name": "Teyo, Geometric Tactician",
@@ -201578,6 +201712,13 @@
         "Cheat"
       ],
       "reviewedAt": "2026-12-09T21:09:32.5650793+00:00"
+    },
+    "2f4360f6-9ac7-499f-b0a5-769550ea15ba": {
+      "name": "Vision, Synthezoid Avenger",
+      "rating": 1,
+      "scryfallId": "f7007b77-84ec-4391-b279-8c188dd569d0",
+      "effects": [],
+      "reviewedAt": "2026-12-09T20:09:17.4729447+00:00"
     },
     "c9f35490-462a-4c8f-9d8b-d8abca6596f7": {
       "name": "Visionary's Dance",
