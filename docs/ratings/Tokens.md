@@ -98,14 +98,15 @@ valgono per tutte le carte sono nel [README](README.md).
 | un 2/2 coperto a ogni turno per 4 mana, anche nel turno avversario | 3 | Mastery of the Unseen |
 | aura che rende creatura una tua terra, anche se la terra si salva o torna in mano: tutto il ciclo degli Zendikon | 1 | Living Terrain, Crackling Emergence, Wind Zendikon, Corrupted Zendikon, Crusher Zendikon, Guardian Zendikon, Vastwood Zendikon, Nissa's Zendikon |
 | Genju: la terra diventa creatura pagando 2 mana ogni turno, e se muore la perdi | 1 | Genju of the Cedars, Genju of the Falls, Genju of the Spires, Genju of the Fens, Genju of the Fields |
-| pedine 1/1 per 2 mana, finché ci sono creature nei cimiteri | 2 | Necrogenesis |
+| pedine 1/1 per 2 mana, finché ci sono creature nei cimiteri | 1 | Necrogenesis |
 | terra incolore che per {1} diventa una creatura fino a fine turno | 2 | Mutavault, Blinkmoth Nexus, Inkmoth Nexus |
 | terra incolore che crea una pedina 0/1 per 2 mana, quante volte vuoi | 2 | Kher Keep |
 | terra nera, stappata con una base in campo, che per 4 mana crea a ogni turno un 1/1 quasi imbloccabile | 2 | Realm of Koh |
 | terra incolore che si sacrifica, o chiede tanto mana, per le pedine | 1 | Gargoyle Castle, Foundry of the Consuls, Cradle of the Accursed, Urza's Factory |
 | una pedina a ogni turno a 3 mana che blocca o diventa mana | 3 | Awakening Zone |
-| un 1/1 con rapidità a ogni turno a 3 mana, ma deve sempre attaccare | 2 | Goblin Assault |
+| un 1/1 con rapidità a ogni turno a 3 mana, ma deve sempre attaccare | 1 | Goblin Assault |
 | due 2/2 con vigilanza in due turni a 3 mana | 3 | History of Benalia |
+| a 3 mana, a ogni turno un segnalino +1/+1, oppure un 3/3 se hai una creatura con forza 4 o più | 3 | Sylvan Scavenging |
 | maledizione a 3 mana: un 2/2 a chi attacca il giocatore scelto, anche al compagno | 3 | Curse of Disturbance, Curse of Shallow Graves |
 | artefatto a 3 mana: un 6/6 con travolgere ogni tre magie degli avversari | 3 | Chimeric Egg |
 | artefatto a 3 mana: un 3/3 ogni tre tue magie artefatto | 2 | Golem Foundry |

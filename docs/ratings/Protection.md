@@ -124,7 +124,7 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 
 | carte | voto | esempi |
 |---|---|---|
-| 2 mana, un 1/1 volante per ogni creatura che giochi, ma ogni volta costa un mana in più | 2 | Spirit Bonds |
+| 2 mana, un 1/1 volante per ogni creatura che giochi, ma ogni volta costa un mana in più | 1 | Spirit Bonds |
 | aura istantanea a 2 mana, +1/+1, che salva la creatura una volta | 2 | Eel Umbra |
 | protegge tutto il tuo campo o le tue creature, ma a 5 mana o più e senza un corpo | 1 | Asceticism, Privileged Position, Akroma's Memorial, Darksteel Forge |
 | terra che protegge una creatura, o ferma una fonte di danno | 1 | Endless Sands, Eiganjo Castle, Prahv, Spires of Order |

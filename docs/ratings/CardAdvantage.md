@@ -80,12 +80,12 @@ valgono per tutte le carte sono nel [README](README.md).
 | maledizione a 3 mana: una carta a te e al socio quando attaccate quel giocatore | 3 | Curse of Verbosity |
 | 3 mana, una carta a turno che impegna una terra e una vita | 2 | Underworld Connections |
 | la stessa, ma può costare molte vite alla volta | 1 | Dark Tutelage |
-| 3 mana, una carta quando un avversario ti attacca | 2 | Ever-Watching Threshold, Cunning Rhetoric |
+| 3 mana, una carta quando un avversario ti attacca | 1 | Ever-Watching Threshold, Cunning Rhetoric |
 | artefatto a 3 mana: una carta per {3}, o pagando {G} a ogni creatura lanciata | 2 | Arcane Encyclopedia, Lifecrafter's Bestiary |
 | artefatto che pesca con due colori, con più mana o con un mazzo apposta | 1 | Scepter of Insight, Bloodletter Quill, Magnifying Glass, Dragon's Hoard, Jar of Eyeballs |
 | pesca solo con una creatura grande, artefatti avversari, Gate o creature che muoiono | 1 | Colossal Majesty, Viridian Revel, Guild Summit, Dark Prophecy, Ulvenwald Mysteries |
 | tutti pescano una carta in più, anche con lampo | 1 | Temple Bell, Dictate of Kruphix, Rites of Flourishing |
-| aura che pesca quando la creatura ferisce: 2 se la salva una volta (umbra armor), se no 1 | 2 / 1 | Snake Umbra 2, Ophidian Eye 1, Curiosity 1 |
+| aura che pesca quando la creatura ferisce, anche se la salva una volta (umbra armor) | 1 | Snake Umbra, Ophidian Eye, Curiosity |
 
 ### Esilia e gioca, cima del mazzo, cimiteri
 
@@ -105,7 +105,7 @@ valgono per tutte le carte sono nel [README](README.md).
 |---|---|---|
 | monarca a 3 mana: il costo conta più dell'effetto base | 5 | Court of Cunning |
 | monarca a 4 mana: "forte ma costa quattro" | 4 | Court of Embereth |
-| un indizio a ogni turno che costa 1 vita: "molto costoso" | 2 | Obsessive Pursuit |
+| un indizio a ogni turno che costa 1 vita: "molto costoso" | 1 | Obsessive Pursuit |
 | terra incolore che per 4 mana si sacrifica e ti fa monarca | 3 | Throne of the High City |
 
 ### Altri motori

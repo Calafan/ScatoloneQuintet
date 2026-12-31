@@ -130,7 +130,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | 4 mana in due colori, +1/+0 e minaccia a chi attacca | 2 | Gruul War Chant |
 | da 4 mana in su, doppio attacco alla squadra o a una creatura per turno | 1 | Berserkers' Onslaught, True Conviction, Rage Reflection, Blood Mist |
 | planeswalker a 4 mana che fa crescere la squadra, ma non si difende | 2 | Ajani Steadfast |
-| 3 mana, solo rapidità alla squadra | 2 | Fervor, Rising of the Day |
+| 3 mana, solo rapidità alla squadra: 1; con +1/+0 alle leggendarie 2 | 1 / 2 | Fervor 1, Rising of the Day 2 |
 
 ## Terre
 
