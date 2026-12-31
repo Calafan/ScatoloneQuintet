@@ -136,7 +136,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | stappa una terra di chiunque: "stappano anche il socio" | 3 | Voyaging Satyr, Portent Tracker |
 | una terra base tappata quando si sacrifica per {G}, o quando muore | 3 | Dawntreader Elk, Viridian Emissary |
 | verde e blu, entrando la prima carta del grimorio va in mano, o in campo se è una terra | 3 | Coiling Oracle |
-| tre colori fissi, e a faccia in giù può rendere tre mana una volta | 2 | Rattleclaw Mystic |
+| tre colori fissi, e a faccia in giù può rendere tre mana una volta | 1 | Rattleclaw Mystic |
 | verde e bianco, 2/2 che attacca e fa un mana verde nello stesso turno | 1 | Steward of Valeron |
 | mana con un vincolo: solo per creature, solo due volte, solo certi colori, o pagando una vita | 1 | Beastcaller Savant, Servant of the Conduit, Naga Vitalist, Druid of the Anima, Blightsoil Druid |
 | un mana solo, se non hai altre creature del suo tipo o altri difensori | 1 | Gemhide Sliver, Manaweft Sliver, Harabaz Druid, Drover of the Mighty, Overgrown Battlement |

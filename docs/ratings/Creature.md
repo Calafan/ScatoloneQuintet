@@ -30,7 +30,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, 3/3 che attacca solo se hai una creatura con 4 di forza | 1 | Bristlepack Sentry, Drowsing Tyrannodon, Lambholt Pacifist // Lambholt Butcher |
 | 1 o 2 mana, 1/1 che non si blocca o quasi, senza altro, anche se non si può bersagliare | 1 | Invisible Stalker, Silhana Ledgewalker, Metathran Soldier, Triton Shorestalker |
 | 2 mana, 3/3 o 4/3 che entrando ti fa scartare una carta | 1 | Pale Rider of Trostad, Bloodrage Brawler |
-| 2 mana, 2 di forza, fa danni alle creature come segnalini -1/-1 (wither) | 2 | Sickle Ripper, Stigma Lasher |
+| 2 mana, 2 di forza, fa danni alle creature come segnalini -1/-1 (wither) | 1 | Sickle Ripper, Stigma Lasher |
 | 1 mana, 2/2 senza difetti, o che si perde se lo prendono di mira | 3 | Isamaru, Hound of Konda, Phantasmal Bear |
 | 1 mana, 2/2 che ti toglie vite a ogni turno, o che non può bloccare | 1 | Vampire Lacerator, Carnophage, Forsaken Miner |
 | 1 mana, cresce per sempre pagando, a più riprese, e finisce grande | 4 | Student of Warfare, Figure of Destiny, Figure of Fable |
@@ -55,6 +55,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, una vita per ogni creatura che muore, di tutti i giocatori; solo delle tue | 3 / 1 | Blood Artist 3, Zulaport Cutthroat 1 |
 | 2 mana, una vita per ogni tua creatura o artefatto che va al cimitero, e porta un secondo pezzo | 3 | Marionette Apprentice |
 | 2 mana, toglie vite solo attaccando, pagando o con un mazzo apposta | 1 | Spiteful Returned, Kalastria Highborn, Whispering Snitch |
+| 2 mana, 1/3 che attaccando toglie una vita e te ne dà una: "mono vincolata e comunque attaccando fa un differenziale di 3" | 2 | Agate-Blade Assassin |
 | 2 mana, un Tesoro quando muore | 1 | Common Crook, Dire Fleet Hoarder |
 | 2 mana, il lander che prende terra "è buono"; il 3/1 con valore alla morte "tiene il 3" | 3 | Beamsaw Prospector, Mintstrosity |
 | 1 mana, che crescendo di livello dà -2/-2 a ogni turno | 3 | Guul Draz Assassin |
@@ -70,6 +71,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, 2/1 che torna dal cimitero per 2 mana 3; se non può bloccare, o costa 3 mana e vuole la mano quasi vuota, 1 | 3 / 1 | Cult Conscript 3, Gutterbones 3, Bloodsoaked Champion 1, Dread Wanderer 1 |
 | 2 mana, non può bloccare e torna dal cimitero quando giochi una terra; un punto meno se bivincolo: "BB è un problema" | 4 / 3 | Skyclave Shade 4, Bloodghast 3 |
 | 2 mana, riprende una creatura, ma pagando ancora 3 e sacrificandosi, o col cimitero pieno | 1 | Corpse Hauler, Pit Keeper |
+| 2 mana, 2/2 che dal cimitero, per 4 mana, riprende in mano un'altra creatura: "late game ti fa qualcos'altro" | 3 | Bonebind Orator |
 | 1 mana, 1/1 che sacrifica una creatura per fare scry 1, gratis | 3 | Viscera Seer |
 | 1 o 2 mana, un corpo piccolo che cresce o si protegge solo sacrificando altre creature | 1 | Indulgent Aristocrat, Bloodthrone Vampire, Syndicate Trafficker |
 | 2 mana, trasforma le carte di troppo in altre copie che crescono insieme | 4 | Pack Rat |
@@ -240,7 +242,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, 2/2 che scartando una carta diventa indistruttibile, e attaccando può usare la forza di un compagno e fare scry 2 | 3 | Guardian of New Benalia |
 | 2 mana, 1/1 che attacca da 3/1 e diventa indistruttibile pagando 4 vite: "4 vite sono tante" | 1 | Adanto Vanguard |
 | 2 mana, con un'avventura di un altro colore: "opzione bicolore" | 4 | Hildibrand Manderville // Gentleman's Rise, Heartflame Duelist // Heartflame Slash |
-| 2 mana, protezione da un colore, bivincolo {W}{W} | 2 | White Knight, Silver Knight |
+| 2 mana bivincolo, 2/2 con attacco improvviso o bushido, anche con protezione da un colore, o con attacco improvviso ed exalted | 1 | White Knight, Silver Knight, Black Knight, Blood Knight, Hand of Honor, Hand of Cruelty, Sigiled Paladin |
+| 2 mana, 2/1 con protezione da un colore ed exalted: "monovincolato" | 2 | Knight of Glory, Knight of Infamy |
 | 2 mana, bianco o nero bivincolo, 2/1 con protezione da un colore, che cresce, prende attacco improvviso o vola solo pagando | 1 | Order of Leitbur, White Shield Crusader, Knight of Stromgald, Stromgald Crusader |
 | 2 mana, legame vitale, che più avanti distrugge una creatura grande | 3 | Hidden Dragonslayer |
 | 2 mana, 2/2 che cresce colpendo e allora prende un Equipaggiamento | 3 | Relic Seeker |
@@ -258,13 +261,13 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 o 2 mana, ferma uno o due danni a turno, o salva solo artefatti | 1 | Abuna Acolyte, Split-Tail Miko, Metallurgeon, Pteron Ghost |
 | 2 mana, 0/4 lampo che non attacca e riprende in mano una creatura | 1 | Jeskai Barricade |
 | costo X, cresce da solo e fa crescere la squadra a ogni turno | 3 | Mikaeus, the Lunarch, Guiding Hydra |
-| 2 mana {W}{W}, 2/1 con attacco improvviso che, dopo aver colpito, fa crescere chi attacca con lui | 2 | Consul's Lieutenant |
+| 2 mana {W}{W}, 2/1 con attacco improvviso che, dopo aver colpito, fa crescere chi attacca con lui | 1 | Consul's Lieutenant |
 | 2 mana {W}{W}, 2/2 che fa crescere la squadra un segnalino alla volta, solo quando entra un'altra creatura | 1 | Anafenza, Kin-Tree Spirit |
 | 2 mana, 2/2 con cautela che si sacrifica per distruggere un permanente leggendario | 2 | Bounty Agent |
 | 2 mana, 3/2 che attaccando potenzia Jace (empower) quante sono le tue creature | 2 | Repurposed Enforcer |
 | 1 o 2 mana, potenzia la squadra solo pagando, sacrificandosi, o con un tipo o un mazzo apposta | 1 | Selfless Cathar, Encampment Keeper, Phalanx Leader, Paliano Vanguard, Veteran Armorer |
 | 1 o 2 mana, corpo piccolo che più avanti si gioca come aura (bestow) | 1 | Hopeful Eidolon, Nyxborn Shieldmate, Sightless Brawler |
-| 2 mana, 2/2 con attacco improvviso, che fa una pedina 1/1 solo quando colpisce | 2 | Precinct Captain |
+| 2 mana {W}{W}, 2/2 con attacco improvviso, che fa una pedina 1/1 solo quando colpisce | 1 | Precinct Captain |
 | 1 mana, per 3 mana a turno cresce e fa una pedina 1/1, ma solo come stregoneria | 1 | Herald of Anafenza |
 | 2 mana, fa una pedina 1/1 ogni due turni tappandosi | 1 | Steward of Solidarity |
 | 1 mana, 2/2 che entra tappato | 3 | Winter Soldier, Bucky Barnes, Wolf Cove Villager |
@@ -272,12 +275,14 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 o 2 mana, una vita per ogni creatura che entra, di tutti i giocatori, anche con protezione da nero e rosso | 3 | Soul's Attendant, Auriok Champion |
 | 1 mana, legame vitale: due corpi per 2 mana in tutto 3; un solo 1/1 volante, senza altro, 1 | 3 / 1 | Sacred Cat 3, Healer's Hawk 1 |
 | 2 mana, legame vitale, difficile da bloccare e da togliere, o che più avanti riprende le tue magie | 3 | Mistmeadow Skulk, Soulfire Grand Master |
-| 2 mana, {W}{W}, 2/2 con attacco improvviso e legame vitale | 2 | Knight of Meadowgrain |
+| 2 mana, 2/2 con attacco improvviso e legame vitale: con un solo simbolo 3, bivincolo {W}{W} 1 | 3 / 1 | Brightblade Stoat 3, Knight of Meadowgrain 1 |
 | 2 mana, {W}{W}, 2/2 con protezione dal rosso, e una vita per ogni magia rossa | 1 | Kor Firewalker |
 | 2 mana, 2/2 che a ogni tua magia non creatura cresce e prende legame vitale | 2 | Seeker of the Way |
 | 2 mana, 3/1 che può attaccare da 4/4 con legame vitale, ma poi non si stappa per un turno | 3 | Glory-Bound Initiate |
 | 1 mana, 2/1 con protezione dalle carte multicolori | 1 | Soldier of the Pantheon |
-| 2 mana, 2/1 con 4 vite quando entra | 2 | Lone Missionary |
+| 2 mana, 2/1 con 4 vite quando entra: "4 vite sono abbastanza per prendere tempo"; con 2 vite 1 | 2 / 1 | Lone Missionary 2, Savannah Sage 1, Mandroid Squadron 1 |
+| 2 mana, 1/3 con 2 vite quando entra, che si può giocare anche come terra | 3 | Skyclave Cleric // Skyclave Basilica |
+| 2 mana, 2/2 che entrando e attaccando fa un Cibo, ed esplora quando lo sacrifichi: "cresce, fa vite, carina" | 3 | Astrid Peth |
 | 2 mana, 0/5 che dà una vita a turno: "per sfizio e simpatia", quindi non fa da metro per le altre | 3 | Nyx-Fleece Ram |
 | 2 mana, un corpo piccolo con legame vitale, anche se vola | 1 | Bishop's Soldier, Sungrace Pegasus |
 | 1 o 2 mana, poche vite su un corpo piccolo, o tante solo a certe condizioni | 1 | Soulmender, Ghost-Lit Redeemer, Pride Guardian, Martyr of Sands, Cleric of the Forward Order, Augur il-Vec |
@@ -450,7 +455,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, volante 2/2 lampo che deve riprendere in mano un'altra creatura | 2 | Quickling |
 | 1 o 2 mana, riprende o protegge una creatura a turno, pagando ogni volta | 1 | Nephalia Smuggler, Vedalken Mastermind, Hisoka's Guard |
 | 2 mana, 2/2 lampo che protegge la squadra, ma resta in campo solo con il verde | 1 | Plaxmanta |
-| 2 mana, 1/3 volante che entrando prende un artefatto tra 4 carte | 2 | Glint-Nest Crane |
+| 2 mana, 1/3 volante che entrando prende un artefatto tra 4 carte | 1 | Glint-Nest Crane |
 | 2 mana, 2/1 che più avanti pesca due carte per 5 mana | 3 | Mystic Archaeologist |
 | 2 mana, pesca una carta per 4 mana | 1 | Azure Mage, Triskaidekaphile |
 | 1 mana, si tappa per cambiare o pescare una carta, ma solo salendo di livello | 1 | Enclave Cryptologist |
@@ -596,7 +601,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, 2/2 che pagando vola e cresce | 3 | Dragon Whisperer |
 | 2 mana, a ogni attacco X pedine 1/1 che attaccano e poi spariscono | 3 | Tilonalli's Summoner |
 | 1 mana, 2/1 che pesca pagando e sacrificando un artefatto o una terra | 1 | Marwyn, the Clearcutter |
-| 2 mana {R}{R}, a ogni colpo delle tue creature provoca o prende una carta avversaria | 2 | Grenzo, Havoc Raiser |
+| 2 mana {R}{R}, a ogni colpo delle tue creature provoca o prende una carta avversaria | 3 | Grenzo, Havoc Raiser |
 
 ### 3 e 4 mana
 
@@ -758,6 +763,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 o 2 mana, segnalini che passano a un compagno alla morte, o un bonus solo pagando | 1 | Servant of the Scale, Vastwood Hydra, Seedcradle Witch |
 | 2 mana, girata fa un 3/3 a ogni tuo turno, ma serve un turno senza magie | 4 | Mayor of Avabruck // Howlpack Alpha |
 | 2 mana, con 4 mana di livelli fa un 3/3 a ogni turno | 3 | Kazandu Tuskcaller |
+| 2 mana, 2/2 che con 3 mana di livelli diventa 4/4: "il turno dopo attacca come 4/4 non è male" | 2 | Beastbreaker of Bala Ged |
 | 2 mana, 2/3, lascia una pedina se la bersagliano e più avanti diventa 6/7 | 3 | Thorn Lieutenant |
 | 1 o 2 mana, una pedina 1/1 per 3 mana, anche se si ripete più volte a turno | 1 | Jade Mage, Oviya Pashiri, Sage Lifecrafter |
 | 2 mana, per 3 mana prende una creatura tra le prime tre carte | 3 | Duskwatch Recruiter // Krallenhorde Howler |
@@ -768,6 +774,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, una vita per ogni creatura che entra, di tutti i giocatori | 3 | Essence Warden |
 | 2 mana, entra piccola e attaccando diventa un 4/4 | 1 | Exemplar of Strength |
 | 2 mana, 2/2 che per 5 mana in tutto entra 5/5 con travolgere | 3 | Kavu Titan |
+| 2 mana, solo corpo: 3/2 con un simbolo, 3/2 con travolgere o 3/3 bivincolo {G}{G} | 1 | Terrain Elemental, Jibbirik Omnivore, Garruk's Companion, Kalonian Tusker |
 | 2 mana, 3/2 con un bonus che serve di rado: "è un 3/2 monovincolato, ci sta come riserva" | 2 | Bark-Knuckle Boxer |
 | 2 mana, 2/2 che una volta a turno cresce di +1/+1 con un mana neve | 2 | Boreal Centaur |
 | 1 o 2 mana, solo vite, o cresce solo se ne hai già guadagnate | 1 | Jaddi Offshoot, Voracious Wurm, Lifesmith |
@@ -960,12 +967,12 @@ bicolore, da valutare però caso per caso".
 | 2 o 3 mana, cresce o si protegge solo sacrificando altre creature | 1 | Cartel Aristocrat, Scarland Thrinax, Varolz, the Scar-Striped |
 | 2 mana, 2/3, una vita per ogni altra tua creatura che muore, e cresce sacrificandole | 1 | Edgar, Ancient Bloodlord |
 | 2 mana, blu e nero, 2/2: a ogni magia storica, una volta a turno, pesca e non si blocca, e colpendo cresce: "ci sono tante leggendarie e artefatti, si pompa e fa vantaggio" | 2 | Basim Ibn Ishaq |
-| 2 mana, blu e rosso: istantanei e stregonerie costano 1 in meno, su un 2/2 o su un 1/1 con rapidità che cresce con le magie | 2 | Goblin Electromancer, Stormcatch Mentor |
+| 2 mana, blu e rosso: istantanei e stregonerie costano 1 in meno, su un 2/2 o su un 1/1 con rapidità che cresce con le magie | 1 | Goblin Electromancer, Stormcatch Mentor |
 | 3 mana, 3/2 con rapidità che fa crescere chi attacca con lui e ferma i danni delle magie alle altre | 3 | Tajic, Legion's Edge |
 | 2 mana, lampo, riprende in mano una creatura | 1 | Deputy of Acquittals |
 | 3 mana, protegge una creatura entrando o pagando, senza altro | 1 | Void Grafter, Plaxcaster Frogling |
 | 2 o 3 mana, protegge solo i Tritoni o le creature artefatto | 1 | Sygg, River Guide, Ethersworn Shieldmage |
-| 2 mana, attaccando dà +1/+0 agli altri attaccanti, senza pagare | 2 | Honored Crop-Captain |
+| 2 mana, rosso e bianco, attaccando dà +1/+0 agli altri attaccanti, senza pagare | 1 | Honored Crop-Captain |
 | 2 mana, potenzia la squadra pagando 5, o solo con un Equipaggiamento | 1 | Swarm Guildmage, Weapons Trainer |
 | 3 mana, volante, che dà un segnalino e rapidità alle creature che entrano scartando una carta | 3 | Olivia, Mobilized for War |
 | 3 mana, tricolore, 4/4 che attaccando fa crescere un compagno | 1 | Anafenza, the Foremost |
