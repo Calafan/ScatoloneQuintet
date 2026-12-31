@@ -171,6 +171,7 @@ Solo quelli che hanno anche una rimozione.
 | 4 mana: una pedina a turno, 3 danni o il blocco di un permanente | 3 | Garruk Relentless // Garruk, the Veil-Cursed, Ajani Vengeant, Sorin, Lord of Innistrad |
 | 5 mana: pesca o si difende, e uccide | 3 | Ob Nixilis Reignited, Gideon Jura |
 | 6 mana: un vantaggio a ogni turno, e uccide o porta un avversario a 10 vite | 3 | Vraska, Relic Seeker, Sorin, Grim Nemesis, Sorin Markov, Ajani Unyielding |
+| 3 mana, tre colori: esilia una creatura appena entra (con tre terre poi se ne va, con di più resta), e surveil 2 a turno | 3 | Dakkon, Shadow Slayer |
 | 3-4 mana, oro: una pedina a turno o un effetto piccolo, e una rimozione | 2 | Daretti, Ingenious Iconoclast, Grist, the Hunger Tide, Sorin, Solemn Visitor, Ral Zarek |
 | 5 mana, rosso: 1 o 2 danni a turno | 2 | Chandra Nalaar, Chandra, Heart of Fire |
 | 6 mana, rosso, danni a turno: 2 a ogni avversario 2, a un solo bersaglio 1 | 2 / 1 | Chandra, Pyrogenius 2, Chandra, Bold Pyromancer 1, Chandra, Flame's Fury 1 |

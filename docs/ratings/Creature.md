@@ -343,7 +343,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 2/2 con doppio attacco senza altro di utile | 1 | Kwende, Pride of Femeref |
 | 4 mana, 3/3 che a ogni attacco tappa una creatura avversaria, e a 7 mana dà +3/+3 come aura (bestow) | 2 | Heliod's Emissary |
 | 3 mana, 3/4 con vigilanza che fa una pedina attaccando e bloccando | 4 | Brimaz, King of Oreskos |
-| 3 mana, 3/3 volante che più avanti fa Angeli 4/4 | 4 | Resplendent Angel |
+| 3 mana, 3/3 volante che più avanti fa Angeli 4/4, alla pari di Lyra, Tolarian Archangel nel blu | 3 | Resplendent Angel |
 | 3 mana, una pedina per ogni magia che non è creatura | 3 | Monastery Mentor |
 | 3 mana, una pedina 1/1 a turno tappandosi, senza pagare | 3 | Thraben Doomsayer |
 | 3 mana, morendo lascia un volante 1/1 per ogni creatura nel tuo cimitero | 3 | Hallowed Spiritkeeper |
@@ -360,12 +360,14 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, indistruttibile, una pedina 2/1 per 4 mana ogni volta | 3 | Heliod, God of the Sun |
 | 2/2 volante a 3 mana, attaccando fa volare un altro attaccante | 2 | Trusted Pegasus, Phyrexian Pegasus |
 | 3 mana, attacco improvviso, pesca una volta a turno con un Equipaggiamento o una magia su una tua creatura | 1 | Danitha, Sword of Hope |
+| 3 mana, 3/2, un indizio ogni volta che una tua creatura attacca da sola: "gazza bianca" | 3 | Agent 13, Sharon Carter |
 | 3 mana, dà una carta o un indizio per ogni creatura piccola, pagando mana | 3 | Bygone Bishop, Mentor of the Meek |
 | 4 mana, entrando ti fa monarca | 4 | Palace Sentinels |
 | 3 mana, 2/2 volante con cautela e legame vitale | 3 | Aerial Responder |
 | 3 mana, 3/3 che pagando 6 mana di livelli diventa un 6/6 con legame vitale | 3 | Transcendent Master |
 | 3 mana, 2/2 con attacco improvviso e legame vitale, che le magie nere e rosse avversarie non possono bersagliare | 2 | Fiendslayer Paladin |
 | 3 mana, 3/2 con 4 vite quando entra, come Lone Missionary | 2 | Inspiring Cleric |
+| 3 mana, 3/3 con legame vitale, che con ciclo lo dà a un'altra creatura, "anche sul socio" | 2 | Splendor Mare |
 | 3 mana, un corpo normale con poche vite o che le dà solo a certe condizioni | 1 | Sunscourge Champion, Solitary Camel, Emissary of Hope, Pious Kitsune |
 | 4 mana, 4/3 volante con attacco improvviso e legame vitale | 4 | Gisela, the Broken Blade |
 | 4 mana, 1/6 volante che non attacca, e a ogni turno dà vite pari alla forza di una tua creatura | 3 | Wall of Reverence |
@@ -468,7 +470,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | 3 mana, volante con un motore | 4 | Cemetery Illuminator, Dreamshackle Geist |
-| 3 mana, 3/3 volante bivincolato {U}{U}, che fa Angeli 3/3 solo se peschi tre carte in un turno: un punto sotto Resplendent Angel | 3 | Lyra, Tolarian Archangel |
+| 3 mana, 3/3 volante bivincolato {U}{U}, che fa Angeli 3/3 solo se peschi tre carte in un turno: alla pari di Resplendent Angel | 3 | Lyra, Tolarian Archangel |
 | 3 mana, 3/5 lampo che congela se stesso: "un 3/5 lampo tiene il 4" | 4 | Dragon Turtle |
 | 3 mana, tassa di {1}: "spesso quel mana non c'è" | 3 | Rishadan Cutpurse |
 | 3 mana, pescata solo alla morte | 1 | Ithilien Kingfisher, Exultant Cultist, Trove Tracker |
@@ -503,7 +505,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, volante che copia ogni creatura giocata dagli avversari, tenendo solo l'ultima copia | 4 | Faerie Artisans |
 | 4 mana, un volante per ogni istantaneo o stregoneria: 2/2 vale 3, 1/1 vale 2 | 3 / 2 | Talrand, Sky Summoner 3, Murmuring Mystic 2 |
 | 4 mana, pedine solo con un mazzo pieno di blu | 1 | Master of Waves |
-| 3 mana, 2/2 che pesca se colpisce, senza niente che lo aiuti a passare | 2 | Stealer of Secrets, Nine-Tail White Fox, Thieving Otter, Acquisition Octopus |
+| 3 mana, 2/2 che pesca se colpisce, senza niente che lo aiuti a passare: "come riserva" | 2 | Stealer of Secrets, Nine-Tail White Fox, Thieving Otter |
 | 3 mana, 1/3 che pesca se colpisce: sale solo con un potere vero; i Varchi in pratica non ci sono, e nemmeno due magie nello stesso turno | 1 | Scroll Thief, Gateway Sneak, Illvoi Infiltrator |
 | 3 mana, pesca se colpisce e in più ha un potere che lo fa crescere o lo protegge | 3 | Jhessian Thief, Mondo Gecko |
 | 3 mana, 2/2 che pesca se colpisce, per altri 3 mana non si può bloccare, e si copia con ogni magia da 5 mana in su | 3 | Leitmotif Composer |
@@ -612,7 +614,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | 3 mana, un Tesoro alla morte in più "non vale un punto" | 3 | Patron of the Arts |
-| 3 mana, 1 danno a ogni avversario per creatura che entra | 2 | Weftstalker Ardent, Molten Gatekeeper |
+| 3 mana, 1 danno a ogni avversario per creatura che entra: simili a Purphoros, God of the Forge "e con un corpo che combatte" | 3 | Weftstalker Ardent, Molten Gatekeeper |
 | 3 mana, "lo stappo sui cavalieri non scatta, nel cubo non ce ne sono" | 1 | Brimstone Trebuchet |
 | 3 mana, "lo squad è un potere vero" | 4 | Powder Ganger, Thrill-Kill Disciple |
 | 3 mana, lander che ti fa perdere la terra quando muore | 1 | Alpine Guide, Molten Man, Inferno Incarnate |
@@ -623,7 +625,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/4 volante bivincolato {R}{R} senza poteri veri | 2 | Everquill Phoenix, Hulkling, Young Avenger |
 | 4 mana, amplificatore che funziona anche sul socio | 4 | Sawhorn Nemesis |
 | 4 mana, 2 danni istantanei: come il burn a 2 mana | 3 | Twinshot Sniper |
-| 3 mana, 1 danno a qualsiasi bersaglio a ogni turno: con rapidità 3, senza 2 | 3 / 2 | Cunning Sparkmage 3, Vulshok Sorcerer 3, Prodigal Pyromancer 2, Vithian Stinger 2 |
+| 3 mana, 1 danno a qualsiasi bersaglio a ogni turno: con rapidità 3, senza 1 | 3 / 1 | Cunning Sparkmage 3, Vulshok Sorcerer 3, Prodigal Pyromancer 1, Vithian Stinger 1 |
 | la stessa senza rapidità, con due simboli colorati: "volare qui non serve" | 1 | Thornwind Faeries, Suq'Ata Firewalker |
 | la stessa a 4 mana, anche su un 3/3: "il tempo è importante, più delle stats, visto che deve tapparsi per sparare" | 1 | Viashino Fangtail, Frostwielder |
 | 3 mana, 3 danni a ogni turno scartando una carta | 3 | Jaya Ballard, Task Mage |
@@ -658,12 +660,12 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, rapidità e un Tesoro a ogni attacco | 4 | Captain Lannery Storm |
 | 4 mana, entrando dà due mana una volta sola | 1 | Stadium Vendors |
 | 3 mana, 3/2 che a ogni attacco fa costare 1 in meno la magia dopo: "è un pezzo che picchia anche" | 3 | Hardened Berserker |
-| 3 mana, si scarta per aiutare chi attacca, e torna in mano pagando quando colpisci un giocatore | 2 | Pyrewild Shaman |
+| 3 mana, si scarta per aiutare chi attacca, e torna in mano pagando quando colpisci un giocatore | 1 | Pyrewild Shaman |
 | 3 mana, rapidità o un piccolo bonus solo quando entra | 1 | Reckless Bushwhacker, Inner-Flame Acolyte, Vulshok Heartstoker |
 | 3 mana, 2/2 con rapidità che entrando dà +2/+0; un punto meno se bivincolo {R}{R} | 2 / 1 | Minotaur Skullcleaver 2, Daybreak Combatants 2, Inner-Flame Acolyte 1 |
 | 3 mana, 3/3 con rapidità senza altro, bivincolo {R}{R} | 1 | Brazen Scourge, Hulking Bugbear |
-| 3 mana, 3/3 con rapidità, monovincolato: 3 se l'effetto serve in ogni mazzo, 2 se vuole certe carte | 3 / 2 | Charging Strifeknight 3, Krenko, Baron of Tin Street 3, Fíli and Kíli, Joyous 2 |
-| 3 mana, 3/3 che attaccando dà una carta da giocare subito, ma fa danni anche a te | 2 | Daredevil, Fearless Fighter |
+| 3 mana, 3/3 con rapidità, monovincolato: 3 se l'effetto serve in ogni mazzo, 1 se vuole certe carte | 3 / 1 | Charging Strifeknight 3, Krenko, Baron of Tin Street 3, Fíli and Kíli, Joyous 1 |
+| 3 mana, 3/3 che attaccando dà una carta da giocare subito, ma fa danni anche a te | 1 | Daredevil, Fearless Fighter |
 | 3 mana, 2/2 che rende tutte le terre non base Montagne, o Isole: come Blood Moon, anche bivincolo | 2 | Magus of the Moon, Harbinger of the Seas |
 | 4 mana, 3/3 che dà +2/+0 e rapidità a ogni tua creatura che entra | 3 | Ogre Battledriver |
 | 4 mana, 2/3 che dà +1/+0 agli attaccanti, e +3/+0 quando si trasforma | 2 | Instigator Gang // Wildblood Pack |
@@ -801,7 +803,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 4/4 travolgere e cautela con due colori, 5/5 con tre: "spesso si può fare a 3 colori" | 3 | Woodland Wanderer |
 | 4 mana, bicolore che spesso non prende la terra | 2 | Hiveheart Shaman |
 | cheat alla Elvish Piper: una creatura dalla mano in campo senza pagarla | 3 | Oviya, Automech Artisan, Elvish Piper, Howlpack Piper // Wildsong Howler |
-| 3 mana, colpisce i volanti a ripetizione | 2 | Trophy Hunter, Daybreak Ranger // Nightfall Predator |
+| 3 mana, colpisce i volanti a ripetizione: 2 se trasformandosi lotta anche con le altre creature, altrimenti 1 | 2 / 1 | Daybreak Ranger // Nightfall Predator 2, Trophy Hunter 1 |
 | 4 mana, 5/5 che più avanti fa danno a più creature | 4 | Polukranos, World Eater |
 | 4 mana, 5/5 che a 7 mana lotta; un 2/2 a ogni mantenimento che poi uccide | 3 | Territorial Allosaurus, Master of the Wild Hunt |
 | 3 mana, 1/4 che lotta quando entra | 1 | Atzocan Archer |
@@ -950,6 +952,7 @@ bicolore, da valutare però caso per caso".
 | 3 mana in tre colori, 2/3 volante che tappa o stappa un permanente entrando e a ogni colpo | 1 | Derevi, Empyrial Tactician |
 | 3 mana, "piccolo e non evasivo" | 1 | Mistmeadow Vanisher |
 | 3 mana, tricolore: funziona anche sul socio | 3 | Squall, Gunblade Duelist |
+| 3 mana, tricolore, 4/4 con tocco letale e legame vitale: "potere forte, lo proviamo" | 3 | Thanos, the Mad Titan |
 | 3 mana, sacrifica creature per danni e carte | 3 | Lyzolda, the Blood Witch |
 | 3 mana, tricolore: rimozione temporanea o a segnalini | 1 | Lagrella, the Magpie, Marath, Will of the Wild |
 | 3 mana, 1 danno a turno solo alle creature | 1 | Rakdos Ickspitter, Izzet Staticaster |
@@ -994,7 +997,7 @@ bicolore, da valutare però caso per caso".
 | 3 mana, lampo, pesca quando un giocatore pesca la seconda carta del turno | 3 | King T'Challa // Black Panther, Hope Enduring |
 | 3 mana, tre colori, 3/3: peschi quando un avversario prende di mira te o un tuo permanente, e lui pesca al massimo una carta a turno | 3 | Leovold, Emissary of Trest |
 | 3 mana, 2/4 volante con vigilanza, che pesca e toglie 3 vite solo se ti attaccano in due o più: "mantiene il vantaggio" | 2 | Tomik, Wielder of Law |
-| 3 mana ibrido, 2/2 che pesca se colpisce, senza niente che lo aiuti a passare | 2 | Augury Adept |
+| 3 mana ibrido, 2/2 che pesca se colpisce, senza niente che lo aiuti a passare | 1 | Augury Adept |
 | 3 mana, tre colori, con ombra, pesca a ogni colpo | 1 | Lyna, Veil of Vengeance |
 | 3 mana, si tappa per dare mana, vite e una carta, ma la carta va a tutti | 1 | Selvala, Explorer Returned |
 | 3 mana, un corpo piccolo con legame vitale, o che vuole un incantesimo o un artefatto | 1 | Windwright Mage, Blood-Cursed Knight |
