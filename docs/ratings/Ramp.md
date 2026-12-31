@@ -167,7 +167,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | una terra base o una Pianura in campo tappata, con un corpo da 2/2 in su | 2 | Ondu Giant, Wild Wanderer, Kor Cartographer |
 | lo stesso, ma il corpo è un 1/2 | 1 | Quirion Trailblazer |
 | stappa due terre a turno | 2 | Ley Weaver, Argothian Elder |
-| quattro mana a turno, ma solo per i costi con la X, su un 4/4 | 2 | Rosheen Meanderer |
+| quattro mana a turno, ma solo per i costi con la X, su un 4/4 | 1 | Rosheen Meanderer |
 | un mana solo a turno | 1 | Oasis Ritualist, Sakura-Tribe Springcaller, Warden of Geometries |
 | tanto mana solo in un mazzo fatto apposta | 1 | Karametra's Acolyte, Circle of Elders, Sachi, Daughter of Seshiro, Kydele, Chosen of Kruphix |
 | raddoppia il mana di tutti, avversari compresi | 1 | Keeper of Progenitus |
