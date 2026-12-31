@@ -18,7 +18,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | volante a 2 mana con un effetto che vale una carta o un motore | 4 | Deep-Cavern Bat, Faerie Mastermind, Spectral Adversary |
 | due corpi all'ingresso a 4 mana, 7-8 di statistiche in tutto, in ogni colore | 2 | Clarion Cathars, Elderleaf Mentor, Saurian Symbiote, Outlaw Stitcher, Ambassador Oak, Peema Outrider |
 | tre corpi all'ingresso a 6 o 7 mana | 2 | Guarded Heir, Darksteel Splicer, Howling Giant |
-| creatura che si ripaga a 3 mana con 2 di forza: "un 2/2 è molto meglio di un 1/1" | 3 | Roving Harper, Woodland Acolyte // Mend the Wilds, Cloudkin Seer |
+| creatura che si ripaga a 3 mana con 2 di forza: "un 2/2 è molto meglio di un 1/1" | 3 | Roving Harper, Woodland Acolyte // Mend the Wilds |
 | creatura che si ripaga a 4 mana: "deve anche essere minacciosa" | 1 | Micromancer, Organ Hoarder, Master of Winds |
 | corpo a 6 mana con ciclo terre: a {1} "è valido per tutti"; a {2} "la valutazione è in base al corpo", e cercare una terra base tiene il 2 | 4 / 1 / 2 | Oliphaunt 4, Bedhead Beastie 1, Topiary Panther 2, Savage Land Dinosaur 2, Horta 2 |
 | 1 mana, 1/1 che morendo lascia una pedina 1/1, in ogni colore; se la pedina non può bloccare 1 | 3 / 1 | Garrison Cat 3, Infestation Sage 3, Doomed Traveler 3, Hunted Witness 3, Blisterpod 3, Tukatongue Thallid 3, Nezumi Linkbreaker 3, Crawling Chorus 1, Harried Spearguard 1 |
@@ -97,7 +97,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana {B}{B}{B}, 3/2 che torna una volta e toglie 2 vite ogni volta che entra | 3 | Geralf's Messenger |
 | 3 mana, può attaccare subito e tornare in mano: una pedina a ogni attacco, o un 5/3 che costa 2 vite a turno | 3 | Mardu Strike Leader, Pitiless Horde |
 | 3 mana, tocco letale, e colpendo toglie una vita per ogni creatura nel tuo cimitero | 3 | Graveblade Marauder |
-| 3 mana, 3/3 con tocco letale che colpendo dà una carta: 3 se è gratis, 2 se devi sacrificare un permanente | 3 / 2 | Klaw, Master of Sound 3, Shadow, Mysterious Assassin 2 |
+| 3 mana, 3/3 con tocco letale che colpendo dà una carta, anche se devi sacrificare un permanente | 3 | Klaw, Master of Sound, Shadow, Mysterious Assassin |
 | 3 mana, 5/5 che rimpicciolisce a ogni magia avversaria | 2 | Ammit Eternal |
 | costo X più {B}{B}{B}, toglie tante vite quanto è grande | 1 | Maga, Traitor to Mortals |
 | 3 mana, toglie vite solo morendo, pagando tanto o con un mazzo apposta | 1 | Infectious Host, Blistergrub, Bloodrite Invoker, Thief of Hope, Grim Guardian |
@@ -263,7 +263,7 @@ valgono per tutte le carte sono nel [README](README.md).
 
 | carte | voto | esempi |
 |---|---|---|
-| 3 mana, volante con un effetto che vale una carta o un motore | 4 | Welcoming Vampire, Elite Spellbinder |
+| 3 mana, volante con un effetto che vale una carta o un motore, in ogni colore | 4 | Welcoming Vampire, Elite Spellbinder, Inspiring Overseer, Cloudkin Seer |
 | 3 mana, volante con un corpo vero (3/3, 2/4) | 3 | Lyra, Archangel of Dawn, Righteous Valkyrie |
 | 3 mana, esilio con lampo su attaccante o bloccante; due volanti e una rimozione istantanea | 4 | Sigrid, God-Favored, Hanged Executioner |
 | 3 mana, due corpi nel bianco | 2 | Prideful Parent, Inside Source, Toby, Beastie Befriender |
