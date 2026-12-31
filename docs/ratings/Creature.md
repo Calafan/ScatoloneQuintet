@@ -437,6 +437,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, 4/4 volante con vigilanza che fa una pedina 1/1 quando entra, e una per ogni altra tua creatura vera | 3 | Angelic Sell-Sword |
 | 5 mana, 5/4 volante con attacco improvviso, senza un altro potere utile: "non particolarmente interessante" | 1 | Norn's Choirmaster |
 | 5 mana, 4/4 che a ogni turno può far sacrificare a tutti un permanente di un tipo: "permette di fare controllo sui permanenti che hanno gli avversari e tu no" | 2 | World Queller |
+| 5 mana, 3/4 lampo con doppio attacco, che costa meno tappando le creature e le protegge: "counter se convocato" | 3 | The Wandering Rescuer |
+| 5 mana trivincolo {W}{W}{W}, 3/3 volante con doppio attacco, che una volta ti salva dalla sconfitta | 3 | Enduring Angel // Angelic Enforcer |
+| 5 mana, 4/5 volante con legame vitale, e un potere che "quasi non esiste": da rivedere con i volanti a 5 mana | 2 | Exalted Sunborn |
 | 6 mana, quattro corpi con vigilanza, 9 di forza in tutto | 4 | Captain of the Watch |
 | 6 mana, volante 5/5 che non fa niente quando entra | 1 | Requiem Angel |
 | 5 mana, volante che ha legame vitale, sempre o attaccando da solo, e un altro potere | 4 | Boon-Bringer Valkyrie, Battlegrace Angel |
@@ -570,6 +573,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, volante che per un mana trasforma una terra in un volante 1/1 | 3 | Meloku the Clouded Mirror |
 | 5 mana, volante che fa pedine a ogni magia 2; che si copia a ogni attacco 1 | 2 / 1 | Docent of Perfection // Final Iteration 2, Giant Space Amoeba 1 |
 | 5 mana, 3/3 che fa tutto pagando: "senza danni in pila è invecchiato male" | 1 | Morphling |
+| 5 mana, entrando gira a faccia in giù tutte le altre creature: "rimozione ad area blu, non male anche se lascia i pezzi come 2/2" | 2 | Ixidron |
 | 6 mana, volante 4/4 che fa pedine solo quando colpisce | 1 | Sharding Sphinx |
 | 5 mana, volante 2/2 che entrando pesca due carte; oppure solo le due carte per 3 mana | 4 | Mulldrifter |
 | 5 mana, 4/4 che ti dà il monarca, e finché lo resti le tue creature non si possono bloccare | 4 | Keeper of Keys |
@@ -753,7 +757,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, danni a tutti i giocatori | 1 | Heartless Hidetsugu, Crimson Honor Guard |
 | 6 mana, 6/6 con attacco improvviso: tre carte, oppure i danni | 4 | Combustible Gearhulk |
 | 6 o 7 mana, danni solo quando muoiono creature o quando viene colpito | 1 | Rage Thrower, Stalking Vengeance, Sun-Crowned Hunters, Coalhauler Swine |
-| 5 mana, 4/4 con minacciare che lancia gratis una magia da 3 mana o meno dal cimitero | 2 | Goblin Dark-Dwellers |
+| 5 mana, 4/4 con minacciare che lancia gratis una magia da 3 mana o meno dal cimitero | 3 | Goblin Dark-Dwellers |
 | 6 mana, una magia a caso dal cimitero a ogni turno | 1 | Charmbreaker Devils |
 | 5 mana, slancio a 4, attaccando copia un altro attaccante | 3 | Flamerush Rider |
 | 5 mana, slancio a 4, deve sempre attaccare | 1 | Sprinting Warbrute |
@@ -932,6 +936,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, 5/5 che colpisce i volanti a ripetizione | 2 | Arashi, the Sky Asunder |
 | 5 mana, 4/4 che pagando prende rapidità, travolgere e indistruttibile | 2 | Thornling |
 | 5 mana, 2/4 che stappa tutti i tuoi permanenti nel turno degli altri: "può fare combo" | 2 | Seedborn Muse |
+| 5 mana, 3/3 che rompe un permanente, o 6/6 che non rompe niente, a scelta dell'avversario: "non affidabile" | 1 | Nessian Demolok |
+| 5 mana, grande quanto la tua mano, che entrando pesca: "Multani ma targettabile" | 2 | Sage of Ancient Lore // Werewolf of Ancient Hunger |
 | 5 mana, 4/3 che lotta quando entra (Hivespine Wolverine "ha 3 per il disenchant, non per il fight"); oppure solo contro i volanti | 1 | Somberwald Stag, Stingerfling Spider, Aerie Ouphes |
 | 6 mana, finisher senza ingresso con un potere vero: "pompa tutte le tue, può tornare" | 4 | Quilled Greatwurm, Fin-Clade Fugitives |
 | 6 mana, statistiche più rimozione se bersagliano una tua creatura | 3 | Gargos, Vicious Watcher |
@@ -1180,7 +1186,9 @@ bicolore, da valutare però caso per caso".
 | 4 mana, 3/3 lampo con legame vitale, e un bonus solo agli Umani | 1 | Heron's Grace Champion |
 | 4 mana, vite o legame vitale che non bastano a pagare i due colori | 1 | Horizon Chimera, Sunhome Enforcer |
 | 5 mana, 4/4 con legame vitale: con protezione dal bianco e dal nero, o volante a mana ibridi | 3 | Blood Baron of Vizkopa, Divinity of Pride |
-| 5 mana, 3/3 con legame vitale e rapidità 2; un 3/7 che dà vite quando la squadra colpisce 1 | 2 / 1 | Rakdos Ragemutt 2, Ikra Shidiqi, the Usurper 1 |
+| 5 mana, 3/3 con legame vitale e rapidità, o un 3/7 che dà vite quando la squadra colpisce | 1 | Rakdos Ragemutt, Ikra Shidiqi, the Usurper |
+| 5 mana, 6/6 con travolgere e nessun potere che serva qui | 1 | Wildsear, Scouring Maw |
+| 5 mana, tre colori, 5/5 che dà una carta degli avversari quando le tue creature colpiscono: "ogni carta diventa una gazza praticamente" | 2 | Gonti, Canny Acquisitor |
 | 5 mana, 5/5 che raddoppia il mana delle terre, ma ti toglie le magie non creatura: "opzione per mazzi di creature con pezzi grossi" | 2 | Nikya of the Old Ways |
 
 ### 6 mana e più

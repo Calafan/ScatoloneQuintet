@@ -180,7 +180,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | stappa terre e creature nel turno di ogni altro giocatore, e lì lanci creature | 3 | Prophet of Kruphix |
 | una terra in campo a ogni creatura lanciata, su un dio che di rado combatte | 1 | Karametra, God of Harvests |
 | tiene da parte il mana non speso, su un dio che di rado combatte | 2 | Kruphix, God of Horizons |
-| tre Foreste in campo quando muore, su un 4/4 a 5 mana | 2 | Seedguide Ash |
+| tre Foreste in campo quando muore, su un 4/4 a 5 mana | 1 | Seedguide Ash |
 | lo stesso, ma due terre su un 2/2 a 4 mana | 1 | Rampant Rejuvenator |
 | tanto mana a turno, ma a 5 o 6 mana serve meno | 1 | Gumato, Nirkana Revenant, Savage Ventmaw |
 | pedine Eldrazi o Tesori da un mana l'una, a 5 mana o più | 1 | Brood Monitor, Emrakul's Hatcher, Dread Drone, Birthing Hulk, Prosperous Pirates |
