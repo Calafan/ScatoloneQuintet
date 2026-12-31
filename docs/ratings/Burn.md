@@ -23,7 +23,7 @@ Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader
 | carte | voto | esempi |
 |---|---|---|
 | 3 danni con {R}, anche in stregoneria | 5 | Lightning Bolt, Chain Lightning |
-| stregoneria: sacrifichi una creatura e fai danni pari alla sua forza: "c'è solo per fare un doppio colpo con un ciccione" | 2 | Thud |
+| stregoneria: sacrifichi una creatura e fai danni pari alla sua forza: "c'è solo per fare un doppio colpo con un ciccione" | 1 | Thud |
 | la stessa, ma con 4 danni fissi: "non sono abbastanza" | 1 | Reckless Abandon |
 
 ### 2 mana

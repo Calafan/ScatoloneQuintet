@@ -18,7 +18,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | 1 mana, con un limite sul costo o sul tipo | 3 | Inquisition of Kozilek, Duress, Despise, Divest, Appetite for Brains |
 | 1 mana, solo creature o solo artefatti | 1 | Harsh Scrutiny, Shattered Dreams |
 | 2 mana, quasi qualunque carta | 3 | Thought Erasure, Lay Bare the Heart, Transgress the Mind, Distress |
-| la stessa a 3 mana; con un segnalino +1/+1 o una Powerstone 2, con una pedina 3 | 1 / 2 / 3 | Dark Inquiry 1, Night Terrors 1, Never Happened 1, Memory Leak 1, Aggressive Negotiations 2, Gix's Caress 2, Toll of the Invasion 3 |
+| la stessa a 3 mana, anche con un segnalino +1/+1 o una Powerstone: "il bonus non è abbastanza"; con una pedina 3 | 1 / 3 | Dark Inquiry 1, Night Terrors 1, Never Happened 1, Memory Leak 1, Aggressive Negotiations 1, Gix's Caress 1, Toll of the Invasion 3 |
 | nomini una carta e la cerchi ovunque | 1 | Dispossess, Infinite Obliteration, Lost Legacy, Unmoored Ego |
 | due modi utili | 3 | Dread Fugue |
 | 4-5 mana, esili una carta dalla mano o dal cimitero e la lanci tu | 3 | Covetous Urge, Psychic Intrusion |

@@ -21,9 +21,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | previene i danni da combattimento a te e crea pedine 2/1 volanti: "nebbia + attacco che vince praticamente" | 5 | Inkshield |
 | una pedina 1/1 alla volta, ma torna in mano e ogni pedina aiuta a pagare la successiva | 3 | Sprout Swarm |
 | nebbia a 3 mana che lascia un ragno 1/2 per ogni attaccante | 3 | Arachnogenesis |
-| due pedine 1/1 volanti a 3 mana | 2 | Midnight Haunting |
-| una pedina 1/1 volante a 1 mana, che esilia anche una carta da un cimitero | 2 | Beckon Apparition |
-| un 2/2 a 1 mana, ma serve una creatura in un cimitero | 2 | Vile Rebirth |
+| due pedine 1/1 volanti a 3 mana | 1 | Midnight Haunting |
+| una pedina 1/1 volante a 1 mana, che esilia anche una carta da un cimitero | 1 | Beckon Apparition |
+| un 2/2 a 1 mana, ma serve una creatura in un cimitero | 1 | Vile Rebirth |
+| due 4/4 volanti a 7 mana, con una terra sul retro che può entrare stappata | 3 | Emeria's Call // Emeria, Shattered Skyclave |
 | due pedine 1/1 a 3 mana, anche in istantaneo | 1 | Master's Call |
 | copia di una tua creatura che deve già essere in campo | 1 | Cackling Counterpart, Fated Infatuation |
 | un 5/5 con travolgere a 4 mana, anche in due colori | 4 | Advent of the Wurm |

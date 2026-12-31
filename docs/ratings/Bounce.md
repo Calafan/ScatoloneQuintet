@@ -18,7 +18,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | istantaneo a {U}: rimbalza una creatura (o un Veicolo di costo uguale), senza altro | 5 | Unsummon, Bounce Off |
 | Unsummon con un'abilità in più | 5 | Fading Hope, Word of Undoing, Vapor Snag |
 | rimbalza un permanente non terra a 2 mana, con un bonus (presagio, pescata, pedine uguali): un punto sotto Unsummon; con un bonus piccolo o senza 3 | 4 / 3 | Blink of an Eye 4, Geistwave 4, Echoing Truth 4, Disperse 3, Winds of Rebuke 3 |
-| istantaneo a {1}{U}: rimbalza una creatura e guardi la prima carta del grimorio | 2 | Voyage's End, Unexplained Disappearance |
+| istantaneo a {1}{U}: rimbalza una creatura e guardi la prima carta del grimorio: "a 2 mana siamo strapieni" di rimbalzi migliori | 1 | Voyage's End, Unexplained Disappearance |
 | stregoneria a {U}: rimbalza un permanente non terra, e pesca se era tuo | 1 | Boomerang Basics |
 
 ## Rimbalzo a 3 mana

@@ -114,7 +114,8 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | nebbia che tiene sempre tappate le creature che attaccano | 4 | Tangle |
 | 4 mana, previene tutti i danni a te e li rimanda a chi li fa | 3 | Comeuppance |
 | 3 mana, previene tutti i danni a te, ma li rimanda solo con i comandanti | 1 | Judgment of Alexander |
-| 3 mana, blink di due carte: anche terre e artefatti, oppure solo creature | 3 / 2 | Ghostly Flicker 3, Displace 2 |
+| 3 mana, blink di due carte: anche terre e artefatti, oppure solo creature | 3 / 1 | Ghostly Flicker 3, Displace 1 |
+| previene 3 danni divisi come vuoi, 6 sacrificando una terra, a 1 mana: "ferma fino a 6 danni divisi come vuoi" | 2 | Pollen Remedy |
 | 4 mana, blink di due creature con una carta in più | 1 | Illusionist's Stratagem |
 | 3 mana, blink di una creatura con una carta in più | 3 | Acrobatic Maneuver |
 | le tue creature escono insieme e rientrano a fine turno | 1 | Eerie Interlude, Ghostway |

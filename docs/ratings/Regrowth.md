@@ -55,7 +55,7 @@ Riprendere in mano dal proprio cimitero una o più carte, senza metterle in camp
 | istantaneo a 5 mana, fino a due, e lo pagano anche le tue creature | 1 | Unmake the Graves |
 | a 4 mana, una creatura in mano, e un corpo che cresce di 3 | 3 | Gathering of Darkness |
 | a {B}, una creatura, o due pagando altri 3 mana | 2 | Blood Beckoning |
-| a {2}{B}, istantaneo, una creatura per ogni magia già lanciata nel turno, più una | 2 | Reaping the Graves |
+| a {2}{B}, istantaneo, una creatura per ogni magia già lanciata nel turno, più una: "ne riprende praticamente sempre almeno 2, spesso anche 3" | 3 | Reaping the Graves |
 | a {1}{B}, una creatura, e la magia può tornare in mano: pagando altro mana, o quando ne muore un'altra | 1 | Grim Harvest, Disturbed Burial |
 | istantaneo a {1}{G}, una creatura in mano, oppure una terra base in mano, oppure volare | 3 | Evolution Charm |
 | a {1}{B}, fino a due ma scarti una carta; o una creatura e una terra | 1 | Macabre Waltz, Grim Discovery |

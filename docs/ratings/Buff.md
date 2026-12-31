@@ -27,8 +27,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | +4/+4 per 2 mana, senza altro | 1 | Titanic Growth |
 | +4/+4 per 3 mana, con travolgere solo su uno Spirito | 1 | Unchecked Growth |
 | +6/+6 per 6 mana, ridotti esiliando carte dal tuo cimitero | 1 | Become Immense |
-| +2/+0 a tutte le tue creature per 3 mana, con flashback a 3 mana | 2 | Rally the Peasants |
-| lo stesso, ma solo alle creature attaccanti e con flashback a 4 mana | 1 | Auron's Inspiration |
+| +2/+0 alle tue creature per 3 mana, con flashback a 3 o 4 mana | 1 | Rally the Peasants, Auron's Inspiration |
 
 ### Con un'abilità in più
 
@@ -46,7 +45,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | +2/+2 o +3/+1 e legame vitale per un turno, a 2 mana | 3 | Moment of Heroism, Give In to Violence, Grotesque Mutation |
 | doppio attacco per un turno, a 2 mana, e anche travolgere a una condizione | 3 | Temur Battle Rage, Team Tactics |
 | +1/+1 e doppio attacco per un turno, a 3 mana, senza presagio | 2 | Uncaged Fury |
-| +3/+0, legame vitale e rigenera la creatura, a 3 mana | 2 | Butcher's Glee |
+| +3/+0, legame vitale e rigenera la creatura, a 3 mana | 1 | Butcher's Glee |
 | raddoppia la forza e dà travolgere, ma a fine turno sacrifichi la creatura, a 3 mana | 1 | Fatal Frenzy |
 
 ## Stregonerie
