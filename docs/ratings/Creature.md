@@ -221,6 +221,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, volante con due volanti 1/1, che per altri 5 si moltiplicano | 2 | Skeletal Vampire |
 | 6 mana, 5/5 che si rimpicciolisce per fare un 2/2 a ogni magia di chiunque, fino a cinque, senza pagare | 3 | Noosegraf Mob |
 | 5 mana, 5/4 volante che dà una carta a ogni turno | 3 | Bloodgift Demon |
+| 5 mana, 4/6 con minacciare che fa 2/2 quando muore chi attacca con te o chi blocca contro di te, e a 6 mana torna in campo: "torna dal cimitero, fa pezzi e ha buone statistiche" | 2 | Death Tyrant |
+| 5 mana, 4/4 che sacrificandosi, o sacrificando altre creature, toglie forza e costituzione: "molto lento come rimozione" | 1 | Phyrexian Plaguelord |
 | 5 mana, pesca solo con Vampiri, Alleati o creature da sacrificare, o indebolendo le tue creature | 1 | Champion of Dusk, Malakir Soothsayer, Krav, the Unredeemed, Blighted Blackthorn |
 | 6 mana, 6/6 volante con travolgere che entrando dà almeno una carta; oppure tre corpi 3/3 e una carta a turno | 4 | Demonlord Belzenlok, Doctor Doom |
 | 8 mana, {B}{B}{B}{B}, 7/7 volante con legame vitale che cambia 7 vite con sette carte | 3 | Griselbrand |
@@ -429,8 +431,12 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 6/6 che potenzia la squadra solo pagando altri 6 mana, anche dal cimitero | 1 | Soul of Theros |
 | 5 mana, 4/4 volante con vigilanza che attacca tutti e due gli avversari | 3 | Herald of the Host |
 | 5 mana, 3/3 con tre pedine 1/1 quando entra | 3 | Cloudgoat Ranger |
-| 5 mana, 2/2 con due pedine 1/1 quando entra, da sacrificare per una nebbia | 2 | Knight-Captain of Eos |
-| 5 mana, 3/4 volante con legame vitale, e un 2/2 solo se hai già attaccato nel turno | 2 | Militant Angel |
+| 5 mana, 2/2 con due pedine 1/1 quando entra, da sacrificare per una nebbia | 1 | Knight-Captain of Eos |
+| 5 mana, 1/1 volante con due pedine 1/1 volanti quando entra, e altre due quando muore la creatura che infesta: "5 pezzi in totale" | 2 | Belfry Spirit |
+| 5 mana, 3/4 volante con legame vitale, e un 2/2 solo se hai già attaccato nel turno: "simile al Wingmate Roc" | 2 | Militant Angel |
+| 5 mana, 4/4 volante con vigilanza che fa una pedina 1/1 quando entra, e una per ogni altra tua creatura vera | 3 | Angelic Sell-Sword |
+| 5 mana, 5/4 volante con attacco improvviso, senza un altro potere utile: "non particolarmente interessante" | 1 | Norn's Choirmaster |
+| 5 mana, 4/4 che a ogni turno può far sacrificare a tutti un permanente di un tipo: "permette di fare controllo sui permanenti che hanno gli avversari e tu no" | 2 | World Queller |
 | 6 mana, quattro corpi con vigilanza, 9 di forza in tutto | 4 | Captain of the Watch |
 | 6 mana, volante 5/5 che non fa niente quando entra | 1 | Requiem Angel |
 | 5 mana, volante che ha legame vitale, sempre o attaccando da solo, e un altro potere | 4 | Boon-Bringer Valkyrie, Battlegrace Angel |
@@ -562,7 +568,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, volante che cambia o sceglie carte senza darne in più | 1 | Murder of Crows, Prescient Chimera, Windrider Patrol |
 | 5 mana, 4/3 volante che potenzia la squadra solo con magie non creatura | 1 | Soulblade Djinn |
 | 5 mana, volante che per un mana trasforma una terra in un volante 1/1 | 3 | Meloku the Clouded Mirror |
-| 5 mana, volante che fa pedine a ogni magia, o si copia a ogni attacco | 2 | Docent of Perfection // Final Iteration, Giant Space Amoeba |
+| 5 mana, volante che fa pedine a ogni magia 2; che si copia a ogni attacco 1 | 2 / 1 | Docent of Perfection // Final Iteration 2, Giant Space Amoeba 1 |
+| 5 mana, 3/3 che fa tutto pagando: "senza danni in pila è invecchiato male" | 1 | Morphling |
 | 6 mana, volante 4/4 che fa pedine solo quando colpisce | 1 | Sharding Sphinx |
 | 5 mana, volante 2/2 che entrando pesca due carte; oppure solo le due carte per 3 mana | 4 | Mulldrifter |
 | 5 mana, 4/4 che ti dà il monarca, e finché lo resti le tue creature non si possono bloccare | 4 | Keeper of Keys |
@@ -923,6 +930,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, corpo da 5 che il confronto con il bianco non alza | 1 | Owlbear, Blossom Prancer, Germinating Wurm |
 | 5 mana, 6/6 {G}{G}{G} che più avanti distrugge un volante | 3 | Arbor Colossus |
 | 5 mana, 5/5 che colpisce i volanti a ripetizione | 2 | Arashi, the Sky Asunder |
+| 5 mana, 4/4 che pagando prende rapidità, travolgere e indistruttibile | 2 | Thornling |
+| 5 mana, 2/4 che stappa tutti i tuoi permanenti nel turno degli altri: "può fare combo" | 2 | Seedborn Muse |
 | 5 mana, 4/3 che lotta quando entra (Hivespine Wolverine "ha 3 per il disenchant, non per il fight"); oppure solo contro i volanti | 1 | Somberwald Stag, Stingerfling Spider, Aerie Ouphes |
 | 6 mana, finisher senza ingresso con un potere vero: "pompa tutte le tue, può tornare" | 4 | Quilled Greatwurm, Fin-Clade Fugitives |
 | 6 mana, statistiche più rimozione se bersagliano una tua creatura | 3 | Gargos, Vicious Watcher |
@@ -1106,6 +1115,7 @@ bicolore, da valutare però caso per caso".
 | tre colori, attaccando cerca un incantesimo da 3 o meno | 1 | Zur the Enchanter |
 | 4 mana ibridi, +1/+1 alle altre creature nere e rosse | 3 | Ashenmoor Liege |
 | 4 mana, entrando riprende un permanente, un artefatto o una creatura | 3 | Golgari Findbroker, Restoration Gearsmith |
+| la stessa con un corpo peggiore: 3/1 a mana ibridi 2; 2/3 che macina le tue carte, "che non piace", 1 | 2 / 1 | Daniels, Temporal Agent 2, Acolyte of Affliction 1 |
 | 4 mana in tre colori, 3/4 volante, rilancia una magia dal cimitero a ogni turno | 3 | Kess, Dissident Mage |
 | 5 mana, 4/3, entrando riprende una creatura o un incantesimo | 1 | Pharika's Mender |
 | 5 mana, 6/6 difficile da bloccare, morendo ridà le creature a tutti i giocatori | 1 | Underworld Cerberus |
@@ -1170,7 +1180,8 @@ bicolore, da valutare però caso per caso".
 | 4 mana, 3/3 lampo con legame vitale, e un bonus solo agli Umani | 1 | Heron's Grace Champion |
 | 4 mana, vite o legame vitale che non bastano a pagare i due colori | 1 | Horizon Chimera, Sunhome Enforcer |
 | 5 mana, 4/4 con legame vitale: con protezione dal bianco e dal nero, o volante a mana ibridi | 3 | Blood Baron of Vizkopa, Divinity of Pride |
-| 5 mana, 3/3 con legame vitale e rapidità, o un 3/7 che dà vite quando la squadra colpisce | 2 | Rakdos Ragemutt, Ikra Shidiqi, the Usurper |
+| 5 mana, 3/3 con legame vitale e rapidità 2; un 3/7 che dà vite quando la squadra colpisce 1 | 2 / 1 | Rakdos Ragemutt 2, Ikra Shidiqi, the Usurper 1 |
+| 5 mana, 5/5 che raddoppia il mana delle terre, ma ti toglie le magie non creatura: "opzione per mazzi di creature con pezzi grossi" | 2 | Nikya of the Old Ways |
 
 ### 6 mana e più
 

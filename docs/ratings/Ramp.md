@@ -178,7 +178,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 |---|---|---|
 | raddoppia il mana delle tue terre su un corpo enorme con travolgere, a 6 o 8 mana | 4 | Groundchuck & Dirtbag, Vorinclex, Voice of Hunger |
 | stappa terre e creature nel turno di ogni altro giocatore, e lì lanci creature | 3 | Prophet of Kruphix |
-| una terra in campo a ogni creatura lanciata, su un dio che di rado combatte | 2 | Karametra, God of Harvests |
+| una terra in campo a ogni creatura lanciata, su un dio che di rado combatte | 1 | Karametra, God of Harvests |
 | tiene da parte il mana non speso, su un dio che di rado combatte | 2 | Kruphix, God of Horizons |
 | tre Foreste in campo quando muore, su un 4/4 a 5 mana | 2 | Seedguide Ash |
 | lo stesso, ma due terre su un 2/2 a 4 mana | 1 | Rampant Rejuvenator |
