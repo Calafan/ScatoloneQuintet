@@ -533,6 +533,13 @@
       "effects": [],
       "reviewedAt": "2026-10-20T18:25:39.6811964+00:00"
     },
+    "5d7eea87-b60f-4ab9-b485-30aadda0cd79": {
+      "name": "Ant-Man's Air Force",
+      "rating": 2,
+      "scryfallId": "a94723d0-2137-41f6-87a1-6a33e1d50d1b",
+      "effects": [],
+      "reviewedAt": "2026-12-09T19:38:37.0669029+00:00"
+    },
     "a97da5a9-17fc-4367-81e1-17ff81601a63": {
       "name": "Anticipate",
       "rating": 2,
@@ -969,12 +976,6 @@
       ],
       "reviewedAt": "2026-12-10T11:34:15.8831093+00:00"
     },
-    "08d02fdb-4b3f-4f55-b5fc-6bb4d2a14b1f": {
-      "name": "Azorius First-Wing",
-      "rating": 2,
-      "scryfallId": "b675c1e6-add5-4959-a5be-f2571ccebcb4",
-      "effects": []
-    },
     "16f61f69-cdde-4b6c-b855-c74db9038ceb": {
       "name": "Azorius Guildmage",
       "rating": 2,
@@ -1135,6 +1136,15 @@
         "Protection"
       ],
       "reviewedAt": "2026-10-11T19:03:24.8066933+00:00"
+    },
+    "49f0b317-6b06-482e-ab64-e02713e6c7e8": {
+      "name": "Battlewing Mystic",
+      "rating": 2,
+      "scryfallId": "000376ef-8b6c-490d-98cb-d6de15b2e585",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-29T19:24:44.3722346+00:00"
     },
     "bfcdf563-c6e5-4a54-bb63-4aba219b94e2": {
       "name": "Beacon of Immortality",
@@ -1850,16 +1860,6 @@
       ],
       "reviewedAt": "2026-12-17T07:50:58.0760676+00:00"
     },
-    "4854a41e-db49-462f-ae57-0ba4005bae75": {
-      "name": "Cacophony Scamp",
-      "rating": 2,
-      "scryfallId": "3553dcef-7b99-49d5-b071-06b894696952",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-10-09T13:20:13.3618722+00:00"
-    },
     "739bbf44-9169-4749-abea-21c20823915f": {
       "name": "Cadric, Soul Kindler",
       "rating": 2,
@@ -1988,6 +1988,15 @@
         "DeathAffinity"
       ],
       "reviewedAt": "2026-11-12T07:59:50.8851161+00:00"
+    },
+    "ac8cf699-f67b-44da-bb79-eb95cfc0026d": {
+      "name": "Cartographer's Hawk",
+      "rating": 2,
+      "scryfallId": "1b1d26c3-ce06-4d46-87fc-7623edae85b2",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-15T21:07:19.5829038+00:00"
     },
     "bddf5e9a-7c41-45a8-8fa1-18093c408e15": {
       "name": "Carven Caryatid",
@@ -3229,6 +3238,14 @@
       ],
       "reviewedAt": "2026-11-13T13:53:18.9375446+00:00"
     },
+    "b93732e4-7aeb-4c37-a415-2b0ff46e2056": {
+      "name": "Dimensional Infiltrator",
+      "rating": 2,
+      "scryfallId": "0ea28dd5-57b0-4255-a3d9-1c190c446f20",
+      "effects": [
+        "Mill"
+      ]
+    },
     "f61c1dc4-2f09-4b50-957f-ee656c659072": {
       "name": "Dina, Essence Brewer",
       "rating": 2,
@@ -3321,6 +3338,16 @@
         "Tokens"
       ]
     },
+    "b1c8fddb-d686-4b4a-8aff-d79ea747801c": {
+      "name": "Doctor Jane Foster",
+      "rating": 2,
+      "scryfallId": "cde387cc-d31b-4728-b49e-09eef49698fd",
+      "effects": [
+        "Regrowth",
+        "LifeGainAffinity"
+      ],
+      "reviewedAt": "2026-12-20T10:28:05.6852856+00:00"
+    },
     "e633412b-e36b-4ec5-b0d0-7cb24c7503f4": {
       "name": "Dollmaker's Shop // Porcelain Gallery",
       "rating": 2,
@@ -3373,15 +3400,6 @@
       ],
       "reviewedAt": "2026-11-28T13:49:32.3927569+00:00"
     },
-    "2cef4171-8151-4ee9-83a7-bcb5116451bf": {
-      "name": "Dorothea, Vengeful Victim // Dorothea's Retribution",
-      "rating": 2,
-      "scryfallId": "8c927707-abb5-4a9d-ac53-25df182d6e9b",
-      "effects": [
-        "Tokens"
-      ],
-      "reviewedAt": "2026-11-05T10:21:28.3154875+00:00"
-    },
     "6629a48b-be9a-4636-8add-69d096a1ca7e": {
       "name": "Double Vision",
       "rating": 2,
@@ -3400,6 +3418,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-28T12:59:04.9229083+00:00"
+    },
+    "6745e850-68f6-480b-a1e0-e06180dde169": {
+      "name": "Draconic Visitor",
+      "rating": 2,
+      "scryfallId": "112f8478-bd89-4a14-9721-8ab750613129",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-12-20T10:08:54.0511874+00:00"
     },
     "0c0ffb66-94db-4ba9-afde-c5b4fbf09578": {
       "name": "Drag the Canal",
@@ -3622,16 +3649,6 @@
       "scryfallId": "e17c0d27-e88d-4ba9-acbb-3f916cee3d7e",
       "effects": [],
       "reviewedAt": "2026-09-25T07:40:14.7887356+00:00"
-    },
-    "5f9ef763-22aa-4d43-b084-ef02465b489c": {
-      "name": "Dynamite Diver",
-      "rating": 2,
-      "scryfallId": "5a4f96f6-dd91-4357-ae19-1c35db2c2bcb",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-09-10T14:05:41.2917111+00:00"
     },
     "4446e59c-29f7-4722-92be-2625c1d3dab9": {
       "name": "Eagle of Deliverance",
@@ -3924,6 +3941,15 @@
       "rating": 2,
       "scryfallId": "43b789ea-df50-49a5-bd64-3b74b4042f83",
       "effects": []
+    },
+    "f1409c9e-f0d9-49e1-b02e-d0f04a658331": {
+      "name": "Emrakul's Messenger",
+      "rating": 2,
+      "scryfallId": "f0f818d7-320c-47b9-a083-40007f3d91ea",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-09-23T21:40:16.8488658+00:00"
     },
     "bc0fc535-357a-4d83-8d64-34337222cc4b": {
       "name": "Enclave Cryptologist",
@@ -4554,16 +4580,6 @@
       ],
       "reviewedAt": "2026-10-09T14:23:33.9121197+00:00"
     },
-    "4d83ad77-dbac-4a03-8034-43d950d0a18c": {
-      "name": "Fireblade Charger",
-      "rating": 2,
-      "scryfallId": "ca657846-f352-4ac4-b2b3-d0ced6607163",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-11-15T21:02:15.820951+00:00"
-    },
     "59c898d8-14f0-4645-84e7-aeedb2ee6c5e": {
       "name": "Firefiend Elemental",
       "rating": 2,
@@ -4685,16 +4701,6 @@
       ],
       "reviewedAt": "2026-09-11T21:54:49.6178609+00:00"
     },
-    "77a5305a-2611-4a64-adb4-da131dcea233": {
-      "name": "Footlight Fiend",
-      "rating": 2,
-      "scryfallId": "8c604697-5c81-4329-9b16-f19bd90ba08c",
-      "effects": [
-        "Removal",
-        "Burn"
-      ],
-      "reviewedAt": "2026-11-28T13:03:06.444575+00:00"
-    },
     "61dd58e0-9879-4e13-b12d-e7401d4cc42e": {
       "name": "For the Emperor!",
       "rating": 2,
@@ -4730,6 +4736,16 @@
         "Fog"
       ],
       "reviewedAt": "2026-12-09T19:13:08.3966356+00:00"
+    },
+    "d97a0e41-9dd7-4466-afb7-3d8bd6cd0eed": {
+      "name": "Foreboding Steamboat",
+      "rating": 2,
+      "scryfallId": "cbd9a0cb-e1ea-446e-aa57-4305d4b3b92e",
+      "effects": [
+        "Wipe",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-25T08:29:26.4725373+00:00"
     },
     "ebb3e2ff-2214-4e11-88fb-e0fa84288cf1": {
       "name": "Forlorn Flats",
@@ -4987,6 +5003,13 @@
         "DeathAffinity"
       ]
     },
+    "e7bc7c44-946c-4131-b764-add0c5f21020": {
+      "name": "Garrison Cat",
+      "rating": 2,
+      "scryfallId": "e7ff8345-227c-43b4-bed5-af3a34c0a990",
+      "effects": [],
+      "reviewedAt": "2026-11-15T21:10:37.4813128+00:00"
+    },
     "32fc8fa7-7e0a-4d4e-85cf-2f98b3fc6ecf": {
       "name": "Garruk's Companion",
       "rating": 2,
@@ -5062,6 +5085,12 @@
         "Tokens"
       ],
       "reviewedAt": "2026-11-03T10:54:29.6103445+00:00"
+    },
+    "dacab848-89ca-46cc-b796-21fc2c218e78": {
+      "name": "Geralf's Masterpiece",
+      "rating": 2,
+      "scryfallId": "f00d28b8-2ed8-4266-a870-d308f9ebd5da",
+      "effects": []
     },
     "9cc02c16-8cf9-4ac7-9475-231c27121968": {
       "name": "Ghitu Encampment",
@@ -5614,6 +5643,13 @@
         "DeathAffinity"
       ]
     },
+    "96264dde-c0b6-4912-afc4-18757f938a4d": {
+      "name": "Grim Initiate",
+      "rating": 2,
+      "scryfallId": "29b6ec9d-3861-48bf-a198-dc7efba5d89c",
+      "effects": [],
+      "reviewedAt": "2026-11-28T13:27:21.6952277+00:00"
+    },
     "7271c442-2bd1-4d78-a049-b28bd5ee6876": {
       "name": "Grime Gorger",
       "rating": 2,
@@ -5733,6 +5769,16 @@
       "scryfallId": "c60a8cf1-a8c7-4f45-bbd3-188fab2652f9",
       "effects": []
     },
+    "77572e70-4b8b-46ae-8c8d-f71b7dd456e0": {
+      "name": "Gwaihir, Greatest of the Eagles",
+      "rating": 2,
+      "scryfallId": "9c17c3bb-aa20-43b0-8a28-b46a18b060ef",
+      "effects": [
+        "Tokens",
+        "LifeGainAffinity"
+      ],
+      "reviewedAt": "2026-10-09T12:13:00.1124545+00:00"
+    },
     "687e772a-cdfe-41fd-a066-6cb3aee04193": {
       "name": "Hakbal of the Surging Soul",
       "rating": 2,
@@ -5808,12 +5854,30 @@
       "scryfallId": "1d743ad6-6ca2-409a-9773-581cc195dbf2",
       "effects": []
     },
+    "d827575f-e364-4a20-887e-3091e5501a4f": {
+      "name": "Harbin, Vanguard Aviator",
+      "rating": 2,
+      "scryfallId": "4b88be69-3201-4345-a193-cc21bd066d15",
+      "effects": [
+        "Buff"
+      ],
+      "reviewedAt": "2026-11-03T18:55:27.1681096+00:00"
+    },
     "84910453-e5dc-4bff-8554-86a5f4ab2746": {
       "name": "Harbinger of the Seas",
       "rating": 2,
       "scryfallId": "00212714-a410-4cbc-bf1c-f90d7d77378c",
       "effects": [],
       "reviewedAt": "2026-09-12T10:43:36.1152803+00:00"
+    },
+    "921252df-6679-4f70-ae26-d4956c90b7df": {
+      "name": "Hardened Academic",
+      "rating": 2,
+      "scryfallId": "06c9e8a7-2840-4cff-90af-c6636e598f78",
+      "effects": [
+        "Buff"
+      ],
+      "reviewedAt": "2026-12-09T20:54:39.2287608+00:00"
     },
     "1c06c093-18ab-49e6-a82d-38e826d25016": {
       "name": "Harmonic Sliver",
@@ -6221,6 +6285,12 @@
       "effects": [],
       "reviewedAt": "2026-09-08T12:11:13.6797713+00:00"
     },
+    "1fde570c-aa96-45ca-a6be-f59c8e4f4b6a": {
+      "name": "Hunted Witness",
+      "rating": 2,
+      "scryfallId": "8c31b8e5-2349-4119-9dc2-3e41c5364a78",
+      "effects": []
+    },
     "e9bc324e-c200-45ef-8b9b-52a61d0f7374": {
       "name": "Hunting Wilds",
       "rating": 2,
@@ -6263,6 +6333,12 @@
       ],
       "reviewedAt": "2026-12-09T21:12:22.0062783+00:00"
     },
+    "e1bf20b0-2bd7-4a0f-9a02-41e43bd44641": {
+      "name": "Hypersonic Dragon",
+      "rating": 2,
+      "scryfallId": "f024b19a-923a-4313-be06-e743d3fbab46",
+      "effects": []
+    },
     "54aede54-4f7d-40f5-bad0-2448293e2cf0": {
       "name": "Hypnotic Siren",
       "rating": 2,
@@ -6271,6 +6347,15 @@
         "Steal"
       ],
       "reviewedAt": "2026-12-27T16:12:32.8999969+00:00"
+    },
+    "1f9efad1-9f51-47aa-a5a7-9c8103435a01": {
+      "name": "Hypnotic Sprite // Mesmeric Glare",
+      "rating": 2,
+      "scryfallId": "7acbd812-b994-4e68-8f95-04222796e994",
+      "effects": [
+        "Counter"
+      ],
+      "reviewedAt": "2026-11-28T13:20:38.364771+00:00"
     },
     "30baca42-50e2-45f8-8f99-8e2f9795b4da": {
       "name": "Icefall",
@@ -6511,16 +6596,6 @@
       ],
       "reviewedAt": "2026-09-10T14:29:25.2748493+00:00"
     },
-    "d751580b-bb72-4d1d-be27-d0410f883b2a": {
-      "name": "Inspired Skypainter // Maestro's Gift",
-      "rating": 2,
-      "scryfallId": "7fddd17b-8282-408e-a319-7f0bb437c52e",
-      "effects": [
-        "Tokens",
-        "Clone"
-      ],
-      "reviewedAt": "2026-11-29T10:36:49.101758+00:00"
-    },
     "65e19aec-e8ea-412f-a239-bd8d1b78249c": {
       "name": "Inspiring Cleric",
       "rating": 2,
@@ -6606,6 +6681,15 @@
       "scryfallId": "b8845bba-d116-43cd-8ae0-e553f3324d66",
       "effects": [],
       "reviewedAt": "2026-09-25T07:49:00.9410638+00:00"
+    },
+    "97369152-3b85-4cf1-aeb9-b3a8f1c37611": {
+      "name": "Invasion Submersible",
+      "rating": 2,
+      "scryfallId": "af5299f5-1633-4c07-ade5-fd47e29ea4aa",
+      "effects": [
+        "Bounce"
+      ],
+      "reviewedAt": "2026-09-11T10:47:11.4446105+00:00"
     },
     "480ea052-87d7-4fea-ac97-b6121b78f863": {
       "name": "Invasion of New Phyrexia // Teferi Akosa of Zhalfir",
@@ -7276,6 +7360,12 @@
       ],
       "reviewedAt": "2026-12-06T21:04:59.2052701+00:00"
     },
+    "1adb733c-d18a-4019-9229-0ad701a15b1a": {
+      "name": "Kor Aeronaut",
+      "rating": 2,
+      "scryfallId": "87ae3eb8-b570-4129-9d4e-b7afa8fc4840",
+      "effects": []
+    },
     "a5f537f6-3254-45a3-a4e7-d4d4fd7a972d": {
       "name": "Kor Cartographer",
       "rating": 2,
@@ -7339,6 +7429,12 @@
         "Tokens"
       ],
       "reviewedAt": "2026-09-11T22:03:21.3301056+00:00"
+    },
+    "884260cf-b3f3-43a4-82b6-4f6a0b19cc75": {
+      "name": "Kuldotha Phoenix",
+      "rating": 2,
+      "scryfallId": "6bb79b56-81f1-417f-b5ad-030ad29f904b",
+      "effects": []
     },
     "0156c94b-e64c-49de-a46c-a203c5e05e98": {
       "name": "Kykar, Zephyr Awakener",
@@ -7484,13 +7580,6 @@
         "Buff"
       ],
       "reviewedAt": "2026-12-20T13:24:00.905179+00:00"
-    },
-    "517c7295-8ba2-47a6-a1c6-aee722f8ca88": {
-      "name": "Leonin Skyhunter",
-      "rating": 2,
-      "scryfallId": "275a47e1-816c-44f9-bd05-b8b56410436f",
-      "effects": [],
-      "reviewedAt": "2026-12-17T07:47:07.8369787+00:00"
     },
     "d5d91377-fd66-4dbe-a092-07f2ea379ca7": {
       "name": "Leovold, Emissary of Trest",
@@ -7648,6 +7737,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-23T22:13:58.312563+00:00"
+    },
+    "52791629-0f22-4023-bb04-c829d1600568": {
+      "name": "Lord Jyscal Guado",
+      "rating": 2,
+      "scryfallId": "134ef3cd-01ac-4d60-a277-df7ab7b8f88c",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-10T14:31:51.8509294+00:00"
     },
     "38a55562-1e2d-4240-9454-219a4a25d38d": {
       "name": "Lord Windgrace",
@@ -7844,6 +7942,16 @@
       "rating": 2,
       "scryfallId": "ef9d02dc-4cb2-4ae1-84c3-e70aeb3c29ff",
       "effects": []
+    },
+    "59322432-591a-4e8d-aff5-12ca1feb1028": {
+      "name": "Magmatic Galleon",
+      "rating": 2,
+      "scryfallId": "4471a833-11b9-4146-a9c0-84a6896c94d8",
+      "effects": [
+        "Removal",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-08T22:35:31.8883144+00:00"
     },
     "86c9b01e-18a2-4616-8e04-5343f97d2efe": {
       "name": "Magnus the Red",
@@ -8902,6 +9010,15 @@
         "RemovePermanent"
       ]
     },
+    "bfa882ee-de18-4ef8-8957-3e04ed6e3c1e": {
+      "name": "Nested Shambler",
+      "rating": 2,
+      "scryfallId": "9851f290-f502-49f8-9b48-67f7966d4e34",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-11-12T14:34:22.645563+00:00"
+    },
     "04c7f4fe-2098-4311-866d-6733c08d5178": {
       "name": "Nettlecyst",
       "rating": 2,
@@ -8921,6 +9038,13 @@
         "Filter"
       ],
       "reviewedAt": "2026-10-10T19:36:00.8672112+00:00"
+    },
+    "5d24fb6b-7176-407c-b917-6c88a6da40df": {
+      "name": "Nezumi Linkbreaker",
+      "rating": 2,
+      "scryfallId": "6dd0095b-6136-4368-94cb-4c82621aaf37",
+      "effects": [],
+      "reviewedAt": "2026-09-25T09:27:41.4181192+00:00"
     },
     "4cdb9f80-d08f-4986-99c8-573166d66082": {
       "name": "Night Market",
@@ -10012,6 +10136,15 @@
       ],
       "reviewedAt": "2026-12-09T21:33:35.7911916+00:00"
     },
+    "35a03b0f-9dac-476a-97e9-67767c1e453e": {
+      "name": "Pyreswipe Hawk",
+      "rating": 2,
+      "scryfallId": "0cf88f89-9490-4477-b632-85c513e8c749",
+      "effects": [
+        "Steal"
+      ],
+      "reviewedAt": "2026-09-23T10:34:51.6425706+00:00"
+    },
     "a1e71473-3eba-4d29-87e2-7f14acab2ccd": {
       "name": "Pyrewild Shaman",
       "rating": 2,
@@ -10036,6 +10169,14 @@
       "scryfallId": "067f72c2-ead6-4879-bc9d-696c9f87c0b2",
       "effects": [],
       "reviewedAt": "2026-09-23T22:18:35.7178813+00:00"
+    },
+    "109899e1-abd7-4582-8b67-b0852755bf75": {
+      "name": "Quickling",
+      "rating": 2,
+      "scryfallId": "278fbdb9-51e3-4ed6-bcc5-c5b86f06c216",
+      "effects": [
+        "Protection"
+      ]
     },
     "c30ffe3f-ec1b-4af5-b817-7ef9a1c5d2f3": {
       "name": "Quicksilver Gargantuan",
@@ -10279,6 +10420,12 @@
       "effects": [],
       "reviewedAt": "2026-10-26T21:45:54.5985742+00:00"
     },
+    "ee2ca311-7639-436d-8ecb-d2aad075f25f": {
+      "name": "Rattlechains",
+      "rating": 2,
+      "scryfallId": "a6fc4db9-a29c-4f50-8e41-105b45af0be9",
+      "effects": []
+    },
     "84c9d8b8-8dd9-41fc-a2b6-af1ffb9090f9": {
       "name": "Rattleclaw Mystic",
       "rating": 2,
@@ -10450,6 +10597,14 @@
         "Protection"
       ],
       "reviewedAt": "2026-09-08T12:40:50.9799959+00:00"
+    },
+    "c40bc9f6-2b72-4ae1-b912-50075af59628": {
+      "name": "Remorseful Cleric",
+      "rating": 2,
+      "scryfallId": "9620716d-9be8-4ebd-80d2-679373f4f897",
+      "effects": [
+        "GraveyardHate"
+      ]
     },
     "6b5565a2-be5c-46b1-99df-8094e77446cc": {
       "name": "Renegade Silent",
@@ -11532,12 +11687,6 @@
       "effects": [],
       "reviewedAt": "2026-12-06T20:06:51.1119394+00:00"
     },
-    "e9f410c1-d93d-4291-95fc-513832fb36e0": {
-      "name": "Silverbeak Griffin",
-      "rating": 2,
-      "scryfallId": "36b4c374-42a4-4912-8a74-a11c3fa0e065",
-      "effects": []
-    },
     "abb9a164-34cd-41d7-8e89-5700fff336dd": {
       "name": "Siren of the Silent Song",
       "rating": 2,
@@ -11597,6 +11746,13 @@
       "scryfallId": "c930c9cc-1b64-4f36-afe2-6bf120a74ce2",
       "effects": []
     },
+    "fae1d5d9-a50e-423e-8692-3e41f39df081": {
+      "name": "Skittering Skirge",
+      "rating": 2,
+      "scryfallId": "93aba9d5-5f96-4aba-8248-74398b8bfe9d",
+      "effects": [],
+      "reviewedAt": "2026-12-06T20:43:51.1287227+00:00"
+    },
     "39b51f62-8421-42d1-86d3-74fd6e6f31a2": {
       "name": "Skull Prophet",
       "rating": 2,
@@ -11610,6 +11766,12 @@
       "name": "Skullbriar, the Walking Grave",
       "rating": 2,
       "scryfallId": "6724ff50-717c-4334-8014-0ee897d7735a",
+      "effects": []
+    },
+    "5fe2ed67-55a6-4816-910f-0e3c38ea06a6": {
+      "name": "Sky Terror",
+      "rating": 2,
+      "scryfallId": "167ed739-2953-47af-841f-bc1a092b3aa6",
       "effects": []
     },
     "da9e3910-9a1c-43a9-9138-ca971b2bccae": {
@@ -11662,14 +11824,6 @@
         "Ramp"
       ],
       "reviewedAt": "2026-12-17T08:01:09.4207958+00:00"
-    },
-    "50b14338-9318-4327-a1dd-c0ef38903cc4": {
-      "name": "Skysovereign, Consul Flagship",
-      "rating": 2,
-      "scryfallId": "1df70ef3-8919-43ac-9317-23548437a181",
-      "effects": [
-        "Removal"
-      ]
     },
     "ab431f93-73bb-49d9-9321-a0712f096ed7": {
       "name": "Slaughter Specialist",
@@ -12050,12 +12204,6 @@
       ],
       "reviewedAt": "2026-10-23T10:46:44.5121789+00:00"
     },
-    "896077f9-b26e-4964-9279-03ee284a3e89": {
-      "name": "Starfleet Security",
-      "rating": 2,
-      "scryfallId": "62acde0e-791d-4259-83bc-3690e498f3b0",
-      "effects": []
-    },
     "7c07970d-063a-44a1-9761-b80aafa90dac": {
       "name": "Stark Industries Executive",
       "rating": 2,
@@ -12064,6 +12212,16 @@
         "Ramp",
         "ManaFixing"
       ]
+    },
+    "8d72ddb3-ef6e-4847-b6d4-5d85b1dd5802": {
+      "name": "Starscape Cleric",
+      "rating": 2,
+      "scryfallId": "53a938a7-0154-4350-87cb-00da24ec3824",
+      "effects": [
+        "Burn",
+        "LifeGainAffinity"
+      ],
+      "reviewedAt": "2026-09-25T10:12:33.1372049+00:00"
     },
     "2ca969eb-3d79-4d1f-8d9d-7b8204ad166a": {
       "name": "Starving Revenant",
@@ -12488,12 +12646,6 @@
       ],
       "reviewedAt": "2026-09-23T21:40:11.9699793+00:00"
     },
-    "e195f2f8-2db7-46b8-948c-c3c27f2e5825": {
-      "name": "Tarox Bladewing",
-      "rating": 2,
-      "scryfallId": "0b06bd73-c45a-4560-bd8d-413608c5f89e",
-      "effects": []
-    },
     "020aae46-cdba-4c37-9c54-283727c09994": {
       "name": "Taster of Wares",
       "rating": 2,
@@ -12804,15 +12956,6 @@
       ],
       "reviewedAt": "2026-09-11T22:05:51.0125899+00:00"
     },
-    "3d4b9d71-4275-4c18-a4dc-9aad234eb92c": {
-      "name": "The Fire Nation Drill",
-      "rating": 2,
-      "scryfallId": "54d762f6-e131-480f-b294-10f5a63d9c98",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-09-11T21:55:38.0564227+00:00"
-    },
     "677bd655-b240-4862-912c-29209fb295e1": {
       "name": "The Flood of Mars",
       "rating": 2,
@@ -13091,6 +13234,15 @@
       ],
       "reviewedAt": "2026-09-08T10:44:53.9418722+00:00"
     },
+    "a3f9126f-5797-4436-ac5c-c6911d22ffc2": {
+      "name": "Time Reaper",
+      "rating": 2,
+      "scryfallId": "da05bca9-a756-4492-b085-221daa384a93",
+      "effects": [
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-10-06T14:18:16.9172888+00:00"
+    },
     "fec77e0a-433e-4d32-9260-e26a37f6ad23": {
       "name": "Timeless Lotus",
       "rating": 2,
@@ -13148,6 +13300,15 @@
       "rating": 2,
       "scryfallId": "8bd55a11-8658-4b92-9151-d6173a11991a",
       "effects": []
+    },
+    "9895a33f-9bbd-4440-8c1a-0d401431b77f": {
+      "name": "Tomik, Distinguished Advokist",
+      "rating": 2,
+      "scryfallId": "f346387c-2f13-472b-b5b1-968b490eb38f",
+      "effects": [
+        "GraveyardHate"
+      ],
+      "reviewedAt": "2026-11-11T19:14:57.8749698+00:00"
     },
     "2ef0961a-0543-4371-8c2a-333881b735e5": {
       "name": "Tomik, Wielder of Law",
@@ -13286,15 +13447,6 @@
       ],
       "reviewedAt": "2026-12-24T11:15:21.33002+00:00"
     },
-    "45d40cdb-21cc-4569-a894-83dd3026c947": {
-      "name": "Triceraton Commander",
-      "rating": 2,
-      "scryfallId": "6445b690-71ce-4371-ae9c-bac0e70dda81",
-      "effects": [
-        "Tokens"
-      ],
-      "reviewedAt": "2026-12-09T21:28:09.1172748+00:00"
-    },
     "1385679f-bdcd-4d7e-8266-1df0e36cc2da": {
       "name": "Tricorder",
       "rating": 2,
@@ -13376,6 +13528,12 @@
         "Discard"
       ],
       "reviewedAt": "2026-12-13T11:45:32.9228162+00:00"
+    },
+    "c7dbd008-e941-497e-8305-80c53b1dffe2": {
+      "name": "Tukatongue Thallid",
+      "rating": 2,
+      "scryfallId": "a84666a8-4ce5-46e7-9a39-f64a392515e7",
+      "effects": []
     },
     "754e227b-ff31-4b5c-b612-2221c2b44246": {
       "name": "Tuktuk the Explorer",
@@ -13540,15 +13698,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-29T09:23:57.6105804+00:00"
-    },
-    "bde67dfb-706b-4942-a365-984ea6e97a2b": {
-      "name": "Unidentified Hovership",
-      "rating": 2,
-      "scryfallId": "bd23f168-9ad0-4b4e-bfff-ae004c163727",
-      "effects": [
-        "Removal"
-      ],
-      "reviewedAt": "2026-09-23T10:20:25.2454992+00:00"
     },
     "d8f7d4c8-bc50-4bcf-b930-797dcb3c2a21": {
       "name": "Unlucky Cabbage Merchant",
@@ -14576,6 +14725,13 @@
       ],
       "reviewedAt": "2026-09-11T22:16:21.508545+00:00"
     },
+    "13c4437e-48a9-4c51-9b76-9e83e3ec362f": {
+      "name": "Zephyr Winder",
+      "rating": 2,
+      "scryfallId": "14456a8e-016c-4407-8410-c490db3f5ea9",
+      "effects": [],
+      "reviewedAt": "2026-10-06T18:48:35.5471313+00:00"
+    },
     "ac136d46-32b7-4222-a840-b8be011c1872": {
       "name": "Zethi, Arcane Blademaster",
       "rating": 2,
@@ -14654,15 +14810,6 @@
         "Burn"
       ],
       "reviewedAt": "2026-10-26T20:34:11.3217104+00:00"
-    },
-    "941c9acd-2773-456a-88d5-0537735f93c6": {
-      "name": "Zurgo and Ojutai",
-      "rating": 2,
-      "scryfallId": "eacbcd82-36e6-424c-bd4e-ec3a584836c5",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-10-06T18:44:23.0517581+00:00"
     },
     "393d0bf8-5f2e-4eaa-91a1-9132429a7371": {
       "name": "Zurgo, Thunder's Decree",

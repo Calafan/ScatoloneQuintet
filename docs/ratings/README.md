@@ -94,6 +94,8 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - Un veicolo da 3-4 mana che è soprattutto un corpo vale 1, anche se vola o ha equipaggio 1 (Air Response Unit,
   Aethersphere Harvester, Untethered Express). Vale 3 se dà anche carte o terre (The Lunar Whale, The Regalia) o se
   attacca da solo nel turno in cui entra (Fleetwheel Cruiser, Gastal Thrillroller).
+- Un veicolo che entrando toglie una creatura si vota come una rimozione, un punto sotto la creatura che fa lo stesso,
+  perché serve l'equipaggio: i gradini sono in Removal.md.
 - Conspiracy che non rientrano in una funzione: Advantageous Proclamation 5, Power Play 1.
 - "Bonus a caso = nessun bonus": energia, dominio, tempesta, condizioni rare o sul bersaglio non sono affidabili.
 - La casualità dipende dall'effetto: contro l'avversario può essere forte ("lo scarto a caso è forte", Hymn to

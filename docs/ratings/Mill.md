@@ -60,7 +60,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 |---|---|---|
 | 1 mana: tre carte per ogni terra che metti | 4 | Ruin Crab, Hedron Crab |
 | 3 mana, volante: a ogni colpo giochi una di tre carte sue, e macina le altre | 4 | Thief of Sanity |
-| 2 mana, volante che macina o esilia una carta alla volta pagando | 3 | Mindshrieker, Dimensional Infiltrator |
+| 2 mana, volante che pagando toglie una carta alla volta dal mazzo: se così cresce 3, se la esilia soltanto 2 | 3 / 2 | Mindshrieker 3, Dimensional Infiltrator 2 |
 | 2 mana e due colori, tocco letale, e pesca pagando | 3 | Fathom Feeder |
 | 3 mana e due colori: una pedina a turno pagando, e macina quanti sono i tuoi Zombie | 2 | Lich Lord of Unx |
 | 6 mana, 5/5 che macina cinque carte quando entra, e quando muore torna | 4 | Geralf's Mindcrusher |

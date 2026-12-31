@@ -9,9 +9,9 @@ valgono per tutte le carte sono nel [README](README.md).
 - Ai costi alti il corpo non basta: "a questo costo la creatura deve fare qualcosa quando entra", e "più sale il
   costo meno funziona bene guardare solo le statistiche". Un effetto all'ingresso e un potere proporzionato al costo
   tengono il voto.
-- Un volante con un bonus piccolo o condizionato vale 3 solo a 2 mana e con almeno 2 di forza, in ogni colore. Con 1 di
-  forza, o a 3 mana, vale 1, e per il 3 gli serve un effetto vero. Vale 4 se aggiunge un effetto che vale una carta o un
-  motore.
+- Un volante a 2 mana con almeno 2 di forza vale 1 se ha solo il corpo, 2 se il bonus serve di rado, 3 se il corpo è
+  migliore o il bonus serve in quasi ogni mazzo, in ogni colore. Con 1 di forza, o a 3 mana, un bonus piccolo vale 1, e
+  per il 3 gli serve un effetto vero. Vale 4 se aggiunge un effetto che vale una carta o un motore.
 
 | carte | voto | esempi |
 |---|---|---|
@@ -21,7 +21,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | creatura che si ripaga a 3 mana con 2 di forza: "un 2/2 è molto meglio di un 1/1" | 3 | Roving Harper, Woodland Acolyte // Mend the Wilds |
 | creatura che si ripaga a 4 mana: "deve anche essere minacciosa" | 1 | Micromancer, Organ Hoarder, Master of Winds |
 | corpo a 6 mana con ciclo terre: a {1} "è valido per tutti"; a {2} "la valutazione è in base al corpo", e cercare una terra base tiene il 2 | 4 / 1 / 2 | Oliphaunt 4, Bedhead Beastie 1, Topiary Panther 2, Savage Land Dinosaur 2, Horta 2 |
-| 1 mana, 1/1 che morendo lascia una pedina 1/1, in ogni colore; se la pedina non può bloccare 1 | 3 / 1 | Garrison Cat 3, Infestation Sage 3, Doomed Traveler 3, Hunted Witness 3, Blisterpod 3, Tukatongue Thallid 3, Nezumi Linkbreaker 3, Crawling Chorus 1, Harried Spearguard 1 |
+| 1 mana, 1/1 che morendo lascia una pedina 1/1, in ogni colore: se la pedina vola o dà mana 3, se è solo un corpo 2, se non può bloccare 1 | 3 / 2 / 1 | Doomed Traveler 3, Infestation Sage 3, Blisterpod 3, Garrison Cat 2, Hunted Witness 2, Tukatongue Thallid 2, Nezumi Linkbreaker 2, Crawling Chorus 1, Harried Spearguard 1 |
+| 1 mana, 1/1 che morendo dà una carta o la cambia con una migliore: 3; se in più attacca bene e la carta non va giocata subito 4 | 4 / 3 | Callous Inspector 4, Clockwork Percussionist 4, Unlucky Witness 3, Lake-town Lookout 3 |
 | 2 mana, corpo piccolo che morendo lascia uno o due corpi, o torna una volta, 3 o 4 di forza in tutto | 2 | Carrier Thrall, Martyr of Dusk, Beskir Shieldmate, Tenacious Drone, Wriggling Grub, Doomed Dissenter, Agents of HYDRA, Putrid Goblin, Butcher Ghoul, Thopter Mechanic, Brindle Shoat |
 | 1 o 2 mana, 1/1 che non si blocca o quasi, senza altro, anche se non si può bersagliare | 1 | Invisible Stalker, Silhana Ledgewalker, Metathran Soldier, Triton Shorestalker |
 | 2 mana, 3/3 o 4/3 che entrando ti fa scartare una carta | 1 | Pale Rider of Trostad, Bloodrage Brawler |
@@ -223,7 +224,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, vita solo dalle tue creature | 1 | Hinterland Sanctifier |
 | 2 mana, 2/2, e ogni tua magia può togliere una vita a ogni avversario pagando un mana | 3 | Syndic of Tithes |
 | 2 mana, una vita a te per ogni tua creatura che entra, e una in meno all'avversario per ogni sua | 2 | Suture Priest |
-| 2 mana, volante con almeno 2 di forza e un bonus piccolo o condizionato | 3 | Giada, Font of Hope, Senu, Keen-Eyed Protector, Dawnwing Marshal |
+| 2 mana, volante con almeno 2 di forza e un corpo migliore, o un bonus che serve in quasi ogni mazzo | 3 | Giada, Font of Hope, Senu, Keen-Eyed Protector, Dawnwing Marshal |
+| 2 mana, volante con almeno 2 di forza e un bonus che serve di rado | 2 | Rattlechains, Remorseful Cleric, Kor Aeronaut |
+| 2 mana, volante con almeno 2 di forza e solo il corpo | 1 | Mistral Charger, Stormfront Pegasus, Leonin Skyhunter |
 | 2 mana, "scambia sempre senza morire" | 4 | Seasoned Hallowblade |
 | 2 mana, con un'avventura di un altro colore: "opzione bicolore" | 4 | Hildibrand Manderville // Gentleman's Rise, Heartflame Duelist // Heartflame Slash |
 | 2 mana, protezione da un colore, bivincolo {W}{W} | 2 | White Knight, Silver Knight |
@@ -421,7 +424,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, 1/1 volante che a volte fa scry 1 | 2 | Artificer's Assistant |
 | 1 mana, 1/1 volante che cresce con sette carte nel cimitero | 1 | Most Decrepit Old Bird // Speak Secrets |
 | 1 mana, cambia per un turno il tipo di una terra | 1 | Grixis Illusionist, Tideshaper Mystic |
-| 2 mana, volante 2/2 lampo che deve riprendere in mano un'altra creatura | 3 | Quickling |
+| 2 mana, volante 2/2 lampo che deve riprendere in mano un'altra creatura | 2 | Quickling |
 | 1 o 2 mana, riprende o protegge una creatura a turno, pagando ogni volta | 1 | Nephalia Smuggler, Vedalken Mastermind, Hisoka's Guard |
 | 2 mana, 2/2 lampo che protegge la squadra, ma resta in campo solo con il verde | 1 | Plaxmanta |
 | 2 mana, 1/3 volante che entrando prende un artefatto tra 4 carte | 2 | Glint-Nest Crane |
@@ -653,7 +656,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, pinger: "già i pinger a costo 3 sono scarsi" | 2 | Syr Carah, the Bold |
 | 5 mana, 4/4 volante con rapidità che attaccando fa 4 danni a una creatura | 4 | Glorybringer |
 | 5 mana, 5/5 volante che rigioca una magia e poi fa danno con le magie | 4 | Thor, God of Thunder |
-| 5 mana, 5/5 volante: 5 danni, oppure l'avversario sacrifica una creatura | 3 | Demanding Dragon |
+| 5 mana, 5/5 volante: 5 danni, oppure l'avversario sacrifica una creatura | 4 | Demanding Dragon |
 | 5 mana, volante 3/3 o 4/4 con un danno solo, o con danni che vogliono altro | 1 | Fire-Omen Crane, Hellkite Whelp, Scourge of Valkas, Voracious Dragon |
 | 6 mana, discover 5, 7/6 e rimozione dalla mano | 4 | Trumpeting Carnosaur |
 | 6 mana, 6/5 volante con rapidità, che una volta rimanda indietro una magia | 4 | Emissary of Grudges |

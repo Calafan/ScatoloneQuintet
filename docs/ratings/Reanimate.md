@@ -64,6 +64,8 @@ Rimettere in campo una creatura da un cimitero, la tua o quella di un altro gioc
 |---|---|---|
 | 7 mana: riprende una creatura a ogni tuo mantenimento, e gli avversari ne sacrificano una | 5 | Sheoldred, Whispering One |
 | 6 mana, 6/6: riprende un permanente da 3 mana o meno quando entra e a ogni attacco | 4 | Sun Titan |
+| 6 mana, 5/5 volante con legame vitale: riprende un permanente da 4 mana o meno quando entra | 4 | Angel of Indemnity |
+| 5 mana, un corpo che entrando rimette in campo una creatura dal tuo cimitero: una qualunque o quasi 3, con un limite che pesa 2, con una condizione in più 1 | 3 / 2 / 1 | Phyrexian Delver 3, Karmic Guide 3, General Leo Cristophe 3, Sigardian Savior 2, Hero of the Dunes 1 |
 | 6-7 mana: prende creature dal cimitero degli avversari, quando entra o quando colpisce | 4 | Sepulchral Primordial, Ink-Eyes, Servant of Oni |
 | 4-5 mana, volante che torna da solo in campo | 4 | Rekindling Phoenix, Demigod of Revenge |
 | 2-3 mana: riprende creature attaccando o attivando, ogni volta pagando altro mana | 3 | Isareth the Awakener, Alesha, Who Smiles at Death, Nezumi Graverobber // Nighteyes the Desecrator |

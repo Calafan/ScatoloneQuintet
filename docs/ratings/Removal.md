@@ -116,7 +116,9 @@ Rimozioni attaccate a un permanente che resta in campo o che si sacrifica.
 | carte | voto | esempi |
 |---|---|---|
 | gli equipaggiamenti di riferimento | 5 | Umezawa's Jitte, Sword of Fire and Ice |
-| 5 mana, 3 danni subito e a ogni attacco, su un veicolo 6/5 volante | 2 | Skysovereign, Consul Flagship |
+| 5 mana, 3 danni subito e a ogni attacco, anche ai planeswalker, su un veicolo 6/5 volante | 4 | Skysovereign, Consul Flagship |
+| veicolo che entrando toglie una creatura per sempre: a 3 o 4 mana 3, a 5 mana 2 | 3 / 2 | Unidentified Hovership 3, The Fire Nation Drill 3, Magmatic Galleon 2 |
+| veicolo da 5 o 6 mana che la toglie solo finché resta in campo: 1; due creature a ogni giocatore, un potere forte ma rischioso, 2 | 2 / 1 | Foreboding Steamboat 2, Mysterious Limousine 1, Detention Chariot 1, Possession Engine 1 |
 | esilia qualsiasi creatura, senza colore, 5 mana divisi in due volte | 3 | Brittle Effigy |
 | cresce da sola e poi colpisce qualsiasi bersaglio | 1 | Shrine of Burning Rage |
 | 1 danno ogni turno per {1}, e chi lo riceve crea una pedina 1/1 | 3 | Acorn Catapult |
