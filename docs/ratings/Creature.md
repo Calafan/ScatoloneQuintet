@@ -71,6 +71,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, trasforma le carte di troppo in altre copie che crescono insieme | 4 | Pack Rat |
 | 2 mana, 3/2, che più avanti trasforma in 2/2 le creature del tuo cimitero | 3 | Graveyard Marshal |
 | 2 mana, 2/1 o 3/1 che pesca a turno perdendo vita, senza dover attaccare o con poche condizioni | 3 | Dark Confidant, Asylum Visitor, Glint-Sleeve Siphoner |
+| 2 mana, 1/3 volante che dal cimitero, per 4 mana, lascia due pedine volanti 1/1 | 3 | Leering Onlooker |
+| 2 mana, 2/2 che cresce una volta a turno quando prendi di mira un avversario o le sue carte | 2 | Vadmir, New Blood |
+| 2 mana, 2/2: quando muoiono altre tue creature, una volta a turno, toglie 2 vite a ogni avversario e te ne dà 2 | 2 | Vraan, Executioner Thane |
 | 1 mana, ogni carta scartata diventa un 2/2 per due mana | 3 | Cryptbreaker |
 | 2 mana, pesca solo con una condizione rara, o quando si stappa | 1 | Blood Scrivener, Pain Seer, Mindblade Render |
 | 2 mana, {B}{B}, 2/3 con tocco letale e legame vitale | 3 | Gifted Aetherborn |
@@ -224,7 +227,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, vita dalle creature di tutti i giocatori | 3 | Soul Warden |
 | 1 mana, vita solo dalle tue creature | 1 | Hinterland Sanctifier |
 | 2 mana, 2/2, e ogni tua magia può togliere una vita a ogni avversario pagando un mana | 3 | Syndic of Tithes |
-| 2 mana, una vita a te per ogni tua creatura che entra, e una in meno all'avversario per ogni sua | 2 | Suture Priest |
+| 2 mana, una vita a te per ogni tua creatura che entra, e una in meno all'avversario per ogni sua | 1 | Suture Priest |
 | 2 mana, volante con almeno 2 di forza e un corpo migliore, o un bonus che serve in quasi ogni mazzo | 3 | Giada, Font of Hope, Senu, Keen-Eyed Protector, Dawnwing Marshal |
 | 2 mana, volante con almeno 2 di forza e un bonus che serve di rado | 2 | Rattlechains, Remorseful Cleric, Kor Aeronaut |
 | 2 mana, volante con almeno 2 di forza e solo il corpo | 1 | Mistral Charger, Stormfront Pegasus, Leonin Skyhunter |
@@ -252,13 +255,16 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, per 3 mana a turno cresce e fa una pedina 1/1, ma solo come stregoneria | 1 | Herald of Anafenza |
 | 2 mana, fa una pedina 1/1 ogni due turni tappandosi | 1 | Steward of Solidarity |
 | 1 mana, 2/2 che entra tappato | 3 | Winter Soldier, Bucky Barnes, Wolf Cove Villager |
-| 2 mana, pesca con gli equipaggiamenti; con le sole aure 1 | 2 / 1 | Puresteel Paladin 2, Kíli the Resourceful 2, Sram, Senior Edificer 2, Stone Haven Outfitter 2, Kor Spiritdancer 1 |
+| 2 mana, pesca con gli equipaggiamenti o con le aure | 1 | Puresteel Paladin, Kíli the Resourceful, Sram, Senior Edificer, Stone Haven Outfitter, Kor Spiritdancer |
 | 1 o 2 mana, una vita per ogni creatura che entra, di tutti i giocatori, anche con protezione da nero e rosso | 3 | Soul's Attendant, Auriok Champion |
 | 1 mana, legame vitale: due corpi per 2 mana in tutto 3; un solo 1/1 volante, senza altro, 1 | 3 / 1 | Sacred Cat 3, Healer's Hawk 1 |
 | 2 mana, legame vitale, difficile da bloccare e da togliere, o che più avanti riprende le tue magie | 3 | Mistmeadow Skulk, Soulfire Grand Master |
-| 2 mana, {W}{W}, 2/2 con attacco improvviso e legame vitale, o con protezione dal rosso | 2 | Knight of Meadowgrain, Kor Firewalker |
+| 2 mana, {W}{W}, 2/2 con attacco improvviso e legame vitale | 2 | Knight of Meadowgrain |
+| 2 mana, {W}{W}, 2/2 con protezione dal rosso, e una vita per ogni magia rossa | 1 | Kor Firewalker |
+| 2 mana, 2/2 che a ogni tua magia non creatura cresce e prende legame vitale | 2 | Seeker of the Way |
 | 1 mana, 2/1 con protezione dalle carte multicolori | 1 | Soldier of the Pantheon |
-| 2 mana, 2/1 con 4 vite quando entra, o un corpo che blocca e dà una vita a turno | 2 | Lone Missionary, Nyx-Fleece Ram |
+| 2 mana, 2/1 con 4 vite quando entra | 2 | Lone Missionary |
+| 2 mana, 0/5 che dà una vita a turno: "per sfizio e simpatia", quindi non fa da metro per le altre | 3 | Nyx-Fleece Ram |
 | 2 mana, un corpo piccolo con legame vitale, anche se vola | 1 | Bishop's Soldier, Sungrace Pegasus |
 | 1 o 2 mana, poche vite su un corpo piccolo, o tante solo a certe condizioni | 1 | Soulmender, Ghost-Lit Redeemer, Pride Guardian, Martyr of Sands, Cleric of the Forward Order, Augur il-Vec |
 | 1 o 2 mana, cresce o rende solo se hai già guadagnato vite, o a 30 vite | 1 | Ajani's Pridemate, Famished Paladin, Serra Ascendant |
@@ -416,7 +422,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, looter "imbloccabile" che scarta e pesca col danno | 3 | Norman Osborn // Green Goblin, Shoreline Looter |
 | 2 mana, looter gratis che diventa un planeswalker | 4 | Jace, Vryn's Prodigy |
 | 2 mana, looter gratis con altri poteri | 3 | Kitsa, Otterball Elite |
-| 2 mana, looter gratis senza altri poteri | 2 | Merfolk Looter, Thought Courier |
+| 2 mana, looter gratis senza altri poteri | 1 | Merfolk Looter, Thought Courier |
+| 2 mana, volante con vigilanza alto 3, con la forza pari alle carte pescate nel turno | 3 | Duelist of the Mind |
 | 2 mana, looter a pagamento: "costa tanto per quel che fa" | 1 | Strix Lookout |
 | 2 mana, ferma una creatura quando entra | 3 | Merfolk Trickster, Tidebinder Mage |
 | 2 mana, lampo, e rilanci una magia dal cimitero pagandone il costo | 5 | Snapcaster Mage |
@@ -430,7 +437,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, 2/2 lampo che protegge la squadra, ma resta in campo solo con il verde | 1 | Plaxmanta |
 | 2 mana, 1/3 volante che entrando prende un artefatto tra 4 carte | 2 | Glint-Nest Crane |
 | 2 mana, 2/1 che più avanti pesca due carte per 5 mana | 3 | Mystic Archaeologist |
-| 2 mana, pesca una carta per 4 mana | 2 | Azure Mage |
+| 2 mana, pesca una carta per 4 mana | 1 | Azure Mage, Triskaidekaphile |
 | 1 mana, si tappa per cambiare o pescare una carta, ma solo salendo di livello | 1 | Enclave Cryptologist |
 | 1 o 2 mana, pesca con tanto mana, una volta sola, o con un mazzo apposta | 1 | Jushi Apprentice // Tomoya the Revealer, Bold Biochemist, Shore Keeper, Prophet of Distortion, Erdwal Illuminator |
 
@@ -551,7 +558,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, attacco improvviso, con un Lightning Bolt alla terza magia del turno | 3 | Emeritus of Conflict // Lightning Bolt |
 | 2 mana, un danno a turno a ogni avversario, e uno in più per ogni istantaneo o stregoneria | 4 | Thermo-Alchemist |
 | 2 mana, un danno a ogni avversario per ogni tua magia, senza pagare | 3 | Firebrand Archer, Electrostatic Field |
-| 2 mana, danni a un avversario ogni volta che usa un'abilità | 2 | Harsh Mentor, Immolation Shaman |
+| 2 mana, danni a un avversario ogni volta che usa un'abilità | 1 | Harsh Mentor, Immolation Shaman |
+| 2 mana, un danno a un avversario per ogni tua creatura che entra, o alla seconda magia del turno | 1 | Shocking Sharpshooter, Raphael, Tough Turtle, Devoted Duelist |
 | 2 mana, 2 danni per ogni magia economica, anche alla tua squadra | 1 | Eidolon of the Great Revel |
 | 2 mana, 2/2 con attacco improvviso e rapidità | 3 | Ash Zealot |
 | 2 mana, attacca una volta per 3 con travolgere, e un'altra dal cimitero | 3 | Hellspark Elemental |
@@ -736,10 +744,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, girata fa un 3/3 a ogni tuo turno, ma serve un turno senza magie | 4 | Mayor of Avabruck // Howlpack Alpha |
 | 2 mana, con 4 mana di livelli fa un 3/3 a ogni turno | 3 | Kazandu Tuskcaller |
 | 2 mana, 2/3, lascia una pedina se la bersagliano e più avanti diventa 6/7 | 3 | Thorn Lieutenant |
-| 2 mana, una pedina 1/1 per 3 mana ogni volta | 2 | Jade Mage |
-| 1 mana, una pedina 1/1 per 3 mana, una volta a turno | 1 | Oviya Pashiri, Sage Lifecrafter |
+| 1 o 2 mana, una pedina 1/1 per 3 mana, anche se si ripete più volte a turno | 1 | Jade Mage, Oviya Pashiri, Sage Lifecrafter |
 | 2 mana, per 3 mana prende una creatura tra le prime tre carte | 3 | Duskwatch Recruiter // Krallenhorde Howler |
-| 2 mana, si tappa e prende la prima carta se è una terra | 2 | Dryad Greenseeker |
+| 2 mana, si tappa e prende la prima carta se è una terra | 1 | Dryad Greenseeker |
 | 1 o 2 mana, si tappa per pescare, ma scarta ciò che non è una terra, o vuole una mano o un mazzo apposta | 1 | Fa'adiyah Seer, Magus of the Library, Portcullis Vine |
 | 2 mana, 2/2 che toglie carte dai cimiteri, e per ogni creatura cresce e dà una vita | 4 | Scavenging Ooze |
 | 1 mana, che cresce per tutta la partita pagando, anche se chiede un secondo colore | 4 | Warden of the First Tree |
@@ -932,7 +939,8 @@ bicolore, da valutare però caso per caso".
 | 2 mana ibridi, 2/3, attaccando dà 1 vita e scry 1 | 3 | Wakandan Tusker |
 | 2 mana, 1/3 che con altri 4 dà una carta o una terra | 1 | Thrasios, Triton Hero |
 | 2 o 3 mana, cresce o si protegge solo sacrificando altre creature | 1 | Cartel Aristocrat, Scarland Thrinax, Varolz, the Scar-Striped |
-| 2 mana, 2/3, una vita per ogni altra tua creatura che muore, e cresce sacrificandole | 2 | Edgar, Ancient Bloodlord |
+| 2 mana, 2/3, una vita per ogni altra tua creatura che muore, e cresce sacrificandole | 1 | Edgar, Ancient Bloodlord |
+| 2 mana, blu e nero, 2/2: a ogni magia storica, una volta a turno, pesca e non si blocca, e colpendo cresce: "ci sono tante leggendarie e artefatti, si pompa e fa vantaggio" | 2 | Basim Ibn Ishaq |
 | 2 mana, blu e rosso: istantanei e stregonerie costano 1 in meno, su un 2/2 o su un 1/1 con rapidità che cresce con le magie | 2 | Goblin Electromancer, Stormcatch Mentor |
 | 3 mana, 3/2 con rapidità che fa crescere chi attacca con lui e ferma i danni delle magie alle altre | 3 | Tajic, Legion's Edge |
 | 2 mana, lampo, riprende in mano una creatura | 1 | Deputy of Acquittals |
