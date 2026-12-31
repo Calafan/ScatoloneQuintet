@@ -121,7 +121,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 2 o 3 vite una volta sola, o solo attaccando | 1 | Bloodhunter Bat, Howling Banshee, Infectious Horror, Silent Skimmer |
 | 4 mana, un corpo normale che torna per un attacco o attacca subito | 1 | Viscera Dragger, Alesha's Vanguard |
 | 3 mana, 1/1 volante che entrando riprende una creatura | 3 | Cadaver Imp |
-| 3 mana, 3/3 che per altri 3 si esilia e ti fa rigiocare il cimitero per un turno | 2 | Magus of the Will |
+| 3 mana, 3/3 che per altri 3 si esilia e ti fa rigiocare il cimitero per un turno | 1 | Magus of the Will |
 | 3 mana, rilancia un istantaneo quando muore una creatura avversaria | 1 | Toshiro Umezawa |
 | 4 mana, riprende una creatura, ma la sceglie l'avversario o serve scartarlo | 1 | Mausoleum Turnkey, Grave Scrabbler |
 | 4 mana, 1 danno a ogni avversario per ogni carta che pesca | 3 | Fate Unraveler |
@@ -323,9 +323,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, difensore con estorsione | 3 | Basilica Guards |
 | 3 mana, toglie 1 vita pagando 3 mana, in un altro colore | 1 | Scholar of Athreos |
 | 3 mana, 3/3 con raggiungere e vigilanza che a volte cresce; 2/3 con vigilanza che cerca una creatura piccola tra 4 carte | 3 | Hawkeye, Bowslinger, Militia Bugler |
-| 3 mana, 3/3 che riprende in mano una tua creatura: 2 se poi peschi, o se per {W} entra al suo posto | 2 | Miles O'Brien, Transporter Ops, Spider-Man, Web-Slinger |
+| 3 mana, 3/3 che riprende in mano una tua creatura: 3 se per {W} entra al suo posto ("in un mazzo di spinta può arrivare già di secondo turno"), 1 anche se poi peschi | 3 / 1 | Spider-Man, Web-Slinger 3, Miles O'Brien, Transporter Ops 1 |
 | 3 mana, 2/2 con attacco improvviso, cautela e legame vitale | 1 | Danitha Capashen, Paragon |
 | 3 mana, volante, prende Pianure solo quando lascia il campo e se sei indietro di terre | 1 | Boreas Charger |
+| 3 mana, 1/1 volante che entrando mette in campo una Pianura se un avversario ha più terre: "simile a Wood Elves, e in 4 spesso hai meno terre di qualcun altro" | 3 | Scouting Hawk |
 | 3 mana, volante lampo che riprende in mano una creatura | 3 | Stonecloaker, Loyal Gryff |
 | 3 mana, ferma danni a una creatura a turno | 1 | Oriss, Samite Guardian, Kithkin Healer, Kitsune Bonesetter |
 | 4 mana, 3/4 volante lampo che fa un blink quando entra | 4 | Restoration Angel |
@@ -369,7 +370,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 2/2 volante con cautela e legame vitale | 3 | Aerial Responder |
 | 3 mana, 3/3 che pagando 6 mana di livelli diventa un 6/6 con legame vitale | 3 | Transcendent Master |
 | 3 mana, 2/2 con attacco improvviso e legame vitale, che le magie nere e rosse avversarie non possono bersagliare | 1 | Fiendslayer Paladin |
-| 3 mana, 3/2 con 4 vite quando entra, come Lone Missionary | 2 | Inspiring Cleric |
+| 3 mana, 3/2 con 4 vite quando entra, sotto Lone Missionary che costa 2 | 1 | Inspiring Cleric |
 | 3 mana, 3/3 con legame vitale, che con ciclo lo dà a un'altra creatura, "anche sul socio" | 2 | Splendor Mare |
 | 3 mana, un corpo normale con poche vite o che le dà solo a certe condizioni | 1 | Sunscourge Champion, Solitary Camel, Emissary of Hope, Pious Kitsune |
 | 4 mana, 4/3 volante con attacco improvviso e legame vitale | 4 | Gisela, the Broken Blade |
@@ -644,6 +645,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, a ogni turno copia per un attacco una creatura del tuo cimitero | 3 | Feldon of the Third Path |
 | 3 mana, 1/3 con una pedina che fa un danno a ogni tua magia non creatura: "due pezzi e il Wizard pinza facilmente" | 3 | Mysidian Elder |
 | 3 mana bivincolato {R}{R}, 2/1 che si rilancia dal cimitero e dall'esilio: "torna sempre, può fare vantaggio" | 3 | Squee, the Immortal |
+| 3 mana, 3/3 con ninjutsu che entrando prende un artefatto non creatura finché resta in campo: "genera vantaggio" | 3 | Yuffie, Materia Hunter |
 | 3 mana bivincolato {R}{R}, 3/3 che cresce con le magie, con una magia pronta che dà mana: "potenziale esplosivo" | 2 | Pyre Rhymer // Molten Tide |
 | 3 mana, per altri 3 a turno giochi gratis una magia o una creatura dal mazzo di un avversario: "potere forte, visto che le carte sono forti" | 3 | Strago and Relm |
 | 3 mana, danni senza pagare a ogni tua magia o terra, o quando si tappa | 3 | Guttersnipe, Tunneling Geopede, Spireside Infiltrator |
@@ -800,6 +802,7 @@ valgono per tutte le carte sono nel [README](README.md).
 |---|---|---|
 | 3 mana, si ripaga e fa mana | 4 | Llanowar Visionary |
 | 3 mana, terra in campo tappata più corpo | 3 | Clifftop Lookout, Galactic Wayfarer, Topiary Stomper |
+| 3 mana, 2/2 con eco che entrando mette in campo una terra base: "si paga 2 volte ma può parare" | 3 | Yavimaya Granger |
 | 3 mana, pescata alla morte su un 3/2 | 3 | Spore Crawler |
 | 3 mana, "e se muore l'1/1?": condizione d'attacco fragile | 1 | Lovestruck Beast // Heart's Desire |
 | 3 mana, deathtouch su un 3/3 con ritorno di terra: "non ha un potere vero" | 1 | Erinis, Gloom Stalker |
@@ -830,7 +833,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 3/1 con cautela che entrando esplora: "è quasi un pesco"; su un 2/2 senza altro 2 | 3 / 2 | River Herald Guide 3, Tishana's Wayfinder 2 |
 | 3 mana, entrando scarti una carta e cerchi un incantesimo: "ha potenziale" | 3 | Pia, Aether Ascetic |
 | 3 mana, 4/2 che entrando e morendo fa surveil 1: "aiuta a filtrare" | 2 | Thawbringer |
-| 3 mana, 3/3 travolgente che colpendo mette in campo le terre macinate | 2 | Rampant Frogantua |
+| 3 mana, 3/3 travolgente che colpendo mette in campo le terre macinate | 1 | Rampant Frogantua |
 | 3 mana, 3/3 con raggiungere e vigilanza che morendo diventa un'aura da tre mana a turno | 1 | Harold and Bob, First Numens |
 | 3 mana, 3/3 con un effetto che conta solo contro chi ha otto terre | 1 | Owlbear Cub |
 | 3 mana, 2/2 che entrando prende una terra base in mano | 3 | Borderland Ranger, Civic Wayfinder, District Guide |
@@ -853,7 +856,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, travolgente che si copia quando colpisce un giocatore | 3 | Spawnwrithe |
 | 3 mana, difensore che trasforma i danni che riceve in volanti con tocco letale | 1 | Hornet Nest |
 | 3 mana, con altri 5 a turno fa un corpo grande quanto le tue terre diverse | 1 | Emil, Vastlands Roamer |
-| 3 mana, un 3/3 a ogni attacco, ma solo con un cimitero vario | 2 | Inexorable Blob |
+| 3 mana, un 3/3 a ogni attacco, ma solo con un cimitero vario | 1 | Inexorable Blob |
 | 3 mana, 2/4 che entrando e attaccando dà due segnalini, ma solo con un cimitero vario: "potenziale in late game" | 2 | Omnivorous Flytrap |
 | 3 mana, grande quanto le tue terre: "le terre sono quasi sempre in campo, non come le creature"; se conta le creature o solo le Foreste 1 | 2 / 1 | Mirkwood Pathmaker 2, Scion of the Wild 1, Dungrove Elder 1 |
 | 3 mana, due pedine ogni due turni, ma serve anche il bianco | 1 | Pride Sovereign |
@@ -864,6 +867,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, trasforma una terra in creatura per sempre: se muore perdi la terra | 1 | Waker of the Wilds |
 | 3 mana, ogni terra che entra lascia un indizio, o entrando prende una terra e più avanti diventa un planeswalker | 4 | Tireless Tracker, Nissa, Vastwood Seer // Nissa, Sage Animist |
 | 3 mana, corpo che blocca bene e dà carte con le terre o con le attivazioni degli avversari | 3 | Courser of Kruphix, Runic Armasaur |
+| 3 mana, 3/2 che fa giocare le terre dalla cima del mazzo: "può generare vantaggio per il verde che pesca poco" | 2 | Traveling Chocobo |
+| 3 mana bivincolato {G}{G}, 3/3 che diventa indistruttibile tappando un'altra creatura: "non è male" | 2 | Tyvar, the Pummeler |
 | 3 mana, entrando pesca due carte solo se metti i segnalini sulle creature del socio | 3 | Generous Patron |
 | 3 mana, pesca quando colpisce e uccide chi la combatte; se per pescare deve prima trasformarsi, 1 | 3 / 1 | Ohran Viper 3, Lambholt Elder // Silverpelt Werewolf 1 |
 | 3 mana, pesca solo con un tipo di magia o di creatura, o con una condizione difficile | 1 | Reki, the History of Kamigawa, Kithkin Mourncaller, Abzan Beastmaster, Heartwood Storyteller |
@@ -967,6 +972,11 @@ bicolore, da valutare però caso per caso".
 | 3 mana, tricolore: funziona anche sul socio | 3 | Squall, Gunblade Duelist |
 | 3 mana, tricolore, 4/4 con tocco letale e legame vitale: "potere forte, lo proviamo" | 3 | Thanos, the Mad Titan |
 | 3 mana, tricolore, 2/4 con due pedine a ogni attacco, che restano in campo: "spinge anche se è vincolato, da provare" | 3 | Zurgo, Thunder's Decree |
+| 3 mana, tricolore, 2/4 con tocco letale che gioca le terre e le magie da 4 in su dalla cima del mazzo, e filtra a ogni turno: "fa vantaggio e controllo del pesco" | 3 | Glarb, Calamity's Augur |
+| 3 mana, tricolore, 3/3 con minacciare che a ogni turno mette una taglia su una creatura avversaria: se muore "peschiamo sia io che il socio" | 3 | Mathas, Fiend Seeker |
+| 3 mana in due colori, monovincolato, 2/2 con doppio attacco, come nel bianco | 3 | Iroas's Champion |
+| 3 mana in due colori, 2/2 volante con tocco letale e legame vitale | 3 | Verrak, Warped Sengir |
+| 3 mana, muro volante: 3 se è 0/8 e non si può bersagliare ("blocca tutto", e c'è un po' di nostalgia), altrimenti 1 | 3 / 1 | Wall of Denial 3, Hover Barrier 1, Plumeveil 1 |
 | 3 mana, sacrifica creature per danni e carte | 3 | Lyzolda, the Blood Witch |
 | 3 mana, tricolore: rimozione temporanea o a segnalini | 1 | Lagrella, the Magpie, Marath, Will of the Wild |
 | 3 mana, 1 danno a turno solo alle creature | 1 | Rakdos Ickspitter, Izzet Staticaster |

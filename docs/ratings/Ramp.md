@@ -151,7 +151,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | lo stesso, ma vuole due colori | 1 | Weaver of Currents |
 | due segnalini, e ogni creatura che ne ha fa un mana | 3 | Rishkar, Peema Renegade |
 | tre mana a turno, solo per le creature | 3 | Somberwald Sage |
-| conserva il mana verde e cresce con quello, ma parte 1/1 | 2 | Omnath, Locus of Mana |
+| conserva il mana verde e cresce con quello, ma parte 1/1 | 1 | Omnath, Locus of Mana |
 | tanti mana quanta la forza più alta tra le tue creature, pagandone uno | 1 | Selvala, Heart of the Wilds |
 | mana in un mazzo di Elfi, ingrandendo gli altri, a 3 o 4 mana | 1 | Elvish Archdruid, Canopy Tactician |
 | un mana solo a turno, di qualsiasi colore o di due colori | 1 | Alloy Myr, Opaline Unicorn, Scuttlemutt, Avid Reclaimer |

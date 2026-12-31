@@ -75,7 +75,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | quando entra, ogni avversario scarta una carta | 4 | Burglar Rat, Virus Beetle, Liliana's Specter |
 | 2 mana, tiene in esilio una carta della mano finché resta in campo: su un volante 4, su un corpo di terra 3 | 4 / 3 | Kitesail Freebooter 4, Mesmeric Fiend 3, Brain Maggot 3, Tidehollow Sculler 3 |
 | 3 mana, esilia dalla mano solo certe carte: su un 3/1 difficile da bloccare 3, su un 2/1 in due colori 1 | 3 / 1 | Lifebane Zombie 3, Sin Collector 1 |
-| una carta rimessa in cima al mazzo | 2 | Chittering Rats |
+| una carta rimessa in cima al mazzo | 1 | Chittering Rats |
 | uno scarto a turno pagando, su un corpo da 2 mana | 3 | Nezumi Shortfang |
 | 3 mana, fa scartare quando colpisce, con un bonus: peschi, giochi la sua carta, o torna più grande | 3 | Dimir Cutpurse, Kheru Mind-Eater, Dreamstealer |
 | fa scartare quando colpisce, senza altro | 1 | Riptide Pilferer, Headhunter, Needle Specter |
