@@ -23,7 +23,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | corpo a 6 mana con ciclo terre: a {1} "è valido per tutti"; a {2} "la valutazione è in base al corpo", e cercare una terra base tiene il 2 | 4 / 1 / 2 | Oliphaunt 4, Bedhead Beastie 1, Topiary Panther 2, Savage Land Dinosaur 2, Horta 2 |
 | 1 mana, 1/1 che morendo lascia una pedina 1/1, in ogni colore: se la pedina vola o dà mana 3, se è solo un corpo 2, se non può bloccare 1 | 3 / 2 / 1 | Doomed Traveler 3, Infestation Sage 3, Blisterpod 3, Garrison Cat 2, Hunted Witness 2, Tukatongue Thallid 2, Nezumi Linkbreaker 2, Crawling Chorus 1, Harried Spearguard 1 |
 | 1 mana, 1/1 che morendo dà una carta o la cambia con una migliore: 3; se in più attacca bene e la carta non va giocata subito 4 | 4 / 3 | Callous Inspector 4, Clockwork Percussionist 4, Unlucky Witness 3, Lake-town Lookout 3 |
-| 2 mana, corpo piccolo che morendo lascia uno o due corpi, o torna una volta, 3 o 4 di forza in tutto | 2 | Carrier Thrall, Martyr of Dusk, Beskir Shieldmate, Tenacious Drone, Wriggling Grub, Doomed Dissenter, Agents of HYDRA, Putrid Goblin, Butcher Ghoul, Thopter Mechanic, Brindle Shoat |
+| 2 mana, 2/1 che morendo lascia una pedina 1/1: se la pedina dà mana o ha legame vitale 3, se vola 2, se è solo un corpo 1 | 3 / 2 / 1 | Carrier Thrall 3, Martyr of Dusk 3, Thopter Mechanic 2, Beskir Shieldmate 1, Tenacious Drone 1, Pretending Poxbearers 1, Dwarven Castle Guard 1 |
+| 2 mana, 1/1 che morendo lascia due pedine 1/1 o una 3/3: 2; una sola pedina con 2 di forza 1 | 2 / 1 | Wriggling Grub 2, Brindle Shoat 2, Doomed Dissenter 1, Agents of HYDRA 1 |
+| 2 mana, corpo fino a 2/2 che quando muore torna una volta, senza altro | 1 | Putrid Goblin, Butcher Ghoul, Safehold Elite |
+| 2 mana, 1/1 che entrando fa una pedina 1/1: con lampo 2, senza lampo 1 | 2 / 1 | Invasion Reinforcements 2, Resolute Reinforcements 2, Wakandan Shield Guard 1, Goblin Instigator 1, Mogg War Marshal 1 |
+| 2 mana, 3/3 che attacca solo se hai una creatura con 4 di forza | 1 | Bristlepack Sentry, Drowsing Tyrannodon, Lambholt Pacifist // Lambholt Butcher |
 | 1 o 2 mana, 1/1 che non si blocca o quasi, senza altro, anche se non si può bersagliare | 1 | Invisible Stalker, Silhana Ledgewalker, Metathran Soldier, Triton Shorestalker |
 | 2 mana, 3/3 o 4/3 che entrando ti fa scartare una carta | 1 | Pale Rider of Trostad, Bloodrage Brawler |
 | 2 mana, 2 di forza, fa danni alle creature come segnalini -1/-1 (wither) | 2 | Sickle Ripper, Stigma Lasher |
@@ -240,6 +244,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, bianco o nero bivincolo, 2/1 con protezione da un colore, che cresce, prende attacco improvviso o vola solo pagando | 1 | Order of Leitbur, White Shield Crusader, Knight of Stromgald, Stromgald Crusader |
 | 2 mana, legame vitale, che più avanti distrugge una creatura grande | 3 | Hidden Dragonslayer |
 | 2 mana, 2/2 che cresce colpendo e allora prende un Equipaggiamento | 3 | Relic Seeker |
+| 2 mana, 2/1 o 2/2 che cresce colpendo, senza altro di utile | 1 | Topan Freeblade, Hexgold Slith |
+| 2 mana, 1/1 che cresce un segnalino alla volta e vola solo dal terzo | 1 | Skyknight Squire, Angelic Cub |
 | 2 mana, 2/2 che entrando prende una Pianura per ogni giocatore con più terre di te | 3 | Oreskos Explorer |
 | 2 mana, attacco improvviso, e una Pianura stappata se un avversario ha più terre | 4 | Knight of the White Orchid |
 | 1 mana, 2/1 che più avanti diventa indistruttibile pagando, o un planeswalker attaccando in tre | 4 | Kytheon, Hero of Akros // Gideon, Battle-Forged |
@@ -269,6 +275,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, {W}{W}, 2/2 con attacco improvviso e legame vitale | 2 | Knight of Meadowgrain |
 | 2 mana, {W}{W}, 2/2 con protezione dal rosso, e una vita per ogni magia rossa | 1 | Kor Firewalker |
 | 2 mana, 2/2 che a ogni tua magia non creatura cresce e prende legame vitale | 2 | Seeker of the Way |
+| 2 mana, 3/1 che può attaccare da 4/4 con legame vitale, ma poi non si stappa per un turno | 3 | Glory-Bound Initiate |
 | 1 mana, 2/1 con protezione dalle carte multicolori | 1 | Soldier of the Pantheon |
 | 2 mana, 2/1 con 4 vite quando entra | 2 | Lone Missionary |
 | 2 mana, 0/5 che dà una vita a turno: "per sfizio e simpatia", quindi non fa da metro per le altre | 3 | Nyx-Fleece Ram |
@@ -434,6 +441,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, looter a pagamento: "costa tanto per quel che fa" | 1 | Strix Lookout |
 | 2 mana, ferma una creatura quando entra | 3 | Merfolk Trickster, Tidebinder Mage |
 | 2 mana, lampo, e rilanci una magia dal cimitero pagandone il costo | 5 | Snapcaster Mage |
+| 2 mana, 2/2 che colpendo ti fa rilanciare una magia dal cimitero, gratis se è in sella: "potere pericoloso anche senza il Saddle" | 3 | Archmage's Newt |
 | 2 mana, difficile da bloccare, e colpendo pesca e scarta | 3 | Looter il-Kor, Wharf Infiltrator |
 | 2 mana, 1/3: entrando prende una magia tra 3 carte, o sconta istantanei e stregonerie | 3 | Augur of Bolas, Baral, Chief of Compliance |
 | 1 mana, 1/1 volante che a volte fa scry 1 | 1 | Artificer's Assistant |
@@ -758,7 +766,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, 2/2 che toglie carte dai cimiteri, e per ogni creatura cresce e dà una vita | 4 | Scavenging Ooze |
 | 1 mana, che cresce per tutta la partita pagando, anche se chiede un secondo colore | 4 | Warden of the First Tree |
 | 1 mana, una vita per ogni creatura che entra, di tutti i giocatori | 3 | Essence Warden |
-| 2 mana, entra piccola e attaccando diventa un 4/4 | 2 | Exemplar of Strength |
+| 2 mana, entra piccola e attaccando diventa un 4/4 | 1 | Exemplar of Strength |
+| 2 mana, 2/2 che per 5 mana in tutto entra 5/5 con travolgere | 3 | Kavu Titan |
 | 2 mana, 3/2 con un bonus che serve di rado: "è un 3/2 monovincolato, ci sta come riserva" | 2 | Bark-Knuckle Boxer |
 | 2 mana, 2/2 che una volta a turno cresce di +1/+1 con un mana neve | 2 | Boreal Centaur |
 | 1 o 2 mana, solo vite, o cresce solo se ne hai già guadagnate | 1 | Jaddi Offshoot, Voracious Wurm, Lifesmith |
@@ -944,7 +953,8 @@ bicolore, da valutare però caso per caso".
 | 3 mana, riprende solo certe carte, o vuole un mazzo apposta | 1 | Silas Renn, Seeker Adept, Rona, Disciple of Gix, Bloodwater Entity, Massimo, the Magician |
 | 3 mana, cerca una terra a ogni turno sacrificandone una: "non ti accelera" | 1 | Knight of the Reliquary |
 | 3 mana, si sacrifica per fare danni pari alla sua forza | 1 | Hellhole Flailer |
-| 2 mana, 2/2 con travolgere che diventa 4/4 con un cimitero vario | 2 | Grim Flayer |
+| 2 mana, 2/2 con travolgere che diventa 4/4 con un cimitero vario | 1 | Grim Flayer |
+| 2 mana, bianco e nero, 2/2 con minacciare che cresce a ogni tua magia che prende di mira una creatura: "quasi tutto targetta e lui si ingrossa" | 3 | Scolding Administrator |
 | 2 mana ibridi, 2/3, attaccando dà 1 vita e scry 1 | 3 | Wakandan Tusker |
 | 2 mana, 1/3 che con altri 4 dà una carta o una terra | 1 | Thrasios, Triton Hero |
 | 2 o 3 mana, cresce o si protegge solo sacrificando altre creature | 1 | Cartel Aristocrat, Scarland Thrinax, Varolz, the Scar-Striped |
@@ -974,8 +984,8 @@ bicolore, da valutare però caso per caso".
 | 3 mana, tre colori, con ombra, pesca a ogni colpo | 1 | Lyna, Veil of Vengeance |
 | 3 mana, si tappa per dare mana, vite e una carta, ma la carta va a tutti | 2 | Selvala, Explorer Returned |
 | 3 mana, un corpo piccolo con legame vitale, o che vuole un incantesimo o un artefatto | 1 | Windwright Mage, Blood-Cursed Knight |
-| 2 mana, 3/3 senza difetti, anche senza poteri; se deve attaccare o bloccare a ogni turno un punto meno | 3 / 2 | Watchwolf 3, Fleecemane Lion 3, Relentless Raptor 2 |
-| 2 mana, 1/1 con rapidità che cresce per sempre ogni volta che colpisce; 3 se morendo fa anche danni | 2 / 3 | Skullbriar, the Walking Grave 2, Dreadhorde Butcher 3 |
+| 2 mana, 3/3 senza difetti, anche senza poteri; se deve attaccare o bloccare a ogni turno 1 | 3 / 1 | Watchwolf 3, Fleecemane Lion 3, Relentless Raptor 1 |
+| 2 mana, 1/1 con rapidità che cresce per sempre ogni volta che colpisce; 3 se morendo fa anche danni | 1 / 3 | Skullbriar, the Walking Grave 1, Slith Firewalker 1, Dreadhorde Butcher 3 |
 | 3 mana, 1/1 che entrando crea un Golem 3/3: un punto sotto Blade Splicer, che è di un colore solo | 2 | Malcator, Purity Overseer |
 
 ### 4 e 5 mana
