@@ -22,15 +22,16 @@ valgono per tutte le carte sono nel [README](README.md).
 | pesca tre a 6 mana con il landcycling: "troppo fuori" | 1 | Mental Journey |
 | istantaneo a 4 mana che pesca due, con un bonus vero (foretell) | 3 | Behold the Multiverse |
 | pesca a 5 mana: con il ciclo delle isole {1} sopra la pescata secca | 4 / 3 | Lórien Revealed 4, Tidings 3 |
-| pesca tre e scarta una a 4 mana, la famiglia di Sift: "abbassiamole ad 1 tutte" | 1 | Sift |
+| pesca tre e scarta una a 4 mana, anche istantanea, la famiglia di Sift: "abbassiamole ad 1 tutte" | 1 | Sift, Rain of Revelation |
 | pesca due a 4 mana, con uno scry che dipende da un dado | 1 | Contact Other Plane |
-| pesca X anche a {X}{U}{U} come stregoneria; oro in due colori un punto meno | 3 / 2 | Mind Spring 3, Sphinx's Revelation 2 |
+| pesca X anche a {X}{U}{U} come stregoneria; istantanea e con le vite, ma "costosissimo e di due colori", 1 | 3 / 1 | Mind Spring 3, Sphinx's Revelation 1 |
 | tre carte per {U}, ma sospesa per quattro turni | 3 | Ancestral Vision |
 | due carte a 2 mana per 2 vite: 3 se le può pescare anche il compagno, altrimenti 1 | 3 / 1 | Sign in Blood 3, Night's Whisper 1 |
 | due carte a 2 mana, ma poi scarti: una a scelta o una a caso | 1 | Chart a Course, Desperate Ravings |
-| guarda cinque carte e prendi quelle di un tipo, a 3 mana | 2 | Lead the Stampede, Pieces of the Puzzle |
+| guarda cinque carte e prendi quelle di un tipo, a 3 mana: tutte le creature 1, fino a due magie 2 | 1 / 2 | Lead the Stampede 1, Pieces of the Puzzle 2 |
 | pesca tre a 4 mana, anche se gli avversari possono votare | 3 | Harmonize, Plea for Power |
 | pesca tre a 5 mana: istantanea 3, stregoneria oro con una terra in più 2 | 3 / 2 | Jace's Ingenuity 3, Urban Evolution 2 |
+| pesca quattro e scarta due a 5 mana, istantanea oro: "fa qualità ma non puoi scartare le terre per fare vantaggio" | 1 | Practical Research |
 | pesca due a 4 mana: 3 se si rilancia dal cimitero, 1 se in più ha solo il ciclo {U} | 3 / 1 | Chemister's Insight 3, Hieroglyphic Illumination 1 |
 | cinque carte in due mucchi, ma sceglie l'avversario quale ti resta | 2 | Steam Augury |
 | istantaneo a 4 mana, sacrifica una creatura e pesca tante carte quanta è la sua forza | 2 | Momentous Fall |

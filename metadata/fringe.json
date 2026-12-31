@@ -1160,6 +1160,12 @@
       ],
       "reviewedAt": "2026-12-15T11:13:27.8492796+00:00"
     },
+    "f1c3d749-5cdb-4af2-967f-6413d6cb04fe": {
+      "name": "Acquire",
+      "rating": 1,
+      "scryfallId": "993957c7-5d61-4c98-826d-b657aed667e1",
+      "effects": []
+    },
     "9ecd53b0-4551-4505-b5d2-02ae49d4cbdb": {
       "name": "Acquired Mutation",
       "rating": 1,
@@ -7413,6 +7419,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-12-06T19:50:51.8624254+00:00"
+    },
+    "d5251d47-11de-41f7-9965-1f921e12d927": {
+      "name": "Arcane Infusion",
+      "rating": 1,
+      "scryfallId": "9ab520b7-ad87-4c8e-a454-5c022e378564",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-13T13:19:25.7445613+00:00"
     },
     "19b229c4-1c21-4c7c-a25e-4e8c1cd4ed4b": {
       "name": "Arcane Investigator",
@@ -57591,6 +57606,15 @@
       "scryfallId": "84a74fa9-1338-40ea-95d9-0f4e78b85f60",
       "effects": []
     },
+    "5b17d3c5-6085-416e-9afd-8ed0639ae7d2": {
+      "name": "Everdream",
+      "rating": 1,
+      "scryfallId": "e744c42c-6bcc-42c0-9346-102b8368c377",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-20T19:47:28.754321+00:00"
+    },
     "55b8c81b-f26b-4ae1-94ba-30b19e6a944e": {
       "name": "Evereth, Viceroy of Plunder",
       "rating": 1,
@@ -74305,6 +74329,15 @@
       "rating": 1,
       "scryfallId": "4f8ec9c1-da73-44fb-9e30-5279a7ed4e7e",
       "effects": []
+    },
+    "4a10c945-ad8b-47b6-8cbd-7b4e2612a9b0": {
+      "name": "Goblin Game",
+      "rating": 1,
+      "scryfallId": "cbe6e7e5-ffea-4c6c-8a42-28e695029f24",
+      "effects": [
+        "Burn"
+      ],
+      "reviewedAt": "2026-12-15T10:34:24.8390147+00:00"
     },
     "29781b19-0917-4d8f-abe3-df0b7e96d8a6": {
       "name": "Goblin Gardener",
@@ -102965,6 +102998,14 @@
         "Buff"
       ]
     },
+    "ea91be73-40f5-461a-bb39-d60216829a53": {
+      "name": "Lead the Stampede",
+      "rating": 1,
+      "scryfallId": "66ed14c8-38c6-4da5-a6ee-f814478161d2",
+      "effects": [
+        "CardAdvantage"
+      ]
+    },
     "e8fb2323-3eed-45a6-bfc4-44292c8b3697": {
       "name": "Lead-Belly Chimera",
       "rating": 1,
@@ -110438,6 +110479,14 @@
       ],
       "reviewedAt": "2026-10-06T18:16:58.082571+00:00"
     },
+    "b845e69b-5d49-40ff-9cf7-d5cf2ccec7be": {
+      "name": "Map the Wastes",
+      "rating": 1,
+      "scryfallId": "039b61b1-79d5-44b6-8c0f-b8e8e508e5a9",
+      "effects": [
+        "Ramp"
+      ]
+    },
     "66412a7a-4ec0-41f0-80ad-eb483213ff81": {
       "name": "Maraleaf Rider",
       "rating": 1,
@@ -112169,6 +112218,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-09-10T14:35:05.905132+00:00"
+    },
+    "5f56a303-b3da-41df-a959-7823a87ee60c": {
+      "name": "Mathemagics",
+      "rating": 1,
+      "scryfallId": "cd3cc172-5609-4bc8-9d84-50680fed6df9",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-12-09T20:52:16.741343+00:00"
     },
     "61be7df8-cc78-4822-9e70-f226a8a96c9d": {
       "name": "Mathise, Surge Channeler",
@@ -121688,6 +121746,15 @@
       ],
       "reviewedAt": "2026-09-23T14:28:38.3941959+00:00"
     },
+    "f73da5d8-fd15-4315-ad3c-c86c28087285": {
+      "name": "Nasty End",
+      "rating": 1,
+      "scryfallId": "c34f88d7-15a1-434f-88d7-3d4fcf406d54",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-06T14:59:14.9601188+00:00"
+    },
     "ee86cce6-c7c1-40a6-896b-cde9b86bb532": {
       "name": "Nasty Little Rabbit",
       "rating": 1,
@@ -121727,6 +121794,14 @@
         "LandDestruction"
       ],
       "reviewedAt": "2026-10-16T12:48:07.6129128+00:00"
+    },
+    "dc85c659-f2ed-4b13-807c-d853f74de410": {
+      "name": "Natural Connection",
+      "rating": 1,
+      "scryfallId": "9e11cd83-5930-4cff-8f9b-55337ed263b7",
+      "effects": [
+        "Ramp"
+      ]
     },
     "ce19d2dd-4b2c-493e-8963-ad97649248e2": {
       "name": "Natural Emergence",
@@ -136158,6 +136233,15 @@
       "effects": [],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
+    "9110480b-a5d6-4cf8-a72c-dc1a50f11fac": {
+      "name": "Practical Research",
+      "rating": 1,
+      "scryfallId": "74edd3e3-b2de-4ba0-a508-0418b0151d87",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-05T11:56:58.8770129+00:00"
+    },
     "a02f9f42-4c3a-4a97-8667-68ba4617f193": {
       "name": "Practiced Scrollsmith",
       "rating": 1,
@@ -136184,6 +136268,12 @@
         "Pacify"
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
+    },
+    "6d56aeb1-0a50-46b6-abdb-cd6575a98dc3": {
+      "name": "Praetor's Grasp",
+      "rating": 1,
+      "scryfallId": "9588be49-d9b5-4491-a5a0-10bcadc9f8b3",
+      "effects": []
     },
     "37ff5ba6-0763-4c73-85bf-66856e67b8f3": {
       "name": "Prahv, Spires of Order",
@@ -136928,6 +137018,15 @@
       "scryfallId": "f5e2d822-09d0-42e5-ad91-67c66e947b3d",
       "effects": [],
       "reviewedAt": "2026-12-17T11:12:52.9649985+00:00"
+    },
+    "3cbdf37b-7fe3-4791-b33c-8591158b0ce5": {
+      "name": "Primal Growth",
+      "rating": 1,
+      "scryfallId": "1d4a3c83-faaa-4dd9-9349-abcaf09cc7a8",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-13T11:29:03.3943857+00:00"
     },
     "44350127-f6b6-458f-8f2f-e57a78d83303": {
       "name": "Primal Huntbeast",
@@ -141394,6 +141493,15 @@
       "rating": 1,
       "scryfallId": "9dd62003-e345-48b6-9f93-fc111924c318",
       "effects": []
+    },
+    "7d5dfa6b-f685-4925-b93a-ae5815a3c0a7": {
+      "name": "Rain of Revelation",
+      "rating": 1,
+      "scryfallId": "42230b38-c81a-4d76-ad17-1166f5f62312",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-20T19:57:57.1644936+00:00"
     },
     "ef1e2d3d-e977-4729-9430-eba6242e5dfe": {
       "name": "Rain of Riches",
@@ -156807,6 +156915,16 @@
       ],
       "reviewedAt": "2026-09-29T08:59:42.6099794+00:00"
     },
+    "422aca0b-8e8f-4774-9a20-6f7a1cae967e": {
+      "name": "Scout the Wilderness",
+      "rating": 1,
+      "scryfallId": "5ccd67d4-1a22-4378-804d-6e2c93dc4938",
+      "effects": [
+        "Tokens",
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-03T15:38:03.4277589+00:00"
+    },
     "f65cba6a-3ef4-4841-b2c1-578b2a2c3300": {
       "name": "Scout's Warning",
       "rating": 1,
@@ -171497,6 +171615,15 @@
       ],
       "reviewedAt": "2026-11-11T19:49:13.0913754+00:00"
     },
+    "71d83fca-e40e-4d0e-956d-d0d6da9cc472": {
+      "name": "Sphinx's Revelation",
+      "rating": 1,
+      "scryfallId": "404d9413-ef57-4b6e-8584-48a1dc7fe6f1",
+      "effects": [
+        "CardAdvantage",
+        "LifeGain"
+      ]
+    },
     "4b9e529c-4fbd-4944-828d-7fbc8f26c991": {
       "name": "Sphinx-Bone Wand",
       "rating": 1,
@@ -172954,6 +173081,15 @@
       ],
       "reviewedAt": "2026-09-05T08:11:29.64996+00:00"
     },
+    "852bd598-6e48-43c8-9211-740ae9e0c42e": {
+      "name": "Spoils of Victory",
+      "rating": 1,
+      "scryfallId": "54ed2d85-0e28-40d1-bd44-d36caa0d4e31",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-15T11:07:06.3429332+00:00"
+    },
     "f3240a86-28b6-4338-9a59-1fb6f795d713": {
       "name": "Spoils of War",
       "rating": 1,
@@ -173407,6 +173543,16 @@
       "effects": [
         "Tokens"
       ]
+    },
+    "a38ad1aa-fc12-49be-b9f7-fe287597a5ca": {
+      "name": "Sprouting Vines",
+      "rating": 1,
+      "scryfallId": "3a3246a6-b604-4f9f-adb9-3692e0fa8638",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-10T10:25:08.4333197+00:00"
     },
     "04cc9177-1ffc-4ac8-a64d-7995b4f33d23": {
       "name": "Spry and Mighty",
@@ -175881,6 +176027,16 @@
       "effects": [
         "CardAdvantage"
       ]
+    },
+    "dc17836d-8edf-44bd-a9ee-346d6af25dbf": {
+      "name": "Stolen Grain",
+      "rating": 1,
+      "scryfallId": "e1f08862-5107-46a0-8c14-a961a5c4b135",
+      "effects": [
+        "Burn",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-12-15T14:27:54.4981364+00:00"
     },
     "51023277-5434-4913-b9dc-df2a3fde1652": {
       "name": "Stolen Stark Tech",
@@ -193235,6 +193391,16 @@
       ],
       "reviewedAt": "2026-11-15T21:02:28.5408587+00:00"
     },
+    "5483f787-7aca-4efe-a39a-ea29f8c07f0d": {
+      "name": "Treacherous Greed",
+      "rating": 1,
+      "scryfallId": "e4b9260b-0993-42c5-9bcf-87ab394d51db",
+      "effects": [
+        "CardAdvantage",
+        "Burn"
+      ],
+      "reviewedAt": "2026-09-23T10:26:01.1865271+00:00"
+    },
     "b7902113-9ddf-4d81-a76a-b54b8a36c154": {
       "name": "Treacherous Link",
       "rating": 1,
@@ -197877,6 +198043,15 @@
       "effects": [
         "Buff"
       ]
+    },
+    "b3b4c21d-f8d7-455f-be46-d5eb909d54df": {
+      "name": "Untamed Wilds",
+      "rating": 1,
+      "scryfallId": "887f22af-8b92-422a-9cd5-f3977674bcdc",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-04T15:10:57.1560748+00:00"
     },
     "652f049d-770e-4bd7-b65f-fe56e618366a": {
       "name": "Untethered Express",

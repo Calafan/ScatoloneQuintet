@@ -29,14 +29,15 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | la stessa con simboli di mana colorato pesanti ({1}{G}{G}) | 4 | Flare of Cultivation |
 | 2 mana, solo una Foresta, in campo stappata | 4 | Three Visits, Nature's Lore |
 | 3 mana, una terra base tappata, e si rigioca dal cimitero (flashback, harmonize) | 4 | Deep Reconnaissance, Roamer's Routine, Path to the Festival |
-| 3 mana, una terra base in campo stappata: "la terra stappata cambia poco" | 2 | Untamed Wilds |
+| 3 mana, una terra base in campo stappata: "la terra stappata cambia poco" | 1 | Untamed Wilds |
 | 2 mana, la terra cercata diventa una creatura | 1 | Emergent Sequence |
 | 2 mana, una terra in campo tappata con un vincolo che pesa poco: ogni tipo base tranne la Foresta, o solo terre neve | 5 | Farseek, Into the North |
 | 2 mana, una terra base in campo tappata finché hai al massimo quattro terre; dopo si cicla | 4 | Edge of Autumn |
 | 3 mana, come Kodama's Reach ma solo Foreste base | 4 | Nissa's Pilgrimage |
 | 3 mana, una terra base stappata, con un modo di giocarla prima (sospendi) o di prenderne due più avanti (potenziamento) | 3 | Search for Tomorrow, Grow from the Ashes |
 | 3 mana, una terra base tappata, più una pedina che vale un mana | 3 | Growth Spasm |
-| 3 mana, una terra sola con un extra piccolo o a caso | 2 | Beneath the Sands, Natural Connection, Map the Wastes, Recross the Paths |
+| 3 mana, una terra base tappata, istantanea o con un segnalino +1/+1 | 1 | Natural Connection, Map the Wastes |
+| 3 mana, una terra sola, ma la carta si può cambiare (ciclo) o ne cambia un'altra della mano; oppure una terra a caso che a volte torna in mano | 2 | Beneath the Sands, Field Trip, Recross the Paths |
 
 ### 4 mana e più
 
