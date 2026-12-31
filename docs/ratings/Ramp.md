@@ -120,7 +120,10 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | un mana verde, per {1}{G} invece di {G}: "ce ne sono mille mila" | 1 | Wirewood Elf, Leaf Gilder, Druid of the Cowl |
 | un mana verde per {2}, senza vincolo di colore: "li puoi giocare in ogni colore" | 3 | Copper Myr |
 | mana di qualsiasi colore, con un corpo decente e un potere extra | 4 | Paradise Druid, Ornithopter of Paradise |
-| mana di qualsiasi colore con solo un corpo 1/3: "il potere extra serve, essere un 1/3 non è abbastanza" | 2 | Xenobotanist |
+| mana di qualsiasi colore con solo un corpo 1/3: "il potere extra serve, essere un 1/3 non è abbastanza" | 1 | Xenobotanist, Three Tree Rootweaver |
+| mana di qualsiasi colore su un 1/1, due con una creatura di forza 4 | 1 | Ilysian Caryatid |
+| rosso o verde ibrido, 2/2 con raggiungere: un mana di uno dei due colori, e si stappa con le magie da 4 mana in su | 3 | Spider Manifestation |
+| entra con un Cibo, e sacrificandolo prende una terra base tappata, ma torna in fondo al mazzo | 2 | Unlucky Cabbage Merchant |
 | mana di qualsiasi colore con un muro 0/4: "il muro 0/4 non è corpo" | 1 | Great Forest Druid |
 | mana senza tapparsi, usabile in turni diversi: "è un potere" | 3 | Wall of Roots |
 | fa molto più di un mana: uno per ogni Foresta, o quattro con una creatura di forza 4 | 4 | Rofellos, Llanowar Emissary, Fanatic of Rhonas |
@@ -134,7 +137,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | una terra base tappata quando si sacrifica per {G}, o quando muore | 3 | Dawntreader Elk, Viridian Emissary |
 | verde e blu, entrando la prima carta del grimorio va in mano, o in campo se è una terra | 3 | Coiling Oracle |
 | tre colori fissi, e a faccia in giù può rendere tre mana una volta | 2 | Rattleclaw Mystic |
-| verde e bianco, 2/2 che attacca e fa un mana verde nello stesso turno | 2 | Steward of Valeron |
+| verde e bianco, 2/2 che attacca e fa un mana verde nello stesso turno | 1 | Steward of Valeron |
 | mana con un vincolo: solo per creature, solo due volte, solo certi colori, o pagando una vita | 1 | Beastcaller Savant, Servant of the Conduit, Naga Vitalist, Druid of the Anima, Blightsoil Druid |
 | un mana solo, se non hai altre creature del suo tipo o altri difensori | 1 | Gemhide Sliver, Manaweft Sliver, Harabaz Druid, Drover of the Mighty, Overgrown Battlement |
 

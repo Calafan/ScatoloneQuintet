@@ -74,6 +74,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, 1/3 volante che dal cimitero, per 4 mana, lascia due pedine volanti 1/1 | 3 | Leering Onlooker |
 | 2 mana, 2/2 che cresce una volta a turno quando prendi di mira un avversario o le sue carte | 2 | Vadmir, New Blood |
 | 2 mana, 2/2: quando muoiono altre tue creature, una volta a turno, toglie 2 vite a ogni avversario e te ne dà 2 | 2 | Vraan, Executioner Thane |
+| 2 mana, 2/2 che per {B} dà +1/+1, tocco letale o legame vitale a chi attacca da solo: "fa danno e lifelink è forte" | 2 | Viper, Cruel Conspirator |
 | 1 mana, ogni carta scartata diventa un 2/2 per due mana | 3 | Cryptbreaker |
 | 2 mana, pesca solo con una condizione rara, o quando si stappa | 1 | Blood Scrivener, Pain Seer, Mindblade Render |
 | 2 mana, {B}{B}, 2/3 con tocco letale e legame vitale | 3 | Gifted Aetherborn |
@@ -232,8 +233,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, volante con almeno 2 di forza e un bonus che serve di rado | 2 | Rattlechains, Remorseful Cleric, Kor Aeronaut |
 | 2 mana, volante con almeno 2 di forza e solo il corpo | 1 | Mistral Charger, Stormfront Pegasus, Leonin Skyhunter |
 | 2 mana, "scambia sempre senza morire" | 4 | Seasoned Hallowblade |
+| 2 mana, 2/2 che scartando una carta diventa indistruttibile, e attaccando può usare la forza di un compagno e fare scry 2 | 3 | Guardian of New Benalia |
+| 2 mana, 1/1 che attacca da 3/1 e diventa indistruttibile pagando 4 vite: "4 vite sono tante" | 1 | Adanto Vanguard |
 | 2 mana, con un'avventura di un altro colore: "opzione bicolore" | 4 | Hildibrand Manderville // Gentleman's Rise, Heartflame Duelist // Heartflame Slash |
 | 2 mana, protezione da un colore, bivincolo {W}{W} | 2 | White Knight, Silver Knight |
+| 2 mana, bianco o nero bivincolo, 2/1 con protezione da un colore, che cresce, prende attacco improvviso o vola solo pagando | 1 | Order of Leitbur, White Shield Crusader, Knight of Stromgald, Stromgald Crusader |
 | 2 mana, legame vitale, che più avanti distrugge una creatura grande | 3 | Hidden Dragonslayer |
 | 2 mana, 2/2 che cresce colpendo e allora prende un Equipaggiamento | 3 | Relic Seeker |
 | 2 mana, 2/2 che entrando prende una Pianura per ogni giocatore con più terre di te | 3 | Oreskos Explorer |
@@ -248,7 +252,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 o 2 mana, ferma uno o due danni a turno, o salva solo artefatti | 1 | Abuna Acolyte, Split-Tail Miko, Metallurgeon, Pteron Ghost |
 | 2 mana, 0/4 lampo che non attacca e riprende in mano una creatura | 1 | Jeskai Barricade |
 | costo X, cresce da solo e fa crescere la squadra a ogni turno | 3 | Mikaeus, the Lunarch, Guiding Hydra |
-| 2 mana {W}{W}, 2/2 o 2/1 che da solo fa crescere la squadra con le creature che entrano o attaccando | 2 | Anafenza, Kin-Tree Spirit, Consul's Lieutenant |
+| 2 mana {W}{W}, 2/1 con attacco improvviso che, dopo aver colpito, fa crescere chi attacca con lui | 2 | Consul's Lieutenant |
+| 2 mana {W}{W}, 2/2 che fa crescere la squadra un segnalino alla volta, solo quando entra un'altra creatura | 1 | Anafenza, Kin-Tree Spirit |
+| 2 mana, 2/2 con cautela che si sacrifica per distruggere un permanente leggendario | 2 | Bounty Agent |
+| 2 mana, 3/2 che attaccando potenzia Jace (empower) quante sono le tue creature | 2 | Repurposed Enforcer |
 | 1 o 2 mana, potenzia la squadra solo pagando, sacrificandosi, o con un tipo o un mazzo apposta | 1 | Selfless Cathar, Encampment Keeper, Phalanx Leader, Paliano Vanguard, Veteran Armorer |
 | 1 o 2 mana, corpo piccolo che più avanti si gioca come aura (bestow) | 1 | Hopeful Eidolon, Nyxborn Shieldmate, Sightless Brawler |
 | 2 mana, 2/2 con attacco improvviso, che fa una pedina 1/1 solo quando colpisce | 2 | Precinct Captain |
@@ -553,8 +560,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 2 mana, doppio attacco che pesca due carte | 3 | Moria Marauder |
 | 2 mana, "non blocca e la magia ha un effetto trascurabile" | 1 | Rimrock Knight // Boulder Rush |
 | 2 mana, si sacrifica per 2 danni a una creatura o per distruggere un permanente incolore | 3 | Goblin Cratermaker |
-| la stessa, {R}{R} e solo danni | 2 | Ember Hauler |
-| 2 mana, cambia una carta a ogni turno e poi si sacrifica per 4 danni | 2 | Dismissive Pyromancer |
+| la stessa, {R}{R} e solo danni | 1 | Ember Hauler |
+| 2 mana, cambia una carta a ogni turno e poi si sacrifica per 4 danni | 3 | Dismissive Pyromancer |
 | 2 mana, attacco improvviso, con un Lightning Bolt alla terza magia del turno | 3 | Emeritus of Conflict // Lightning Bolt |
 | 2 mana, un danno a turno a ogni avversario, e uno in più per ogni istantaneo o stregoneria | 4 | Thermo-Alchemist |
 | 2 mana, un danno a ogni avversario per ogni tua magia, senza pagare | 3 | Firebrand Archer, Electrostatic Field |
@@ -752,6 +759,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 1 mana, che cresce per tutta la partita pagando, anche se chiede un secondo colore | 4 | Warden of the First Tree |
 | 1 mana, una vita per ogni creatura che entra, di tutti i giocatori | 3 | Essence Warden |
 | 2 mana, entra piccola e attaccando diventa un 4/4 | 2 | Exemplar of Strength |
+| 2 mana, 3/2 con un bonus che serve di rado: "è un 3/2 monovincolato, ci sta come riserva" | 2 | Bark-Knuckle Boxer |
+| 2 mana, 2/2 che una volta a turno cresce di +1/+1 con un mana neve | 2 | Boreal Centaur |
 | 1 o 2 mana, solo vite, o cresce solo se ne hai già guadagnate | 1 | Jaddi Offshoot, Voracious Wurm, Lifesmith |
 
 ### 3 e 4 mana
@@ -907,7 +916,7 @@ bicolore, da valutare però caso per caso".
 | carte | voto | esempi |
 |---|---|---|
 | 2 mana, monovincolato con un potere valido in due colori | 4 | Spider-Woman, Stunning Savior |
-| 2 mana, vincolo "non prima del turno 4": "è un vincolo pesante" | 2 | Spider-Man 2099 |
+| 2 mana, vincolo "non prima del turno 4": "è un vincolo pesante", ma è "simile a Serra Avenger" | 3 | Spider-Man 2099 |
 | costo X, che spara i suoi segnalini pagando | 3 | Apocalypse Hydra |
 | 2 mana, il corpo conta nei motori: "quasi un 3/3" | 3 | Black Panther, Wakandan King |
 | 2 mana, 2/1 con legame vitale, e ogni tua magia può togliere una vita pagando un mana | 3 | Tithe Drinker |

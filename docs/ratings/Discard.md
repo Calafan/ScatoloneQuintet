@@ -78,7 +78,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | una carta rimessa in cima al mazzo | 2 | Chittering Rats |
 | uno scarto a turno pagando, su un corpo da 2 mana | 3 | Nezumi Shortfang |
 | 3 mana, fa scartare quando colpisce, con un bonus: peschi, giochi la sua carta, o torna più grande | 3 | Dimir Cutpurse, Kheru Mind-Eater, Dreamstealer |
-| fa scartare quando colpisce, senza altro | 2 / 1 | Riptide Pilferer 2, Needle Specter 1 |
+| fa scartare quando colpisce, senza altro | 1 | Riptide Pilferer, Headhunter, Needle Specter |
 | una carta cieca a un avversario solo, quando entra | 1 | Shrieking Grotesque, Thieving Sprite, Bloodhusk Ritualist |
 | un wheel su un corpo, dal turno dopo: si ripete 2, si sacrifica 1 | 2 / 1 | Jace's Archivist 2, Magus of the Wheel 1 |
 | 6 mana, 6/4: alla fine di ogni turno tutti scartano la mano, "tipo un Geddon con panzone" | 4 | Sire of Insanity |
