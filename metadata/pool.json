@@ -23993,6 +23993,12 @@
         "Buff"
       ]
     },
+    "df7f697e-6886-4897-a024-61ae225c1b34": {
+      "name": "Kalonian Tusker",
+      "rating": 3,
+      "scryfallId": "135946fc-fe67-401f-821d-d7145c63f030",
+      "effects": []
+    },
     "4987c458-604a-4727-b360-170616e91e67": {
       "name": "Kambal, Consul of Allocation",
       "rating": 3,
@@ -25755,6 +25761,16 @@
       ],
       "reviewedAt": "2026-10-26T21:49:29.7584226+00:00"
     },
+    "61816f98-9d1a-4b16-9194-cb7249880710": {
+      "name": "Leitmotif Composer",
+      "rating": 3,
+      "scryfallId": "2511b281-f822-427c-ac5f-d376b64fa6cf",
+      "effects": [
+        "Tokens",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-12-09T20:44:33.8852924+00:00"
+    },
     "f71fcdc3-5e96-416e-a49d-37019806e2e2": {
       "name": "Lembas",
       "rating": 3,
@@ -25803,6 +25819,14 @@
       "scryfallId": "d41deffe-766f-4a46-8552-73483adc0cfb",
       "effects": [
         "Draft"
+      ]
+    },
+    "d5d91377-fd66-4dbe-a092-07f2ea379ca7": {
+      "name": "Leovold, Emissary of Trest",
+      "rating": 3,
+      "scryfallId": "49bb0ad3-1082-41f1-82a4-52a4006cc9b6",
+      "effects": [
+        "Tax"
       ]
     },
     "51df0203-578d-47e1-a9f7-a13445f597d7": {
@@ -26945,6 +26969,16 @@
         "LifeGainAffinity"
       ],
       "reviewedAt": "2026-11-28T14:23:54.8059878+00:00"
+    },
+    "d9060fff-0b65-4b3d-930d-6e36315b802c": {
+      "name": "Lyra, Tolarian Archangel",
+      "rating": 3,
+      "scryfallId": "a5183681-447b-4023-91f7-00e9338f4417",
+      "effects": [
+        "Tokens",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-12-20T09:32:03.8962825+00:00"
     },
     "b5058b5c-0359-42ec-ba9e-ae1371bb9c22": {
       "name": "Lys Alana Informant",
@@ -35483,6 +35517,17 @@
       ],
       "reviewedAt": "2026-09-05T12:01:07.0429876+00:00"
     },
+    "792da586-a687-428c-a10e-75431249df5b": {
+      "name": "Rayblade Trooper",
+      "rating": 3,
+      "scryfallId": "c08c7bf9-a2ed-45c6-8b48-15122d9d9e37",
+      "effects": [
+        "Tokens",
+        "Buff",
+        "DeathAffinity"
+      ],
+      "reviewedAt": "2026-09-25T07:41:38.6381768+00:00"
+    },
     "9286ddc5-8151-4129-aaf6-2a2abe7047e5": {
       "name": "Raze the Effigy",
       "rating": 3,
@@ -37454,6 +37499,13 @@
       ],
       "reviewedAt": "2026-09-25T13:10:40.0884816+00:00"
     },
+    "acdbaa99-18c9-4aa1-8797-69837ca7d8f5": {
+      "name": "Rotting Regisaur",
+      "rating": 3,
+      "scryfallId": "d88c61cb-dbf9-46c3-8795-8896ba1208d5",
+      "effects": [],
+      "reviewedAt": "2026-10-20T19:32:55.7901026+00:00"
+    },
     "5e2bf834-7f92-4da5-beac-0dad817dc233": {
       "name": "Rough // Tumble",
       "rating": 3,
@@ -38130,6 +38182,18 @@
       "scryfallId": "269ddd84-fdc4-4c94-b183-32ecec56967c",
       "effects": [],
       "reviewedAt": "2026-09-29T14:30:48.4617804+00:00"
+    },
+    "03af4b10-900e-4013-bd5d-dd8d132d50fb": {
+      "name": "Sanguine Spy",
+      "rating": 3,
+      "scryfallId": "2d52ea1e-5b66-47c7-9a6d-95f5996565d8",
+      "effects": [
+        "CardAdvantage",
+        "Filter",
+        "Sacrifice",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-10-23T06:16:26.193033+00:00"
     },
     "b81a748b-f7a6-4ec4-8b18-40a1819745f6": {
       "name": "Sanguine Syphoner",
@@ -43215,6 +43279,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-13T11:50:26.0878024+00:00"
+    },
+    "316e7c28-2b7a-40ae-961b-909644109fe4": {
+      "name": "Strago and Relm",
+      "rating": 3,
+      "scryfallId": "a8c971d0-9ac4-4b34-ae19-1152c1c9dac1",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-10T08:09:18.9328091+00:00"
     },
     "1f570526-7fb0-4fe5-8014-b5793eb65f87": {
       "name": "Strangle",
