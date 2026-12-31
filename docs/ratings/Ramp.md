@@ -12,7 +12,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 - Una terra cercata nel grimorio vale più di una terra pescata dalla cima: "pescare le terre dalla cima è meno
   affidabile". "La terra non deve diventare creatura": "voglio prendere una terra, voglio affidabilità".
 - "Chi si ripete vale di più": a parità di costo, la magia che rende ancora ai turni dopo sta sopra quella secca
-  (Venture Forth 3, Explosive Vegetation 2).
+  (Venture Forth 3, Explosive Vegetation 1).
 - Dai 3 mana in su i sassi (permanenti che fanno mana) "si mettono per il fix o per un potere forte": senza nessuno
   dei due valgono 1 (Infernal Idol). I sassi sono tanti: a 3 mana il solo fix non basta (Bloodstone
   Cameo 1), e per quelli con un piccolo bonus "meglio ripescarli a 2 se servono che toglierli da 3".
@@ -43,7 +43,8 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 
 | carte | voto | esempi |
 |---|---|---|
-| 4 mana, due terre: "non viene visto come una gran carta" | 2 | Explosive Vegetation, Migration Path, Skyshroud Claim |
+| 4 mana, due terre: "non viene visto come una gran carta" | 1 | Explosive Vegetation, Skyshroud Claim, Circuitous Route, Map the Frontier |
+| la stessa con il ciclo, o che a 8 mana fa crescere anche tutta la squadra | 2 | Migration Path, Vastwood Surge |
 | una terra in più, con un effetto da carta (pescata, rimozione) o che si ripete | 3 | Venture Forth, Escape to the Wilds, Deathsprout |
 | guarda la cima del grimorio e mette in campo le terre che trova | 1 | Cartographer's Survey |
 | 6 mana, o 4 regalando una delle terre a un avversario: "in 2v2 una terra regalata all'avversario pesa" | 1 | Verdant Mastery |

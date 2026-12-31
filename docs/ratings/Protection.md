@@ -8,8 +8,8 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 ## Principi
 
 - "Gli scudi da 1 mana a 3": a un mana, uno scudo istantaneo che rende indistruttibile e porta un piccolo extra vale 3.
-- Con il segnalino +1/+1 e l'indistruttibile a 2 mana, il legame vitale porta a 3 ("lifelink è meglio"); volare e
-  tocco letale restano a 2.
+- Con il segnalino +1/+1 e l'indistruttibile a 2 mana, il legame vitale porta a 3 ("lifelink è meglio"); il tocco
+  letale resta a 2, volare vale 1.
 - Un modale a 2 mana che include lo scudo non sta sopra la risposta secca: Collective Resistance vale quanto
   Naturalize, "pari al Disenchant secco".
 - Lo scudo di massa, che salva tutti i tuoi permanenti, sale a 3: "chi salva tutti i tuoi permanenti sale a 3". Le
@@ -38,8 +38,8 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | carte | voto | esempi |
 |---|---|---|
 | segnalino +1/+1 e indistruttibile con il legame vitale | 3 | Take Up the Shield |
-| segnalino +1/+1 e indistruttibile con volare o tocco letale | 2 | Lightfoot Technique, Maximum Overdrive |
-| segnalino +1/+1, anti-bersaglio e indistruttibile: "leggermente peggio" di Overprotect e Tyvar's Stand (3) | 2 | Gaea's Gift, Saved by the Shell |
+| segnalino +1/+1 e indistruttibile: con tocco letale 2, con volare 1 | 2 / 1 | Maximum Overdrive 2, Lightfoot Technique 1 |
+| segnalino +1/+1, anti-bersaglio e indistruttibile: peggio di Overprotect e Tyvar's Stand (3) | 1 | Gaea's Gift, Saved by the Shell |
 | modale: distruggi un artefatto o un incantesimo, oppure scudo: "pari al Disenchant secco" | 4 | Collective Resistance, Origin of Metalbending |
 | protezione da un colore o dagli artefatti, in ogni mazzo: un mana e 2 vite | 3 | Apostle's Blessing |
 | indistruttibile e legame vitale, con +1/+0 | 3 | Rush of Vitality |
@@ -78,7 +78,7 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | carte | voto | esempi |
 |---|---|---|
 | incantesimo che si riporta in mano per rigenerare una creatura: "hanno il vantaggio di essere riutilizzabili" | 3 | Broken Fall, Molting Skin |
-| 2 mana, un permanente qualsiasi | 2 | Reknit |
+| 2 mana, un permanente qualsiasi | 1 | Reknit |
 | 1 o 2 mana, una creatura, una volta sola | 1 | Mending Touch, Regenerate |
 | 3 o 4 mana, una creatura, anche pescando una carta | 1 | Dark Dabbling, Heal the Scars |
 
@@ -93,7 +93,7 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | 1 mana, istantaneo: torna stappata con un segnalino +1/+1 | 4 | Undying Evil |
 | 2 mana, più creature insieme, che tornano con un segnalino -1/-1 | 3 | Cauldron Haze |
 | 2 mana, torna in campo stappata, senza altro | 3 | Graceful Reprieve |
-| 2 mana, torna in mano e pesca una carta | 2 | Verdant Rebirth |
+| 2 mana, torna in mano e pesca una carta | 1 | Verdant Rebirth |
 | 4 mana, tornano tutti i tuoi permanenti morti nel turno | 3 | Faith's Reward |
 
 ## Prevenire e fare blink
@@ -103,11 +103,11 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | blink immediato di un permanente | 3 | Flicker of Fate, Planar Incision, Blur |
 | la creatura esce e rientra a fine turno, con un segnalino +1/+1 | 4 | Otherworldly Journey, Long Road Home |
 | la stessa senza segnalino | 3 | Turn to Mist, Voyager Staff |
-| previene danni divisi come vuoi: Embolden costa un mana in più ma ha il flashback, "al massimo un punto sopra Remedy" | 3 / 2 | Embolden 3, Remedy 2 |
+| previene danni divisi come vuoi: a 3 mana con il flashback 3, a 2 mana una volta sola 1 | 3 / 1 | Embolden 3, Remedy 1 |
 | previene i danni di una fonte a scelta: Pay No Heed "contiene Honorable Passage a un mana in meno" | 3 | Pay No Heed, Honorable Passage |
 | blink immediato di una tua creatura, a 1 mana o a 2 con il flashback | 3 | Cloudshift, Essence Flux, Momentary Blink |
 | lo stesso a 2 mana, senza altro | 1 | Siren's Ruse, Justiciar's Portal |
-| 2 mana, previene 3 danni a una creatura e la fa crescere di altrettanto | 2 | Test of Faith |
+| 2 mana, previene 3 danni a una creatura e la fa crescere di altrettanto | 1 | Test of Faith |
 | previene pochi danni, o i danni a una creatura sola | 1 | Healing Leaves, Mending Hands, Hold at Bay, Djeru's Resolve |
 | nebbia: previene i danni da combattimento del turno, da sola, col ciclo o su un corpo piccolo | 1 | Fog, Holy Day, Lull, Angelsong, Kami of False Hope |
 | nebbia che si rilancia dal cimitero, o che può tenere tappate le creature avversarie | 3 | Moment's Peace, Pollen Lullaby |

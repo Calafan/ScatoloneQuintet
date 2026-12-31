@@ -6,9 +6,9 @@ valgono per tutte le carte sono nel [README](README.md).
 
 ## Principi
 
-- Una pedina 1/1 da sola vale 1. Una carta sale di un punto con un bonus vero: l'istantaneo (Raise the Alarm), la
-  rapidità (Rally at the Hornburg) o il volo (Shadow Summoning). A tre pedine per 3 mana il voto dipende dal vincolo
-  di colore (Hop to It, Distract the Guards).
+- Una pedina 1/1 da sola vale 1. Una carta sale di un punto con un bonus vero, come l'istantaneo (Raise the Alarm).
+  Su due 1/1 a 2 mana non bastano la rapidità (Rally at the Hornburg) né il volo, se entrano tappati e in due colori
+  (Shadow Summoning). A tre pedine per 3 mana il voto dipende dal vincolo di colore (Hop to It, Distract the Guards).
 - "Equip {2} è molto peggio di equip {1}": un equipaggiamento che crea un 1/1 e si sposta per {1} vale 3, con equip
   {2} vale 1 (Ancestral Blade, Citizen's Crowbar), salvo che dia il volo.
 
@@ -39,8 +39,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | due pedine 1/1 a 2 mana, senza rapidità né volo | 1 | Ral's Reinforcements |
-| due pedine 1/1 a 2 mana, con rapidità alle creature umane | 2 | Rally at the Hornburg |
-| due pedine 1/1 volanti a 2 mana, entrano tappate (oro) | 2 | Shadow Summoning |
+| due pedine 1/1 a 2 mana, con rapidità alle creature umane | 1 | Rally at the Hornburg |
+| due pedine 1/1 volanti a 2 mana, entrano tappate (oro) | 1 | Shadow Summoning |
 | tre pedine 1/1 a 3 mana con un solo simbolo colorato ({2}{W}) | 3 | Hop to It |
 | tre pedine 1/1 a 3 mana con due simboli bianchi ({1}{W}{W}) | 1 | Distract the Guards |
 | due pedine 1/1 a 3 mana, anche con un piccolo extra (sacrificio per vita, capitoli di saga) | 1 | Tinker's Tote, Founding of Omashu |
@@ -66,17 +66,17 @@ valgono per tutte le carte sono nel [README](README.md).
 | tre corpi con 6 di forza in tutto a 5 mana | 3 | Bestial Menace, From Under the Floorboards |
 | copia una creatura per te e una per il compagno, e gli avversari ne riprendono una in mano, a 5 mana | 3 | Zndrsplt's Judgment |
 | cinque o sei pedine 1/1 a 5 mana, che con più mana diventano dieci o dodici | 3 | Increasing Devotion, Conqueror's Pledge |
-| due 2/2 a 4 mana in un solo colore | 2 | Call the Cavalry, Allied Reinforcements, Gisa's Bidding, Moan of the Unhallowed |
-| due 2/2 a 4 mana in due colori, o a 5 mana | 1 | Recursive Recruitment, Knight Watch |
+| due 2/2 a 4 mana, e altri due dal cimitero: quattro corpi con una carta | 2 | Moan of the Unhallowed |
+| due 2/2 a 4 o 5 mana, anche in un solo colore | 1 | Call the Cavalry, Allied Reinforcements, Gisa's Bidding, Recursive Recruitment, Knight Watch |
 | tre o quattro pedine 1/1 a 5 mana | 1 | Take Up Arms, Goblin Rally |
 | copia di qualsiasi creatura a 6 mana, che si rilancia scartando una terra | 3 | Spitting Image |
 | tre 2/2 a 6 mana, oppure si scarta a 4 mana per una carta e un 2/2 | 3 | Stir the Sands |
 | 8 mana, tredici 2/2 tappati, e altri tredici dal cimitero: vince quasi da sola | 3 | Army of the Damned |
-| 10 vite e quasi sempre un 5/5 a 6 mana | 2 | Feudkiller's Verdict |
-| quattro pedine a 6 o 7 mana con un extra: un danno quando muoiono, o 2/2 con rapidità | 2 | Devils' Playground, Revel of the Fallen God |
-| copia a 6 mana, e le altre solo se una creatura colpisce | 2 | Stolen Identity |
+| 10 vite e quasi sempre un 5/5 a 6 mana | 1 | Feudkiller's Verdict |
+| quattro pedine a 6 o 7 mana con un extra: un danno quando muoiono, o 2/2 con rapidità | 1 | Devils' Playground, Revel of the Fallen God |
+| copia a 6 mana, e le altre solo se una creatura colpisce | 1 | Stolen Identity |
 | tre 1/1 volanti a 6 mana, meno se hai già creature | 1 | Triplicate Spirits |
-| 8 mana, un 4/4 per ogni creatura degli avversari, e ognuno ne combatte una: da sola non crea presenza sul campo, e contro un 5/5 la pedina muore | 2 | Ezuri's Predation |
+| 8 mana, un 4/4 per ogni creatura degli avversari, e ognuno ne combatte una: da sola non crea presenza sul campo, e contro un 5/5 la pedina muore | 1 | Ezuri's Predation |
 | un solo corpo grande a 6 o 7 mana, anche se volante | 1 | Empyrial Storm, Call the Skybreaker |
 
 ## Permanenti e artefatti
