@@ -16,7 +16,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | volante a 2 mana con un effetto che vale una carta o un motore | 4 | Deep-Cavern Bat, Faerie Mastermind, Spectral Adversary |
-| due corpi all'ingresso a 4 mana, 7-8 di statistiche in tutto, in ogni colore | 2 | Clarion Cathars, Elderleaf Mentor, Saurian Symbiote, Outlaw Stitcher, Ambassador Oak, Peema Outrider |
+| due corpi all'ingresso a 4 mana, 7-9 di statistiche in tutto, in ogni colore: 3 se il primo ha 4 di forza, altrimenti 1, anche due 2/2 | 3 / 1 | Professor of Zoomancy 3, Prosperity Tycoon 3, Clarion Cathars 1, Elderleaf Mentor 1, Outlaw Stitcher 1, Ambassador Oak 1, Peema Outrider 1, Gallant Cavalry 1 |
+| 4 mana, 1/1 con un Golem 3/3: 3 se lo fa crescere, 1 se lo fa volare o lo rigenera | 3 / 1 | Master Splicer 3, Wing Splicer 1, Vital Splicer 1 |
 | tre corpi all'ingresso a 6 o 7 mana | 2 | Guarded Heir, Darksteel Splicer, Howling Giant |
 | creatura che si ripaga a 3 mana con 2 di forza: "un 2/2 è molto meglio di un 1/1" | 3 | Roving Harper, Woodland Acolyte // Mend the Wilds |
 | creatura che si ripaga a 4 mana: "deve anche essere minacciosa" | 1 | Micromancer, Organ Hoarder, Master of Winds |
@@ -149,6 +150,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 3/4 con legame vitale, e ogni creatura avversaria che muore diventa un tuo 2/2 | 3 | Kalitas, Traitor of Ghet |
 | 4 mana, 4/5 con minacciare; gli otto 2/2 a 10 mana arrivano di rado | 3 | Josu Vess, Lich Knight |
 | 4 mana, 4/3 che lascia una pedina 1/1 quando muore un'altra tua creatura | 1 | Sifter of Skulls |
+| 4 mana, 1/1 volante con due pedine 1/1, che sacrificandone una diventa 3/3 per un turno: "3 pezzi" | 2 | Marsh Flitter |
+| 4 mana bivincolato {B}{B}, 4/3 con squad: entrando ognuno sacrifica una creatura | 2 | Wasteland Raider |
 | 4 mana, 4/4 che entrando pesca fino a due carte, per 3 vite l'una | 3 | Starving Revenant |
 | 3 mana, pesca quando muoiono le tue creature, o quando muore lui dopo aver combattuto | 3 | Midnight Reaper, Dusk Urchins |
 | 3 mana, pesca quando muoiono le altre tue creature, ma non quando muore lui | 1 | Grim Haruspex |
@@ -309,6 +312,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, ferma due creature per un turno quando entra | 3 | Azorius Justiciar |
 | 4 mana, 3/6 indistruttibile che si muove solo con tre compagne, e le crea pagando | 4 | Oketra the True |
 | 4 mana, 4/4 con un motore che chiede sinergia | 1 | Emiel the Blessed, Mondrak, Glory Dominus |
+| 4 mana, 2/1 che entrando fa due pedine 1/1 o cresce di due: "può fare 3 pezzi in caso di necessità" | 2 | Visionary Augmenter |
 | 4 mana, 3/3 che entrando prende una Pianura, in campo se un avversario ha più terre: "come riserva, giocato con foretell è un 3/3 di terzo che prende una terra" | 2 | Stoic Farmer |
 | 4 mana, secondo corpo solo alla morte | 1 | Syndicate Messenger, Museum Nightwatch, Wanted Griffin |
 | 4 mana, kicker bicolore che vale una rimozione su un 3/4 volante con legame vitale | 4 | Archangel of Wrath |
@@ -513,6 +517,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, un volante per ogni istantaneo o stregoneria: 2/2 vale 3, 1/1 vale 1 | 3 / 1 | Talrand, Sky Summoner 3, Murmuring Mystic 1 |
 | 4 mana, 1/3 che pesca se colpisce un avversario: 2 se quasi nessuno lo può bloccare ("gazza imbloccabile"), 1 se vola soltanto | 2 / 1 | Lu Xun, Scholar General 2, Thieving Magpie 1 |
 | 4 mana, 2/4 che dà lampo alla prima creatura di ogni turno, e pesca se una tua creatura entra durante il combattimento | 2 | The Blue Spirit |
+| 4 mana, 3/3 con una pedina 3/3 che sparisce insieme a lui: "due 3/3" | 2 | Mysterio, Master of Illusion |
 | 4 mana, pedine solo con un mazzo pieno di blu | 1 | Master of Waves |
 | 3 mana, 2/2 che pesca se colpisce, senza niente che lo aiuti a passare: "come riserva" | 2 | Stealer of Secrets, Nine-Tail White Fox, Thieving Otter, Acquisition Octopus |
 | 3 mana, 1/3 che pesca se colpisce: sale solo con un potere vero; i Varchi in pratica non ci sono, e nemmeno due magie nello stesso turno | 1 | Scroll Thief, Gateway Sneak, Illvoi Infiltrator |
@@ -644,6 +649,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 3/3 che rimanda i danni che riceve; a 4 mana 1 | 3 / 1 | Boros Reckoner 3, Spitemare 1 |
 | 3 mana, 2 o 4 danni solo a una creatura, pagando ancora | 1 | Crater Elemental, Ghost-Lit Raider, Torch Slinger |
 | 4 mana, tre corpi, due volanti, che poi si sacrificano per 2 danni | 4 | Pia and Kiran Nalaar |
+| 4 mana bivincolato {R}{R}, 2/2 con due pedine 1/1, senza altro | 1 | Beetleback Chief, Goblin Gang Leader |
 | 4 mana, 4 danni a una creatura quando entra, pagando 2 vite | 3 | Elektra, Femme Fatale |
 | 3 mana, 4/4 volante o di terra con rapidità, per due attacchi | 3 | Hell's Thunder, Lathnu Hellion |
 | la stessa per un attacco solo, senza altro | 1 | Arc Runner |
@@ -892,6 +898,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, un corpo piccolo con qualche vita | 1 | Brindle Boar, Grazing Gladehart, Ravenous Daggertooth, Krosan Druid, Graf Mole |
 | 4 mana, entrando pesca una carta, senza altro | 1 | Joraga Visionary, Striped Bears, Shaman of Spring |
 | 4 mana, 0/4 che entrando prende in mano una terra innevata, e cresce con i permanenti innevati | 2 | Spirit of the Aldergard |
+| 4 mana, 3/3 che per altri 2 distrugge entrando un permanente che non è una creatura: "soluzione a problemi" | 2 | Mold Shambler |
+| 4 mana, 2/3 con raggiungere che entrando cresce di uno o fa una pedina 1/1 | 2 | Saurian Symbiote |
 | 4 mana, 4/4 con raggiungere che morendo lascia due pedine 1/1 | 3 | Pestbrood Sloth |
 | 4 mana, 4/4 con 4 vite quando entra, e contro lo scarto entra gratis | 3 | Obstinate Baloth |
 | 4 mana, vite solo a certe condizioni, su un corpo normale | 1 | Nylea's Disciple, Saruli Gatekeepers, Sultai Flayer, Sophic Centaur |
@@ -1049,7 +1057,7 @@ bicolore, da valutare però caso per caso".
 | 4 mana, vantaggio ogni turno su un corpo minaccioso | 4 | Storrev, Devkarin Lich |
 | 4 mana, rapidità: "è un vantaggio vero perché funziona subito" | 3 | Blazing Specter |
 | 4 mana, nebbia sicura su di te nel 2v2: "non posso attaccare tutti e due" | 3 | Suppressor Skyguard |
-| 4 mana, {B}{B}{R}{R}: "super vincolato" | 2 | Rakdos Firewheeler |
+| 4 mana, {B}{B}{R}{R}: "super vincolato" | 1 | Rakdos Firewheeler |
 | 4 mana, {B}{B}{R}{R}, ma su un 5/5 volante con travolgere | 3 | Akul the Unrepentant |
 | 4 mana, esilia una creatura o un artefatto e la lanci tu | 4 | Hostage Taker |
 | 4 mana, due corpi e 2 vite, che poi si gira | 4 | Huntmaster of the Fells // Ravager of the Fells |
@@ -1058,7 +1066,7 @@ bicolore, da valutare però caso per caso".
 | 4 mana, un potere che si ripete pagando | 3 | Aryel, Knight of Windgrace, Olivia Voldaren |
 | 4 mana, copia una creatura e può distruggere l'originale | 3 | Evil Twin |
 | 4 mana, 3/4 con due pedine che per 2 mana diventano copie di una tua creatura fino a fine turno | 3 | Niko, Light of Hope |
-| 4 mana, 2 danni all'ingresso, e torna una volta | 2 | Murderous Redcap |
+| 4 mana, 2 danni all'ingresso, e torna una volta | 1 | Murderous Redcap |
 | 4 mana, serve attaccare, avere la mano vuota o un mazzo apposta | 1 | Raging Regisaur, Firemane Avenger, Bloodhall Priest |
 | 5 mana, "fa vantaggio senza costi" | 4 | Captain N'ghathrod |
 | 5 mana, "il legame vitale da solo non è poco" | 3 | Adult Gold Dragon |
