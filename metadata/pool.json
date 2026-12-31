@@ -16192,6 +16192,14 @@
       ],
       "reviewedAt": "2026-11-28T14:12:30.612967+00:00"
     },
+    "cb9d557a-fc06-428c-8be6-7d28add33028": {
+      "name": "Fiend Hunter",
+      "rating": 3,
+      "scryfallId": "f1e4c7d8-11a5-40fe-962b-7e938bf08616",
+      "effects": [
+        "Removal"
+      ]
+    },
     "83094dd2-b8e9-4753-a8a0-657b446def60": {
       "name": "Fierce Retribution",
       "rating": 3,
@@ -19714,13 +19722,6 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-11-05T09:26:53.7302521+00:00"
-    },
-    "9c009b3f-6580-4ab8-84e8-d4cf7a456a02": {
-      "name": "Gravpack Monoist",
-      "rating": 3,
-      "scryfallId": "2a968f01-36ef-4cf6-b1db-630c9cde2064",
-      "effects": [],
-      "reviewedAt": "2026-09-25T07:42:01.9027827+00:00"
     },
     "38f3b157-0df4-409b-89cc-086e1531cd5b": {
       "name": "Gray Merchant of Asphodel",
@@ -42716,6 +42717,12 @@
       ],
       "reviewedAt": "2026-10-23T09:53:40.473801+00:00"
     },
+    "481fb71a-11b9-462e-a4da-ca35ffd1bd22": {
+      "name": "Squee, the Immortal",
+      "rating": 3,
+      "scryfallId": "a3974c62-a524-454e-9ce7-2c23b704e5cb",
+      "effects": []
+    },
     "2d584333-b25e-4291-a2c9-80c6d9f8732a": {
       "name": "Squirrel Nest",
       "rating": 3,
@@ -50180,6 +50187,15 @@
         "Ramp"
       ]
     },
+    "89793c8c-98a3-4621-ad3d-cfc5949c65da": {
+      "name": "Utrom Scientists",
+      "rating": 3,
+      "scryfallId": "6da89625-5278-49d4-813b-a1a631f114f5",
+      "effects": [
+        "Pacify"
+      ],
+      "reviewedAt": "2026-12-20T14:35:32.3856874+00:00"
+    },
     "cba94732-1f1f-4ffd-9aba-45db990043fa": {
       "name": "Utter End",
       "rating": 3,
@@ -50545,6 +50561,17 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-12-20T11:47:46.8058025+00:00"
+    },
+    "2e5adbcf-6b5c-4ded-a339-8757040ef878": {
+      "name": "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal",
+      "rating": 3,
+      "scryfallId": "2625c00d-0a51-4481-bf36-cf13a2546242",
+      "effects": [
+        "RemovePermanent",
+        "CardAdvantage",
+        "Buff"
+      ],
+      "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
     "50a16634-ebf7-477f-ad6f-23332599f838": {
       "name": "Vendetta",
@@ -53928,6 +53955,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-06T18:44:23.0517581+00:00"
+    },
+    "393d0bf8-5f2e-4eaa-91a1-9132429a7371": {
+      "name": "Zurgo, Thunder's Decree",
+      "rating": 3,
+      "scryfallId": "bd93fb95-4268-45dc-8f0d-590c481a526d",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-09-11T21:45:38.1990248+00:00"
     },
     "693c071a-d6b5-4a96-8fe3-8c61fa9406bc": {
       "name": "Zygon Infiltrator",
