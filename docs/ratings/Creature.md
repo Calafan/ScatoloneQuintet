@@ -180,7 +180,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, a ogni tuo turno ognuno sacrifica una creatura non Vampiro, e lui è un Vampiro | 3 | Anowon, the Ruin Sage |
 | 5 mana, 5/6 volante che uccide, ma poi sacrifichi una creatura a ogni turno | 1 | Shadowborn Demon |
 | 5 mana, -1/-1 o -2/-2, oppure una condizione per uccidere | 1 | Pith Driller, Farbog Boneflinger, Morkrut Banshee, Throat Slitter |
-| 6 mana, finisher senza effetto all'ingresso | 2 | Silent Specter, Infernal Sovereign, Blight Titan, Visara the Dreadful, Reaper from the Abyss, Nefarox, Overlord of Grixis |
+| 6 mana, finisher senza effetto all'ingresso | 2 | Silent Specter, Blight Titan, Visara the Dreadful, Reaper from the Abyss, Nefarox, Overlord of Grixis |
 | 6 mana, edict a ogni avversario su un volante | 3 | Voracious Fell Beast |
 | 7 mana, senza effetto all'ingresso | 1 | Shard of the Void Dragon, Demon of Loathing |
 | 7 mana, motore che parte prima che tu stappi: "fortissimo" | 4 | Thieving Amalgam |
@@ -226,7 +226,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, pesca solo con Vampiri, Alleati o creature da sacrificare, o indebolendo le tue creature | 1 | Champion of Dusk, Malakir Soothsayer, Krav, the Unredeemed, Blighted Blackthorn |
 | 6 mana, 6/6 volante con travolgere che entrando dà almeno una carta; oppure tre corpi 3/3 e una carta a turno | 4 | Demonlord Belzenlok, Doctor Doom |
 | 8 mana, {B}{B}{B}{B}, 7/7 volante con legame vitale che cambia 7 vite con sette carte | 3 | Griselbrand |
-| 6 mana, corpo grande che dà una carta solo quando muoiono altre creature o permanenti | 2 | Harvester of Souls, Kothophed, Soul Hoarder |
+| 6 mana, corpo grande che dà una carta solo quando muoiono altre creature | 2 | Harvester of Souls |
+| 6 mana, 6/6 volante che pesca da solo ma ti toglie una vita a ogni carta: "rischia di incastrarsi e muori di danni da solo" | 1 | Infernal Sovereign, Kothophed, Soul Hoarder |
 | 6 mana, volante, ma quando colpisce perdi il resto del campo e la mano; o 8 mana, una carta nel turno di ognuno | 1 | Hellcarver Demon, Baleful Force |
 | 5 mana o più, legame vitale su un corpo normale, o qualche vita | 1 | Scrounger of Souls, Markov Crusader, Bloodline Necromancer, Queen's Agent, Rotfeaster Maggot |
 
@@ -585,6 +586,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 4/6 volante che dà due carte per ogni carta pescata dagli avversari | 5 | Consecrated Sphinx |
 | 7 mana, volante grosso che entrando dà due o più carte; o un 7/7 che sfugge alle rimozioni e pesca sulle magie avversarie | 3 | Inspired Sphinx, Sphinx of Uthuun, Nezahal, Primal Tide |
 | 6 mana, volante che pesca pagando ogni volta, o che entrando dà un mucchio fra quattro carte | 2 | Sphinx of Magosi, Unesh, Criosphinx Sovereign |
+| 7 mana, 5/6 che rimbalza tappando i Maghi, lui compreso: "è un mago e si attiva subito" | 2 | Galecaster Colossus |
 | 6 mana, ti dà il monarca su un 3/5 che non aiuta a restarlo | 1 | Canal Courier |
 | 6 o 7 mana, un corpo normale che pesca poco, consumandosi o solo attaccando | 1 | Shinestriker, Novijen Sages, Deepfathom Skulker, Windreader Sphinx |
 | 10 mana, anche se pesca moltissimo | 1 | Jin-Gitaxias, Core Augur, Myojin of Seeing Winds |
@@ -749,7 +751,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 8 mana, 3 danni nel mantenimento di ogni giocatore | 4 | Magmatic Force |
 | 6 mana, 6/6 con 3 danni all'avversario e 3 a una creatura; 6 danni a una creatura per 3 mana | 3 | Burning Sun's Avatar, Spitebellows |
 | 8 mana, 5/5 volante con lampo e 5 danni divisi | 3 | Bogardan Hellkite |
-| 6 mana, fa danno solo attaccando o pagando ogni volta: corpo grande 2, altrimenti 1 | 2 / 1 | Flameblast Dragon 2, Soul of Shandalar 2, Forgestoker Dragon 1, Akoum Hellkite 1 |
+| 6 mana, fa danno solo attaccando o pagando ogni volta: 2 se vola ed è un 5/5, altrimenti 1, anche su un 6/6 ("body presente ma potere costosissimo") | 2 / 1 | Flameblast Dragon 2, Soul of Shandalar 1, Olivia's Attendants 1, Forgestoker Dragon 1, Akoum Hellkite 1 |
+| 6 mana, 6/6 volante con un potere solo per i Draghi: "il potere non si attiva quasi mai" | 1 | Lathliss, Dragon Queen |
+| 6 mana, 6/4 con rapidità e attacco improvviso, e un potere solo per le magie giocate fuori dalla mano: "non ha un body completo" | 1 | Keeper of Secrets |
 | 5 mana, 4/4 volante con rapidità e protezione dal bianco, che più avanti cresce e fa danni | 4 | Stormbreath Dragon |
 | 5 mana {R}{R}{R}, rapidità, a ogni turno copia una tua creatura per un attacco | 3 | Kiki-Jiki, Mirror Breaker |
 | 5 mana, 4/6 che attaccando toglie vite e le trasforma in mana | 3 | Neheb, the Eternal |
@@ -758,6 +762,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 6/6 con attacco improvviso: tre carte, oppure i danni | 4 | Combustible Gearhulk |
 | 6 o 7 mana, danni solo quando muoiono creature o quando viene colpito | 1 | Rage Thrower, Stalking Vengeance, Sun-Crowned Hunters, Coalhauler Swine |
 | 5 mana, 4/4 con minacciare che lancia gratis una magia da 3 mana o meno dal cimitero | 3 | Goblin Dark-Dwellers |
+| 5 mana, 3/3 che entrando fa danni una volta sola, pari alla forza di una creatura avversaria | 1 | Dong Zhou, the Tyrant |
 | 6 mana, una magia a caso dal cimitero a ogni turno | 1 | Charmbreaker Devils |
 | 5 mana, slancio a 4, attaccando copia un altro attaccante | 3 | Flamerush Rider |
 | 5 mana, slancio a 4, deve sempre attaccare | 1 | Sprinting Warbrute |
@@ -980,6 +985,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, 4/4 che ti dà il monarca e blocca due creature | 3 | Entourage of Trest |
 | 5 mana, pesca solo con altre creature grandi, da sacrificare o che colpiscono | 1 | Garruk's Packleader, Skullmulcher, Venus, Torn Between Worlds |
 | 6 mana, terre e creature si giocano anche dalla cima del mazzo | 2 | Benjamin Sisko, Besieged |
+| 8 mana, una pedina 1/1 per ogni tuo permanente, una volta sola: "il potere fa almeno 9 1/1" | 2 | Myojin of Blooming Dawn |
 | 6 mana, 5/5 con travolgere che ti dà il monarca, e molto mana finché lo resti | 3 | Regal Behemoth |
 | 6 mana, 6/6 che dà una carta per ogni altra creatura vera che entra, o per ogni tua creatura robusta che muore | 3 | Soul of the Harvest, Ulvenwald Observer |
 | 7 mana, 7/7 con travolgere, le creature si lanciano anche dalla cima del mazzo | 2 | Garruk's Horde |
@@ -1208,7 +1214,7 @@ bicolore, da valutare però caso per caso".
 | 6 mana, 5/5 volante che pesca e fa danni | 3 | Niv-Mizzet, Parun, Niv-Mizzet, Dracogenius |
 | 6 mana, ibrida, che si gioca anche a 2 come sola rimozione | 3 | Emptiness |
 | 7 mana, un 5/5 per ogni terra; 9 mana, un 9/9 che stappa le terre | 3 | Omnath, Locus of Rage, Zacama, Primal Calamity |
-| 6 o 7 mana, il potere arriva dal turno dopo o attaccando | 2 | Niv-Mizzet, the Firemind, Thraximundar |
+| 6 o 7 mana, il potere arriva dal turno dopo o attaccando: 2 se con rapidità attacca subito, altrimenti 1 | 2 / 1 | Thraximundar 2, Niv-Mizzet, the Firemind 1 |
 | 6 o 7 mana, scarti la mano per far sacrificare; lotta quando entrano creature | 1 | Malfegor, Gruul Ragebeast |
 | 6 mana, 6/5 volante che dà rapidità alla squadra | 3 | Dragonlord Kolaghan |
 | 6 mana, 6/6 che fa 6 danni a chi lancia una magia che non è creatura | 3 | Ruric Thar, the Unbowed |

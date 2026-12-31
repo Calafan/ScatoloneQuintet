@@ -67,7 +67,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 5/5 che macina cinque carte quando entra, e quando muore torna | 4 | Geralf's Mindcrusher |
 | 5-6 mana e due colori, corpo grande o indistruttibile che macina a ogni attacco, a ogni magia o pagando | 3 | Consuming Aberration, Nemesis of Reason, Oona, Queen of the Fae, Phenax, God of Deception |
 | 6-7 mana, corpo grande che prende carte dai cimiteri o dal grimorio degli avversari | 3 | Geth, Lord of the Vault, Chancellor of the Spires, Oblivion Sower |
-| 6-7 mana, volante grosso che macina solo se colpisce, o quando le altre creature se ne vanno | 2 | Lord of the Void, Extractor Demon |
+| 6-7 mana, volante grosso che macina: se colpisce 2, solo quando le altre creature se ne vanno 1 | 2 / 1 | Lord of the Void 2, Extractor Demon 1 |
 | 4-6 mana, vuole altri Zombie, altro mana o le terre degli avversari | 1 | Undead Alchemist, Stitcher Geralf, Sire of Stagnation |
 | corpo piccolo che macina due o tre carte alla volta, pagando o a condizione | 1 | Merfolk Mesmerist, Manic Scribe, Minister of Inquiries |
 
