@@ -6,7 +6,7 @@ Le regole che valgono per tutte le carte sono nel [README](README.md).
 
 ## Principi
 
-- "Alla fine guardano solo 3 carte": guardare tre carte e prenderne una vale 2 (Accumulate Wisdom, Deliberate).
+- "Alla fine guardano solo 3 carte": guardare tre carte e prenderne una vale 1 (Accumulate Wisdom, Deliberate).
 - "Lo stesso effetto vale 3 in istantaneo e 1 in stregoneria": Impulse 3 e Shimmer of Possibility 1.
 - Chi scarta una carta e ne pesca due vale 1, anche in istantaneo: sono troppe, e si tengono a 3 "solo quelle belle",
   che danno qualcosa in più.
@@ -18,7 +18,7 @@ Le regole che valgono per tutte le carte sono nel [README](README.md).
 
 | carte | voto | esempi |
 |---|---|---|
-| istantaneo a 2 mana che guarda in tutto 3 carte e ne prende una: "alla fine guardano solo 3 carte" | 2 | Accumulate Wisdom, Moment of Truth, Deliberate, Curate |
+| istantaneo a 2 mana che guarda in tutto 3 carte e ne prende una: "alla fine guardano solo 3 carte" | 1 | Accumulate Wisdom, Moment of Truth, Deliberate, Curate |
 | istantaneo a 2 mana che guarda 4 carte e ne prende una | 3 | Impulse |
 | la stessa in stregoneria | 1 | Shimmer of Possibility |
 | stregoneria a 2 mana che guarda 3 carte e ne prende una, due se hai nel cimitero un istantaneo e una stregoneria: "prende quasi sempre 2 carte" | 4 | Flow State |
@@ -27,7 +27,7 @@ Le regole che valgono per tutte le carte sono nel [README](README.md).
 | stregoneria a 1 mana che guarda 2 carte e ne prende una: sceglie fra due carte viste subito, non sta sotto Opt | 3 | Sleight of Hand |
 | a 3 mana guarda 5 carte ed esilia una: "il mana in più toglie un punto" rispetto a Impulse | 1 | Discover the Impossible |
 | magie verdi che guardano le prime carte e prendono un solo tipo, quindi può andare a vuoto | 1 | Commune with Beavers, Adventure Awaits |
-| istantaneo a 2 mana che guarda 3 carte e ne prende una, anche rimettendone un'altra in cima | 2 | Anticipate, Telling Time |
+| istantaneo a 2 mana che guarda 3 carte e ne prende una, anche rimettendone un'altra in cima | 1 | Anticipate, Telling Time |
 | guarda di più ma prende un solo tipo, o macina il resto | 1 | Peer Through Depths, Adventurous Impulse, Commune with Nature, Seek the Wilds, Grisly Salvage |
 
 ## Scry e pesca
@@ -35,7 +35,7 @@ Le regole che valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | istantaneo a 1 mana che fa scry 1 o sorveglia 1 e pesca | 3 | Opt, Consider |
-| a 2 mana in istantaneo o lampo, scry 2 e pesca: Omen of the Sea è Deliberate con un secondo scry | 3 / 2 | Omen of the Sea 3, Deliberate 2 |
+| a 2 mana in istantaneo o lampo, scry 2 e pesca: Omen of the Sea è Deliberate con un secondo scry | 3 / 1 | Omen of the Sea 3, Deliberate 1 |
 | stregoneria a 1 mana che guarda due o tre carte e poi pesca | 4 | Ponder, Preordain |
 | stregoneria a 1 mana che pesca e poi fa scry 2 | 3 | Serum Visions |
 | stregoneria a 1 mana che sistema tre carte, tue o di un altro giocatore, ma pesca solo al turno dopo | 3 | Portent |

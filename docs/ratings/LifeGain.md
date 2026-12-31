@@ -21,7 +21,7 @@ per tutte le carte sono nel [README](README.md).
 | 4 mana, istantaneo, 2 vite per ogni creatura in campo | 3 | Congregate |
 | ferma tutto il danno di una magia e lo trasforma in vite, a 1 mana; quello di una fonte, gratis ma da pagare nel turno dopo, 1 | 2 / 1 | Hallow 2, Intervention Pact 1 |
 | la stessa, ma ferma solo il danno di una creatura | 1 | Awe Strike |
-| raddoppia le vite, o 2 vite per ogni carta nel cimitero, che poi torna nel mazzo | 2 | Beacon of Immortality, Archangel's Light |
+| raddoppia le vite, o 2 vite per ogni carta nel cimitero, che poi torna nel mazzo | 1 | Beacon of Immortality, Archangel's Light |
 | solo vite, fino a 3 mana | 1 | Life Goes On, Feed the Clan, Nourish, Whitesun's Passage, Pulse of the Fields |
 | solo vite, da 4 mana in su | 1 | Angel's Mercy, Landbind Ritual, Heroes Remembered |
 | vite e una carta | 1 | Healing Hands, Ritual of Rejuvenation, Resupply |

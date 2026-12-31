@@ -36,8 +36,8 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | 3 mana, come Kodama's Reach ma solo Foreste base | 4 | Nissa's Pilgrimage |
 | 3 mana, una terra base stappata, con un modo di giocarla prima (sospendi) o di prenderne due più avanti (potenziamento) | 3 | Search for Tomorrow, Grow from the Ashes |
 | 3 mana, una terra base tappata, più una pedina che vale un mana | 3 | Growth Spasm |
-| 3 mana, una terra base tappata, istantanea o con un segnalino +1/+1 | 1 | Natural Connection, Map the Wastes |
-| 3 mana, una terra sola, ma la carta si può cambiare (ciclo) o ne cambia un'altra della mano; oppure una terra a caso che a volte torna in mano | 2 | Beneath the Sands, Field Trip, Recross the Paths |
+| 3 mana, una terra sola con un extra piccolo (istantanea, un segnalino +1/+1) o a caso | 1 | Natural Connection, Map the Wastes, Recross the Paths |
+| 3 mana, una terra sola, ma la carta si può cambiare (ciclo) o ne cambia un'altra della mano | 2 | Beneath the Sands, Field Trip |
 
 ### 4 mana e più
 
@@ -54,7 +54,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 
 | carte | voto | esempi |
 |---|---|---|
-| pesca una carta e porta in campo una terra in più | 2 | Explore, Growth Spiral |
+| pesca una carta e porta in campo una terra in più | 1 | Explore, Growth Spiral |
 | stappa tutte le terre base di un giocatore: "lo scopo è farlo sul socio così da accelerarlo: al 4 può castare da 8 mana" | 4 | Early Harvest |
 | fa diventare creature 2/2 tutte le tue terre, oppure le stappa; a 8 mana fa le due cose: "è una chiusura", non si vota come accelerazione | 4 | Rude Awakening |
 | rituali: mana in più per un turno solo | 1 | Rite of Flame, Pyretic Ritual, Mana Geyser |

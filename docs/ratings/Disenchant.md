@@ -79,7 +79,7 @@ Su una carta situazionale il ciclo o la pescata la rendono mai morta, e valgono 
 
 | carte | voto | esempi |
 |---|---|---|
-| due artefatti: "rischi di non avere i target"; se li esilia 2 | 1 / 2 | Rack and Ruin 1, Dust to Dust 2 |
+| due artefatti, anche se li esilia: "rischi di non avere i target" | 1 | Rack and Ruin, Dust to Dust |
 | due incantesimi: "gli artefatti sono più comuni degli incantesimi" | 1 | Peace and Quiet |
 
 ## Permanenti e carte di massa

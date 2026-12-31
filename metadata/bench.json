@@ -55,15 +55,6 @@
       ],
       "reviewedAt": "2026-12-27T16:35:58.641916+00:00"
     },
-    "a63eb744-71c4-447d-9372-c3a734f022c5": {
-      "name": "Accumulate Wisdom",
-      "rating": 2,
-      "scryfallId": "a6335319-6c92-40d4-ab2d-c06c79049c30",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-09-11T13:22:07.435464+00:00"
-    },
     "234ff22f-2ff1-4a73-a7c5-e9c53557c4c6": {
       "name": "Acquisition Octopus",
       "rating": 2,
@@ -251,15 +242,6 @@
       "effects": [],
       "reviewedAt": "2026-12-09T19:38:37.0669029+00:00"
     },
-    "a97da5a9-17fc-4367-81e1-17ff81601a63": {
-      "name": "Anticipate",
-      "rating": 2,
-      "scryfallId": "7028d9e8-002f-43a1-bdce-0db0b6a642b0",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-12-27T16:02:27.2394332+00:00"
-    },
     "0665daf5-e12a-4b59-81fc-63fec2807571": {
       "name": "Anya, Merciless Angel",
       "rating": 2,
@@ -299,14 +281,6 @@
       "scryfallId": "0ce4702d-f65b-413e-99da-112f632a0a63",
       "effects": [
         "CardAdvantage"
-      ]
-    },
-    "fc734a75-93bf-448b-b347-810ae835fe49": {
-      "name": "Archangel's Light",
-      "rating": 2,
-      "scryfallId": "f99837b3-b487-43bb-846b-7a0e8afb6eef",
-      "effects": [
-        "LifeGain"
       ]
     },
     "9c36760b-57c5-488b-afc9-ef141942c6ab": {
@@ -576,14 +550,6 @@
       ],
       "reviewedAt": "2026-10-29T19:24:44.3722346+00:00"
     },
-    "bfcdf563-c6e5-4a54-bb63-4aba219b94e2": {
-      "name": "Beacon of Immortality",
-      "rating": 2,
-      "scryfallId": "601bb6d1-77f4-4ffe-94d0-bed74c33013b",
-      "effects": [
-        "LifeGain"
-      ]
-    },
     "aef874fa-93c0-4f86-8b0d-dc24ec51467d": {
       "name": "Beacon of Unrest",
       "rating": 2,
@@ -667,17 +633,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-27T16:37:32.9028039+00:00"
-    },
-    "a5cbd257-c836-493e-bb1a-76242619dea2": {
-      "name": "Big Score",
-      "rating": 2,
-      "scryfallId": "39d1578f-e2cf-4b93-8204-ed5434feb183",
-      "effects": [
-        "Ramp",
-        "Filter",
-        "ManaFixing"
-      ],
-      "reviewedAt": "2026-10-27T15:14:35.7505242+00:00"
     },
     "a4fc174e-7fa6-41a8-ae03-255f226840f9": {
       "name": "Billiard Room",
@@ -960,15 +915,6 @@
       "rating": 2,
       "scryfallId": "bbae0fe2-5d52-434c-8ad1-4a5e42f4b7c4",
       "effects": []
-    },
-    "5b5bf1fa-6502-4790-b66b-f0f8504ebc7c": {
-      "name": "Cabal Ritual",
-      "rating": 2,
-      "scryfallId": "5403b49d-03a7-4cc3-af3c-df098c1c9c2e",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-12-17T07:50:58.0760676+00:00"
     },
     "3eb5ae68-7f76-4874-80a4-80058b10fc7a": {
       "name": "Caldera Pyremaw",
@@ -1436,15 +1382,6 @@
       ],
       "reviewedAt": "2026-11-12T07:11:25.8571397+00:00"
     },
-    "75e8907d-f726-4a63-ba8b-c0fd4936734e": {
-      "name": "Curate",
-      "rating": 2,
-      "scryfallId": "f2a0e716-22b7-4a5e-9b7a-d4a806ee7427",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-11-13T13:52:59.9140589+00:00"
-    },
     "80686908-abb5-4728-a5f6-71baca27f467": {
       "name": "Curious Altisaur",
       "rating": 2,
@@ -1679,15 +1616,6 @@
       "rating": 2,
       "scryfallId": "7efc2cc8-2445-4d64-b1c5-26483efbcc30",
       "effects": []
-    },
-    "362fc643-ab76-4160-a73e-73397464db40": {
-      "name": "Deliberate",
-      "rating": 2,
-      "scryfallId": "c41c0dd0-fef2-4f3c-8f3c-9c9c521b5442",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-11-13T22:51:53.2097609+00:00"
     },
     "705cc928-d6d4-4294-979b-a385d1b07dc6": {
       "name": "Delightful Discovery",
@@ -1989,15 +1917,6 @@
       ],
       "reviewedAt": "2026-10-26T21:22:52.9100043+00:00"
     },
-    "b17eb586-0272-4d02-be75-de06ea044b6f": {
-      "name": "Dust to Dust",
-      "rating": 2,
-      "scryfallId": "ade075fd-73ee-4d12-a2da-48e5938043af",
-      "effects": [
-        "Disenchant"
-      ],
-      "reviewedAt": "2026-09-04T14:46:47.6472706+00:00"
-    },
     "4446e59c-29f7-4722-92be-2625c1d3dab9": {
       "name": "Eagle of Deliverance",
       "rating": 2,
@@ -2032,15 +1951,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-10-22T18:15:52.4371463+00:00"
-    },
-    "724d933c-6e5f-458c-9b39-83b4662693ea": {
-      "name": "Ecstatic Beauty",
-      "rating": 2,
-      "scryfallId": "86ae18ff-e9df-4712-a0d0-a02621740b5a",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-10-06T14:53:21.1762487+00:00"
     },
     "4dfd33e8-7e30-493b-8564-f7df5f0257aa": {
       "name": "Edgewall Inn",
@@ -2267,24 +2177,6 @@
       ],
       "reviewedAt": "2026-09-11T21:59:01.8576487+00:00"
     },
-    "2ee08dcd-5558-45be-b619-8a550f3865ad": {
-      "name": "Experimental Augury",
-      "rating": 2,
-      "scryfallId": "e508ae5d-ffb5-4480-be90-a4394954b559",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-10-09T09:55:46.8843578+00:00"
-    },
-    "b8f566ea-8283-4afa-9ac8-737e26419283": {
-      "name": "Explore",
-      "rating": 2,
-      "scryfallId": "d8f81e8a-e309-4bac-81de-326756cd8901",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-12-09T21:43:47.1882443+00:00"
-    },
     "8f933fae-6c0c-42d7-a817-14760d8285cd": {
       "name": "Exquisite Blood",
       "rating": 2,
@@ -2508,15 +2400,6 @@
       "rating": 2,
       "scryfallId": "88d589b9-2da2-4323-ae9d-086a6d5ab2bf",
       "effects": []
-    },
-    "0e3cb267-5704-4708-94c8-e2fbce4978af": {
-      "name": "Flawless Forgery",
-      "rating": 2,
-      "scryfallId": "1c808629-ee2b-4f3e-a316-7182fbc38d34",
-      "effects": [
-        "GraveyardHate"
-      ],
-      "reviewedAt": "2026-11-10T08:56:33.5628261+00:00"
     },
     "4b1bf05e-753e-4350-a913-894cf3cecc0c": {
       "name": "Fleshbag Marauder",
@@ -3040,15 +2923,6 @@
       ],
       "reviewedAt": "2026-12-27T16:37:01.8708568+00:00"
     },
-    "34bcc217-dd91-45a0-90d7-a94d02f1f317": {
-      "name": "Growth Spiral",
-      "rating": 2,
-      "scryfallId": "7c77a6b1-ef06-4da5-8e86-a5204216cb77",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-11-11T19:57:43.5400113+00:00"
-    },
     "a9edb891-1a38-4b8a-8539-c459e8a52315": {
       "name": "Gruul War Chant",
       "rating": 2,
@@ -3250,15 +3124,6 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-28T14:37:25.875738+00:00"
-    },
-    "dc671205-f2fa-454f-9957-921a6069ad53": {
-      "name": "High Tide",
-      "rating": 2,
-      "scryfallId": "4686bbb9-517f-4cce-aa7a-5db41e22c02b",
-      "effects": [
-        "Ramp"
-      ],
-      "reviewedAt": "2026-09-04T15:05:44.8517917+00:00"
     },
     "0dc158ba-7ec8-4558-91f5-0a87ef8380d4": {
       "name": "High-Society Hunter",
@@ -3668,16 +3533,6 @@
       ],
       "reviewedAt": "2026-09-23T21:49:53.5163437+00:00"
     },
-    "1c19b04d-b307-4f70-b89e-af306374b9db": {
-      "name": "Jaheira's Respite",
-      "rating": 2,
-      "scryfallId": "04ce0b01-7b52-4cb9-86ea-13395cf52312",
-      "effects": [
-        "Ramp",
-        "Fog"
-      ],
-      "reviewedAt": "2026-11-03T15:42:12.6842093+00:00"
-    },
     "2458aa66-5b20-4811-a4a4-8375ad0a6498": {
       "name": "Jaya, Fiery Negotiator",
       "rating": 2,
@@ -3946,16 +3801,6 @@
       ],
       "reviewedAt": "2026-09-11T15:04:16.3110586+00:00"
     },
-    "0ad48edf-49e2-4f3a-b50e-11231a616752": {
-      "name": "Last Night Together",
-      "rating": 2,
-      "scryfallId": "7d4ed521-eff6-4bdd-939d-8304b26ad256",
-      "effects": [
-        "Buff",
-        "ExtraTurn"
-      ],
-      "reviewedAt": "2026-10-09T13:24:39.5302364+00:00"
-    },
     "24f1f0e9-8c9b-4f32-95ec-7af883bbeef4": {
       "name": "Ley Weaver",
       "rating": 2,
@@ -3973,15 +3818,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-10-26T21:17:48.0230998+00:00"
-    },
-    "287aae84-b098-456e-b9cb-8eac51c36360": {
-      "name": "Lidless Gaze",
-      "rating": 2,
-      "scryfallId": "6937954b-353a-47ac-a0c0-f731fe3881a6",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-10-06T14:37:50.3835081+00:00"
     },
     "a85b845c-a196-43db-b740-6ce191345097": {
       "name": "Liege of the Tangle",
@@ -4604,15 +4440,6 @@
       "effects": [],
       "reviewedAt": "2026-12-20T13:14:00.6395666+00:00"
     },
-    "ef61fb5c-2ea6-4f82-92c5-c4713dee45fa": {
-      "name": "Moment of Truth",
-      "rating": 2,
-      "scryfallId": "0e758594-a48c-4508-b400-9028aec07f63",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-10-09T10:58:37.4403426+00:00"
-    },
     "6a5ce1b0-ac78-4a74-9eb7-4064e1687bf1": {
       "name": "Momentous Fall",
       "rating": 2,
@@ -4857,12 +4684,6 @@
       ],
       "reviewedAt": "2026-11-11T18:59:22.7145016+00:00"
     },
-    "e4ecd56c-216d-4c3a-9dfa-09ae1be03e4f": {
-      "name": "Niveous Wisps",
-      "rating": 2,
-      "scryfallId": "bea1e2c4-1671-4322-b8ba-e4e1a879cf37",
-      "effects": []
-    },
     "3fcd1432-66d0-40e1-85ef-b57a6fa94b7c": {
       "name": "North Pole Gates",
       "rating": 2,
@@ -4998,15 +4819,6 @@
       ],
       "reviewedAt": "2026-12-09T21:52:05.0618505+00:00"
     },
-    "54dd35ee-6f89-460d-9370-72bc3fa6840a": {
-      "name": "Part the Waterveil",
-      "rating": 2,
-      "scryfallId": "83fe992f-0441-42be-89f9-2387b4bc24ce",
-      "effects": [
-        "Tokens",
-        "ExtraTurn"
-      ]
-    },
     "4fb00dbe-1f82-4ba6-b18c-97e816d10d3a": {
       "name": "Patchwork Banner",
       "rating": 2,
@@ -5083,14 +4895,6 @@
       "rating": 2,
       "scryfallId": "e0e6eedf-8f5a-407e-b15b-48e19df20bed",
       "effects": []
-    },
-    "7b599b4d-95bc-4ed2-a167-84a697944747": {
-      "name": "Pieces of the Puzzle",
-      "rating": 2,
-      "scryfallId": "69204c83-2e43-4ca1-a4cd-d75399a7d6dd",
-      "effects": [
-        "CardAdvantage"
-      ]
     },
     "4c2c8cc6-bb90-468a-867b-db56f4eb7e59": {
       "name": "Planet Killer",
@@ -5348,15 +5152,6 @@
       ],
       "reviewedAt": "2026-10-29T18:56:11.3974366+00:00"
     },
-    "d87be8c6-7a1f-4db8-ada1-b1a030f03877": {
-      "name": "Rakshasa's Bargain",
-      "rating": 2,
-      "scryfallId": "5c409f4f-3b2c-4c33-b850-55b2a46f51ca",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-29T08:59:21.5941668+00:00"
-    },
     "75ed6946-e7b1-4bf8-a05c-62a2ba5a6c79": {
       "name": "Ral Zarek",
       "rating": 2,
@@ -5441,14 +5236,6 @@
         "DeathAffinity"
       ],
       "reviewedAt": "2026-12-27T15:53:59.734449+00:00"
-    },
-    "2c132e6f-2e9e-4b39-81a8-f88c32173cd5": {
-      "name": "Recross the Paths",
-      "rating": 2,
-      "scryfallId": "0bfe1d8e-ae3c-4144-a44b-e13ab33da95c",
-      "effects": [
-        "Ramp"
-      ]
     },
     "e3ad5cbc-4245-4e1e-8204-509381fa0c1c": {
       "name": "Reef Worm",
@@ -6525,14 +6312,6 @@
       "effects": [],
       "reviewedAt": "2026-11-06T16:08:09.2378901+00:00"
     },
-    "192f3c8a-1120-4f7f-ae0f-fe9bde59cd08": {
-      "name": "Telling Time",
-      "rating": 2,
-      "scryfallId": "563e6cf4-e86f-4538-85a1-3abbc83b303d",
-      "effects": [
-        "Filter"
-      ]
-    },
     "f4aedfd3-4414-493c-bbba-75db301c0737": {
       "name": "Tempered in Solitude",
       "rating": 2,
@@ -6541,22 +6320,6 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-10-23T11:56:02.2816495+00:00"
-    },
-    "5c58b8e6-c572-461e-893e-a8c05f20ba17": {
-      "name": "Temporal Mastery",
-      "rating": 2,
-      "scryfallId": "266e5267-2288-4bb0-8c54-0c556521cec3",
-      "effects": [
-        "ExtraTurn"
-      ]
-    },
-    "c216b924-88ac-4853-9e95-0c345c09eeb6": {
-      "name": "Temporal Trespass",
-      "rating": 2,
-      "scryfallId": "a08b7a1e-b404-41ea-875f-b3468501cb4b",
-      "effects": [
-        "ExtraTurn"
-      ]
     },
     "8a35f23d-f59a-4677-9736-035c60c22a2b": {
       "name": "Temur Banner",
@@ -6936,15 +6699,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-25T09:22:46.3633629+00:00"
-    },
-    "8f28b65b-4b73-4080-9cdc-d236ad99f39c": {
-      "name": "Track Down",
-      "rating": 2,
-      "scryfallId": "b41b6c8a-bd76-4b69-ae72-4c8acac379b4",
-      "effects": [
-        "Filter"
-      ],
-      "reviewedAt": "2026-11-28T15:05:45.91454+00:00"
     },
     "2e5675d3-3fb0-43b5-a65c-95aacbe48bf9": {
       "name": "Traveling Chocobo",
@@ -7453,15 +7207,6 @@
       ],
       "reviewedAt": "2026-12-23T13:17:08.0055112+00:00"
     },
-    "a4a8af4e-8686-45ba-94fd-ccf6cc8adaae": {
-      "name": "Whispers of the Muse",
-      "rating": 2,
-      "scryfallId": "75c5cfd1-3f7c-4250-a84d-8db83c6d7eb7",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-08T12:22:19.4989492+00:00"
-    },
     "695661ac-6f50-4a0e-9831-a0e285bab4bf": {
       "name": "Wild Celebrants",
       "rating": 2,
@@ -7469,16 +7214,6 @@
       "effects": [
         "Disenchant"
       ]
-    },
-    "2c4ee0df-e720-475b-aa04-e6394f3d708f": {
-      "name": "Wild Endeavor",
-      "rating": 2,
-      "scryfallId": "349d0255-52b9-4998-ad4b-909a593c3071",
-      "effects": [
-        "Tokens",
-        "Ramp"
-      ],
-      "reviewedAt": "2026-11-12T08:16:06.8762292+00:00"
     },
     "ff16f889-9203-4874-919b-42e540cadcbc": {
       "name": "Wild Wanderer",
@@ -7496,15 +7231,6 @@
         "Pacify"
       ],
       "reviewedAt": "2026-12-10T15:33:51.6307474+00:00"
-    },
-    "4e48e76c-8756-4378-a722-2e2929feb74f": {
-      "name": "Winding Way",
-      "rating": 2,
-      "scryfallId": "4e5d9776-b6ce-4ad6-8acc-69115ba5de76",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-11-28T13:19:48.9098628+00:00"
     },
     "a178a789-1f5f-46ca-a90b-574bd236a671": {
       "name": "Winged Boots",
@@ -7566,14 +7292,6 @@
       "rating": 2,
       "scryfallId": "134ff41d-1645-4d3a-94b6-e13a30dedb8e",
       "effects": []
-    },
-    "02a8a5cc-62ce-4ae5-aa7d-760124af7d7b": {
-      "name": "World at War",
-      "rating": 2,
-      "scryfallId": "a47a05ad-fe86-481e-b770-e1760be4f852",
-      "effects": [
-        "ExtraTurn"
-      ]
     },
     "face0a43-6604-4508-b511-81ab0bef7b18": {
       "name": "Worst Fears",
@@ -7645,15 +7363,6 @@
       "scryfallId": "eb12b1d8-c53e-4d48-89e5-2168ff34a853",
       "effects": []
     },
-    "4dabba8c-0490-41ec-a03e-f7d0c9f0edb6": {
-      "name": "Zenith Festival",
-      "rating": 2,
-      "scryfallId": "8cffd86b-1f4a-4e1c-a5a0-f467ecd8f63b",
-      "effects": [
-        "CardAdvantage"
-      ],
-      "reviewedAt": "2026-09-11T22:16:21.508545+00:00"
-    },
     "13c4437e-48a9-4c51-9b76-9e83e3ec362f": {
       "name": "Zephyr Winder",
       "rating": 2,
@@ -7673,16 +7382,6 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-10-22T18:10:27.2200663+00:00"
-    },
-    "5faa9e54-1cc4-48c0-bbfa-a495087c36d6": {
-      "name": "Zimone's Experiment",
-      "rating": 2,
-      "scryfallId": "a6597852-4267-4ea6-a391-f927e4833be2",
-      "effects": [
-        "Ramp",
-        "Filter"
-      ],
-      "reviewedAt": "2026-12-20T09:53:27.0975443+00:00"
     },
     "6c48d888-9f5d-43f4-adbd-61dbdba09260": {
       "name": "Zurgo Helmsmasher",

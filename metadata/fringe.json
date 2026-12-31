@@ -983,6 +983,15 @@
         "Buff"
       ]
     },
+    "a63eb744-71c4-447d-9372-c3a734f022c5": {
+      "name": "Accumulate Wisdom",
+      "rating": 1,
+      "scryfallId": "a6335319-6c92-40d4-ab2d-c06c79049c30",
+      "effects": [
+        "Filter"
+      ],
+      "reviewedAt": "2026-09-11T13:22:07.435464+00:00"
+    },
     "1ca25379-d194-4670-a7bf-525ad11cf436": {
       "name": "Accumulated Knowledge",
       "rating": 1,
@@ -6547,6 +6556,15 @@
       "effects": [],
       "reviewedAt": "2026-09-04T15:04:40.4988349+00:00"
     },
+    "a97da5a9-17fc-4367-81e1-17ff81601a63": {
+      "name": "Anticipate",
+      "rating": 1,
+      "scryfallId": "7028d9e8-002f-43a1-bdce-0db0b6a642b0",
+      "effects": [
+        "Filter"
+      ],
+      "reviewedAt": "2026-12-27T16:02:27.2394332+00:00"
+    },
     "4728e320-d29b-4019-8ab5-e45319c77c40": {
       "name": "Anticognition",
       "rating": 1,
@@ -7759,6 +7777,14 @@
       "scryfallId": "51104596-ffb3-49e3-a1d5-fa294da0d758",
       "effects": [
         "Buff"
+      ]
+    },
+    "fc734a75-93bf-448b-b347-810ae835fe49": {
+      "name": "Archangel's Light",
+      "rating": 1,
+      "scryfallId": "f99837b3-b487-43bb-846b-7a0e8afb6eef",
+      "effects": [
+        "LifeGain"
       ]
     },
     "41e250e6-8e38-4cbc-ae66-98800a5feba8": {
@@ -14785,6 +14811,14 @@
       "effects": [],
       "reviewedAt": "2026-12-13T11:42:24.291154+00:00"
     },
+    "bfcdf563-c6e5-4a54-bb63-4aba219b94e2": {
+      "name": "Beacon of Immortality",
+      "rating": 1,
+      "scryfallId": "601bb6d1-77f4-4ffe-94d0-bed74c33013b",
+      "effects": [
+        "LifeGain"
+      ]
+    },
     "85909caa-d2ad-4487-b9b7-6ac60a14b833": {
       "name": "Beacon of Tomorrows",
       "rating": 1,
@@ -16227,6 +16261,17 @@
         "Buff"
       ],
       "reviewedAt": "2026-11-05T10:15:05.4547314+00:00"
+    },
+    "a5cbd257-c836-493e-bb1a-76242619dea2": {
+      "name": "Big Score",
+      "rating": 1,
+      "scryfallId": "39d1578f-e2cf-4b93-8204-ed5434feb183",
+      "effects": [
+        "Ramp",
+        "Filter",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-27T15:14:35.7505242+00:00"
     },
     "b0941bc2-f482-4821-a96b-720b08c7334a": {
       "name": "Big Wheel",
@@ -24461,6 +24506,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-17T11:20:38.2510946+00:00"
+    },
+    "5b5bf1fa-6502-4790-b66b-f0f8504ebc7c": {
+      "name": "Cabal Ritual",
+      "rating": 1,
+      "scryfallId": "5403b49d-03a7-4cc3-af3c-df098c1c9c2e",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-17T07:50:58.0760676+00:00"
     },
     "3a1b4d0f-7051-4913-bced-bf7596b36668": {
       "name": "Cabal Shrine",
@@ -38612,6 +38666,15 @@
       ],
       "reviewedAt": "2026-09-02T16:23:35.7014068+00:00"
     },
+    "75e8907d-f726-4a63-ba8b-c0fd4936734e": {
+      "name": "Curate",
+      "rating": 1,
+      "scryfallId": "f2a0e716-22b7-4a5e-9b7a-d4a806ee7427",
+      "effects": [
+        "Filter"
+      ],
+      "reviewedAt": "2026-11-13T13:52:59.9140589+00:00"
+    },
     "0e636c98-67c7-4f02-b909-5d43e276fa41": {
       "name": "Curator of Sun's Creation",
       "rating": 1,
@@ -43422,6 +43485,15 @@
       "scryfallId": "14e8195a-d0e4-4b11-b413-765ed1cae834",
       "effects": [],
       "reviewedAt": "2026-12-15T14:06:21.9924661+00:00"
+    },
+    "362fc643-ab76-4160-a73e-73397464db40": {
+      "name": "Deliberate",
+      "rating": 1,
+      "scryfallId": "c41c0dd0-fef2-4f3c-8f3c-9c9c521b5442",
+      "effects": [
+        "Filter"
+      ],
+      "reviewedAt": "2026-11-13T22:51:53.2097609+00:00"
     },
     "8af33199-d3ad-44fe-8ee0-abbe36a2278b": {
       "name": "Delif's Cone",
@@ -51043,6 +51115,15 @@
       "scryfallId": "1d2c8f6f-8dcd-4b47-bc79-9657824cf1b7",
       "effects": []
     },
+    "b17eb586-0272-4d02-be75-de06ea044b6f": {
+      "name": "Dust to Dust",
+      "rating": 1,
+      "scryfallId": "ade075fd-73ee-4d12-a2da-48e5938043af",
+      "effects": [
+        "Disenchant"
+      ],
+      "reviewedAt": "2026-09-04T14:46:47.6472706+00:00"
+    },
     "387b12b1-d8f5-487b-972f-5303b23eed5a": {
       "name": "Dusyut Earthcarver",
       "rating": 1,
@@ -52385,6 +52466,15 @@
       "scryfallId": "bbdad18e-e262-41f9-b252-1cbdcdd1b5f9",
       "effects": [],
       "reviewedAt": "2026-11-06T15:57:31.5000491+00:00"
+    },
+    "724d933c-6e5f-458c-9b39-83b4662693ea": {
+      "name": "Ecstatic Beauty",
+      "rating": 1,
+      "scryfallId": "86ae18ff-e9df-4712-a0d0-a02621740b5a",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-06T14:53:21.1762487+00:00"
     },
     "2ad9f28c-94a9-4884-9e3b-42341adfaa5d": {
       "name": "Ecstatic Electromancer",
@@ -58355,6 +58445,15 @@
       ],
       "reviewedAt": "2026-11-29T11:23:17.0392564+00:00"
     },
+    "2ee08dcd-5558-45be-b619-8a550f3865ad": {
+      "name": "Experimental Augury",
+      "rating": 1,
+      "scryfallId": "e508ae5d-ffb5-4480-be90-a4394954b559",
+      "effects": [
+        "Filter"
+      ],
+      "reviewedAt": "2026-10-09T09:55:46.8843578+00:00"
+    },
     "47f221a4-b51a-46b9-a4fc-46bc8ec7ddd3": {
       "name": "Experimental Aviator",
       "rating": 1,
@@ -58428,6 +58527,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-12-09T20:35:51.565403+00:00"
+    },
+    "b8f566ea-8283-4afa-9ac8-737e26419283": {
+      "name": "Explore",
+      "rating": 1,
+      "scryfallId": "d8f81e8a-e309-4bac-81de-326756cd8901",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:43:47.1882443+00:00"
     },
     "13bad22a-6ba3-4197-8658-e47049a1cf1f": {
       "name": "Explore the Underdark",
@@ -64275,6 +64383,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-23T13:14:58.6797964+00:00"
+    },
+    "0e3cb267-5704-4708-94c8-e2fbce4978af": {
+      "name": "Flawless Forgery",
+      "rating": 1,
+      "scryfallId": "1c808629-ee2b-4f3e-a316-7182fbc38d34",
+      "effects": [
+        "GraveyardHate"
+      ],
+      "reviewedAt": "2026-11-10T08:56:33.5628261+00:00"
     },
     "4e183439-17d2-47ff-9d99-5e22821d91e3": {
       "name": "Flawless Maneuver",
@@ -78712,6 +78829,15 @@
       ],
       "reviewedAt": "2026-10-20T19:24:50.9426302+00:00"
     },
+    "34bcc217-dd91-45a0-90d7-a94d02f1f317": {
+      "name": "Growth Spiral",
+      "rating": 1,
+      "scryfallId": "7c77a6b1-ef06-4da5-8e86-a5204216cb77",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-11T19:57:43.5400113+00:00"
+    },
     "1a49ec1c-6150-4b46-b671-b7d6f4e301ae": {
       "name": "Growth-Chamber Guardian",
       "rating": 1,
@@ -84358,6 +84484,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-09-12T09:56:22.3454538+00:00"
+    },
+    "dc671205-f2fa-454f-9957-921a6069ad53": {
+      "name": "High Tide",
+      "rating": 1,
+      "scryfallId": "4686bbb9-517f-4cce-aa7a-5db41e22c02b",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-04T15:05:44.8517917+00:00"
     },
     "84a56740-8563-4ce5-8560-d44998d7f80d": {
       "name": "High-Flying Ace",
@@ -93796,6 +93931,16 @@
       "scryfallId": "bd4e933b-de65-4089-877f-c598004b8e7e",
       "effects": []
     },
+    "1c19b04d-b307-4f70-b89e-af306374b9db": {
+      "name": "Jaheira's Respite",
+      "rating": 1,
+      "scryfallId": "04ce0b01-7b52-4cb9-86ea-13395cf52312",
+      "effects": [
+        "Ramp",
+        "Fog"
+      ],
+      "reviewedAt": "2026-11-03T15:42:12.6842093+00:00"
+    },
     "0aeeb0d7-15a3-4722-ad67-8fc7fe89220d": {
       "name": "Jaheira, Friend of the Forest",
       "rating": 1,
@@ -102494,6 +102639,16 @@
       ],
       "reviewedAt": "2026-10-06T14:02:23.9947938+00:00"
     },
+    "0ad48edf-49e2-4f3a-b50e-11231a616752": {
+      "name": "Last Night Together",
+      "rating": 1,
+      "scryfallId": "7d4ed521-eff6-4bdd-939d-8304b26ad256",
+      "effects": [
+        "Buff",
+        "ExtraTurn"
+      ],
+      "reviewedAt": "2026-10-09T13:24:39.5302364+00:00"
+    },
     "3196e1f4-7f94-4eb6-ae2b-ed11ba392552": {
       "name": "Last Rites",
       "rating": 1,
@@ -104367,6 +104522,15 @@
         "LifeGain",
         "LifeGainAffinity"
       ]
+    },
+    "287aae84-b098-456e-b9cb-8eac51c36360": {
+      "name": "Lidless Gaze",
+      "rating": 1,
+      "scryfallId": "6937954b-353a-47ac-a0c0-f731fe3881a6",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-06T14:37:50.3835081+00:00"
     },
     "4dc0831a-0eb1-4f7d-9591-6e670e180116": {
       "name": "Lie in Wait",
@@ -118098,6 +118262,15 @@
         "Buff"
       ]
     },
+    "ef61fb5c-2ea6-4f82-92c5-c4713dee45fa": {
+      "name": "Moment of Truth",
+      "rating": 1,
+      "scryfallId": "0e758594-a48c-4508-b400-9028aec07f63",
+      "effects": [
+        "Filter"
+      ],
+      "reviewedAt": "2026-10-09T10:58:37.4403426+00:00"
+    },
     "80875914-df4c-4b05-8c4d-658ff477c956": {
       "name": "Momentum",
       "rating": 1,
@@ -124690,6 +124863,12 @@
       "scryfallId": "9a845742-a20d-4332-aaa8-d6cd2d5f482b",
       "effects": [],
       "reviewedAt": "2026-11-28T15:02:20.9563538+00:00"
+    },
+    "e4ecd56c-216d-4c3a-9dfa-09ae1be03e4f": {
+      "name": "Niveous Wisps",
+      "rating": 1,
+      "scryfallId": "bea1e2c4-1671-4322-b8ba-e4e1a879cf37",
+      "effects": []
     },
     "aa4cb5fb-e81c-410f-8986-645671b0a1d3": {
       "name": "Nivix Barrier",
@@ -131443,6 +131622,15 @@
       ],
       "reviewedAt": "2026-12-18T16:25:05.0807523+00:00"
     },
+    "54dd35ee-6f89-460d-9370-72bc3fa6840a": {
+      "name": "Part the Waterveil",
+      "rating": 1,
+      "scryfallId": "83fe992f-0441-42be-89f9-2387b4bc24ce",
+      "effects": [
+        "Tokens",
+        "ExtraTurn"
+      ]
+    },
     "8df7a58c-053f-4ead-a778-2747718e5f10": {
       "name": "Party Dude",
       "rating": 1,
@@ -134085,6 +134273,14 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
+    },
+    "7b599b4d-95bc-4ed2-a167-84a697944747": {
+      "name": "Pieces of the Puzzle",
+      "rating": 1,
+      "scryfallId": "69204c83-2e43-4ca1-a4cd-d75399a7d6dd",
+      "effects": [
+        "CardAdvantage"
+      ]
     },
     "e2bbf963-794d-4600-bb92-cb9d1d00205a": {
       "name": "Pierce Strider",
@@ -142001,6 +142197,15 @@
       "scryfallId": "cb39e674-919d-4db6-9ac1-cfa1cca02207",
       "effects": []
     },
+    "d87be8c6-7a1f-4db8-ada1-b1a030f03877": {
+      "name": "Rakshasa's Bargain",
+      "rating": 1,
+      "scryfallId": "5c409f4f-3b2c-4c33-b850-55b2a46f51ca",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-29T08:59:21.5941668+00:00"
+    },
     "a8fe6204-9f55-45e5-99b3-43f2761ce8a3": {
       "name": "Rakshasa's Disdain",
       "rating": 1,
@@ -144746,6 +144951,14 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-12-10T15:52:43.245823+00:00"
+    },
+    "2c132e6f-2e9e-4b39-81a8-f88c32173cd5": {
+      "name": "Recross the Paths",
+      "rating": 1,
+      "scryfallId": "0bfe1d8e-ae3c-4144-a44b-e13ab33da95c",
+      "effects": [
+        "Ramp"
+      ]
     },
     "e25e2a3f-4add-4744-b1f8-2e880998a51f": {
       "name": "Recruit the Worthy",
@@ -183826,6 +184039,14 @@
       ],
       "reviewedAt": "2026-12-25T20:12:39.7816773+00:00"
     },
+    "192f3c8a-1120-4f7f-ae0f-fe9bde59cd08": {
+      "name": "Telling Time",
+      "rating": 1,
+      "scryfallId": "563e6cf4-e86f-4538-85a1-3abbc83b303d",
+      "effects": [
+        "Filter"
+      ]
+    },
     "3dc43ffe-f6b0-4cdc-86b3-01c0f41df0ae": {
       "name": "Temmet, Naktamun's Will",
       "rating": 1,
@@ -184150,6 +184371,22 @@
         "Bounce"
       ],
       "reviewedAt": "2026-12-20T17:49:29.4115304+00:00"
+    },
+    "5c58b8e6-c572-461e-893e-a8c05f20ba17": {
+      "name": "Temporal Mastery",
+      "rating": 1,
+      "scryfallId": "266e5267-2288-4bb0-8c54-0c556521cec3",
+      "effects": [
+        "ExtraTurn"
+      ]
+    },
+    "c216b924-88ac-4853-9e95-0c345c09eeb6": {
+      "name": "Temporal Trespass",
+      "rating": 1,
+      "scryfallId": "a08b7a1e-b404-41ea-875f-b3468501cb4b",
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "912d6e44-b479-4e07-88a8-9ab5132163f4": {
       "name": "Temporal Tribulation",
@@ -192812,6 +193049,15 @@
       "effects": [
         "Ramp"
       ]
+    },
+    "8f28b65b-4b73-4080-9cdc-d236ad99f39c": {
+      "name": "Track Down",
+      "rating": 1,
+      "scryfallId": "b41b6c8a-bd76-4b69-ae72-4c8acac379b4",
+      "effects": [
+        "Filter"
+      ],
+      "reviewedAt": "2026-11-28T15:05:45.91454+00:00"
     },
     "86260d53-a68e-43cb-88ba-6a97c0b2f4f4": {
       "name": "Tracker",
@@ -208647,6 +208893,15 @@
       ],
       "reviewedAt": "2026-12-25T20:15:06.8485132+00:00"
     },
+    "a4a8af4e-8686-45ba-94fd-ccf6cc8adaae": {
+      "name": "Whispers of the Muse",
+      "rating": 1,
+      "scryfallId": "75c5cfd1-3f7c-4250-a84d-8db83c6d7eb7",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-08T12:22:19.4989492+00:00"
+    },
     "9ad4f730-a18e-4a7c-a468-a926c718c741": {
       "name": "Whispersilk Cloak",
       "rating": 1,
@@ -209058,6 +209313,16 @@
       "scryfallId": "7809131c-747c-4c33-a3ca-13e573a92b66",
       "effects": [],
       "reviewedAt": "2026-09-08T09:36:29.4447577+00:00"
+    },
+    "2c4ee0df-e720-475b-aa04-e6394f3d708f": {
+      "name": "Wild Endeavor",
+      "rating": 1,
+      "scryfallId": "349d0255-52b9-4998-ad4b-909a593c3071",
+      "effects": [
+        "Tokens",
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-12T08:16:06.8762292+00:00"
     },
     "9cf1af53-ab9f-4cce-bdb5-2c13b805523d": {
       "name": "Wild Evocation",
@@ -209816,6 +210081,15 @@
       "rating": 1,
       "scryfallId": "107c8aa8-c8f8-4cbf-821b-bd2cb33354f0",
       "effects": []
+    },
+    "4e48e76c-8756-4378-a722-2e2929feb74f": {
+      "name": "Winding Way",
+      "rating": 1,
+      "scryfallId": "4e5d9776-b6ce-4ad6-8acc-69115ba5de76",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-28T13:19:48.9098628+00:00"
     },
     "8f788188-d901-44f3-9fec-e2e5d0263140": {
       "name": "Winding Wurm",
@@ -211604,6 +211878,14 @@
         "Cheat"
       ],
       "reviewedAt": "2026-12-20T09:35:20.1138221+00:00"
+    },
+    "02a8a5cc-62ce-4ae5-aa7d-760124af7d7b": {
+      "name": "World at War",
+      "rating": 1,
+      "scryfallId": "a47a05ad-fe86-481e-b770-e1760be4f852",
+      "effects": [
+        "ExtraTurn"
+      ]
     },
     "de6e0f80-3a9e-4499-aec1-2513a0264538": {
       "name": "World-Weary",
@@ -213704,6 +213986,15 @@
       ],
       "reviewedAt": "2026-10-09T08:17:26.3920585+00:00"
     },
+    "4dabba8c-0490-41ec-a03e-f7d0c9f0edb6": {
+      "name": "Zenith Festival",
+      "rating": 1,
+      "scryfallId": "8cffd86b-1f4a-4e1c-a5a0-f467ecd8f63b",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-11T22:16:21.508545+00:00"
+    },
     "ae005f00-3817-40ca-b8be-069a4085cfee": {
       "name": "Zenith Flare",
       "rating": 1,
@@ -214011,6 +214302,16 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-10-09T12:20:17.4503915+00:00"
+    },
+    "5faa9e54-1cc4-48c0-bbfa-a495087c36d6": {
+      "name": "Zimone's Experiment",
+      "rating": 1,
+      "scryfallId": "a6597852-4267-4ea6-a391-f927e4833be2",
+      "effects": [
+        "Ramp",
+        "Filter"
+      ],
+      "reviewedAt": "2026-12-20T09:53:27.0975443+00:00"
     },
     "ae27fa09-ab73-44b4-8e86-44d626ec221d": {
       "name": "Zimone's Hypothesis",
