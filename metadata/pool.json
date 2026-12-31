@@ -827,6 +827,16 @@
       "scryfallId": "3815de82-5ba9-4fb6-9259-d5e50e046890",
       "effects": []
     },
+    "d6b56d6d-e2f6-47f5-a9d1-cd0e17f94a0d": {
+      "name": "Akul the Unrepentant",
+      "rating": 3,
+      "scryfallId": "68fd8548-50db-4243-9154-377f32408d58",
+      "effects": [
+        "Sacrifice",
+        "Cheat"
+      ],
+      "reviewedAt": "2026-09-23T10:09:17.5254575+00:00"
+    },
     "cdc7356c-9621-4420-9fda-c8b91df0ec7c": {
       "name": "Alchemax Slayer-Bots",
       "rating": 3,
@@ -1434,6 +1444,18 @@
       "effects": [
         "Draft"
       ]
+    },
+    "1829f1dc-1fa9-4361-b318-d4dee280e6fd": {
+      "name": "Anje, Maid of Dishonor",
+      "rating": 3,
+      "scryfallId": "1bfac4ab-97f1-448c-8554-42ed03eb5656",
+      "effects": [
+        "Filter",
+        "Burn",
+        "Sacrifice",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-11-12T15:18:48.4954813+00:00"
     },
     "5f1f49dd-b7ce-494a-9b4b-ac702d3664c5": {
       "name": "Annex",
@@ -12597,6 +12619,15 @@
       ],
       "reviewedAt": "2026-11-11T20:23:34.3873199+00:00"
     },
+    "9e51ccf9-d55d-4231-8ff5-ef3ca1485c8d": {
+      "name": "Dragonborn Champion",
+      "rating": 3,
+      "scryfallId": "9f6e43a7-84b9-4e89-bfe1-442d08df34d8",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-05T09:59:20.0271336+00:00"
+    },
     "f7f435bc-1716-4412-9505-a1f2f2d83d08": {
       "name": "Dragonhawk, Fate's Tempest",
       "rating": 4,
@@ -13762,6 +13793,16 @@
         "Tokens"
       ],
       "reviewedAt": "2026-10-26T20:33:44.7530472+00:00"
+    },
+    "97f9b82f-b3cf-44ff-9abc-2d92d7cbaa27": {
+      "name": "Ellivere of the Wild Court",
+      "rating": 3,
+      "scryfallId": "45851394-b8f3-4713-8239-afcb387d47c5",
+      "effects": [
+        "CardAdvantage",
+        "Buff"
+      ],
+      "reviewedAt": "2026-10-06T18:31:25.7041529+00:00"
     },
     "d0375311-b0ea-4870-bc2c-4894da088dc3": {
       "name": "Ellywick Tumblestrum",
@@ -34363,6 +34404,16 @@
       ],
       "reviewedAt": "2026-12-09T21:43:58.2445634+00:00"
     },
+    "1e9b0fd6-5aae-401a-8df5-d94ce6442696": {
+      "name": "Prosper, Tome-Bound",
+      "rating": 3,
+      "scryfallId": "35cd0122-0b38-4aae-84cd-4d5a8e2ae2f5",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-11-13T13:46:39.6563682+00:00"
+    },
     "2a14670b-2ab6-4e1d-9b33-610a87bdb7ce": {
       "name": "Prosperous Bandit",
       "rating": 3,
@@ -40431,6 +40482,16 @@
       "scryfallId": "63fb057c-a70f-49e4-ba39-f5ce17b09c7f",
       "effects": []
     },
+    "50477dc8-9a2a-41eb-984d-c9e1e78e08a2": {
+      "name": "Silk, Web Weaver",
+      "rating": 3,
+      "scryfallId": "588dc8d9-6ce0-4bd7-afbd-84bb251fdcb1",
+      "effects": [
+        "Tokens",
+        "Buff"
+      ],
+      "reviewedAt": "2026-09-11T22:13:38.0354605+00:00"
+    },
     "f496e8cb-1d79-4a78-be15-fdb7e3d0de71": {
       "name": "Silumgar Assassin",
       "rating": 3,
@@ -44944,6 +45005,18 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-12-27T16:28:00.2055168+00:00"
+    },
+    "01becf76-aa53-4fd5-94c1-665c64674219": {
+      "name": "Syndicate Heavy",
+      "rating": 3,
+      "scryfallId": "251e36f1-1bfd-4c04-8c61-1c2bc18beb8a",
+      "effects": [
+        "CardAdvantage",
+        "Burn",
+        "LifeGain",
+        "LifeGainAffinity"
+      ],
+      "reviewedAt": "2026-09-23T13:33:27.099717+00:00"
     },
     "c68f09d8-a1eb-449b-8bf5-4251d7a14337": {
       "name": "Synth Eradicator",
@@ -53449,6 +53522,17 @@
         "Reanimate"
       ],
       "reviewedAt": "2026-09-11T19:44:00.0751512+00:00"
+    },
+    "3268251a-8292-44f9-9267-c961b182f739": {
+      "name": "Y'shtola, Night's Blessed",
+      "rating": 3,
+      "scryfallId": "c7f2c2d5-e052-49e8-b5de-712858c2ea78",
+      "effects": [
+        "CardAdvantage",
+        "Burn",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-09-11T22:11:46.1794147+00:00"
     },
     "692babfa-9b74-415e-a560-abae4ccb006b": {
       "name": "Yahenni's Expertise",

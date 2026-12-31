@@ -339,7 +339,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 3/4 volante che cresce con i compagni potenziati e dà segnalini pagando | 4 | High Sentinels of Arashin |
 | 4 mana, 4/4 con attacco improvviso, che a 5 mana ingrandisce tutti gli attaccanti | 3 | Jazal Goldmane |
 | 4 mana, 3/3 volante che dà +1/+1 alla squadra non nera, trivincolo {W}{W}{W} | 3 | Angel of Jubilation |
-| 4 mana, a ogni turno fa crescere la più debole per ogni creatura che hai tappato | 2 | Dragonscale General |
+| 4 mana, a ogni turno fa crescere la più debole per ogni creatura che hai tappato | 1 | Dragonscale General |
 | 4 mana, volante 2/2 con un bonus alla squadra piccolo o solo per i bianchi | 1 | Celestial Crusader, Tah-Crop Elite, Abzan Skycaptain |
 | 4 mana, potenzia la squadra su un corpo che non vola | 1 | Paragon of New Dawns, Goldnight Commander, Kabira Vindicator, Odric, Lunarch Marshal |
 | 4 mana, un bonus alla squadra solo entrando o quando lascia il campo | 1 | Relief Captain, Ampryn Tactician, Meadowboon |
@@ -377,6 +377,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 1/6 volante che non attacca, e a ogni turno dà vite pari alla forza di una tua creatura | 3 | Wall of Reverence |
 | 4 mana, 3/3 con legame vitale che cresce la prima volta che colpisce | 3 | War Oracle |
 | 4 mana, legame vitale e una carta quando entra, e cresce a ogni attacco | 2 | Operations Officer |
+| 4 mana bivincolato {W}{W}, 3/4 volante con legame vitale, e un Pegaso 2/2 volante per ogni incantesimo che entra | 2 | Archon of Sun's Grace |
 | 4 mana, legame vitale su un corpo normale, anche volante | 1 | Seraph of Dawn, Dawnbringer Charioteers, Elgaud Inquisitor, Nearheath Chaplain, Rhox Faithmender |
 | 4 mana, solo qualche vita quando entra, a ogni evento o pagando | 1 | Dwarven Priest, Healer of the Pride, Student of Ojutai, Zarichi Tiger |
 | 3 mana, 2/2 con doppio attacco, anche bivincolo | 3 | Sylvia Brightspear, Blade-Blizzard Kitsune, Solemn Recruit, Fabled Hero, Mirran Crusader |
@@ -507,7 +508,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, potenzia solo le creature blu | 1 | Paragon of Gathering Mists |
 | 3 mana, cresce a ogni pescata e morendo lascia altrettante pedine | 3 | Chasm Skulker |
 | 4 mana, volante che copia ogni creatura giocata dagli avversari, tenendo solo l'ultima copia | 4 | Faerie Artisans |
-| 4 mana, un volante per ogni istantaneo o stregoneria: 2/2 vale 3, 1/1 vale 2 | 3 / 2 | Talrand, Sky Summoner 3, Murmuring Mystic 2 |
+| 4 mana, un volante per ogni istantaneo o stregoneria: 2/2 vale 3, 1/1 vale 1 | 3 / 1 | Talrand, Sky Summoner 3, Murmuring Mystic 1 |
+| 4 mana, 2/4 che dà lampo alla prima creatura di ogni turno, e pesca se una tua creatura entra durante il combattimento | 2 | The Blue Spirit |
 | 4 mana, pedine solo con un mazzo pieno di blu | 1 | Master of Waves |
 | 3 mana, 2/2 che pesca se colpisce, senza niente che lo aiuti a passare: "come riserva" | 2 | Stealer of Secrets, Nine-Tail White Fox, Thieving Otter, Acquisition Octopus |
 | 3 mana, 1/3 che pesca se colpisce: sale solo con un potere vero; i Varchi in pratica non ci sono, e nemmeno due magie nello stesso turno | 1 | Scroll Thief, Gateway Sneak, Illvoi Infiltrator |
@@ -689,7 +691,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 3/3 volante con rapidità senza altro di utile | 2 | Skyfire Phoenix |
 | 3 mana, 3/2 travolgente che a ogni colpo dà una carta da giocare nel turno | 3 | Stromkirk Occultist |
 | 4 mana, 4/2 con rapidità che cresce a ogni colpo, e fa crescere anche gli altri | 3 | Shaman of the Great Hunt |
-| 4 mana, 4/4 volante che pesca una carta in più, ma a fine turno scarta la mano | 2 | Avaricious Dragon |
+| 4 mana, 4/4 volante che pesca una carta in più, ma a fine turno scarta la mano | 1 | Avaricious Dragon |
 
 ### 5 mana e più
 
@@ -812,7 +814,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 5/5 senza svantaggi | 3 | Lasyd Prowler |
 | 4 mana, 4/4 travolgere {G}{G} con Cibo | 1 | Fierce Witchstalker |
 | 4 mana, 4/4 travolgere e cautela con due colori, 5/5 con tre: "spesso si può fare a 3 colori" | 3 | Woodland Wanderer |
-| 4 mana, bicolore che spesso non prende la terra | 2 | Hiveheart Shaman |
+| 4 mana, bicolore che spesso non prende la terra | 1 | Hiveheart Shaman |
+| 4 mana, 2/5 con raggiungere e vigilanza che pesca quando un tuo Dinosauro colpisce, lui compreso | 2 | Curious Altisaur |
+| 4 mana, 10/10 che entra tappato con sei segnalini stordimento, e sacrificando terre si sveglia prima e fa pedine 4/4 | 2 | Baloth Prime |
 | cheat alla Elvish Piper: una creatura dalla mano in campo senza pagarla | 3 | Oviya, Automech Artisan, Elvish Piper, Howlpack Piper // Wildsong Howler |
 | 3 mana, colpisce i volanti a ripetizione, anche se trasformandosi lotta con le altre creature | 1 | Daybreak Ranger // Nightfall Predator, Trophy Hunter |
 | 4 mana, 5/5 che più avanti fa danno a più creature | 4 | Polukranos, World Eater |
@@ -846,9 +850,9 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, potenzia un compagno entrando, in coppia, o pagando ogni volta | 1 | Yeva's Forcemage, Trusted Forcemage, Elder of Laurels |
 | 3 mana, si scarta per un +3/+2 a chi attacca, senza altro | 1 | Slaughterhorn |
 | 4 mana, 3/3 lampo con +3/+3 a una creatura, che a 2 mana si gioca anche come solo trucco: 3; con +2/+2 e senza lo sconto: 2 | 3 / 2 | Briarhorn 3, Briarpack Alpha 2 |
-| 4 mana, 6/6 indistruttibile che si muove solo con devozione cinque, e dà travolgere alla squadra | 2 | Nylea, God of the Hunt |
+| 4 mana, 6/6 indistruttibile che si muove solo con devozione cinque, e dà travolgere alla squadra | 1 | Nylea, God of the Hunt |
 | 4 mana, 3/3 con travolgere, che a 6 mana dà +3/+3 come aura (bestow) | 2 | Nylea's Emissary |
-| 4 mana, 1/1 che cresce a ogni creatura che muore e non si può prendere di mira | 2 | Lumberknot, Algae Gharial |
+| 4 mana, 1/1 che cresce a ogni creatura che muore, anche se non si può prendere di mira | 1 | Lumberknot, Algae Gharial |
 | 4 mana, fa crescere i compagni entrando, attaccando o in coppia, senza altro | 1 | Jadecraft Artisan, Saddleback Lagac, Fangren Firstborn, Druid's Familiar |
 | 4 mana, potenzia solo le creature verdi, gli Elfi o chi ha già segnalini | 1 | Paragon of Eternal Wilds, Ivy Lane Denizen, Immaculate Magistrate, Cytoplast Root-Kin |
 | X mana, si può giocare coperta, e morendo lascia una pedina 1/1 per segnalino | 3 | Hooded Hydra |
@@ -1039,6 +1043,7 @@ bicolore, da valutare però caso per caso".
 | 4 mana, rapidità: "è un vantaggio vero perché funziona subito" | 3 | Blazing Specter |
 | 4 mana, nebbia sicura su di te nel 2v2: "non posso attaccare tutti e due" | 3 | Suppressor Skyguard |
 | 4 mana, {B}{B}{R}{R}: "super vincolato" | 2 | Rakdos Firewheeler |
+| 4 mana, {B}{B}{R}{R}, ma su un 5/5 volante con travolgere | 3 | Akul the Unrepentant |
 | 4 mana, esilia una creatura o un artefatto e la lanci tu | 4 | Hostage Taker |
 | 4 mana, due corpi e 2 vite, che poi si gira | 4 | Huntmaster of the Fells // Ravager of the Fells |
 | 4 mana, 2 danni a turno a ogni avversario | 4 | Mogis, God of Slaughter |
@@ -1059,6 +1064,8 @@ bicolore, da valutare però caso per caso".
 | 4 mana, tricolore: 4/5 con travolgere e 3 vite a ogni avversario quando entra | 3 | Siege Rhino |
 | 4 mana, travolgente con legame vitale e rapidità, per un attacco solo | 3 | Spark Trooper |
 | 4 mana, legame vitale, e sacrifica creature per danni a un giocatore | 3 | Brion Stoutarm |
+| 4 mana, 4/5 che per 2 mana sacrifica una creatura o una pedina Sangue, e toglie 2 vite a ogni avversario | 3 | Anje, Maid of Dishonor |
+| 4 mana ibridi, 4/4 con estorsione | 3 | Syndicate Heavy |
 | 4 mana, 5/5 che fa un danno a turno a tutti i giocatori | 3 | Rumbling Slum |
 | 4 mana, volante che dà una carta a tutti e toglie vite a tutti | 1 | Duskmantle Seer |
 | 4 mana, toglie vite solo sacrificando, guadagnando vita o con un mazzo apposta | 1 | Jarad, Golgari Lich Lord, Cliffhaven Vampire, Sludge Strider |
@@ -1108,11 +1115,16 @@ bicolore, da valutare però caso per caso".
 | 5 mana, potenzia solo certi tipi, o poco e solo attaccando, o vuole un mazzo apposta | 1 | Agrus Kos, Wojek Veteran, Arvad the Cursed, Stonebrow, Krosan Hero, Jor Kadeen, the Prevailer, Mazirek, Kraul Death Priest |
 | 5 mana, volante con un piccolo bonus agli altri | 1 | Boltwing Marauder, Jelenn Sphinx |
 | 4 mana ibridi, un 3/3 a ogni turno, e +1/+1 alle altre creature nere e verdi | 3 | Creakwood Liege |
+| 4 mana, 3/5 con una pedina 1/1 per ogni creatura che lanci, e più avanti dà +2/+2 alla squadra | 3 | Silk, Web Weaver |
 | 4 mana, cresce a ogni creatura che muore, e morendo lascia altrettante pedine | 3 | Elenda, the Dusk Rose |
-| 4 mana, {G}{G}{W}{W}, copia pedine che devi già avere | 2 | Trostani, Selesnya's Voice |
+| 4 mana, {G}{G}{W}{W}, copia pedine che devi già avere | 1 | Trostani, Selesnya's Voice |
 | 5 mana, 4/5 volante che fa pedine 1/1 esiliando il cimitero | 2 | Sigarda, Heron's Grace |
 | 4 mana, tre colori: 3/3 con rapidità e tocco letale, entrando ti fa monarca | 3 | Queen Marchesa |
 | 4 mana, due colori: la prima magia di ogni turno dà una carta, a volte già lanciata | 3 | Rashmi, Eternities Crafter |
+| 4 mana, due colori, 1/4 con tocco letale: una carta a ogni turno, e un Tesoro quando la giochi | 3 | Prosper, Tome-Bound |
+| 4 mana, due colori, 5/3 con travolgere che pesca quando una tua fonte fa almeno 5 danni a un giocatore | 3 | Dragonborn Champion |
+| 4 mana, due colori, 4/4 che entrando e attaccando mette un'aura su un compagno, e chi è incantato pesca quando colpisce | 3 | Ellivere of the Wild Court |
+| 4 mana, tre colori, 2/4: 2 danni a ogni avversario e 2 vite a ogni magia non creatura da 3 in su, e una carta se qualcuno ha perso 4 vite nel turno: "può fare vantaggio, da provare" | 3 | Y'shtola, Night's Blessed |
 | 4 mana, tre o quattro colori, pesca solo con un mazzo costruito intorno o dopo aver colpito | 1 | Arcades, the Strategist, Kestia, the Cultivator, Varina, Lich Queen, Yidris, Maelstrom Wielder, Glint-Eye Nephilim |
 | 5 mana, 5/4 volante che stappato non si può bersagliare, e a ogni colpo sceglie una carta tra tre | 4 | Dragonlord Ojutai |
 | 5 mana, volante che entrando pesca due carte, o con rapidità, o che a ogni attacco dà una carta | 3 | Cloudblazer, Kraum, Ludevic's Opus, Yennett, Cryptic Sovereign |
