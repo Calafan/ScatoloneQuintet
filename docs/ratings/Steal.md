@@ -67,6 +67,7 @@ e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/
 | creatura da 2-4 mana che ruba per un turno, pagando | 3 | Captivating Crew, Jeering Instigator, Keldon Overseer |
 | la stessa, ma ruba solo i piccoli o un tipo di creatura | 1 | Enthralling Victor, Goatnapper |
 | creatura da 2-4 mana che ruba per sempre e ripete il furto dopo la morte di quella presa: "lo fa sempre dopo che quella è morta" | 3 | Preacher |
+| 1 mana, 1/1 volante che più avanti, per 7 mana, si gioca come aura (bestow) e ruba una creatura | 3 | Hypnotic Siren |
 | creatura che ruba finché resta in campo | 3 / 2 | Dragonlord Silumgar 3, Sower of Temptation 2, Mind Flayer 2 |
 | creatura da 5 mana in su che ruba più volte, ma è fragile o lenta | 1 | Beguiler of Wills, Roil Elemental, Memnarch |
 | creatura che ruba solo con altre del suo tipo, o se la bersagli | 1 | Captivating Vampire, Akroan Conscriptor |

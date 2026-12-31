@@ -68,6 +68,7 @@ Su una carta situazionale il ciclo o la pescata la rendono mai morta, e valgono 
 |---|---|---|
 | 3-5 mana, distrugge entrando un artefatto o un incantesimo; con un bonus vero 4 | 3 / 4 | Reclamation Sage 3, Indrik Stomphowler 3, Loran of the Third Path 4 |
 | 3-4 mana, solo un artefatto; a 5 mana o in due colori 2 | 3 / 2 | Viridian Shaman 3, Oxidda Scrapmelter 3, Batterhorn 2, Vithian Renegades 2 |
+| 1 mana, un 1/1 che si sacrifica: sceglie tra artefatto e incantesimo, 3 mana in tutto, 3; ne prende un tipo solo 1 | 3 / 1 | Caustic Caterpillar 3, Curious Farm Animals 3, Scavenger Folk 1, Priest of Iroas 1 |
 | 2 mana, un 2/1 o 2/2 che si sacrifica, o che prende solo un incantesimo | 2 | Reckless Reveler, Felidar Cub, War Priest of Thune |
 | l'esilio finisce con la creatura, o distrugge solo quando colpisce | 1 | Leonin Relic-Warder, Trygon Predator |
 
