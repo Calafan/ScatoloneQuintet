@@ -52,4 +52,4 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, una copia per ogni altro bersaglio possibile, ma solo di magie con un solo bersaglio | 1 | Radiate |
 | oro a 5 mana: copia le tue magie non creatura tappando due creature; copia solo cose tue | 1 | Raiding Schemes |
 | creatura che copia solo le tue magie | 1 | Naru Meha, Master Wizard, Izzet Guildmage, Riku of Two Reflections |
-| la stessa su un 4/4 a 4 mana con ward, sacrificando artefatti | 2 | Mica, Reader of Ruins |
+| la stessa su un 4/4 a 4 mana con ward, sacrificando artefatti | 1 | Mica, Reader of Ruins |

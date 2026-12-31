@@ -22,7 +22,7 @@ dell'avversario, o lanciando una magia gratis o con un costo alternativo. Cosa e
 |---|---|---|
 | 2 mana: cerca un Equipaggiamento quando entra, e poi lo mette in campo per 2 mana | 4 | Stoneforge Mystic |
 | planeswalker da 6 mana: a ogni turno prende le creature tra le prime cinque carte, o ne mette in campo una verde | 3 | Garruk, Caller of Beasts |
-| 4 mana: mette in campo una creatura senza pagare, ma deve attaccare e poi salta un turno | 2 | Champion of Rhonas |
+| 4 mana: mette in campo una creatura senza pagare, ma deve attaccare e poi salta un turno | 1 | Champion of Rhonas |
 | corpo da 4-6 mana che poi chiede altro mana e la carta giusta in mano | 1 | Mindwrack Liege, Omnispell Adept, Master Transmuter |
 | 9-10 mana, e poi servono ancora carte in mano | 1 | Omniscience, Myojin of Life's Web |
 | istantaneo che mette in campo una creatura verde | 1 | Dramatic Entrance, Lure of Prey |

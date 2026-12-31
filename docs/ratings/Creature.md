@@ -16,7 +16,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | volante a 2 mana con un effetto che vale una carta o un motore | 4 | Deep-Cavern Bat, Faerie Mastermind, Spectral Adversary |
-| due corpi all'ingresso a 4 mana, 7-9 di statistiche in tutto, in ogni colore: 3 se il primo ha 4 di forza, altrimenti 1, anche due 2/2 | 3 / 1 | Professor of Zoomancy 3, Prosperity Tycoon 3, Clarion Cathars 1, Elderleaf Mentor 1, Outlaw Stitcher 1, Ambassador Oak 1, Peema Outrider 1, Gallant Cavalry 1 |
+| due corpi all'ingresso a 4 mana, 7-9 di statistiche in tutto, in ogni colore: 3 se il primo ha 4 di forza, altrimenti 1, anche due 2/2 | 3 / 1 | Professor of Zoomancy 3, Prosperity Tycoon 3, Clarion Cathars 1, Elderleaf Mentor 1, Outlaw Stitcher 1, Ambassador Oak 1, Peema Outrider 1, Gallant Cavalry 1, Saurian Symbiote 1 |
 | 4 mana, 1/1 con un Golem 3/3: 3 se lo fa crescere, 1 se lo fa volare o lo rigenera | 3 / 1 | Master Splicer 3, Wing Splicer 1, Vital Splicer 1 |
 | tre corpi all'ingresso a 6 o 7 mana | 2 | Guarded Heir, Darksteel Splicer, Howling Giant |
 | creatura che si ripaga a 3 mana con 2 di forza: "un 2/2 è molto meglio di un 1/1" | 3 | Roving Harper, Woodland Acolyte // Mend the Wilds |
@@ -313,6 +313,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 3/6 indistruttibile che si muove solo con tre compagne, e le crea pagando | 4 | Oketra the True |
 | 4 mana, 4/4 con un motore che chiede sinergia | 1 | Emiel the Blessed, Mondrak, Glory Dominus |
 | 4 mana, 2/1 che entrando fa due pedine 1/1 o cresce di due: "può fare 3 pezzi in caso di necessità" | 2 | Visionary Augmenter |
+| 4 mana bivincolato {W}{W}, 4/4 che dà doppio attacco a chi ha un'aura o un equipaggiamento, e si può giocare come equipaggiamento: "carino l'equip" | 3 | Halvar, God of Battle // Sword of the Realms |
+| 4 mana bivincolato, 2/2 con protezione da un colore, che cresce per ogni Palude o Pianura avversaria, nel bianco e nel nero | 2 | Crusading Knight, Marauding Knight |
 | 4 mana, 3/3 che entrando prende una Pianura, in campo se un avversario ha più terre: "come riserva, giocato con foretell è un 3/3 di terzo che prende una terra" | 2 | Stoic Farmer |
 | 4 mana, secondo corpo solo alla morte | 1 | Syndicate Messenger, Museum Nightwatch, Wanted Griffin |
 | 4 mana, kicker bicolore che vale una rimozione su un 3/4 volante con legame vitale | 4 | Archangel of Wrath |
@@ -350,7 +352,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, potenzia la squadra su un corpo che non vola | 1 | Paragon of New Dawns, Goldnight Commander, Kabira Vindicator, Odric, Lunarch Marshal |
 | 4 mana, un bonus alla squadra solo entrando o quando lascia il campo | 1 | Relief Captain, Ampryn Tactician, Meadowboon |
 | 4 mana, 2/2 con doppio attacco senza altro di utile | 1 | Kwende, Pride of Femeref |
-| 4 mana, 3/3 che a ogni attacco tappa una creatura avversaria, e a 7 mana dà +3/+3 come aura (bestow) | 2 | Heliod's Emissary |
+| 4 mana, 3/3 che a ogni attacco tappa una creatura avversaria, e a 7 mana dà +3/+3 come aura (bestow) | 1 | Heliod's Emissary |
 | 3 mana, 3/4 con vigilanza che fa una pedina attaccando e bloccando | 4 | Brimaz, King of Oreskos |
 | 3 mana, 3/3 volante che più avanti fa Angeli 4/4, alla pari di Lyra, Tolarian Archangel nel blu | 3 | Resplendent Angel |
 | 3 mana, una pedina per ogni magia che non è creatura | 3 | Monastery Mentor |
@@ -518,6 +520,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 1/3 che pesca se colpisce un avversario: 2 se quasi nessuno lo può bloccare ("gazza imbloccabile"), 1 se vola soltanto | 2 / 1 | Lu Xun, Scholar General 2, Thieving Magpie 1 |
 | 4 mana, 2/4 che dà lampo alla prima creatura di ogni turno, e pesca se una tua creatura entra durante il combattimento | 2 | The Blue Spirit |
 | 4 mana, 3/3 con una pedina 3/3 che sparisce insieme a lui: "due 3/3" | 2 | Mysterio, Master of Illusion |
+| 4 mana, 0/1 che morendo lascia un 3/3, che lascia un 6/6, che lascia un 9/9 | 2 | Reef Worm |
 | 4 mana, pedine solo con un mazzo pieno di blu | 1 | Master of Waves |
 | 3 mana, 2/2 che pesca se colpisce, senza niente che lo aiuti a passare: "come riserva" | 2 | Stealer of Secrets, Nine-Tail White Fox, Thieving Otter, Acquisition Octopus |
 | 3 mana, 1/3 che pesca se colpisce: sale solo con un potere vero; i Varchi in pratica non ci sono, e nemmeno due magie nello stesso turno | 1 | Scroll Thief, Gateway Sneak, Illvoi Infiltrator |
@@ -638,8 +641,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, "essere monovincolato è un potere" | 4 | Thundermane Dragon, Manaform Hellkite |
 | 4 mana, 4/4 con rapidità, monovincolato senza altro | 3 | Wartime Protestors |
 | 4 mana, 5/4 con rapidità, indistruttibile, che si muove solo con al massimo una carta in mano | 4 | Hazoret the Fervent |
-| 4 mana, 4/4 volante bivincolato {R}{R} senza poteri veri | 2 | Hulkling, Young Avenger |
-| la stessa, che torna dal cimitero solo dopo una mutazione | 1 | Everquill Phoenix |
+| 4 mana, 4/4 volante bivincolato {R}{R} senza poteri veri, anche se muta o copia le altre | 1 | Hulkling, Young Avenger, Everquill Phoenix |
 | 4 mana, amplificatore che funziona anche sul socio | 4 | Sawhorn Nemesis |
 | 4 mana, 2 danni istantanei: come il burn a 2 mana | 3 | Twinshot Sniper |
 | 3 mana, 1 danno a qualsiasi bersaglio a ogni turno: con rapidità 3, senza 1 | 3 / 1 | Cunning Sparkmage 3, Vulshok Sorcerer 3, Prodigal Pyromancer 1, Vithian Stinger 1 |
@@ -649,7 +651,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 3/3 che rimanda i danni che riceve; a 4 mana 1 | 3 / 1 | Boros Reckoner 3, Spitemare 1 |
 | 3 mana, 2 o 4 danni solo a una creatura, pagando ancora | 1 | Crater Elemental, Ghost-Lit Raider, Torch Slinger |
 | 4 mana, tre corpi, due volanti, che poi si sacrificano per 2 danni | 4 | Pia and Kiran Nalaar |
-| 4 mana bivincolato {R}{R}, 2/2 con due pedine 1/1, senza altro | 1 | Beetleback Chief, Goblin Gang Leader |
+| 4 mana bivincolato {R}{R}, 2/2 con due pedine 1/1, senza altro: tre pezzi, come Marsh Flitter | 2 | Beetleback Chief, Goblin Gang Leader |
 | 4 mana, 4 danni a una creatura quando entra, pagando 2 vite | 3 | Elektra, Femme Fatale |
 | 3 mana, 4/4 volante o di terra con rapidità, per due attacchi | 3 | Hell's Thunder, Lathnu Hellion |
 | la stessa per un attacco solo, senza altro | 1 | Arc Runner |
@@ -675,7 +677,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, entrando cerca una creatura piccola | 1 | Imperial Recruiter |
 | 4 mana, volante con rapidità, torna in mano a fine turno | 3 | Archwing Dragon |
 | 4 mana, slancio a 3, cambia una carta a ogni attacco | 3 | Vaultbreaker |
-| 4 mana, trasformato fa 2 danni per ogni magia avversaria | 2 | Mondronen Shaman // Tovolar's Magehunter |
+| 4 mana, trasformato fa 2 danni per ogni magia avversaria | 1 | Mondronen Shaman // Tovolar's Magehunter |
 | 4 mana, attacca una volta e si sacrifica, oppure danni solo entrando | 1 | Impetuous Devils, Fanatic of Mogis |
 | 4 mana, travolgente che passa di mano a ogni turno, cresce sempre e non può attaccare chi l'ha giocato | 3 | Alexios, Deimos of Kosmos |
 | 3 mana, 2/2 con un 1/1 volante, e due modi per far passare gli attacchi | 3 | Pia Nalaar |
@@ -690,8 +692,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, 3/3 che attaccando dà una carta da giocare subito, ma fa danni anche a te | 1 | Daredevil, Fearless Fighter |
 | 3 mana, 2/2 che rende tutte le terre non base Montagne, o Isole, anche monovincolato | 1 | Magus of the Moon, Harbinger of the Seas |
 | 4 mana, 3/3 che dà +2/+0 e rapidità a ogni tua creatura che entra | 3 | Ogre Battledriver |
-| 4 mana, 2/3 che dà +1/+0 agli attaccanti, e +3/+0 quando si trasforma | 2 | Instigator Gang // Wildblood Pack |
-| 4 mana, 3/3 con minacciare, che a 7 mana dà +3/+3 come aura (bestow) | 2 | Purphoros's Emissary |
+| 4 mana, 2/3 che dà +1/+0 agli attaccanti, e +3/+0 quando si trasforma: "problema grosso quando si gira" | 3 | Instigator Gang // Wildblood Pack |
+| 4 mana, 3/3 con minacciare, che a 7 mana dà +3/+3 come aura (bestow) | 1 | Purphoros's Emissary |
 | 4 mana, si scarta per aiutare chi attacca, o dà un piccolo bonus entrando o a ogni turno | 1 | Rubblebelt Maaka, Scorchwalker, Viashino Shanktail, Rubblebelt Boar, Battle-Rattle Shaman |
 | 3 mana, un Goblin 1/1 a ogni turno, già da subito | 4 | Goblin Rabblemaster, Legion Warboss |
 | 3 mana, due pedine 1/1 a ogni attacco, ma deve sopravvivere attaccando | 3 | Hanweir Garrison |
@@ -701,6 +703,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 3/3 volante con rapidità senza altro di utile | 1 | Skyfire Phoenix, Akoum Firebird |
 | 4 mana, 4/2 volante che per altri 4 torna dal cimitero in mano, ogni volta | 3 | Firewing Phoenix |
 | 4 mana, 3/3 che per altri 2 diventa un 6/6: "poi non fa nient'altro" | 2 | Lord of Shatterskull Pass |
+| 4 mana bivincolato {R}{R}, 3/3 che rimanda i danni che riceve: "da trasformato ogni creatura è un problema" | 2 | Ill-Tempered Loner // Howlpack Avenger |
+| 4 mana, 3/2 con rapidità che cresce la prima volta che colpisce | 2 | Firefiend Elemental |
+| 4 mana bivincolato {R}{R}, 4/3 con travolgere, o 5/4 che non può bloccare | 2 | Bloodfray Giant |
+| 4 mana, 4/3: quando una tua creatura colpisce un giocatore, per 1 mana prendi una pedina che dà una carta: "quasi pesca" | 2 | Duchess, Wayward Tavernkeep |
 | 3 mana, 3/2 travolgente che a ogni colpo dà una carta da giocare nel turno | 3 | Stromkirk Occultist |
 | 4 mana, 4/2 con rapidità che cresce a ogni colpo, e fa crescere anche gli altri | 3 | Shaman of the Great Hunt |
 | 4 mana, 4/4 volante che pesca una carta in più, ma a fine turno scarta la mano | 1 | Avaricious Dragon |
@@ -863,7 +869,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, si scarta per un +3/+2 a chi attacca, senza altro | 1 | Slaughterhorn |
 | 4 mana, 3/3 lampo con +3/+3 a una creatura, che a 2 mana si gioca anche come solo trucco: 3; con +2/+2 e senza lo sconto: 2 | 3 / 2 | Briarhorn 3, Briarpack Alpha 2 |
 | 4 mana, 6/6 indistruttibile che si muove solo con devozione cinque, e dà travolgere alla squadra | 1 | Nylea, God of the Hunt |
-| 4 mana, 3/3 con travolgere, che a 6 mana dà +3/+3 come aura (bestow) | 2 | Nylea's Emissary |
+| 4 mana, 3/3 con travolgere, che a 6 mana dà +3/+3 come aura (bestow) | 1 | Nylea's Emissary |
 | 4 mana, 1/1 che cresce a ogni creatura che muore, anche se non si può prendere di mira | 1 | Lumberknot, Algae Gharial |
 | 4 mana, fa crescere i compagni entrando, attaccando o in coppia, senza altro | 1 | Jadecraft Artisan, Saddleback Lagac, Fangren Firstborn, Druid's Familiar |
 | 4 mana, potenzia solo le creature verdi, gli Elfi o chi ha già segnalini | 1 | Paragon of Eternal Wilds, Ivy Lane Denizen, Immaculate Magistrate, Cytoplast Root-Kin |
@@ -899,7 +905,6 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, entrando pesca una carta, senza altro | 1 | Joraga Visionary, Striped Bears, Shaman of Spring |
 | 4 mana, 0/4 che entrando prende in mano una terra innevata, e cresce con i permanenti innevati | 2 | Spirit of the Aldergard |
 | 4 mana, 3/3 che per altri 2 distrugge entrando un permanente che non è una creatura: "soluzione a problemi" | 2 | Mold Shambler |
-| 4 mana, 2/3 con raggiungere che entrando cresce di uno o fa una pedina 1/1 | 2 | Saurian Symbiote |
 | 4 mana, 4/4 con raggiungere che morendo lascia due pedine 1/1 | 3 | Pestbrood Sloth |
 | 4 mana, 4/4 con 4 vite quando entra, e contro lo scarto entra gratis | 3 | Obstinate Baloth |
 | 4 mana, vite solo a certe condizioni, su un corpo normale | 1 | Nylea's Disciple, Saruli Gatekeepers, Sultai Flayer, Sophic Centaur |
@@ -1109,7 +1114,7 @@ bicolore, da valutare però caso per caso".
 | 4 mana, sconta le tue magie dei due colori e rincara quelle avversarie | 3 | Grand Arbiter Augustin IV |
 | 4 mana, 6/6 volante, ma solo se un avversario ha perso vita nel turno | 3 | Rakdos, Lord of Riots |
 | 4 mana, scarta una terra e la mette in campo, e più avanti torna in mano | 3 | Silvan Reveler |
-| 4 mana, 3/4 con rapidità che rende un mana per ogni attaccante | 2 | Grand Warlord Radha |
+| 4 mana, 3/4 con rapidità che rende un mana per ogni attaccante | 1 | Grand Warlord Radha |
 | 4 mana, entra come terra e diventa un 12/12 solo dopo cinque magie | 1 | Arixmethes, Slumbering Isle |
 | 4 mana, una terra in più a turno, su un 4/4 | 1 | Mina and Denn, Wildborn |
 | 5 mana, 3/3 con doppio attacco che cresce a ogni terra | 3 | Chani, Blade of Sietch Tabr |
@@ -1117,6 +1122,12 @@ bicolore, da valutare però caso per caso".
 | 4 mana, 4/4 con 4 vite quando entra, e si sacrifica per rigenerare la squadra: vale come Obstinate Baloth (verde, 3), perché l'abilità in più compensa il secondo colore | 3 | Loxodon Hierarch |
 | 4 mana, 4/4 con travolgere, che a 2 mana si scarta per un +4/+4 a chi attacca | 3 | Ghor-Clan Rampager |
 | 4 mana, 4/4 con raggiungere e travolgere, che quando colpisce rompe un artefatto e cresce | 3 | Wakka, Devoted Guardian |
+| 4 mana, 3/4 volante con vigilanza che attaccando distrugge un artefatto, e se è tuo pesca | 3 | Kellan, Inquisitive Prodigy // Tail the Suspect |
+| 4 mana, 4/4 con travolgere che a ogni attacco dà +4/+4 e travolgere a un compagno | 3 | Ashroot Animist |
+| 4 mana, due colori, tanta forza quante le tue terre e 4 di costituzione | 2 | Zendikar Incarnate |
+| 4 mana, due colori, 3/4 che a ogni turno fa una pedina da un danno per ogni tua magia non creatura: "genera ciappi che fanno danni" | 2 | Kuja, Genome Sorcerer // Trance Kuja, Fate Defied |
+| 4 mana, tre colori, 3/4 che dà rapidità a tutte: "vincolata ma spingi con tutte le altre e anche lui" | 2 | Madrush Cyclops |
+| 4 mana, tre colori, 3/3: chi attacca da solo prende +1/+1 e doppio attacco: "può generare una gran quantità di danni" | 2 | Rafiq of the Many |
 | 4 mana, ogni tua creatura entra con almeno due segnalini in più | 3 | Master Biomancer |
 | 4 mana, fa crescere un compagno solo con creature piccole, o pagando a ogni turno | 1 | Ezuri, Claw of Progress, Skyrider Patrol |
 | 4 mana ibridi, +1/+1 alle altre creature di due colori, con un corpo discreto o volante | 3 | Boartusk Liege, Glen Elendra Liege |
@@ -1152,7 +1163,7 @@ bicolore, da valutare però caso per caso".
 | 5 mana, una carta in più solo se è una creatura, o su un corpo grande quanto la mano | 1 | Sapling of Colfenor, Sages of the Anima, Overbeing of Myth |
 | 4 mana in quattro colori, 4/4 volante con cautela, tocco letale e legame vitale | 3 | Atraxa, Praetors' Voice |
 | 4 mana, 5/4 che dà 5 vite quando muore una tua creatura grande, lui compreso | 3 | Mycoid Shepherd |
-| 4 mana, 3/3 lampo con legame vitale, e un bonus solo agli Umani | 2 | Heron's Grace Champion |
+| 4 mana, 3/3 lampo con legame vitale, e un bonus solo agli Umani | 1 | Heron's Grace Champion |
 | 4 mana, vite o legame vitale che non bastano a pagare i due colori | 1 | Horizon Chimera, Sunhome Enforcer |
 | 5 mana, 4/4 con legame vitale: con protezione dal bianco e dal nero, o volante a mana ibridi | 3 | Blood Baron of Vizkopa, Divinity of Pride |
 | 5 mana, 3/3 con legame vitale e rapidità, o un 3/7 che dà vite quando la squadra colpisce | 2 | Rakdos Ragemutt, Ikra Shidiqi, the Usurper |
