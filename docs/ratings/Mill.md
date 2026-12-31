@@ -62,6 +62,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, volante: a ogni colpo giochi una di tre carte sue, e macina le altre | 4 | Thief of Sanity |
 | 2 mana, volante che pagando toglie una carta alla volta dal mazzo: se così cresce 3, se la esilia soltanto 2 | 3 / 2 | Mindshrieker 3, Dimensional Infiltrator 2 |
 | 2 mana e due colori, tocco letale, e pesca pagando | 3 | Fathom Feeder |
+| 3 mana, 1/4 che si accoppia con un'altra creatura (soulbond): tutte e due macinano attaccando, "la proviamo" | 3 | Imperious Mindbreaker |
 | 3 mana e due colori: una pedina a turno pagando, e macina quanti sono i tuoi Zombie | 1 | Lich Lord of Unx |
 | 6 mana, 5/5 che macina cinque carte quando entra, e quando muore torna | 4 | Geralf's Mindcrusher |
 | 5-6 mana e due colori, corpo grande o indistruttibile che macina a ogni attacco, a ogni magia o pagando | 3 | Consuming Aberration, Nemesis of Reason, Oona, Queen of the Fae, Phenax, God of Deception |
