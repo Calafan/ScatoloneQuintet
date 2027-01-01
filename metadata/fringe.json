@@ -4653,6 +4653,14 @@
       "effects": [],
       "reviewedAt": "2026-09-08T09:59:09.4590628+00:00"
     },
+    "c2153115-bc12-458d-baeb-538ec61e1242": {
+      "name": "Always Watching",
+      "rating": 1,
+      "scryfallId": "84826f49-b5fb-4bd6-ab46-98e84b0d25c8",
+      "effects": [
+        "Buff"
+      ]
+    },
     "85eefda9-4aab-467d-a08c-be026cb8ff42": {
       "name": "Amalia Benavides Aguirre",
       "rating": 1,
@@ -4702,6 +4710,16 @@
       "scryfallId": "38d3b35d-3ae7-4f41-879f-e05146112b24",
       "effects": [],
       "reviewedAt": "2026-09-11T21:31:06.8301355+00:00"
+    },
+    "5a824aff-52fe-4402-b074-884afb5286d4": {
+      "name": "Amazing Alliance",
+      "rating": 1,
+      "scryfallId": "ddc2386e-18a4-49f0-9c08-da870dc6f96e",
+      "effects": [
+        "Buff",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-09-11T22:14:22.8843191+00:00"
     },
     "2df8f253-1d3c-4b1f-8549-93fb90623474": {
       "name": "Ambassador Laquatus",
@@ -9192,6 +9210,17 @@
       "scryfallId": "b3a5101a-ec66-4658-950c-9ad49c29b836",
       "effects": [],
       "reviewedAt": "2026-09-04T15:11:49.0053237+00:00"
+    },
+    "6dccf583-1045-4058-86cc-ebbcc8de080e": {
+      "name": "Artificer Class",
+      "rating": 1,
+      "scryfallId": "cf4e9335-06e3-4b27-8fd8-3e44ece89a36",
+      "effects": [
+        "Ramp",
+        "Filter",
+        "Clone"
+      ],
+      "reviewedAt": "2026-10-23T10:05:31.1403169+00:00"
     },
     "6191a7eb-04b5-47e6-a31f-43f9aa91d4d7": {
       "name": "Artificer's Assistant",
@@ -26805,6 +26834,16 @@
       ],
       "reviewedAt": "2026-09-23T21:41:37.7072745+00:00"
     },
+    "2380fd04-6d19-4f5a-8a9e-c17d9ae09fb6": {
+      "name": "Case of the Locked Hothouse",
+      "rating": 1,
+      "scryfallId": "0929a1bd-e35c-4ca5-8c8c-dd304cf4b830",
+      "effects": [
+        "Ramp",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-09-12T10:33:41.2881664+00:00"
+    },
     "2215d2f4-0b85-43f3-a0b1-19f89adea3ca": {
       "name": "Case of the Lost Witness",
       "rating": 1,
@@ -32110,6 +32149,15 @@
       "scryfallId": "fdead1f4-a6e4-4370-80ae-811881a90d01",
       "effects": [],
       "reviewedAt": "2026-09-08T12:10:31.3120747+00:00"
+    },
+    "a4cd8dd1-adb9-4c4c-bda9-6f6b6c167702": {
+      "name": "Cloud Cover",
+      "rating": 1,
+      "scryfallId": "943b3886-5556-474f-8dc1-18219e25abc3",
+      "effects": [
+        "Protection"
+      ],
+      "reviewedAt": "2026-12-17T08:24:08.8924871+00:00"
     },
     "2ef481fa-ff20-426a-af16-fbf761ea5eaf": {
       "name": "Cloud Crusader",
@@ -38949,6 +38997,14 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-11-12T15:19:03.5595254+00:00"
+    },
+    "69ea4ce2-f749-4d5b-a392-efcfdce14a30": {
+      "name": "Curse of Predation",
+      "rating": 1,
+      "scryfallId": "d28f824e-8cd4-4915-a46f-6e3c646c6378",
+      "effects": [
+        "Buff"
+      ]
     },
     "297494f0-1f79-4f77-b68b-6ed858e21f4e": {
       "name": "Curse of Shaken Faith",
@@ -47966,6 +48022,15 @@
       ],
       "reviewedAt": "2026-09-10T14:32:32.1463729+00:00"
     },
+    "6629a48b-be9a-4636-8add-69d096a1ca7e": {
+      "name": "Double Vision",
+      "rating": 1,
+      "scryfallId": "754b77b4-4cc4-4e49-a7a4-667401e7e063",
+      "effects": [
+        "Redirect"
+      ],
+      "reviewedAt": "2026-11-13T22:43:28.4804927+00:00"
+    },
     "946675f5-8998-4f1b-934b-85ffe6e2f002": {
       "name": "Doublecast",
       "rating": 1,
@@ -55302,6 +55367,15 @@
       ],
       "reviewedAt": "2026-12-09T21:57:49.2150191+00:00"
     },
+    "1e95c273-7fec-4f8d-8be9-e21ad4b93717": {
+      "name": "Encroaching Dragonstorm",
+      "rating": 1,
+      "scryfallId": "4ddd4477-f8c9-4d05-9177-f8344ba8f40b",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-10-26T20:47:18.3048332+00:00"
+    },
     "1f0bb053-4967-4289-b2b1-f6309f2eca7d": {
       "name": "Encroaching Mycosynth",
       "rating": 1,
@@ -59482,6 +59556,16 @@
       ],
       "reviewedAt": "2026-12-10T15:30:28.0502991+00:00"
     },
+    "d3912c82-37f8-456e-ba49-65c7f5b39d13": {
+      "name": "Fae Flight",
+      "rating": 1,
+      "scryfallId": "d9caa4eb-ed8c-4d05-8029-2a42163938a7",
+      "effects": [
+        "Buff",
+        "Protection"
+      ],
+      "reviewedAt": "2026-09-24T21:28:50.5204871+00:00"
+    },
     "885d68de-db97-4c9e-bb44-8e561a482dde": {
       "name": "Fae Offering",
       "rating": 1,
@@ -61556,6 +61640,16 @@
       "rating": 1,
       "scryfallId": "44bdbed8-5d21-4bf5-8a32-9623b1139c85",
       "effects": []
+    },
+    "16629f59-bae8-4c19-bf50-443eb0ed6856": {
+      "name": "Felidar Retreat",
+      "rating": 1,
+      "scryfallId": "45340647-4d3e-4be1-b0e6-e40cc56a438b",
+      "effects": [
+        "Tokens",
+        "Buff"
+      ],
+      "reviewedAt": "2026-11-27T12:04:34.7663645+00:00"
     },
     "2bee2508-cd5d-4c62-a205-12d8bbb3143d": {
       "name": "Felidar Savior",
@@ -68938,6 +69032,14 @@
       ],
       "reviewedAt": "2026-11-28T13:03:53.1064266+00:00"
     },
+    "3754dce0-3e97-406f-8807-a4942a222c41": {
+      "name": "Gaea's Anthem",
+      "rating": 1,
+      "scryfallId": "ea9e0de1-2299-4ff9-b49a-88535a96bda0",
+      "effects": [
+        "Buff"
+      ]
+    },
     "a4b60080-3f80-4aeb-8bd9-7953e77aaf75": {
       "name": "Gaea's Avenger",
       "rating": 1,
@@ -68990,15 +69092,6 @@
       ],
       "reviewedAt": "2026-12-06T20:01:36.9781488+00:00"
     },
-    "2cb95721-56c8-4008-8055-579a5a97fc8b": {
-      "name": "Gaea's Gift",
-      "rating": 1,
-      "scryfallId": "5503186a-46fe-4956-8ae3-5ab3343f8a93",
-      "effects": [
-        "Protection"
-      ],
-      "reviewedAt": "2026-11-03T18:59:04.7601465+00:00"
-    },
     "f21c3d22-6149-475f-ae6e-37a25ef020e5": {
       "name": "Gaea's Herald",
       "rating": 1,
@@ -69034,6 +69127,15 @@
       "scryfallId": "8a564432-c2b3-4cf6-b4bc-2e2600b92911",
       "effects": [],
       "reviewedAt": "2026-12-15T11:56:37.4922106+00:00"
+    },
+    "ddd053ea-5b91-4def-a003-2e297a170d99": {
+      "name": "Gaea's Touch",
+      "rating": 1,
+      "scryfallId": "0e1ae3d6-6d96-4db6-bbc4-cee91bae6cf7",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-04T14:48:05.2242112+00:00"
     },
     "87efff06-b6cb-4a8f-937b-e50e367fd896": {
       "name": "Gaea's Will",
@@ -69649,6 +69751,15 @@
         "Burn"
       ],
       "reviewedAt": "2026-09-05T08:18:24.2365674+00:00"
+    },
+    "e74a2a4c-ca3c-49e8-9b0f-b4d1bb91fb54": {
+      "name": "Gardenize",
+      "rating": 1,
+      "scryfallId": "930b89c3-4433-48de-829f-20fc3dbfced9",
+      "effects": [
+        "Ramp",
+        "DeathAffinity"
+      ]
     },
     "496c9633-ff17-48df-9b24-1d8cbfd06126": {
       "name": "Garenbrig Carver // Shield's Might",
@@ -72743,6 +72854,15 @@
       "scryfallId": "e8bf55bf-ee38-4e68-81ca-0fdb8af779ef",
       "effects": []
     },
+    "88e0551a-ada0-41d9-b5c3-39257ce56c3e": {
+      "name": "Glacial Crevasses",
+      "rating": 1,
+      "scryfallId": "2726b192-f239-470b-8ad6-69887405e7f9",
+      "effects": [
+        "Fog"
+      ],
+      "reviewedAt": "2026-09-05T10:23:45.9655743+00:00"
+    },
     "8f976399-29a9-4eb7-844d-3d3f2fdf6ea7": {
       "name": "Glacial Dragonhunt",
       "rating": 1,
@@ -73698,6 +73818,15 @@
         "Buff"
       ],
       "reviewedAt": "2026-10-09T12:25:57.0391418+00:00"
+    },
+    "e3886fe8-9b76-4613-8891-4ec74657c087": {
+      "name": "Glorious Anthem",
+      "rating": 1,
+      "scryfallId": "61f867c5-0727-4408-b479-b81518daa0ec",
+      "effects": [
+        "Buff"
+      ],
+      "reviewedAt": "2026-12-06T20:13:16.6754205+00:00"
     },
     "754d5009-7887-4293-b554-b3decddb33f7": {
       "name": "Glorious Charge",
@@ -79193,6 +79322,14 @@
       "rating": 1,
       "scryfallId": "f7f3fdc0-3fd1-47da-b3ed-e4a462179e75",
       "effects": []
+    },
+    "a9edb891-1a38-4b8a-8539-c459e8a52315": {
+      "name": "Gruul War Chant",
+      "rating": 1,
+      "scryfallId": "df383a6a-5eb1-48e8-a5f3-f4731ddb871b",
+      "effects": [
+        "Buff"
+      ]
     },
     "6dba119e-1b08-42e0-8d0a-b606bd90af02": {
       "name": "Gruul War Plow",
@@ -87170,6 +87307,13 @@
       "effects": [],
       "reviewedAt": "2026-09-10T16:07:00.6049244+00:00"
     },
+    "ed7bdb3e-5c51-4547-9266-76a791e0b2b0": {
+      "name": "Humility",
+      "rating": 1,
+      "scryfallId": "a2fb7128-806b-4148-80fe-eb967f248021",
+      "effects": [],
+      "reviewedAt": "2026-09-08T12:11:13.6797713+00:00"
+    },
     "395922cc-d524-4241-a7d8-9c7959f0b9db": {
       "name": "Humongulus",
       "rating": 1,
@@ -90816,6 +90960,16 @@
         "Sacrifice"
       ],
       "reviewedAt": "2026-10-20T18:41:19.0536323+00:00"
+    },
+    "742cb752-dd20-4b1f-8d96-7e9a8f864e75": {
+      "name": "Inheritance",
+      "rating": 1,
+      "scryfallId": "9fe88de7-b226-4a43-9662-8b408e4281d3",
+      "effects": [
+        "CardAdvantage",
+        "DeathAffinity"
+      ],
+      "reviewedAt": "2026-09-08T09:50:47.8722575+00:00"
     },
     "2f1ae834-f6b8-458c-ac0d-3510ddb85193": {
       "name": "Inherited Envelope",
@@ -129556,6 +129710,14 @@
       ],
       "reviewedAt": "2026-12-20T11:35:04.4897537+00:00"
     },
+    "d7f3178d-7b7c-4346-af50-a7b0206bee22": {
+      "name": "Origin of the Avengers",
+      "rating": 1,
+      "scryfallId": "9b0701e8-e365-425a-b897-92f4df9edcb8",
+      "effects": [
+        "Buff"
+      ]
+    },
     "7398c8b2-373a-41c7-ac6c-7329f5944462": {
       "name": "Origin of the Hulk",
       "rating": 1,
@@ -146277,15 +146439,6 @@
       "effects": [],
       "reviewedAt": "2026-12-09T20:16:40.038542+00:00"
     },
-    "c644f190-63e5-4496-8612-bbe7be91afc9": {
-      "name": "Remedy",
-      "rating": 1,
-      "scryfallId": "2a0b7162-4422-4dfb-a6ca-8d89fa74e6dc",
-      "effects": [
-        "Protection"
-      ],
-      "reviewedAt": "2026-09-08T12:40:50.9799959+00:00"
-    },
     "7ed3918d-509a-4fe6-a32d-5899df8f9046": {
       "name": "Remember the Fallen",
       "rating": 1,
@@ -149549,6 +149702,15 @@
         "DeathAffinity"
       ],
       "reviewedAt": "2026-11-28T12:32:14.2962416+00:00"
+    },
+    "434a20f8-3f87-4004-9155-0f196fc2257e": {
+      "name": "Rising of the Day",
+      "rating": 1,
+      "scryfallId": "d4fbcac6-8ac9-44a8-9d1a-03d0799ac253",
+      "effects": [
+        "Buff"
+      ],
+      "reviewedAt": "2026-10-06T21:03:32.9060534+00:00"
     },
     "1a4c03ab-519a-4840-893a-769dfc5cf161": {
       "name": "Risky Move",
@@ -155097,6 +155259,15 @@
       ],
       "reviewedAt": "2026-10-16T15:01:49.3599887+00:00"
     },
+    "73089a39-a2f6-4aa2-a058-e6551475153d": {
+      "name": "Sanguine Bond",
+      "rating": 1,
+      "scryfallId": "445d6a68-ed53-4c96-973a-c29282514f41",
+      "effects": [
+        "Burn",
+        "LifeGainAffinity"
+      ]
+    },
     "391f1331-7577-4bf4-a9ed-2f55ded4cbd8": {
       "name": "Sanguine Glorifier",
       "rating": 1,
@@ -156091,15 +156262,6 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-12-20T18:03:01.7551819+00:00"
-    },
-    "7ef5c812-ad7d-4d6c-8ee5-68561e7e4bd7": {
-      "name": "Saved by the Shell",
-      "rating": 1,
-      "scryfallId": "f6314c7f-41dc-4bbd-99db-3a8a1d2977b2",
-      "effects": [
-        "Protection"
-      ],
-      "reviewedAt": "2026-12-09T20:52:57.043751+00:00"
     },
     "50ddbea3-7ef4-4f6a-83c9-0c3ea1dfa3c9": {
       "name": "Saving Grace",
@@ -183962,6 +184124,15 @@
       "effects": [],
       "reviewedAt": "2026-09-08T06:44:02.5649379+00:00"
     },
+    "2154cc68-41a4-4e88-9fe0-e0150dc0be45": {
+      "name": "Teeming Dragonstorm",
+      "rating": 1,
+      "scryfallId": "3b9d771f-24dc-4ed6-8051-62df576a2ba5",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-09-11T22:15:49.291783+00:00"
+    },
     "4a9437a6-4e61-48b6-8194-1c6ba6432250": {
       "name": "Teetering Peaks",
       "rating": 1,
@@ -184303,6 +184474,13 @@
       "effects": [
         "Buff"
       ]
+    },
+    "c786a0aa-d86f-42c3-a7ea-5cb6ab72b5ec": {
+      "name": "Teleportation Circle",
+      "rating": 1,
+      "scryfallId": "90140bc0-4a9c-4422-b07c-3400c7ccde56",
+      "effects": [],
+      "reviewedAt": "2026-11-06T16:08:09.2378901+00:00"
     },
     "8202ff77-9afc-4e5b-895b-471bbfa67cce": {
       "name": "Telethopter",
@@ -195244,6 +195422,14 @@
         "CardAdvantage"
       ]
     },
+    "426a5f3f-f161-49b3-97d0-02cda554752b": {
+      "name": "Triumph of Gerrard",
+      "rating": 1,
+      "scryfallId": "3416fae7-46a0-4048-b969-9cf95bac09db",
+      "effects": [
+        "Buff"
+      ]
+    },
     "3ded0c0c-40ce-4d14-a9a6-b023bc19ee0e": {
       "name": "Triumph of the Hordes",
       "rating": 1,
@@ -197564,6 +197750,15 @@
       "effects": [
         "Buff"
       ]
+    },
+    "bd655e8b-f192-4635-9e23-357b6f89ef8f": {
+      "name": "Uncivil Unrest",
+      "rating": 1,
+      "scryfallId": "31afae93-d3c7-49c3-9f00-2cd9621e0ff8",
+      "effects": [
+        "Buff"
+      ],
+      "reviewedAt": "2026-10-06T18:48:25.5970316+00:00"
     },
     "584b15f2-6ae9-413a-8b8d-9244dbea4878": {
       "name": "Unclaimed Territory",
@@ -200243,6 +200438,16 @@
       "rating": 1,
       "scryfallId": "a9be1058-0668-4938-8801-e9a98464651c",
       "effects": [
+        "LifeGain"
+      ]
+    },
+    "660de988-b6fb-4f36-8006-42af3e7f908d": {
+      "name": "Vampiric Rites",
+      "rating": 1,
+      "scryfallId": "3416309a-5824-48f5-876e-00e0f180acf9",
+      "effects": [
+        "CardAdvantage",
+        "Sacrifice",
         "LifeGain"
       ]
     },

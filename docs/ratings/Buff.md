@@ -112,25 +112,26 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | +1/+1 alla squadra (o alle creature verdi) a 2 mana: "gli inni sono accettabili (3) a 2 mana" | 3 | Anthem of Champions, Sylvan Anthem |
-| +1/+1 alla squadra a 3 mana, senza un potere forte extra: "a 3 mana devono avere poteri forti extra" | 2 | Glorious Anthem, Amazing Alliance |
+| +1/+1 alla squadra a 3 mana, senza un potere forte extra: "a 3 mana devono avere poteri forti extra" | 1 | Glorious Anthem, Amazing Alliance |
 | +1/+1 alla squadra a 3 mana, con un potere forte extra (esilio di un permanente) | 3 | In the Trenches |
 | 3 mana in due colori, un segnalino +1/+1 a ogni turno, poi una terra che fa volare e raddoppia la forza | 3 | Hadana's Climb // Winged Temple of Orazca |
 | +1/+1 a 2 mana alle sole creature bianche | 3 | Honor of the Pure |
 | a 2 mana, ma solo per una parte della squadra: chi vola, chi ha segnalini livello | 1 | Favorable Winds, Time of Heroes |
 | 2 mana, un segnalino +1/+1 a ogni creatura che colpisce un giocatore | 2 | Curse of Stalked Prey, Sphere Grid |
-| saga a 2 mana che fa crescere la squadra o la tua creatura più forte | 2 | Origin of the Avengers, Triumph of Gerrard |
+| saga a 2 mana che fa crescere la squadra o la tua creatura più forte | 1 | Origin of the Avengers, Triumph of Gerrard |
 | a 4 mana o più, +1/+1 a un solo colore e mana in più dalle terre di quel colore | 1 | Caged Sun, Gauntlet of Might |
 | 3 mana, doppio attacco a una creatura a ogni attacco, anche del socio | 4 | Duelist's Heritage |
-| +1/+1 alla squadra a 3 mana, anche con cautela se le pedine restano fuori | 2 | Gaea's Anthem, Always Watching |
-| 3 mana, un segnalino +1/+1 a ogni creatura che attacca il giocatore maledetto | 2 | Curse of Predation |
+| +1/+1 alla squadra a 3 mana, anche con cautela se le pedine restano fuori | 1 | Gaea's Anthem, Always Watching |
+| 3 mana, un segnalino +1/+1 a ogni creatura che attacca il giocatore maledetto | 1 | Curse of Predation |
 | a 3 mana, ma solo a una condizione o per un solo tipo di creatura | 1 | Path of Bravery, Beastmaster Ascension, Radiant Destiny, Tempered Steel |
 | 5 mana, +2/+2 alla squadra, giocabile anche nel turno avversario | 3 | Dictate of Heliod |
 | 5 mana, un segnalino +1/+1 a tutta la squadra per ogni creatura che entra, o a ogni turno | 3 | Cathars' Crusade, Virtue of Loyalty // Ardenvale Fealty |
 | 6 mana in due colori, +3/+3 alla squadra | 2 | Collective Blessing |
-| 4 mana in due colori, +1/+0 e minaccia a chi attacca | 2 | Gruul War Chant |
+| 4 mana in due colori, +1/+0 e minaccia a chi attacca | 1 | Gruul War Chant |
 | da 4 mana in su, doppio attacco alla squadra o a una creatura per turno | 1 | Berserkers' Onslaught, True Conviction, Rage Reflection, Blood Mist |
 | planeswalker a 4 mana che fa crescere la squadra, ma non si difende | 2 | Ajani Steadfast |
-| 3 mana, solo rapidità alla squadra: 1; con +1/+0 alle leggendarie 2 | 1 / 2 | Fervor 1, Rising of the Day 2 |
+| 3 mana, solo rapidità alla squadra, anche con +1/+0 alle leggendarie | 1 | Fervor, Rising of the Day |
+| 3 mana in due colori, rapidità alle creature modificate, e quattro segnalini +1/+1 da dare uno a turno: "simile a Fires of Yavimaya" | 3 | Invigorating Hot Spring |
 
 ## Terre
 

@@ -39,7 +39,7 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 |---|---|---|
 | segnalino +1/+1 e indistruttibile con il legame vitale | 3 | Take Up the Shield |
 | segnalino +1/+1 e indistruttibile: con tocco letale 2, con volare 1 | 2 / 1 | Maximum Overdrive 2, Lightfoot Technique 1 |
-| segnalino +1/+1, anti-bersaglio e indistruttibile: peggio di Overprotect e Tyvar's Stand (3) | 1 | Gaea's Gift, Saved by the Shell |
+| segnalino +1/+1, anti-bersaglio e indistruttibile: "leggermente peggio" di Overprotect e Tyvar's Stand (3) | 2 | Gaea's Gift, Saved by the Shell |
 | modale: distruggi un artefatto o un incantesimo, oppure scudo: "pari al Disenchant secco" | 4 | Collective Resistance, Origin of Metalbending |
 | protezione da un colore o dagli artefatti, in ogni mazzo: un mana e 2 vite | 3 | Apostle's Blessing |
 | indistruttibile e legame vitale, con +1/+0 | 3 | Rush of Vitality |
@@ -103,7 +103,7 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | blink immediato di un permanente | 3 | Flicker of Fate, Planar Incision, Blur |
 | la creatura esce e rientra a fine turno, con un segnalino +1/+1 | 4 | Otherworldly Journey, Long Road Home |
 | la stessa senza segnalino | 3 | Turn to Mist, Voyager Staff |
-| previene danni divisi come vuoi: a 3 mana con il flashback 3, a 2 mana una volta sola 1 | 3 / 1 | Embolden 3, Remedy 1 |
+| previene danni divisi come vuoi: Embolden costa un mana in più ma ha il flashback, "al massimo un punto sopra Remedy" | 3 / 2 | Embolden 3, Remedy 2 |
 | previene i danni di una fonte a scelta: Pay No Heed "contiene Honorable Passage a un mana in meno" | 3 | Pay No Heed, Honorable Passage |
 | blink immediato di una tua creatura, a 1 mana o a 2 con il flashback | 3 | Cloudshift, Essence Flux, Momentary Blink |
 | lo stesso a 2 mana, senza altro | 1 | Siren's Ruse, Justiciar's Portal |
@@ -125,7 +125,8 @@ cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/do
 | carte | voto | esempi |
 |---|---|---|
 | 2 mana, un 1/1 volante per ogni creatura che giochi, ma ogni volta costa un mana in più | 1 | Spirit Bonds |
-| aura istantanea a 2 mana, +1/+1, che salva la creatura una volta | 2 | Eel Umbra |
+| aura istantanea a 2 mana, +1/+1, che salva la creatura una volta | 3 | Eel Umbra |
+| 2 mana, previene tutti i danni a te dalle fonti degli altri, finché una carta non finisce nel tuo cimitero: "stalla se gli altri non hanno qualcosa" | 2 | Energy Field |
 | protegge tutto il tuo campo o le tue creature, ma a 5 mana o più e senza un corpo | 1 | Asceticism, Privileged Position, Akroma's Memorial, Darksteel Forge |
 | terra che protegge una creatura, o ferma una fonte di danno | 1 | Endless Sands, Eiganjo Castle, Prahv, Spires of Order |
 | aura che rigenera, o che fa tornare la creatura quando muore | 1 | Serpent Skin, Blessing of Leeches, Ferocity of the Hunt |

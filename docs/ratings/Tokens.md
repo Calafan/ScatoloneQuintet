@@ -83,7 +83,7 @@ valgono per tutte le carte sono nel [README](README.md).
 
 | carte | voto | esempi |
 |---|---|---|
-| approdo a 4 mana (un gatto 2/2 o un bonus a tutta la squadra): funziona solo dal turno 5 | 2 | Felidar Retreat |
+| approdo a 4 mana (un gatto 2/2 o un bonus a tutta la squadra): funziona solo dal turno 5 | 1 | Felidar Retreat |
 | esilia un permanente non terra di un avversario e dà un 1/1: "esilio alla Banishing Light a 4 mana con un 1/1" | 3 | Lassoed by the Law |
 | rende creature le terre di tutti, in permanenza: simmetrico | 1 | Living Plane, Nature's Revolt |
 | attivazione cara a tre colori: la pedina costa {2} più tre colori | 1 | Mardu Monument, Sultai Monument |

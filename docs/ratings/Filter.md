@@ -12,7 +12,7 @@ Le regole che valgono per tutte le carte sono nel [README](README.md).
   che danno qualcosa in più.
 - Un'abilità che quasi sempre prende due carte invece di una vale di più: "prende quasi sempre 2 carte" (Flow State 4).
 - Una magia gratis solo come prima magia della partita vale come la stessa magia pagata (Once Upon a Time come Impulse).
-- Gli artefatti nel mazzo "sono pochi ma forti": una Classe che li sconta e li cerca vale 2 (Artificer Class).
+- Gli artefatti nel mazzo "sono pochi ma forti", ma una Classe che li sconta e li cerca vale 1 (Artificer Class).
 
 ## Guardare e prendere
 
@@ -59,7 +59,7 @@ Le regole che valgono per tutte le carte sono nel [README](README.md).
 | artefatto da 1 mana, {2},{T}: saccheggio, le carte scartate vengono esiliate e con {T} diventano un Tesoro o una 2/2; è lo stesso {T} del saccheggio, una sola cosa per turno | 4 | Currency Converter |
 | artefatto da 1 mana, {2},{T}: saccheggio, le carte scartate vengono esiliate e con {4}, {T} e sacrificandolo tornano tutte in mano: "qui le carte le puoi riprendere" | 3 | Bag of Holding |
 | a ogni mantenimento fa scry 1 o sorveglia 1: Regenerations Restored ha anche le vite e il turno extra, ed è "da testare" | 3 / 1 | Regenerations Restored 3, Think Tank 1 |
-| Classe a 2 mana: sconto al primo artefatto del turno, poi cerca un artefatto: "gli artefatti nel mazzo sono pochi ma forti" | 2 | Artificer Class |
+| Classe a 2 mana: sconto al primo artefatto del turno, poi cerca un artefatto | 1 | Artificer Class |
 | terra di un solo colore, un modo scelto entrando stappata: "i voti scendono con la forza del primo modo" | 3 / 2 / 1 | Ni'Var Science Academy 3 (volare o sorveglia 1), Federation Outpost 2 (2 vite o sorveglia 1), The Unicomplex 1 (creatura dal cimitero in cima o sorveglia 1) |
 | veicolo a 2 mana, 3/3 volante, che pesca e scarta quando attacca o blocca | 4 | Smuggler's Copter |
 | equipaggiamento a 3 mana, +1/+1 per ogni terra in campo con il nome scelto | 3 | Strata Scythe |

@@ -33,7 +33,7 @@ per tutte le carte sono nel [README](README.md).
 |---|---|---|
 | 1 mana, una vita per ogni creatura degli avversari che entra, e le fa entrare tappate | 3 | Authority of the Consuls |
 | 2 mana, ti ridà un po' alla volta tutto il danno che subisci | 3 | Sun Droplet |
-| 5 mana, guadagni tutte le vite che gli avversari perdono, o l'inverso: un avversario perde quelle che guadagni | 2 | Exquisite Blood, Sanguine Bond |
+| 5 mana: guadagni tutte le vite che gli avversari perdono 2; l'inverso, un avversario perde quelle che guadagni, 1 | 2 / 1 | Exquisite Blood 2, Sanguine Bond 1 |
 | solo vite, un po' a ogni turno o a ogni evento, a qualunque costo | 1 | Fountain of Renewal, Ajani's Mantra, Ajani's Welcome, Marble Chalice, Honden of Cleansing Fire, Venser's Journal |
 | solo vite una volta, sacrificandosi | 1 | Font of Vigor, Golden Urn, Elixir of Immortality |
 | aura che dà solo legame vitale, o vite quando la creatura combatte | 1 | Lifelink, Vampiric Link, Felidar Umbra, Luminous Wake |
