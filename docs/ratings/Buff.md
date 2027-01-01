@@ -129,7 +129,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | 6 mana in due colori, +3/+3 alla squadra | 2 | Collective Blessing |
 | 4 mana in due colori, +1/+0 e minaccia a chi attacca | 1 | Gruul War Chant |
 | da 4 mana in su, doppio attacco alla squadra o a una creatura per turno | 1 | Berserkers' Onslaught, True Conviction, Rage Reflection, Blood Mist |
-| planeswalker a 4 mana che fa crescere la squadra, ma non si difende | 2 | Ajani Steadfast |
+| planeswalker a 4 mana che fa crescere la squadra, ma non si difende | 1 | Ajani Steadfast |
 | 3 mana, solo rapidità alla squadra, anche con +1/+0 alle leggendarie | 1 | Fervor, Rising of the Day |
 | 3 mana in due colori, rapidità alle creature modificate, e quattro segnalini +1/+1 da dare uno a turno: "simile a Fires of Yavimaya" | 3 | Invigorating Hot Spring |
 

@@ -249,7 +249,7 @@ Le terre deposito bicolori sono in [Colori](ManaFixing.md).
 | Conspiracy che dà rapidità a una creatura scelta: "haste è più forte" | 4 | Immediate Action |
 | planeswalker che fa mana o stappa terre, e fa una creatura a ogni turno | 4 | Xenagos, the Reveler, Nissa, Worldwaker |
 | planeswalker che stappa due terre, o fa una creatura consumando segnalini | 3 | Garruk Wildspeaker |
-| planeswalker che cerca una Palude a turno, e la cui rimozione conta le Paludi | 2 | Liliana of the Dark Realms |
+| planeswalker che cerca una Palude a turno, e la cui rimozione conta le Paludi | 1 | Liliana of the Dark Realms |
 | un mana in più a ogni turno per ogni tua creatura morta | 1 | Gardenize |
 
 ### Incantesimi di mana da 4 mana in su

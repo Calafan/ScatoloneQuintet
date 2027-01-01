@@ -3113,6 +3113,14 @@
         "LifeGain"
       ]
     },
+    "90249526-1875-450a-882d-bf6f6bfd37a6": {
+      "name": "Ajani Steadfast",
+      "rating": 1,
+      "scryfallId": "f9302ba8-7ff2-4eaa-a32d-eedd94f0bb79",
+      "effects": [
+        "Buff"
+      ]
+    },
     "b3779fbe-7701-433b-afad-bebd6096a3c8": {
       "name": "Ajani's Aid",
       "rating": 1,
@@ -29127,6 +29135,20 @@
       ],
       "reviewedAt": "2026-10-20T19:19:34.9249322+00:00"
     },
+    "818f908c-9af6-4edc-bb0e-193bc830e2e4": {
+      "name": "Chandra, Flameshaper",
+      "rating": 1,
+      "scryfallId": "a22d21ec-0fb3-4574-a803-6442ec13167e",
+      "effects": [
+        "Tokens",
+        "Removal",
+        "Ramp",
+        "CardAdvantage",
+        "Burn",
+        "Clone"
+      ],
+      "reviewedAt": "2026-12-13T10:34:58.5420683+00:00"
+    },
     "8dfa789d-ae1c-4f18-a55c-f49a363a5e33": {
       "name": "Chandra, Legacy of Fire",
       "rating": 1,
@@ -29148,6 +29170,19 @@
         "Burn"
       ],
       "reviewedAt": "2026-10-20T19:19:40.7484891+00:00"
+    },
+    "30bb01c1-9253-4251-80e7-fb8236b3d858": {
+      "name": "Chandra, Spark Hunter",
+      "rating": 1,
+      "scryfallId": "11f9b98e-48a1-491e-bdab-6e94e4ec747a",
+      "effects": [
+        "Removal",
+        "CardAdvantage",
+        "Filter",
+        "Burn",
+        "Sacrifice"
+      ],
+      "reviewedAt": "2026-10-16T09:51:26.071335+00:00"
     },
     "925feb7e-7876-430b-b95a-92b236a2e409": {
       "name": "Change of Fortune",
@@ -48271,6 +48306,16 @@
         "LifeGain"
       ],
       "reviewedAt": "2026-11-28T13:12:33.1632486+00:00"
+    },
+    "596237da-3d51-4052-a8ca-2218efc1afb3": {
+      "name": "Dovin, Grand Arbiter",
+      "rating": 1,
+      "scryfallId": "e6784910-0204-4a39-bb38-50daa03e94c2",
+      "effects": [
+        "Tokens",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-28T12:59:04.9229083+00:00"
     },
     "e3491542-569e-48a8-b625-fa7c4aa2792a": {
       "name": "Down in the Valley",
@@ -92678,6 +92723,15 @@
       ],
       "reviewedAt": "2026-10-06T14:23:01.3767062+00:00"
     },
+    "4b1874af-4ea5-4e22-a4d4-e718d75fe95e": {
+      "name": "Invasion of Zendikar // Awakened Skyclave",
+      "rating": 1,
+      "scryfallId": "8fed056f-a8f5-41ec-a7d2-a80a238872d1",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-10-06T18:29:25.0250729+00:00"
+    },
     "807e35c0-8ea1-44a5-abac-51fd516aad03": {
       "name": "Invasion of the Giants",
       "rating": 1,
@@ -97633,6 +97687,17 @@
       ],
       "reviewedAt": "2026-12-06T20:44:34.4750217+00:00"
     },
+    "a20dd48d-d344-4db1-b0e9-a2b71c3cc9d1": {
+      "name": "Karn, the Great Creator",
+      "rating": 1,
+      "scryfallId": "3ec0c0fb-1a4f-45f4-85b7-346a6d3ce2c5",
+      "effects": [
+        "Tokens",
+        "Tutor",
+        "Tax"
+      ],
+      "reviewedAt": "2026-11-11T19:08:43.508381+00:00"
+    },
     "031f629f-7a9a-4143-9f5d-434ed1c23b7f": {
       "name": "Karok Wrangler",
       "rating": 1,
@@ -98126,6 +98191,18 @@
         "GraveyardHate"
       ],
       "reviewedAt": "2026-11-12T07:36:18.3376124+00:00"
+    },
+    "7dd4a1a1-d5f4-4ac7-a9f6-34af411f070b": {
+      "name": "Kaya, Orzhov Usurper",
+      "rating": 1,
+      "scryfallId": "fdb4b2ef-5196-4f7f-88ff-64b2cdb36c6b",
+      "effects": [
+        "RemovePermanent",
+        "Burn",
+        "GraveyardHate",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-11-11T19:55:22.3227981+00:00"
     },
     "8110f15d-82db-4299-a959-09c22475daec": {
       "name": "Kayla's Music Box",
@@ -105930,6 +106007,16 @@
       ],
       "reviewedAt": "2026-10-26T21:05:02.4549583+00:00"
     },
+    "92301066-8904-41bc-84bd-4aa286cbab9c": {
+      "name": "Liliana of the Dark Realms",
+      "rating": 1,
+      "scryfallId": "2cd2d81e-1388-4f34-9917-2289971cf8da",
+      "effects": [
+        "Ramp",
+        "Buff",
+        "ManaFixing"
+      ]
+    },
     "22c2e66d-a2a1-46db-a70a-dff5ad5d6c14": {
       "name": "Liliana the Faultless",
       "rating": 1,
@@ -107614,6 +107701,18 @@
       "effects": [],
       "reviewedAt": "2026-10-06T14:19:31.5718577+00:00"
     },
+    "38a55562-1e2d-4240-9454-219a4a25d38d": {
+      "name": "Lord Windgrace",
+      "rating": 1,
+      "scryfallId": "213d6fb8-5624-4804-b263-51f339482754",
+      "effects": [
+        "Tokens",
+        "RemovePermanent",
+        "CardAdvantage",
+        "Filter"
+      ],
+      "reviewedAt": "2026-12-25T02:02:31.3279982+00:00"
+    },
     "d17bfa94-5046-46ae-80af-be5d1d35af13": {
       "name": "Lord Xander, the Collector",
       "rating": 1,
@@ -108524,6 +108623,17 @@
       "scryfallId": "3b72c9e9-1cb2-4374-873a-53af293d86d0",
       "effects": [],
       "reviewedAt": "2026-11-29T10:57:10.0214384+00:00"
+    },
+    "8e68eba1-65ac-4c03-956f-45e7b5695e2a": {
+      "name": "Lukka, Bound to Ruin",
+      "rating": 1,
+      "scryfallId": "6df77017-c4a7-4b79-a16b-26463bd6a96a",
+      "effects": [
+        "Tokens",
+        "Removal",
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-29T14:29:29.7299345+00:00"
     },
     "1ca97394-4e8c-4698-bea1-554f9b10927b": {
       "name": "Lukka, Coppercoat Outcast",
@@ -125551,6 +125661,16 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-12-20T14:34:46.7762826+00:00"
+    },
+    "5e2aff26-c9f0-4e4b-bc5e-b2cb46e04293": {
+      "name": "Nissa, Nature's Artisan",
+      "rating": 1,
+      "scryfallId": "777533c3-0a87-4625-8987-d850fc236ddb",
+      "effects": [
+        "Ramp",
+        "Buff",
+        "LifeGain"
+      ]
     },
     "00037840-6089-42ec-8c5c-281f9f474504": {
       "name": "Nissa, Worldsoul Speaker",
@@ -143066,6 +143186,17 @@
       ],
       "reviewedAt": "2026-12-25T20:13:42.3263521+00:00"
     },
+    "75ed6946-e7b1-4bf8-a05c-62a2ba5a6c79": {
+      "name": "Ral Zarek",
+      "rating": 1,
+      "scryfallId": "fcdbb062-0b0b-4b4c-b4db-dd149f744baa",
+      "effects": [
+        "Removal",
+        "Burn",
+        "ExtraTurn"
+      ],
+      "reviewedAt": "2026-12-29T09:18:41.3495964+00:00"
+    },
     "3affd37a-d4f6-488a-b30f-8e824b640687": {
       "name": "Ral and the Implicit Maze",
       "rating": 1,
@@ -154598,6 +154729,16 @@
       ],
       "reviewedAt": "2026-10-29T18:45:33.685578+00:00"
     },
+    "ab655810-f67e-4576-9174-35b16f5e3235": {
+      "name": "Saheeli, Sublime Artificer",
+      "rating": 1,
+      "scryfallId": "5a10b543-d5d4-42a8-9ee8-dada59a2ad7e",
+      "effects": [
+        "Tokens",
+        "Clone"
+      ],
+      "reviewedAt": "2026-11-11T19:19:34.6516372+00:00"
+    },
     "0e084342-31ff-47a5-9fd8-5b385add7a1a": {
       "name": "Saheeli, the Gifted",
       "rating": 1,
@@ -155123,6 +155264,16 @@
         "Buff"
       ],
       "reviewedAt": "2026-11-11T19:32:45.5324891+00:00"
+    },
+    "80405d7a-f533-44bd-ac85-890476cf2b78": {
+      "name": "Samut, Tyrant Smasher",
+      "rating": 1,
+      "scryfallId": "e0457e3f-56c1-401b-8e08-f04b95c55e2d",
+      "effects": [
+        "Filter",
+        "Buff"
+      ],
+      "reviewedAt": "2026-11-11T20:10:39.2924031+00:00"
     },
     "ee89c719-5ae8-4316-bfd0-cfe3684b5859": {
       "name": "Samut, the Driving Force",
@@ -186404,6 +186555,15 @@
       ],
       "reviewedAt": "2026-10-29T18:36:43.2144993+00:00"
     },
+    "cda93cf5-da51-4117-b461-f4448aa2d16c": {
+      "name": "Teyo, the Shieldmage",
+      "rating": 1,
+      "scryfallId": "a974571c-d8d5-4860-9077-2023e5f32a24",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-10-29T18:47:03.3203199+00:00"
+    },
     "644eeefd-e684-4ca8-8aef-a892ca130c07": {
       "name": "Teysa Karlov",
       "rating": 1,
@@ -186517,6 +186677,16 @@
         "Filter"
       ],
       "reviewedAt": "2026-10-10T19:32:45.0565843+00:00"
+    },
+    "0eb11b2d-a397-48da-a0f3-9f0f83f42282": {
+      "name": "Tezzeret, Cruel Captain",
+      "rating": 1,
+      "scryfallId": "02e8e540-8aa3-4e6a-9a11-c3949cab5f0f",
+      "effects": [
+        "Buff",
+        "Tutor"
+      ],
+      "reviewedAt": "2026-09-11T22:00:45.5468595+00:00"
     },
     "e5a95145-dc29-4bfc-bb14-b7a269268366": {
       "name": "Tezzeret, Cruel Machinist",
@@ -186849,6 +187019,17 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-09-08T09:49:38.2979367+00:00"
+    },
+    "483c747a-b602-4747-95bc-72c2c17ed509": {
+      "name": "The Aetherspark",
+      "rating": 1,
+      "scryfallId": "05690d52-06c4-40b1-8360-380418a83250",
+      "effects": [
+        "Ramp",
+        "CardAdvantage",
+        "Buff"
+      ],
+      "reviewedAt": "2026-09-11T21:53:04.1922834+00:00"
     },
     "8c0b9596-c44f-44fb-89c9-056da0db33d3": {
       "name": "The Akroan War",
@@ -204580,6 +204761,17 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-09-29T14:25:18.8110691+00:00"
+    },
+    "3e83dec6-e1a0-4137-aaab-308dfd3122e1": {
+      "name": "Vivien, Arkbow Ranger",
+      "rating": 1,
+      "scryfallId": "592c5e27-c538-425e-b41f-1d6708428853",
+      "effects": [
+        "Removal",
+        "Buff",
+        "Tutor"
+      ],
+      "reviewedAt": "2026-10-20T19:38:34.2584019+00:00"
     },
     "5513b150-c08f-4f3e-8e41-fd7b43d00b78": {
       "name": "Vivien, Nature's Avenger",
