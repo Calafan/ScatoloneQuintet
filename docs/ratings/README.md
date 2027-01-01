@@ -9,7 +9,21 @@ come sono state dette.
 
 Una versione breve è in [In breve](In-breve.md).
 
-Aggiornato al 23 dicembre 2026.
+Aggiornato al 1° gennaio 2027.
+
+## Come si gioca
+
+- Draft da 4 buste di 10 carte a testa, 160 carte in tutto. I due compagni possono scambiarsi 3 carte a testa.
+- Il mazzo è di solito di 40 carte: 23 o 24 carte e 16 o 17 terre.
+- I colori del mazzo dipendono da come va il draft: di solito due, alcune volte tre o quattro, un po' meno spesso uno
+  solo.
+- 20 vite a testa. Una partita dura in media una decina di turni.
+- Ognuno gioca il proprio turno, in quest'ordine: giocatore 1 della squadra A, giocatore 1 della B, giocatore 2 della
+  B, giocatore 2 della A.
+- Ognuno attacca e blocca solo con le proprie creature. Gli effetti invece valgono per tutto il tavolo.
+- Finché sono tutti in gioco, ognuno attacca il giocatore che ha di fronte. Quando un giocatore muore, il suo compagno
+  viene attaccato da tutti e due gli avversari e può attaccare chi vuole.
+- Dopo la seconda e la quarta partita i due vincitori si scambiano di posto tra loro.
 
 ## La scala
 
@@ -106,7 +120,8 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 ## 2 contro 2
 
 - "Each opponent" vale più di "target opponent".
-- Si attacca sempre il giocatore di fronte: i danni da combattimento a te sono certi, non situazionali.
+- Finché sono tutti in gioco si attacca il giocatore di fronte: i danni da combattimento a te sono certi, non
+  situazionali.
 - Una magia che puoi lanciare sul socio vale anche per il socio. Stappare le terre del socio conta (Candelabra of
   Tawnos 5). Un'aura che anima una terra si può mettere sulla terra del socio. Un turno in più a 5 mana vale 3
   (Temporal Manipulation, Capture of Jingzhou), ma 4 se puoi darlo anche al socio (Time Warp). A 6 mana vale 3 se puoi
