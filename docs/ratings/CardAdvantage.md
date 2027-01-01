@@ -68,7 +68,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | artefatto a 1 o 2 mana che a ogni turno pesca, cambia una carta o sceglie la prossima | 3 | Sensei's Divining Top, Endless Atlas, Azor's Gateway // Sanctum of the Sun |
 | 2 mana, a ogni turno migliora la pescata, poi è una terra che cerca una magia | 3 | Search for Azcanta // Azcanta, the Sunken Ruin |
 | artefatto a 2 mana che dà un vantaggio lento, un turno alla volta | 2 | Sunset Pyramid, Treasure Map // Treasure Cove |
-| 1 mana, pesca sacrificando una creatura per {1}{B}: incantesimo 1, artefatto 2 | 1 / 2 | Vampiric Rites 1, Witch's Cauldron 2 |
+| 1 mana, pesca sacrificando una creatura per {1}{B} | 1 | Vampiric Rites, Witch's Cauldron |
 | conspiracy: una carta a ogni magia col nome scelto | 3 | Iterative Analysis |
 | equipaggiamento o aura che pesca solo se la creatura colpisce o viene bloccata | 1 | Rogue's Gloves, Mask of Riddles, Infiltration Lens, Keen Sense, Sixth Sense, Curious Obsession |
 | pesca solo attaccando con due creature, senza creare da sola chi attacca (Chivalric Alliance, 4, lo crea) | 1 | Military Intelligence |
@@ -114,7 +114,7 @@ valgono per tutte le carte sono nel [README](README.md).
 |---|---|---|
 | oro, scatta solo quando attacchi ma trova una creatura nella maggior parte dei casi | 3 | Doors of Durin |
 | planeswalker a 5 mana, anche oro, il cui +1 crea una 3/2 a turno | 3 | Quintorius Kand |
-| a 6 mana: "il controllo sulla carta scelta e nessun limite di costo valgono più dell'automatismo" | 3 / 2 | Planetarium of Wan Shi Tong 3, Chimil, the Inner Sun 2 |
+| a 6 mana: "il controllo sulla carta scelta e nessun limite di costo valgono più dell'automatismo" | 3 / 1 | Planetarium of Wan Shi Tong 3, Chimil, the Inner Sun 1 |
 | con station: "non si attiva praticamente mai" | 1 | U.S.S. Discovery, at Black Alert |
 | carte a caso e complicate | 1 | The Deck of Many Things |
 | planeswalker incolore a 4 mana: una carta in più a ogni turno in qualsiasi mazzo, o un corpo | 4 | Karn, Scion of Urza |

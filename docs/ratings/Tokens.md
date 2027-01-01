@@ -109,7 +109,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | a 3 mana, a ogni turno un segnalino +1/+1, oppure un 3/3 se hai una creatura con forza 4 o più | 3 | Sylvan Scavenging |
 | maledizione a 3 mana: un 2/2 a chi attacca il giocatore scelto, anche al compagno | 3 | Curse of Disturbance, Curse of Shallow Graves |
 | artefatto a 3 mana: un 6/6 con travolgere ogni tre magie degli avversari | 3 | Chimeric Egg |
-| artefatto a 3 mana: un 3/3 ogni tre tue magie artefatto | 2 | Golem Foundry |
+| artefatto a 3 mana: un 3/3 ogni tre tue magie artefatto | 1 | Golem Foundry |
 | un 2/2 coperto a 3 mana con volare e anti-malocchio o legame vitale | 1 | Cloudform, Lightform |
 | rapidità alla squadra, e un 3/3 per 3 mana sacrificando una terra | 1 | Hammer of Purphoros |
 | una pedina 1/1 per 3 o 4 mana ogni volta | 1 | Whirlermaker, Sarpadian Empires, Vol. VII |
@@ -124,7 +124,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana: due 2/2 che diventano 3/3 | 3 | Liliana's Mastery |
 | 5 mana: un corpo che dipende dal tavolo, ma si ripete: un 2/2 quando un avversario non lancia creature, un 5/5 volante se hai una sola creatura | 3 | Predatory Advantage, Demonic Rising |
 | aura a 5 mana: +3/+3 e una pedina 1/1 a ogni mantenimento, anche degli altri | 3 | Verdant Embrace |
-| 7 mana: un 2/2 a turno | 2 | Summoning Station |
+| 7 mana: un 2/2 a turno | 1 | Summoning Station |
+| equipaggiamento a 2 mana che entra con un corpo: un 3/1 con equip {1}, o un 2/1 che fa 1 danno a ogni avversario per ogni tua magia non creatura | 3 | Barbed Batterfist, Black Mage's Rod |
 | aura a 5 mana su una tua creatura, con una o due pedine 2/2 | 1 | Raised by Wolves, Wolfkin Bond, Knightly Valor |
 | 5 o 6 mana, e poi altro mana per ogni pedina | 1 | Leafdrake Roost, Myr Matrix, Tatsumasa, the Dragon's Fang |
 
