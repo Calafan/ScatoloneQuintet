@@ -198,7 +198,7 @@ Le terre deposito bicolori sono in [Colori](ManaFixing.md).
 | due mana incolori dal primo turno; il prezzo è solo la vita | 4 | Ancient Tomb |
 | due mana incolori, ma si sacrifica quando giochi un'altra terra | 3 | City of Traitors |
 | un mana per ogni permanente che hai di solito: creature o artefatti | 2 | Gaea's Cradle, Tolarian Academy |
-| tre mana incolori, ma solo per lanciare artefatti | 2 | Mishra's Workshop |
+| tre mana incolori, ma solo per lanciare artefatti | 1 | Mishra's Workshop |
 | un mana per ogni permanente che di solito non hai (incantesimi, Paludi, Locus): "troppo difficili da attivare" | 1 | Serra's Sanctum, Cabal Coffers, Cloudpost |
 | due mana incolori solo quando hai molte terre, solo per certe magie, o una volta sola | 1 | Temple of the False God, Eldrazi Temple, Crystal Vein |
 | deposito di un solo colore: entra tappata e accumula mana a turni, senza fix | 1 | Bottomless Vault, Icatian Store, Saprazzan Cove |
@@ -216,7 +216,7 @@ Le terre deposito bicolori sono in [Colori](ManaFixing.md).
 | lo stesso, ma verde | 3 | Font of Fertility |
 | equipaggiamento: una terra base a ogni attacco | 3 | Sword of the Animist |
 | 2 mana, tante terre base stappate quanti sono i giocatori con almeno due terre più di te | 3 | Surveyor's Scope |
-| terra che si sacrifica per due terre base, a 4 mana | 2 | Blighted Woodland |
+| terra che si sacrifica per due terre base: a 2 mana, dello stesso tipo e tappata, 3; a 4 mana 2 | 3 / 2 | Myriad Landscape 3, Blighted Woodland 2 |
 | due terre, ma dopo averne giocate altre tre | 1 | Khalni Heart Expedition |
 
 ### Che stappano le terre o ne aumentano il mana

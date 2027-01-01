@@ -49,7 +49,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | macina a ogni turno senza pagare altro, ma poco o tardi | 3 | Curse of the Bloody Tome, Patient Rebuilding, Grindclock |
 | 1-3 mana: una o due carte ogni volta che peschi, metti un permanente, o un avversario lancia una magia | 3 | Jace's Erasure, Altar of the Brood, Memory Erosion |
 | artefatto che ogni tanto ti dà un artefatto dell'avversario | 3 | Thought Dissector |
-| terra che macina tre carte pagando, in due colori | 2 | Nephalia Drownyard |
+| terra che macina tre carte pagando, in due colori | 1 | Nephalia Drownyard |
 | vuole solo magie blu, una terra che si tappa, o vite perse | 1 | Drowned Secrets, Chronic Flooding, Mindcrank |
 | artefatto che fa macinare ogni giocatore, anche te e il socio | 1 | Whetstone, Worry Beads |
 | artefatto da {4} che, per {8} e tappandolo, fa macinare 8 a un giocatore: costo alto per un effetto su un giocatore solo | 1 | Tower of Murmurs |

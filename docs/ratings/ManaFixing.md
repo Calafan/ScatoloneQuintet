@@ -31,7 +31,7 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | 1 vita per colore, {1}, sacrifica: pesca | 4 | Horizon Canopy, Fiery Islet |
 | filtro: {c}, oppure paghi un mana ibrido e ne fai due dei due colori | 3 | Cascade Bluffs, Graven Cairns |
 | filtro che da solo non fa mana: {1}, {t}: uno per ciascuno dei due colori | 1 | Darkwater Catacombs, Mossfire Valley, Viridescent Bog |
-| incolore, oppure uno dei due colori, ma ogni avversario guadagna 1 vita | 2 | Grove of the Burnwillows |
+| incolore, oppure uno dei due colori, ma ogni avversario guadagna 1 vita: un punto sotto le pain | 3 | Grove of the Burnwillows |
 
 ### Due colori, stappate dalla situazione
 
@@ -81,6 +81,7 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | lo stesso, senza il tipo Gate | 4 | Thriving Bluff, Thriving Isle |
 | tappata; un colore, o qualsiasi colore per due volte: "per un mazzo a due colori la Thriving è una duale tappata per sempre, la Vivid per due volte e poi mono; per tre colori il contrario" | 4 | Vivid Crag, Vivid Meadow |
 | qualsiasi colore con un costo: 1 danno a ogni tap, oppure stappata nei primi tre turni e poi 1 vita | 4 | City of Brass, Mana Confluence, Starting Town |
+| tappata; incolore, oppure qualsiasi colore con 1 danno | 3 | Grand Coliseum |
 | tappata, paghi {1} o la sacrifichi | 3 | Archway Commons, Rupture Spire, Transguild Promenade |
 | tappata, tappi un tuo permanente (o artefatto o terra) stappato, o la sacrifichi: "tappare una tua terra stappata è lo stesso prezzo di pagare {1}" | 3 | Command Bridge, Public Thoroughfare |
 | tappata, un solo colore scelto entrando, senza altro | 1 | Mirage Mesa, Crossroads Village |
@@ -90,7 +91,7 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | stappata, tre colori scelti durante il draft, due dagli altri giocatori | 4 | Paliano, the High City |
 | qualsiasi colore, ma ogni volta regala un 1/1 a un avversario | 1 | Forbidden Orchard |
 | vuole un comandante | 1 | Command Tower, Opal Palace |
-| il colore solo una volta, o un turno sì e uno no | 2 | Aether Hub, Tendo Ice Bridge, Mirrodin's Core |
+| il colore solo una volta, o un turno sì e uno no | 1 | Aether Hub, Tendo Ice Bridge, Mirrodin's Core |
 | il colore solo con una creatura o un artefatto in campo | 1 | Holdout Settlement, Spire of Industry |
 | il colore solo per un tipo di creatura o di magia | 1 | Cavern of Souls, Unclaimed Territory, Pillar of the Paruns |
 
@@ -100,13 +101,14 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 |---|---|---|
 | {t}, sacrifica: una base qualsiasi in campo tappata: "almeno prendono qualsiasi" | 3 | Evolving Wilds, Terramorphic Expanse, Vibrant Cityscape |
 | lo stesso, con ciclo | 3 | Hobbit Hole |
+| lo stesso con 1 vita, ma la terra si stappa se hai un Elfo | 3 | Elven Passage |
 | lo stesso, stappata se controlli quattro terre | 4 | Fabled Passage |
 | lo stesso, oppure rende non bloccabile una creatura di forza 2 o meno | 4 | Escape Tunnel |
 | {c}; {t}, sacrifica: una base di uno di tre tipi, tappata; ciclo con tre simboli colorati | 4 | Bountiful Landscape, Tranquil Landscape |
 | {c}; {1}, {t}, sacrifica: una base qualsiasi tappata: "Shire prende qualsiasi base, la Panorama uno di tre tipi" | 2 | Shire Terrace, Unexplored Territory, Promising Vein |
 | tappata; {t}, sacrifica: una terra con uno dei due tipi, in campo stappata: "Mirage molto lenta" | 1 | Bad River, Rocky Tar Pit |
 | {c}; paghi {1} per una base di tre tipi, o {2} per una base qualsiasi, e sacrifichi: "le cercaterre col prezzo restano basse" | 1 | Naya Panorama, Terminal Moraine |
-| {c}; oppure dalla mano, per {1}, diventa una base qualsiasi | 2 | Ash Barrens |
+| {c}; oppure dalla mano, per {1}, diventa una base qualsiasi | 3 | Ash Barrens |
 
 ### Tipi base a tutte le terre
 

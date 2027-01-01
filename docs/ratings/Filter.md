@@ -60,7 +60,7 @@ Le regole che valgono per tutte le carte sono nel [README](README.md).
 | artefatto da 1 mana, {2},{T}: saccheggio, le carte scartate vengono esiliate e con {4}, {T} e sacrificandolo tornano tutte in mano: "qui le carte le puoi riprendere" | 3 | Bag of Holding |
 | a ogni mantenimento fa scry 1 o sorveglia 1: Regenerations Restored ha anche le vite e il turno extra, ed è "da testare" | 3 / 1 | Regenerations Restored 3, Think Tank 1 |
 | Classe a 2 mana: sconto al primo artefatto del turno, poi cerca un artefatto | 1 | Artificer Class |
-| terra di un solo colore, un modo scelto entrando stappata: "i voti scendono con la forza del primo modo" | 3 / 2 / 1 | Ni'Var Science Academy 3 (volare o sorveglia 1), Federation Outpost 2 (2 vite o sorveglia 1), The Unicomplex 1 (creatura dal cimitero in cima o sorveglia 1) |
+| terra di un solo colore, un modo scelto entrando stappata: "i voti scendono con la forza del primo modo" | 3 / 1 | Ni'Var Science Academy 3 (volare o sorveglia 1), Federation Outpost 1 (2 vite o sorveglia 1), The Unicomplex 1 (creatura dal cimitero in cima o sorveglia 1) |
 | veicolo a 2 mana, 3/3 volante, che pesca e scarta quando attacca o blocca | 4 | Smuggler's Copter |
 | equipaggiamento a 3 mana, +1/+1 per ogni terra in campo con il nome scelto | 3 | Strata Scythe |
 | incantesimo a 3 mana: ogni turno una carta in più, poi ne scarti una | 3 | Monastery Siege |

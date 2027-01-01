@@ -63,7 +63,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | incantesimo che pesca solo se la creatura colpisce, ma intanto la protegge con un segnalino scudo | 3 | Family's Favor |
 | pesca tre quando un giocatore lancia una magia, ma in 2v2 frena anche il compagno | 3 | Standstill |
 | terra che pesca una carta: "pescare nelle prime carte porta quasi sempre alla vittoria" | 5 | Library of Alexandria |
-| terra incolore: {3}, {t}: pesca, con una creatura di forza 4 o più | 2 | Bonders' Enclave |
+| terra incolore: {3}, {t}: pesca, con una creatura di forza 4 o più | 1 | Bonders' Enclave |
 | equipaggiamento a 1 mana con equip {1}: due carte quando muore la creatura che lo porta | 5 | Skullclamp |
 | artefatto a 1 o 2 mana che a ogni turno pesca, cambia una carta o sceglie la prossima | 3 | Sensei's Divining Top, Endless Atlas, Azor's Gateway // Sanctum of the Sun |
 | 2 mana, a ogni turno migliora la pescata, poi è una terra che cerca una magia | 3 | Search for Azcanta // Azcanta, the Sunken Ruin |
@@ -72,7 +72,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | conspiracy: una carta a ogni magia col nome scelto | 3 | Iterative Analysis |
 | equipaggiamento o aura che pesca solo se la creatura colpisce o viene bloccata | 1 | Rogue's Gloves, Mask of Riddles, Infiltration Lens, Keen Sense, Sixth Sense, Curious Obsession |
 | pesca solo attaccando con due creature, senza creare da sola chi attacca (Chivalric Alliance, 4, lo crea) | 1 | Military Intelligence |
-| terra incolore che pesca se in cima c'è una carta innevata | 2 | Scrying Sheets |
+| terra incolore che pesca se in cima c'è una carta innevata | 1 | Scrying Sheets |
 | terra che pesca con una condizione, a tutti, o sacrificandosi per 5 mana o più | 1 | Arch of Orazca, Sea Gate Wreckage, Mikokoro, Center of the Sea, Memorial to Genius, Blighted Cataract |
 | 2 mana, pesca due o tre carte solo più avanti, sacrificandosi | 1 | Font of Fortunes, Hatching Plans, Ior Ruin Expedition, Era of Innovation |
 | planeswalker a 3 mana: un muro a ogni turno, o un segnalino a tutta la squadra | 3 | Nissa, Voice of Zendikar |

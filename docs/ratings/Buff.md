@@ -137,12 +137,12 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 
 | carte | voto | esempi |
 |---|---|---|
-| terra di un colore con un'abilità attivata che aiuta una creatura: una terra senza fix prende il voto solo dalla sua abilità | 2 | Pendelhaven |
-| terra incolore che per 4 mana di due colori mette un segnalino +1/+1 su ogni tua creatura | 2 | Gavony Township |
-| terra incolore che per 2 mana di due colori, o per X, dà forza e un'abilità a una creatura | 2 | Slayers' Stronghold, Skarrg, the Rage Pits, Kessig Wolf Run |
-| terra che per {R} dà rapidità a una creatura qualsiasi | 2 | Hanweir Battlements, Flamekin Village |
-| terra incolore che per 4 mana di due colori dà tocco letale e legame vitale alla squadra | 2 | Vault of the Archangel |
+| terra di un colore con un'abilità attivata che aiuta una creatura: una terra senza fix prende il voto solo dalla sua abilità | 1 | Pendelhaven |
+| terra che per 4 mana, di uno o di due colori, mette un segnalino +1/+1 su ogni tua creatura | 3 | Gavony Township, Abandoned Air Temple |
+| terra incolore che per 2 mana di due colori, o per X, dà forza e un'abilità a una creatura, "anche al socio" | 3 | Slayers' Stronghold, Skarrg, the Rage Pits, Kessig Wolf Run |
+| terra che per {R} dà rapidità a una creatura qualsiasi: incolore ma sempre stappata 2, rossa ma quasi sempre tappata 1 | 2 / 1 | Hanweir Battlements 2, Flamekin Village 1 |
+| terra incolore che per 4 mana di due colori dà tocco letale e legame vitale alla squadra | 1 | Vault of the Archangel |
 | terra che aiuta solo creature leggendarie, o una sola volta quando entra | 1 | Shizo, Death's Storehouse, Okina, Temple to the Grandfathers, Teetering Peaks |
 | terra incolore che dà doppio attacco a una creatura, ma per 4 mana di due colori | 1 | Sunhome, Fortress of the Legion |
-| terra verde che entra tappata e, senza altro mana, mette un segnalino +1/+1 sulle creature verdi entrate nel turno | 2 | Oran-Rief, the Vastwood |
+| terra verde che entra tappata e, senza altro mana, mette un segnalino +1/+1 sulle creature verdi entrate nel turno | 1 | Oran-Rief, the Vastwood |
 | terra che si sacrifica, o sacrifica un Deserto, per un bonus di un turno | 1 | Hashep Oasis, Shefet Dunes, Centaur Garden |
