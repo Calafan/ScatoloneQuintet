@@ -3068,6 +3068,15 @@
       ],
       "reviewedAt": "2026-10-27T15:13:25.72635+00:00"
     },
+    "01ed9139-293d-4477-a145-3c6fe59266c7": {
+      "name": "Airship Engine Room",
+      "rating": 1,
+      "scryfallId": "0b98ba34-f251-4bd0-9d75-1d4445be5cfd",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T21:53:57.1207276+00:00"
+    },
     "cb666ea8-55e3-4e27-ae6d-806677dfc17a": {
       "name": "Airtight Alibi",
       "rating": 1,
@@ -12915,6 +12924,16 @@
       "scryfallId": "591e124d-3317-455e-9189-5d76089c1c03",
       "effects": []
     },
+    "cb91e842-9f06-4863-a328-2cabe1bcfe27": {
+      "name": "Ballroom",
+      "rating": 1,
+      "scryfallId": "6e982bf8-382f-4987-bc39-28e1ce290340",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-26T21:10:49.9920108+00:00"
+    },
     "c87dff29-fa4c-44f4-9de6-d85a347c1720": {
       "name": "Ballroom Brawlers",
       "rating": 1,
@@ -16526,6 +16545,16 @@
       "effects": [],
       "reviewedAt": "2026-10-09T10:55:23.9596605+00:00"
     },
+    "a4fc174e-7fa6-41a8-ae03-255f226840f9": {
+      "name": "Billiard Room",
+      "rating": 1,
+      "scryfallId": "dc2a3de1-01ac-4425-8534-e5019e01f2cd",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-26T21:27:06.7831537+00:00"
+    },
     "ce45d6bd-74e3-401b-983d-028d3fb942da": {
       "name": "Billowing Shriekmass",
       "rating": 1,
@@ -18230,6 +18259,14 @@
       "scryfallId": "ccb4d9a3-e7f6-41e2-9545-4682efd71f46",
       "effects": [],
       "reviewedAt": "2026-12-20T17:56:30.5041223+00:00"
+    },
+    "40d45c02-6416-4e19-8fe3-0ddadf5ba627": {
+      "name": "Blinkmoth Nexus",
+      "rating": 1,
+      "scryfallId": "bf51c665-7823-4d6a-b1da-8c2d93dae10b",
+      "effects": [
+        "Tokens"
+      ]
     },
     "08497e8f-3521-48e4-a1e7-c192b485d891": {
       "name": "Blinkmoth Urn",
@@ -20108,6 +20145,15 @@
         "Wipe"
       ],
       "reviewedAt": "2026-12-25T20:10:42.0784367+00:00"
+    },
+    "6caabc45-4644-4941-a2f3-f04ee7b50a89": {
+      "name": "Boiling Rock Prison",
+      "rating": 1,
+      "scryfallId": "1c2e2220-54d1-4180-93a0-964e3b0ba8b8",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T21:54:12.70464+00:00"
     },
     "5193172c-9024-409e-bd9e-0387971d65fe": {
       "name": "Boiling Rock Rioter",
@@ -34593,6 +34639,16 @@
       ],
       "reviewedAt": "2026-09-04T13:23:13.8977524+00:00"
     },
+    "8f88b0bf-81bd-4223-9dad-d8c49ff4b87a": {
+      "name": "Conservatory",
+      "rating": 1,
+      "scryfallId": "8bab22c5-4742-4f2e-bda1-26c72b09cd9c",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-26T21:07:31.5350927+00:00"
+    },
     "b0c50079-5376-47ff-82c5-d52dbf49afdf": {
       "name": "Consign to the Pit",
       "rating": 1,
@@ -41032,6 +41088,15 @@
       "effects": [],
       "reviewedAt": "2026-12-06T21:06:28.2230529+00:00"
     },
+    "4869a530-757f-4364-8d8e-4dc8001f433c": {
+      "name": "Darkwater Catacombs",
+      "rating": 1,
+      "scryfallId": "2583b941-6156-4c4b-a068-0d0ac75a3dd3",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-15T10:32:17.3381634+00:00"
+    },
     "c4893a24-3cbc-4011-bef4-50e0c4dce16e": {
       "name": "Darkwater Egg",
       "rating": 1,
@@ -44777,6 +44842,15 @@
       ],
       "reviewedAt": "2026-12-17T15:02:53.6471805+00:00"
     },
+    "3edf9201-265f-4cd9-b27b-8073bf1a4cf2": {
+      "name": "Desolate Mire",
+      "rating": 1,
+      "scryfallId": "05f38637-8cdc-42bb-b164-85596b6b14b9",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-26T21:18:35.057018+00:00"
+    },
     "a80c3af8-470e-4e95-9579-cfdf18fbdbfa": {
       "name": "Desolation",
       "rating": 1,
@@ -45931,6 +46005,16 @@
         "DeathAffinity"
       ],
       "reviewedAt": "2026-09-08T09:57:21.0344377+00:00"
+    },
+    "0880461e-8943-443b-90e7-ff84eef46550": {
+      "name": "Dining Room",
+      "rating": 1,
+      "scryfallId": "1bf8dcb2-6fe7-4ab3-b290-fb427d116c74",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-26T21:16:43.3672174+00:00"
     },
     "26e988da-52cf-4382-8646-a27c5ad1b92d": {
       "name": "Dino DNA",
@@ -59790,6 +59874,15 @@
       ],
       "reviewedAt": "2026-11-28T12:49:37.2522456+00:00"
     },
+    "0c25f6b1-8fb3-4406-9605-0282d2dbbcec": {
+      "name": "Faerie Conclave",
+      "rating": 1,
+      "scryfallId": "ae3ede87-b026-4781-81ab-8652664f8e41",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-12-06T22:01:37.9269614+00:00"
+    },
     "ccbf7141-69c9-407d-b68e-c1c63ddef213": {
       "name": "Faerie Duelist",
       "rating": 1,
@@ -62405,6 +62498,15 @@
       "rating": 1,
       "scryfallId": "cdf8248c-ef2c-4b1e-8a0b-05def43ca2af",
       "effects": []
+    },
+    "62c15af0-40e1-407d-b056-7a3d909e3fdb": {
+      "name": "Ferrous Lake",
+      "rating": 1,
+      "scryfallId": "0406ff96-419b-44bc-b836-a39eaa55ae78",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-25T08:53:58.5137614+00:00"
     },
     "1f0f068a-fd4e-4a6f-9439-0e694e34a945": {
       "name": "Ferrovore",
@@ -66049,6 +66151,15 @@
       ],
       "reviewedAt": "2026-10-09T13:35:02.8553485+00:00"
     },
+    "b56bb8cb-457e-4b85-9bf9-5e891e79f1dd": {
+      "name": "Foggy Bottom Swamp",
+      "rating": 1,
+      "scryfallId": "226af626-873d-4bd2-b889-000f8316786f",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T21:54:33.9290082+00:00"
+    },
     "1941cf7a-ad53-4bce-beea-104951619a30": {
       "name": "Foggy Swamp Hunters",
       "rating": 1,
@@ -66501,6 +66612,15 @@
         "Pacify"
       ],
       "reviewedAt": "2026-11-28T12:52:04.4014988+00:00"
+    },
+    "cabf7953-0fac-4dbb-b3ae-05e85e02b3fc": {
+      "name": "Forbidding Watchtower",
+      "rating": 1,
+      "scryfallId": "96503ed7-aa68-439f-95b0-6ac2c48e3935",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-12-15T10:57:21.2435441+00:00"
     },
     "4770ec88-bc7b-457e-8f67-ae46e2cf4caa": {
       "name": "Force Away",
@@ -71577,6 +71697,15 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-12-27T15:41:17.7155973+00:00"
+    },
+    "9cc02c16-8cf9-4ac7-9475-231c27121968": {
+      "name": "Ghitu Encampment",
+      "rating": 1,
+      "scryfallId": "bf09ecef-1e30-4206-9648-8fe5c8a71c71",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-12-10T11:15:58.9659499+00:00"
     },
     "3e792338-4a21-4a06-ad94-39931118e06c": {
       "name": "Ghitu Fire-Eater",
@@ -80853,12 +80982,31 @@
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
+    "949e455d-6a9e-491a-892f-826cc8be0fd9": {
+      "name": "Hall",
+      "rating": 1,
+      "scryfallId": "ab3d0e50-630a-4ccc-aa79-1db912ea801e",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-26T21:33:04.9514051+00:00"
+    },
     "937a04c2-41be-4ff3-8992-6628a9ee9792": {
       "name": "Hall Monitor",
       "rating": 1,
       "scryfallId": "02fdc551-0b22-49f4-8765-143ad82f16a3",
       "effects": [],
       "reviewedAt": "2026-11-12T14:34:30.0539009+00:00"
+    },
+    "dc0a51d4-5b7e-4987-b1fe-349fd118a625": {
+      "name": "Hall of Echoes",
+      "rating": 1,
+      "scryfallId": "4a771010-b397-4849-ac9b-08e4dd5d6a72",
+      "effects": [
+        "Clone"
+      ],
+      "reviewedAt": "2026-12-30T16:46:09.9728536+00:00"
     },
     "3da9fecc-064a-44e6-b88e-4b10194e367e": {
       "name": "Hall of Gemstone",
@@ -91354,6 +91502,14 @@
       ],
       "reviewedAt": "2026-11-13T12:00:44.414605+00:00"
     },
+    "675281ff-b81f-4e5e-9f85-9f8cd202b50b": {
+      "name": "Inkmoth Nexus",
+      "rating": 1,
+      "scryfallId": "ec50c1c3-885e-47d3-ada7-cc0edbf09df1",
+      "effects": [
+        "Tokens"
+      ]
+    },
     "6a45d09a-6af3-45fb-8f7c-cf630cb37f24": {
       "name": "Inkrise Infiltrator",
       "rating": 1,
@@ -100018,6 +100174,16 @@
         "LifeGain"
       ]
     },
+    "47f71408-5509-4651-9121-fd0867adae00": {
+      "name": "Kitchen",
+      "rating": 1,
+      "scryfallId": "4388ae8f-a2c4-4e0d-a6a1-0204ff3f469b",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-26T21:26:52.5103724+00:00"
+    },
     "eaa2ad31-065d-4aa3-a39c-5e491dd59022": {
       "name": "Kitchen Imp",
       "rating": 1,
@@ -102434,6 +102600,15 @@
         "Ramp"
       ],
       "reviewedAt": "2026-09-10T16:09:12.910744+00:00"
+    },
+    "da81b78b-89fd-4fc1-9395-b5b01b96be70": {
+      "name": "Kyoshi Village",
+      "rating": 1,
+      "scryfallId": "8d5f3008-2af8-4e81-8847-1c91f524e747",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T21:54:59.1678236+00:00"
     },
     "4bb0596f-df1d-4977-bb8b-4d2e6648dcb3": {
       "name": "Kyoshi Warrior Exemplars",
@@ -105122,6 +105297,16 @@
         "Sacrifice"
       ],
       "reviewedAt": "2026-09-12T10:00:36.2509079+00:00"
+    },
+    "33a7d29a-ebc0-4606-91b6-7381e2a16016": {
+      "name": "Library",
+      "rating": 1,
+      "scryfallId": "442cf173-8042-40fa-98d6-6ca93caa3e03",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-26T21:17:48.0230998+00:00"
     },
     "eb0e6f63-2861-4392-ac0e-64380fbbd8ae": {
       "name": "Library Larcenist",
@@ -108189,6 +108374,16 @@
         "Counter"
       ],
       "reviewedAt": "2026-09-11T22:03:23.1296296+00:00"
+    },
+    "98a22879-d0b2-441f-bcf6-a67b4552b73c": {
+      "name": "Lounge",
+      "rating": 1,
+      "scryfallId": "4b197079-488d-47c6-a494-8baf36c48667",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-26T21:06:09.5901908+00:00"
     },
     "9b87b4cd-4fb9-4bb3-b4c0-de1fcc6f44a2": {
       "name": "Love Song of Night and Day",
@@ -113904,6 +114099,15 @@
       ],
       "reviewedAt": "2026-09-08T12:27:41.0118872+00:00"
     },
+    "66208129-20fb-4cb4-8f00-8d4574c9c653": {
+      "name": "Meditation Pools",
+      "rating": 1,
+      "scryfallId": "cc078fc6-4470-473f-9e24-d2c470e09141",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T21:55:00.0166453+00:00"
+    },
     "724c29a2-1783-401e-887c-2189afd5a944": {
       "name": "Meditation Puzzle",
       "rating": 1,
@@ -118169,6 +118373,15 @@
         "Tokens"
       ]
     },
+    "dfd2c57a-4557-4df1-8f6f-da2cbd317f12": {
+      "name": "Misty Palms Oasis",
+      "rating": 1,
+      "scryfallId": "7cc29ddb-8f44-4493-985d-2fac35f9f34d",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T21:55:00.769068+00:00"
+    },
     "d92411b3-cb25-4123-a78e-4f785dfdae0c": {
       "name": "Mite Overseer",
       "rating": 1,
@@ -120405,6 +120618,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-10T10:33:23.6082755+00:00"
+    },
+    "23bbd091-f6ff-4514-97aa-42c08164b4eb": {
+      "name": "Mossfire Valley",
+      "rating": 1,
+      "scryfallId": "6b6c08ce-d01d-4ae6-81d3-149679e27e6a",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-10T15:33:52.4315855+00:00"
     },
     "a41b610e-125d-4921-81f9-6391f9214d12": {
       "name": "Mosstodon",
@@ -126202,6 +126424,15 @@
       "effects": [],
       "reviewedAt": "2026-09-05T11:59:48.4550229+00:00"
     },
+    "3fcd1432-66d0-40e1-85ef-b57a6fa94b7c": {
+      "name": "North Pole Gates",
+      "rating": 1,
+      "scryfallId": "bcf7b9da-d35d-4338-b4d9-83e47dc058ee",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T21:55:01.7198946+00:00"
+    },
     "a1230e78-0bfa-489e-a1b9-3c227bceb6fb": {
       "name": "North Pole Patrol",
       "rating": 1,
@@ -128558,6 +128789,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-10-29T18:39:04.1978888+00:00"
+    },
+    "6f9a4bb2-5959-4a5c-83af-c2729e6673df": {
+      "name": "Omashu City",
+      "rating": 1,
+      "scryfallId": "c21e413b-96ed-4ded-b567-f1647074ce5f",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T21:55:07.330717+00:00"
     },
     "fd1b237a-7132-4875-b738-8ec65b85ea28": {
       "name": "Omega Myr",
@@ -131012,6 +131252,15 @@
         "Regrowth"
       ],
       "reviewedAt": "2026-11-28T13:50:08.6978162+00:00"
+    },
+    "5ac8e01c-b0a7-4855-a122-1cd26b07c4a5": {
+      "name": "Overflowing Basin",
+      "rating": 1,
+      "scryfallId": "75372ba1-85fb-4923-a62f-4050761c1471",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-26T21:17:52.5989667+00:00"
     },
     "802f8bcd-9219-48cd-a4c5-d9ea9ef60c9e": {
       "name": "Overgrown Arch",
@@ -159635,6 +159884,16 @@
       ],
       "reviewedAt": "2026-12-13T13:07:53.4626331+00:00"
     },
+    "c6a46fc2-fc8f-4dcd-bca7-682abfbf303d": {
+      "name": "Secret Passage",
+      "rating": 1,
+      "scryfallId": "6b35ede8-e882-46fd-9eda-9d6f64c73ea1",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-26T21:23:09.3751866+00:00"
+    },
     "7d0d7480-fddf-4841-bc2a-239e03f97f60": {
       "name": "Secret Plans",
       "rating": 1,
@@ -161269,6 +161528,15 @@
       "scryfallId": "0e27503e-059e-4c44-a817-678e67254111",
       "effects": []
     },
+    "f715f701-a735-42ab-b31a-8e1bd04ac5ff": {
+      "name": "Serpent's Pass",
+      "rating": 1,
+      "scryfallId": "ad87bff5-9b8c-44e4-a6d3-8cc71be9640a",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T21:55:35.3197523+00:00"
+    },
     "5d451958-25f3-4e70-8be2-c832f60f39e9": {
       "name": "Serpent's Soul-Jar",
       "rating": 1,
@@ -162139,6 +162407,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-10T11:48:37.4103673+00:00"
+    },
+    "15687ee3-3cdb-4a8f-a726-46b73bceb792": {
+      "name": "Shadowblood Ridge",
+      "rating": 1,
+      "scryfallId": "69a5f84a-9e9b-42b6-a973-864409d6e564",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-15T11:06:47.3649599+00:00"
     },
     "595a15f0-77f3-4544-8acc-10630e12cc14": {
       "name": "Shadowborn Apostle",
@@ -164106,6 +164383,14 @@
       "scryfallId": "135d1145-8640-44e1-8079-45832fa2556d",
       "effects": [
         "CardAdvantage"
+      ]
+    },
+    "b5f50ad0-a9b3-4bfc-aaf4-55199e489265": {
+      "name": "Shore Leave Planet",
+      "rating": 1,
+      "scryfallId": "54cbe3ca-9a18-4297-aff4-9d13670fefb0",
+      "effects": [
+        "Clone"
       ]
     },
     "4288ba56-ddd0-4bd9-ba61-daf03e9f2d7f": {
@@ -167800,6 +168085,15 @@
         "ManaFixing"
       ],
       "reviewedAt": "2026-12-10T10:15:07.1959053+00:00"
+    },
+    "76f335d0-7f71-4b1a-b60d-73de954cbe2c": {
+      "name": "Skycloud Expanse",
+      "rating": 1,
+      "scryfallId": "c8c0da61-59c5-4206-83d9-c4676e169f01",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-15T10:56:33.2298764+00:00"
     },
     "2ac2b815-2d72-48e6-b43a-18884a74bf95": {
       "name": "Skycoach Waypoint",
@@ -172276,6 +172570,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-11-05T11:38:12.0785932+00:00"
+    },
+    "f3bf22cf-0a6f-4fb6-ba82-63ce290308d6": {
+      "name": "Spawning Pool",
+      "rating": 1,
+      "scryfallId": "43ffec42-57f7-4592-99ab-6284d59829a1",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-12-13T11:36:48.1142652+00:00"
     },
     "b90d2f4d-b4ea-40af-aea0-1ab4234ab80f": {
       "name": "Spawnsire of Ulamog",
@@ -179413,6 +179716,16 @@
       ],
       "reviewedAt": "2026-12-30T16:45:18.5346209+00:00"
     },
+    "7ffadb3f-0b88-416f-b1a1-876383c22720": {
+      "name": "Study",
+      "rating": 1,
+      "scryfallId": "c694bc39-3eae-4b40-8f85-34785f9e75f1",
+      "effects": [
+        "CardAdvantage",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-26T21:23:56.3025613+00:00"
+    },
     "7aae7c7b-0b31-4b48-a8d3-81c913f604cf": {
       "name": "Study Break",
       "rating": 1,
@@ -180333,6 +180646,15 @@
         "Tutor"
       ]
     },
+    "d188a397-c7d9-4f16-bc21-d9e1b5ffc951": {
+      "name": "Sun-Blessed Peak",
+      "rating": 1,
+      "scryfallId": "ae04c862-095f-41d2-8aef-21036d5a0cdc",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-11T21:55:36.0099277+00:00"
+    },
     "9debaed0-b605-4778-9977-216d194ecdeb": {
       "name": "Sun-Collared Raptor",
       "rating": 1,
@@ -180586,6 +180908,15 @@
       ],
       "reviewedAt": "2026-12-15T11:31:43.2097262+00:00"
     },
+    "0a28dff0-2bd6-4105-b73a-b6c4735833fd": {
+      "name": "Sungrass Prairie",
+      "rating": 1,
+      "scryfallId": "7bfa27ee-553e-4c6e-a79c-9757bd74c057",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-12-10T15:32:48.0361632+00:00"
+    },
     "a4c6f546-ad58-41ba-aadd-724958cd4611": {
       "name": "Sunhome Enforcer",
       "rating": 1,
@@ -180732,6 +181063,15 @@
       "effects": [
         "Burn"
       ]
+    },
+    "8d2b2675-19df-4f40-9e8e-196ec097b91c": {
+      "name": "Sunscorched Divide",
+      "rating": 1,
+      "scryfallId": "f84a8f54-9ede-40ee-a783-e58a7e4f2e94",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-25T10:18:11.3624929+00:00"
     },
     "155f14dd-1516-4b9f-ae39-0a6172c69a66": {
       "name": "Sunscour",
@@ -195454,6 +195794,15 @@
       ],
       "reviewedAt": "2026-10-15T08:06:53.194663+00:00"
     },
+    "b53f216d-1592-4eee-b204-502a805fbc8c": {
+      "name": "Treetop Village",
+      "rating": 1,
+      "scryfallId": "02212bd8-0c0f-4e8e-99f1-a8477476c03a",
+      "effects": [
+        "Tokens"
+      ],
+      "reviewedAt": "2026-12-15T14:15:14.9915251+00:00"
+    },
     "3c516327-00a3-4d03-87a3-73b4a90719d3": {
       "name": "Trelane, Squire of Gothos",
       "rating": 1,
@@ -204071,6 +204420,15 @@
         "Tokens"
       ],
       "reviewedAt": "2026-10-06T14:23:28.2299082+00:00"
+    },
+    "6bd6d259-1af7-4dff-a79c-48a616d2a36e": {
+      "name": "Viridescent Bog",
+      "rating": 1,
+      "scryfallId": "ea4ce16b-39bb-4580-9c38-a7c6b9a33609",
+      "effects": [
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-09-12T09:53:27.3274072+00:00"
     },
     "3003e19e-ae60-4e10-b688-d0cac2a63cb2": {
       "name": "Viridescent Wisps",

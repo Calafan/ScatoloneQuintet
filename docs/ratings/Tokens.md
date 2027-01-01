@@ -90,7 +90,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | veicolo a 5 mana con equipaggio 2: "troppo lento" | 1 | Enchanted Carriage |
 | energia: "bonus a caso = nessun bonus" | 1 | Automated Assembly Line, Phyrexian Ironworks |
 | terra che entra tappata se non controlli la base giusta, con un'abilità attivata che crea una pedina | 3 | Great Arashin City, Castle Ardenvale |
-| terra di un colore che entra tappata e per {1} più un colore diventa una creatura fino a fine turno: "il problema principale è che entrano tappate", "non fixano è secondario" | 2 | Treetop Village, Faerie Conclave, Forbidding Watchtower |
+| terra di un colore che entra tappata e per {1} più un colore diventa una creatura fino a fine turno: "il problema principale è che entrano tappate", "non fixano è secondario" | 1 | Treetop Village, Faerie Conclave, Forbidding Watchtower |
 | terra con canalizza che crea due pedine 1/1: il canalizza vale meno di quelli che distruggono o rimbalzano ("due 1/1 a 4 mana non sono la stessa cosa") | 1 | Sokenzan, Crucible of Defiance |
 | un volante 1/1 a ogni turno per 2 mana, senza fare altro, e costa una vita | 4 | Bitterblossom |
 | artefatto a 1 mana che trasforma le pedine in volanti e poi in 4/4 | 4 | Retrofitter Foundry |
@@ -99,7 +99,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | aura che rende creatura una tua terra, anche se la terra si salva o torna in mano: tutto il ciclo degli Zendikon | 1 | Living Terrain, Crackling Emergence, Wind Zendikon, Corrupted Zendikon, Crusher Zendikon, Guardian Zendikon, Vastwood Zendikon, Nissa's Zendikon |
 | Genju: la terra diventa creatura pagando 2 mana ogni turno, e se muore la perdi | 1 | Genju of the Cedars, Genju of the Falls, Genju of the Spires, Genju of the Fens, Genju of the Fields |
 | pedine 1/1 per 2 mana, finché ci sono creature nei cimiteri | 1 | Necrogenesis |
-| terra incolore che per {1} diventa una creatura fino a fine turno | 2 | Mutavault, Blinkmoth Nexus, Inkmoth Nexus |
+| terra incolore che per {1} diventa una creatura fino a fine turno: un 2/2 3, un 1/1 volante 1 | 3 / 1 | Mutavault 3, Mishra's Factory 3, Blinkmoth Nexus 1, Inkmoth Nexus 1 |
 | terra incolore che crea una pedina 0/1 per 2 mana, quante volte vuoi | 2 | Kher Keep |
 | terra nera, stappata con una base in campo, che per 4 mana crea a ogni turno un 1/1 quasi imbloccabile | 2 | Realm of Koh |
 | terra incolore che si sacrifica, o chiede tanto mana, per le pedine | 1 | Gargoyle Castle, Foundry of the Consuls, Cradle of the Accursed, Urza's Factory |

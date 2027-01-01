@@ -81,7 +81,7 @@ I voti sono della casa: non seguono i cubi pubblici né le liste di ban ufficial
 - Un'abilità che chiunque può attivare è uno svantaggio.
 - Un retro terra alza di un punto, ma da solo non salva una carta debole.
 - Una terra senza fix prende il voto solo dalla sua abilità (Pendelhaven 2).
-- Una terra che per 5 mana diventa per un turno la copia di una tua creatura vale 2 (Hall of Echoes, Shore Leave
+- Una terra che per 5 mana diventa per un turno la copia di una tua creatura vale 1 (Hall of Echoes, Shore Leave
   Planet).
 - Una terra che copia un'altra terra in campo vale 3 (Vesuva, Thespian's Stage): "sono versatili, con 4 giocatori in
   campo copiano quasi sempre il colore e possono esserci terre interessanti da copiare".

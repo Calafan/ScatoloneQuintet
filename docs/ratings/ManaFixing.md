@@ -30,6 +30,7 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 | pain tappata: tappata, poi danno per il colore | 1 | Caldera Lake, Salt Flats |
 | 1 vita per colore, {1}, sacrifica: pesca | 4 | Horizon Canopy, Fiery Islet |
 | filtro: {c}, oppure paghi un mana ibrido e ne fai due dei due colori | 3 | Cascade Bluffs, Graven Cairns |
+| filtro che da solo non fa mana: {1}, {t}: uno per ciascuno dei due colori | 1 | Darkwater Catacombs, Mossfire Valley, Viridescent Bog |
 | incolore, oppure uno dei due colori, ma ogni avversario guadagna 1 vita | 2 | Grove of the Burnwillows |
 
 ### Due colori, stappate dalla situazione
@@ -65,9 +66,8 @@ funzione (Karakas in [Rimbalzo](Bounce.md), Strip Mine in [Distruzione di terre]
 
 | carte | voto | esempi |
 |---|---|---|
-| {4}, {t}: indaga: "di base non fanno niente; paghi praticamente 7 mana per pescare, molto lento" | 2 | Ballroom |
-| {4}, {t}, sacrifica: pesca | 2 | Kyoshi Village, Omashu City |
-| {2} più due simboli colorati, {t}, sacrifica: pesca | 1 | Botanical Plaza |
+| {4}, {t}: indaga: "di base non fanno niente; paghi praticamente 7 mana per pescare, molto lento" | 1 | Ballroom |
+| {4}, oppure {2} più due simboli colorati, {t}, sacrifica: pesca | 1 | Kyoshi Village, Omashu City, Botanical Plaza |
 | 1 danno a un avversario entrando | 2 | Abraded Bluffs, Lush Oasis |
 | stappata se un giocatore ha 13 vite o meno | 1 | Abandoned Campground, Neglected Manor |
 | {2} più due simboli colorati, {t}: sorveglia 1 | 1 | Fields of Strife, Forum of Amity |
