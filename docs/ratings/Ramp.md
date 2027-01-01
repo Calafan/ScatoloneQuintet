@@ -15,7 +15,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
   (Venture Forth 3, Explosive Vegetation 1).
 - Dai 3 mana in su i sassi (permanenti che fanno mana) "si mettono per il fix o per un potere forte": senza nessuno
   dei due valgono 1 (Infernal Idol). I sassi sono tanti: a 3 mana il solo fix non basta (Bloodstone
-  Cameo 1), e per quelli con un piccolo bonus "meglio ripescarli a 2 se servono che toglierli da 3".
+  Cameo 1), e di solito nemmeno con un piccolo bonus (Darksteel Ingot, Mana Geode 1).
 - "Il potenziale forte conta": un permanente che può diventare molto forte tiene il voto (Manascape Refractor 4).
 
 ## Magie che cercano terre
@@ -78,7 +78,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 |---|---|---|
 | due o tre colori, solo mana | 1 | Bloodstone Cameo, Obelisk of Naya |
 | due colori, si sacrifica per pescare una carta | 1 | Orzhov Cluestone, Simic Cluestone |
-| qualsiasi colore, con scrutare 1 entrando: il bonus è piccolo | 2 | Mana Geode |
+| qualsiasi colore, con scrutare 1 entrando: il bonus è piccolo | 1 | Mana Geode |
 | qualsiasi colore, con un bonus costoso ({5}: tappa una creatura) che usa il mana quando non serve più | 3 | Spinning Wheel |
 | qualsiasi colore, con un bonus che è solo vita | 1 | Ancient Cornucopia, Phyrexian Atlas |
 | un solo colore; si sacrifica per pescare due carte pagando {1}{B}{B} e 2 vite | 1 | Infernal Idol |
@@ -87,7 +87,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 | 3 mana per un mana di qualsiasi colore, 6 per due | 3 | Astral Cornucopia |
 | qualsiasi colore, e può mettere da parte un mana per il turno dopo | 4 | Coalition Relic |
 | qualsiasi colore, e tutte le tue terre fanno ogni colore | 3 | Chromatic Lantern |
-| qualsiasi colore, con un bonus piccolo: indistruttibile, o un veicolo 5/5 | 2 | Darksteel Ingot, Cultivator's Caravan |
+| qualsiasi colore, con un bonus piccolo: indistruttibile, o un veicolo 5/5 | 1 | Darksteel Ingot, Cultivator's Caravan |
 | un mana incolore, con un bonus che non serve o arriva tardi | 1 | Hierophant's Chalice, Orazca Relic, Serum Powder |
 | un mana incolore in ogni mazzo, e una vita a ogni uso: qui la vita arriva sempre | 2 | Pristine Talisman |
 
@@ -97,7 +97,7 @@ fa mana. Cosa entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneD
 |---|---|---|
 | tre mana incolori ogni turno: "CCC ogni turno è potere forte" anche senza scelta di colori | 4 | Thran Dynamo |
 | due mana incolori, più un bonus ripetibile che usa il mana a vuoto ({2}: tappa un permanente) | 3 | Ring of the Lucii |
-| entra come copia di una creatura, ma senza essere una creatura: "il potere è essere un clone, non un sasso" | 2 | Machine God's Effigy |
+| entra come copia di una creatura, ma senza essere una creatura: "il potere è essere un clone, non un sasso", "un clone che giocano tutti" | 3 | Machine God's Effigy |
 | quattro mana, ma solo per magie monocolori del colore scelto: vincolo doppio | 1 | Throne of Eldraine |
 
 ## Creature che fanno mana

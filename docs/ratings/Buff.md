@@ -101,7 +101,7 @@ regole che valgono per tutte le carte sono nel [README](README.md).
 | a {2}, +2/+2 con equip {2}, senza altro | 1 | Vulshok Morningstar |
 | a {2}, +2/+0 con equip {2} o {B}, e pesca una carta quando la creatura muore | 3 | Transmogrant's Crown |
 | rapidità e un bonus di +1, con equip {1}: a 2 mana 3, a 3 mana 2 | 3 / 2 | Crystal Slipper 3, Strider Harness 2 |
-| 3 mana, equip {1}: travolgere, rapidità e una terza abilità | 2 | Haunted Cloak, Chariot of Victory |
+| 3 mana, equip {1}: travolgere, rapidità e una terza abilità | 1 | Haunted Cloak, Chariot of Victory |
 | a {3}, +3/+2 con equip {0}, ma se lo sposti perdi la creatura | 3 | Grafted Wargear |
 | a {3}, +3/+1 con equip {1}, e quando la creatura muore ne trovi un'altra dello stesso tipo | 3 | Heirloom Blade |
 | a {3}, +2/+2 con equip {1}, e anti-bersaglio alle leggendarie | 2 | Champion's Helm |

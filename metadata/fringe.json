@@ -710,6 +710,15 @@
         "DeathAffinity"
       ]
     },
+    "46535f8e-1bcd-4588-ac6c-a4bc89c379c8": {
+      "name": "Abzan Banner",
+      "rating": 1,
+      "scryfallId": "7855528a-ede9-49a9-8749-795a004fd927",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:39:01.0575469+00:00"
+    },
     "1b44fe0a-4a99-4166-b0b3-102b36b54ffa": {
       "name": "Abzan Battle Priest",
       "rating": 1,
@@ -4174,6 +4183,16 @@
       "effects": [],
       "reviewedAt": "2026-10-09T09:57:38.8683709+00:00"
     },
+    "cef5361a-a189-4e05-a8b8-fc764aed73b9": {
+      "name": "All-Fates Scroll",
+      "rating": 1,
+      "scryfallId": "3a5ed010-cb17-45df-b169-ebc807dae534",
+      "effects": [
+        "Ramp",
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-10-16T12:49:24.29259+00:00"
+    },
     "da9ec010-8b42-4927-b602-4e96bced4e99": {
       "name": "All-Fates Stalker",
       "rating": 1,
@@ -4612,6 +4631,15 @@
         "Ramp",
         "Regrowth"
       ]
+    },
+    "17d41bbf-6a84-48c4-baac-e45f8ed86b78": {
+      "name": "Altar of the Pantheon",
+      "rating": 1,
+      "scryfallId": "e1f2a587-443d-4626-a6f6-9a26838a42b1",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-27T15:42:04.1492375+00:00"
     },
     "c551f007-9740-4a2a-8ef5-7be1a7afe14b": {
       "name": "Altar of the Wretched // Wretched Bonemass",
@@ -10237,6 +10265,16 @@
       ],
       "reviewedAt": "2026-10-06T18:13:42.2151912+00:00"
     },
+    "d19567ac-1f52-40eb-b2cf-4c791823ec92": {
+      "name": "Astrolabe",
+      "rating": 1,
+      "scryfallId": "b97ad2d4-0660-4503-9f16-246dae87601c",
+      "effects": [
+        "Ramp",
+        "ManaFixing"
+      ],
+      "reviewedAt": "2026-10-16T12:47:56.8116756+00:00"
+    },
     "4dcd0583-cee0-46a6-ba43-93bca5eb0428": {
       "name": "Astrologian's Planisphere",
       "rating": 1,
@@ -10288,6 +10326,16 @@
         "Burn"
       ],
       "reviewedAt": "2026-12-25T11:27:45.1638878+00:00"
+    },
+    "eb287c04-97f5-4e47-beb1-66cc7d15e748": {
+      "name": "Atarka Monument",
+      "rating": 1,
+      "scryfallId": "63d52217-a340-4567-9b07-28092a7dc561",
+      "effects": [
+        "Tokens",
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-06T21:04:52.8872237+00:00"
     },
     "4b2831f5-70e3-4f4f-8393-4cd141c9da34": {
       "name": "Atarka Pummeler",
@@ -21877,6 +21925,17 @@
       ],
       "reviewedAt": "2026-12-17T10:35:45.6755004+00:00"
     },
+    "f74d8f53-a239-4641-90f1-bf786d57e253": {
+      "name": "Brass Infiniscope",
+      "rating": 1,
+      "scryfallId": "7dbab676-0bc4-47a8-9fd2-1f58c6bd71bd",
+      "effects": [
+        "Ramp",
+        "CardAdvantage",
+        "LifeGain"
+      ],
+      "reviewedAt": "2026-11-28T14:49:44.0624375+00:00"
+    },
     "5a8630a8-804e-4789-b9a3-96d9ede5e188": {
       "name": "Brass Knuckles",
       "rating": 1,
@@ -29513,6 +29572,12 @@
       "scryfallId": "02cef5a4-e8fd-4ebd-b121-67059308c772",
       "effects": [],
       "reviewedAt": "2026-11-28T12:27:03.4247068+00:00"
+    },
+    "5a40339d-7821-4f37-a957-1a6ebdd993e0": {
+      "name": "Chariot of Victory",
+      "rating": 1,
+      "scryfallId": "c2dd03d2-05ef-4929-b973-3dbe49fc7592",
+      "effects": []
     },
     "b0af249d-9255-42f5-bafc-ac61ee281930": {
       "name": "Chariot of the Sun",
@@ -37710,6 +37775,12 @@
       "effects": [],
       "reviewedAt": "2026-12-17T15:52:27.9149504+00:00"
     },
+    "33c722cf-b4bf-431f-aefd-ee96241a7fbf": {
+      "name": "Crucible of Worlds",
+      "rating": 1,
+      "scryfallId": "312a6058-de08-487d-95bd-b3c56807fdd6",
+      "effects": []
+    },
     "ecfbebc9-7fc7-474e-8c59-8ede800e082e": {
       "name": "Crucible of the Spirit Dragon",
       "rating": 1,
@@ -38599,6 +38670,14 @@
       "scryfallId": "5d21d35b-1b4e-43aa-8fb7-0dd7a2fa91a1",
       "effects": [
         "Buff"
+      ]
+    },
+    "c1eb530c-dd36-40ae-8617-6bb6969565e1": {
+      "name": "Cultivator's Caravan",
+      "rating": 1,
+      "scryfallId": "b46b3726-4bc8-4e3a-bc6d-402c81663712",
+      "effects": [
+        "Ramp"
       ]
     },
     "c85ba59f-2851-4c75-86db-da798334850c": {
@@ -40802,6 +40881,14 @@
       "scryfallId": "e77eaaa0-40f9-40e4-b0ba-5a8addd764d3",
       "effects": [
         "Buff"
+      ]
+    },
+    "a2529491-7389-4cfa-92d2-145eda779603": {
+      "name": "Darksteel Ingot",
+      "rating": 1,
+      "scryfallId": "b02b9634-77e9-48ae-a6bf-859598d12c52",
+      "effects": [
+        "Ramp"
       ]
     },
     "4893a301-29a8-4a0e-845c-8ddb5cb8db25": {
@@ -50097,6 +50184,16 @@
       ],
       "reviewedAt": "2026-12-25T20:10:35.0072227+00:00"
     },
+    "1c587200-02cc-4c5f-86fe-d13cc7bdad8b": {
+      "name": "Dromoka Monument",
+      "rating": 1,
+      "scryfallId": "d4df975f-b6ef-4e8e-8be8-529c0ffd8a37",
+      "effects": [
+        "Tokens",
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-06T21:04:57.6642663+00:00"
+    },
     "f62998a7-898f-494f-89a1-624f6236033b": {
       "name": "Dromoka Warrior",
       "rating": 1,
@@ -53576,6 +53673,15 @@
       "scryfallId": "d9768cc6-8f53-4922-ae32-376a2f32d719",
       "effects": [],
       "reviewedAt": "2026-09-25T09:59:28.0274293+00:00"
+    },
+    "6d588e25-7b4d-43c0-b45b-1b0ffb277a78": {
+      "name": "Elementalist's Palette",
+      "rating": 1,
+      "scryfallId": "d66053f6-9313-4ff1-9618-3403c2cc6ec8",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-11T20:42:01.287166+00:00"
     },
     "f5b6835b-7ebe-4855-8b3e-bffb74fd50ee": {
       "name": "Elena, Turk Recruit",
@@ -68868,6 +68974,15 @@
       ],
       "reviewedAt": "2026-09-10T15:04:10.1148321+00:00"
     },
+    "0e5f97b5-bb8c-4688-a141-5db4d4eeccf0": {
+      "name": "Futurist Forge",
+      "rating": 1,
+      "scryfallId": "a50feebf-c660-43f1-9fae-75294703b346",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-12-09T20:30:20.3037932+00:00"
+    },
     "9f53aac8-f21f-4928-af8f-65b40cb9149c": {
       "name": "Futurist Operative",
       "rating": 1,
@@ -70515,6 +70630,14 @@
       "rating": 1,
       "scryfallId": "d372bb70-2d2a-4c44-8f69-4abff8ba7c2a",
       "effects": []
+    },
+    "6b1e4940-11ac-4d85-98f4-3f50d1060b96": {
+      "name": "Gem of Becoming",
+      "rating": 1,
+      "scryfallId": "0e07bc36-2207-48f4-a151-4ccb0c6d851d",
+      "effects": [
+        "ManaFixing"
+      ]
     },
     "68e45c07-96c5-4f87-a816-d9fa4f119740": {
       "name": "Gemcutter Buccaneer",
@@ -73613,6 +73736,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-25T20:21:45.8291492+00:00"
+    },
+    "15679808-baba-4a11-b111-f313ce24197f": {
+      "name": "Glistening Sphere",
+      "rating": 1,
+      "scryfallId": "b825db05-7e95-400b-944b-526cfa6addc0",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-29T14:30:14.7107295+00:00"
     },
     "6a7229a8-1634-4278-ab50-0ec2b51edac1": {
       "name": "Glister Bairn",
@@ -81917,6 +82049,12 @@
       ],
       "reviewedAt": "2026-12-17T11:12:06.2367826+00:00"
     },
+    "74fc88d5-19c3-4516-9a06-e9573d659caa": {
+      "name": "Haunted Cloak",
+      "rating": 1,
+      "scryfallId": "ef142a2a-08e8-4344-8626-239690b3bb87",
+      "effects": []
+    },
     "e9aac98a-6fad-463e-89fa-3ad3a7c7f53a": {
       "name": "Haunted Crossroads",
       "rating": 1,
@@ -86010,6 +86148,16 @@
       "scryfallId": "bc5ee537-52e1-474a-9326-dfacc2a758ab",
       "effects": [],
       "reviewedAt": "2026-09-23T21:22:33.3894031+00:00"
+    },
+    "4bf0427e-5e87-4d32-ad34-1d8946ab96fd": {
+      "name": "Honored Heirloom",
+      "rating": 1,
+      "scryfallId": "d3390e4d-9137-40ff-b998-bdb19c90b7d5",
+      "effects": [
+        "Ramp",
+        "GraveyardHate"
+      ],
+      "reviewedAt": "2026-11-05T11:56:50.9078368+00:00"
     },
     "ae42fa8a-b0f6-43dc-a4c6-e2531890ca3a": {
       "name": "Honored Hierarch",
@@ -94856,6 +95004,15 @@
         "Buff"
       ]
     },
+    "fda10ef2-f431-4d9b-96a4-4db4c98d2b0c": {
+      "name": "Jeskai Banner",
+      "rating": 1,
+      "scryfallId": "684dc050-a66b-4364-9880-56f383db6c0a",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:39:43.5224997+00:00"
+    },
     "7a2fa0a6-1324-4714-8896-6bb97640578a": {
       "name": "Jeskai Barricade",
       "rating": 1,
@@ -100641,6 +100798,16 @@
         "Burn"
       ]
     },
+    "d8b79fed-9817-4b91-ac2e-e9fa955dd43c": {
+      "name": "Kolaghan Monument",
+      "rating": 1,
+      "scryfallId": "620cddb7-abf7-4367-8440-815b886db8e0",
+      "effects": [
+        "Tokens",
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-06T21:04:59.2052701+00:00"
+    },
     "ade4ffa5-6609-44eb-8f1a-45e7203d90e3": {
       "name": "Kolaghan Skirmisher",
       "rating": 1,
@@ -102842,6 +103009,15 @@
       "effects": [
         "Buff"
       ]
+    },
+    "b3f3d55c-a3f6-441b-a380-60c0734dc514": {
+      "name": "Larval Scoutlander",
+      "rating": 1,
+      "scryfallId": "d6083f43-58dc-46fc-aeff-347b1080417b",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-11T15:04:16.3110586+00:00"
     },
     "398d57bb-4653-4652-aa42-7cea4317be0a": {
       "name": "Lash Out",
@@ -106027,6 +106203,15 @@
       ],
       "reviewedAt": "2026-09-24T21:28:53.7000989+00:00"
     },
+    "ee6099b0-fb1f-42f1-b862-7708c6e36d05": {
+      "name": "Lion's Eye Diamond",
+      "rating": 1,
+      "scryfallId": "63bacc32-d6ba-420c-9b49-299c08e5fb39",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-10-06T07:03:20.7242217+00:00"
+    },
     "bd63bfda-e20a-4476-8a61-cdb51355a227": {
       "name": "Lionheart Glimmer",
       "rating": 1,
@@ -107739,6 +107924,15 @@
       "scryfallId": "197ec248-70d9-47f4-a53b-99b23f021116",
       "effects": []
     },
+    "32e5339e-9e4f-46f8-b305-f9d6d3ba8bb5": {
+      "name": "Lotus Petal",
+      "rating": 1,
+      "scryfallId": "6c877da3-68fa-41d0-8a24-8c79fcd8ecc1",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-08T12:22:48.0895617+00:00"
+    },
     "ca4d3d27-ea3a-44ac-96e9-b52b563129f8": {
       "name": "Lotus Ring",
       "rating": 1,
@@ -108328,6 +108522,15 @@
       "scryfallId": "5d897088-0667-4864-91c3-5f0ac7f9b220",
       "effects": [],
       "reviewedAt": "2026-12-09T19:20:46.9215766+00:00"
+    },
+    "7e60a641-1f2d-45ff-b3f2-d389be938b22": {
+      "name": "Lumbering Worldwagon",
+      "rating": 1,
+      "scryfallId": "9f989c59-7b2a-4036-9ea2-cd0c7e85c15b",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-11T12:24:06.6339816+00:00"
     },
     "6a9d6f32-c4a6-41ea-8188-235ea064dc53": {
       "name": "Lumberknot",
@@ -110632,6 +110835,15 @@
       ],
       "reviewedAt": "2026-09-04T14:13:59.9526098+00:00"
     },
+    "0844f4e6-2b98-4d09-a5c5-92f0a3b6a517": {
+      "name": "Mana Geode",
+      "rating": 1,
+      "scryfallId": "17315a12-a7f8-45ba-ac3b-a62c789e75d0",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-11-28T12:32:27.9373105+00:00"
+    },
     "a8dba58b-2956-492e-ae30-49db2ae68e53": {
       "name": "Mana Geyser",
       "rating": 1,
@@ -111472,6 +111684,15 @@
         "Tokens",
         "Buff"
       ]
+    },
+    "9805b7b3-086a-4c91-810f-52c8f8f95f6a": {
+      "name": "Mardu Banner",
+      "rating": 1,
+      "scryfallId": "fe10c56d-a8e1-495d-a03a-0b920b44182f",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:39:59.9387788+00:00"
     },
     "352844c5-2160-4787-97f1-9cd0fed060eb": {
       "name": "Mardu Blazebringer",
@@ -117759,6 +117980,13 @@
         "Protection"
       ]
     },
+    "60957bfd-2460-429a-a7a7-d99424946f83": {
+      "name": "Mizzium Tank",
+      "rating": 1,
+      "scryfallId": "5643253b-0996-45a8-9488-5bcc9192f867",
+      "effects": [],
+      "reviewedAt": "2026-11-11T19:08:08.4760996+00:00"
+    },
     "a1f73421-cda5-4029-9bcf-f2baee179e5c": {
       "name": "Mizzium Transreliquat",
       "rating": 1,
@@ -120258,6 +120486,15 @@
         "Ramp"
       ],
       "reviewedAt": "2026-09-10T14:17:36.5538357+00:00"
+    },
+    "de2440de-e948-4811-903c-0bbe376ff64d": {
+      "name": "Mox Opal",
+      "rating": 1,
+      "scryfallId": "6be9b1d5-9ab8-4adb-ba54-2c0117e842fa",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:43:59.9332121+00:00"
     },
     "cc319819-68f9-4c1e-8d60-25a5e3e50669": {
       "name": "Mox Tantalite",
@@ -123852,6 +124089,16 @@
       "scryfallId": "5a37719a-2a87-4870-8f25-12544ca2f2cf",
       "effects": [],
       "reviewedAt": "2026-10-16T14:58:23.6142953+00:00"
+    },
+    "a0eb1d5b-2c54-44fa-b7ad-bdd4b1147929": {
+      "name": "Network Terminal",
+      "rating": 1,
+      "scryfallId": "d61e596f-97ef-4eb3-af42-ddfe50d07667",
+      "effects": [
+        "Ramp",
+        "Filter"
+      ],
+      "reviewedAt": "2026-10-10T19:36:00.8672112+00:00"
     },
     "48936751-429b-4c40-88f5-72acde6278cc": {
       "name": "Neurok Commando",
@@ -127700,6 +127947,16 @@
       "scryfallId": "59a84666-ad2b-494c-b52b-ecee14788ef2",
       "effects": [],
       "reviewedAt": "2026-12-17T15:12:00.5738456+00:00"
+    },
+    "d6b4810f-2bee-4c83-b13d-c46fb7dd8e08": {
+      "name": "Ojutai Monument",
+      "rating": 1,
+      "scryfallId": "8ef29942-a7e3-4e47-9f95-527a5d7e4f1d",
+      "effects": [
+        "Tokens",
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-06T21:04:29.3196679+00:00"
     },
     "2c09d296-5d15-449a-9b98-cf5056a17b91": {
       "name": "Ojutai's Breath",
@@ -131565,6 +131822,15 @@
       "effects": [],
       "reviewedAt": "2026-10-16T12:48:27.4176494+00:00"
     },
+    "c1121b83-1ba2-473d-89c9-e3bbd4529072": {
+      "name": "Paradise Mantle",
+      "rating": 1,
+      "scryfallId": "1252e9e2-2dd5-4bd6-aa56-f0a0ba056a77",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:52:05.0618505+00:00"
+    },
     "665e52f1-901b-49a1-bfbd-ee38bdee8983": {
       "name": "Paradise Plume",
       "rating": 1,
@@ -132162,6 +132428,16 @@
       "scryfallId": "7a4e1580-dd26-4f4b-ac98-3e6fa7b879d5",
       "effects": [],
       "reviewedAt": "2026-10-11T19:11:46.2147644+00:00"
+    },
+    "4fb00dbe-1f82-4ba6-b18c-97e816d10d3a": {
+      "name": "Patchwork Banner",
+      "rating": 1,
+      "scryfallId": "a8a982c8-bc08-44ba-b3ed-9e4b124615d6",
+      "effects": [
+        "Ramp",
+        "Buff"
+      ],
+      "reviewedAt": "2026-10-30T10:05:26.7365279+00:00"
     },
     "6cf995e9-115a-4659-bace-9fbe75898b48": {
       "name": "Patchwork Beastie",
@@ -138516,6 +138792,15 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-20T14:22:47.8249459+00:00"
+    },
+    "747f6d0f-3c10-4fef-b7ae-f578c8964ab5": {
+      "name": "Progenitor's Icon",
+      "rating": 1,
+      "scryfallId": "48104961-2090-435a-8d0e-6115e051b05c",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-29T14:17:19.7288298+00:00"
     },
     "2d7e00b6-12f0-4b03-82a6-50e3d1b5395e": {
       "name": "Progenitus",
@@ -149213,6 +149498,12 @@
       ],
       "reviewedAt": "2026-09-11T21:39:46.5578934+00:00"
     },
+    "bbf9494c-c4bb-4d36-98fe-8387846b342e": {
+      "name": "Rings of Brighthearth",
+      "rating": 1,
+      "scryfallId": "fbfd3898-cb06-4bb9-9d52-b319e1fa2217",
+      "effects": []
+    },
     "66e42be3-5125-41b4-9efe-8a6a66899bb6": {
       "name": "Ringsight",
       "rating": 1,
@@ -150138,6 +150429,15 @@
         "Burn"
       ],
       "reviewedAt": "2026-10-06T14:23:09.6971753+00:00"
+    },
+    "60a63eb4-b0f7-4930-9bf6-afd42261d4d0": {
+      "name": "River Song's Diary",
+      "rating": 1,
+      "scryfallId": "96476a30-72b0-4f91-9d2d-85fc196f89c5",
+      "effects": [
+        "CardAdvantage"
+      ],
+      "reviewedAt": "2026-11-10T08:48:07.6448925+00:00"
     },
     "f671583f-bd22-4d3e-bf19-fb740c607f8f": {
       "name": "River's Grasp",
@@ -157159,6 +157459,15 @@
       "effects": [
         "CardAdvantage"
       ]
+    },
+    "ce08aff3-efe6-4186-9557-274e00a7ca38": {
+      "name": "Sceptre of Eternal Glory",
+      "rating": 1,
+      "scryfallId": "bc7f3009-c852-41e7-8e62-d2ee637b3998",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-10-10T18:56:45.9779701+00:00"
     },
     "9495b2b4-21bf-488b-a64e-74592bb277d9": {
       "name": "Schema Thief",
@@ -165158,6 +165467,16 @@
         "Removal"
       ],
       "reviewedAt": "2026-12-25T20:20:29.8881087+00:00"
+    },
+    "0b88268c-7fcb-4fd2-96cd-f93b37413283": {
+      "name": "Silumgar Monument",
+      "rating": 1,
+      "scryfallId": "3243e300-1420-4e96-a3d3-610c3723a11f",
+      "effects": [
+        "Tokens",
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-06T21:04:30.1396335+00:00"
     },
     "ce068b46-9301-42fb-9db1-9c0da5275d89": {
       "name": "Silumgar Scavenger",
@@ -174911,6 +175230,17 @@
       ],
       "reviewedAt": "2026-12-25T20:06:13.4543004+00:00"
     },
+    "f99f4b52-21ae-47a2-8ae6-b0aa7386723a": {
+      "name": "Staff of Titania",
+      "rating": 1,
+      "scryfallId": "a5b765f3-e59e-4af1-bac5-e50797f8629f",
+      "effects": [
+        "Tokens",
+        "Ramp",
+        "Buff"
+      ],
+      "reviewedAt": "2026-10-23T10:46:44.5121789+00:00"
+    },
     "52c53132-146a-4912-8e0f-1d4d9937fff3": {
       "name": "Staff of Zegon",
       "rating": 1,
@@ -179275,6 +179605,15 @@
         "Filter"
       ],
       "reviewedAt": "2026-12-27T17:06:33.5745857+00:00"
+    },
+    "93b139a5-2678-46a5-b8eb-45344ee3290a": {
+      "name": "Sultai Banner",
+      "rating": 1,
+      "scryfallId": "1695cf35-8f7c-4674-bfd3-43520b13d084",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:40:02.9395001+00:00"
     },
     "46ed38d1-e642-4cea-99ed-a9c17fd982b1": {
       "name": "Sultai Charm",
@@ -185039,6 +185378,15 @@
         "CardAdvantage"
       ],
       "reviewedAt": "2026-12-17T14:59:43.9357195+00:00"
+    },
+    "8a35f23d-f59a-4677-9736-035c60c22a2b": {
+      "name": "Temur Banner",
+      "rating": 1,
+      "scryfallId": "9990bdff-c27a-447f-b530-d8b7614fe9a0",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-12-09T21:39:33.4494418+00:00"
     },
     "fadf984c-c224-432a-87b9-b34f929b8409": {
       "name": "Temur Battlecrier",
@@ -201300,6 +201648,15 @@
       ],
       "reviewedAt": "2026-09-04T23:21:37.6478952+00:00"
     },
+    "fa123b21-518a-4f1d-9629-c44576d45f21": {
+      "name": "Veloheart Bike",
+      "rating": 1,
+      "scryfallId": "85edde1a-f05c-4ce8-bedd-88359647aa0d",
+      "effects": [
+        "Ramp"
+      ],
+      "reviewedAt": "2026-09-11T21:53:14.1039576+00:00"
+    },
     "667aef37-a47a-4593-a252-807c02416863": {
       "name": "Velukan Dragon",
       "rating": 1,
@@ -205413,6 +205770,16 @@
       "scryfallId": "23510414-974e-4510-9742-884ecd572ad8",
       "effects": [],
       "reviewedAt": "2026-12-17T08:24:30.9272+00:00"
+    },
+    "c5b0d98b-9743-488e-a3be-07043d6ad78a": {
+      "name": "Vulshok Factory",
+      "rating": 1,
+      "scryfallId": "b1c40dd7-6839-49ae-9901-443fd5748877",
+      "effects": [
+        "Tokens",
+        "Ramp"
+      ],
+      "reviewedAt": "2026-10-06T14:43:30.7030759+00:00"
     },
     "e8b1672c-e5b1-41e7-9f34-c822f1587369": {
       "name": "Vulshok Gauntlets",
