@@ -22,7 +22,8 @@ un colpo solo. Il modello è il Wrath: distruggi tutte le creature. Cosa entra e
 | carte | voto | esempi |
 |---|---|---|
 | 4 mana, monocolore, senza difetti | 5 / 4 | Wrath of God 5, Damnation 5, Day of Judgment 4 |
-| 5 mana, stregoneria, monocolore, senza un bonus vero (le vite di Fumigate non lo sono) | 3 | Winds of Rath, Hallowed Burial, End Hostilities, Fumigate |
+| 5 mana, stregoneria, che mette le creature in fondo al grimorio: non tornano dal cimitero | 4 | Hallowed Burial |
+| 5 mana, stregoneria, monocolore, senza un bonus vero (le vite di Fumigate non lo sono) | 3 | Winds of Rath, End Hostilities, Fumigate |
 | 5 mana, stregoneria, monocolore, con un bonus vero (per esempio il ciclo) | 4 | Doomskar, Sunfall, Spectacular Pileup, Cleansing Nova |
 | 4 mana, ma regala carte a chi aveva certe creature: conta quanto spesso succede, raramente 4, spesso 1 | 4 / 1 | Depopulate 4; Shatter the Sky, No Witnesses 1 |
 | 4 mana, oro: "i pip doppi sono il prezzo dell'oro" | 4 | Kaya's Wrath, Supreme Verdict |
@@ -124,7 +125,7 @@ pedine, e vale più di uno che parte da 1. Tra i permanenti, l'odio di un tipo o
 | creatura che spazza pagando ancora, con una condizione, o anche le vostre creature | 1 | Magus of the Balance, Harbinger of the Hunt, Kagemaro, First to Suffer, Cataclysmic Gearhulk |
 | creatura da 6 o più mana che spazza un lato solo | 5 / 4 | Massacre Wurm 5, Elesh Norn, Grand Cenobite 4 |
 | creatura da 6 o più mana che toglie qualcosa entrando, o a ogni turno | 3 | Demon of Dark Schemes, Sunblast Angel, Cloudthresher, Defiler of Souls, Silumgar, the Drifting Death |
-| creatura da 6 o più mana che spazza solo morendo, o le creature segnate prima | 2 | Ryusei, the Falling Star, Tetzimoc, Primal Death |
+| creatura da 6 o più mana che spazza solo morendo 1, o le creature segnate prima 2 | 2 / 1 | Tetzimoc, Primal Death 2, Ryusei, the Falling Star 1 |
 | creatura da 6 o più mana che per spazzare deve colpire, attaccare o pagare ancora, oppure che costa 8 o più | 1 | Steel Hellkite, Novablast Wurm, Hythonia the Cruel, Dread Cacodemon |
 | danni a tutte da un permanente: "lento, caro e telefonato = basso" | 2 | Pestilence, Pyrohemia |
 | danni a tutte da un permanente, che vale il costo | 3 | Withering Wisps, Territorial Aetherkite |

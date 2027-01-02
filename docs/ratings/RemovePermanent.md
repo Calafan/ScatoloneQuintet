@@ -69,7 +69,8 @@ carta resta in campo (gli "O-ring"). La carta di riferimento è Vindicate. Cosa 
 |---|---|---|
 | planeswalker: il valore è il 4/4 nel tuo turno, il -6 è lontano | 4 | Gideon Blackblade |
 | velocità bandita in casa | 1 | Start Your Engines! // Max Speed, Perilous Snare, Aether Syphon |
-| creatura volante da 5-7 mana che toglie un permanente entrando o morendo | 3 | Angel of Sanctions, Archon of Justice, Angel of Despair |
+| creatura volante da 5 mana, 4/4, che morendo toglie il permanente migliore | 4 | Archon of Justice |
+| creatura volante da 5-7 mana che toglie un permanente entrando | 3 | Angel of Sanctions, Angel of Despair |
 | tre mana bianchi, e quando la creatura se ne va torna tutto: "pericoloso" | 1 | Admonition Angel |
 | 7 mana incolore, un permanente e poco altro | 2 | Scour from Existence, Spine of Ish Sah, Meteor Golem |
 | artefatto che a ogni tuo turno distrugge il permanente più piccolo, anche tuo | 2 | Culling Scales |

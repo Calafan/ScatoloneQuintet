@@ -71,7 +71,7 @@ Rimettere in campo una creatura da un cimitero, la tua o quella di un altro gioc
 | 2-3 mana: riprende creature attaccando o attivando, ogni volta pagando altro mana | 3 | Isareth the Awakener, Alesha, Who Smiles at Death, Nezumi Graverobber // Nighteyes the Desecrator |
 | 5-7 mana: ne riprende due quando muore o se ne va | 3 | Reveillark, Moldgraf Monstrosity |
 | 6 mana, 5/4 protetto: riprende una creatura a ogni tua magia che bersaglia una creatura | 3 | Forum Necroscribe |
-| 6 mana e due colori, volante 5/5 che può tornare solo pagando altri 6 mana | 2 | Deathpact Angel |
+| 6 mana e due colori, volante 5/5 che può tornare solo pagando altri 6 mana | 1 | Deathpact Angel |
 | 6 mana, volante 5/5, ma ogni creatura ripresa costa 7 mana | 1 | Gravewaker |
 | 9 mana: riprende una sola creatura | 1 | Artisan of Kozilek |
 | corpo piccolo che deve attaccare, o che riprende solo creature da 2-3 mana o meno | 1 | Bishop of Rebirth, Devoted Crop-Mate, Driver of the Dead |

@@ -79,7 +79,8 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 
 | carte | voto | esempi |
 |---|---|---|
-| 4 mana con un bonus vero (anche BB) | 3 | Eat to Extinction, Deadly Derision, Lethal Protection |
+| 4 mana, e riprende anche una tua creatura: due carte in una | 4 | Lethal Protection |
+| 4 mana con un bonus vero (anche BB) | 3 | Eat to Extinction, Deadly Derision |
 | 4 mana che valgono due carte, anche in stregoneria | 3 | Seize the Soul, Consuming Vapors, Sever the Bloodline |
 | 4 mana senza bonus vero, anche se prendono i planeswalker | 1 | Extinguish the Light, Vraska's Contempt, Chastise, Eviscerate |
 | 4 mana, una creatura oppure una terra: istantaneo su qualsiasi creatura 3, stregoneria che non colpisce le nere 2 | 3 / 2 | Wrecking Ball 3; Befoul, Stream of Acid 2 |

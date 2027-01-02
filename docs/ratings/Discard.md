@@ -84,7 +84,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | 6 mana, 6/4: alla fine di ogni turno tutti scartano la mano, "tipo un Geddon con panzone" | 4 | Sire of Insanity |
 | 4-5 mana, corpo da 4 di forza che toglie una carta a ogni turno o a ogni colpo, e lascia una pedina o non si blocca | 3 | Nath of the Gilt-Leaf, Liliana's Reaver, Ghastlord of Fugue |
 | quando arriva scegli tu la carta, con un secondo modo o una seconda carta | 3 | Entomber Exarch, Distended Mindbender |
-| 6 mana, volante grosso: scarto solo se colpisce, o un wheel dal cimitero | 2 | Scythe Specter, Runehorn Hellkite |
+| 6 mana, volante grosso: scarto solo se colpisce, o un wheel dal cimitero | 1 | Scythe Specter, Runehorn Hellkite |
 | 4-5 mana che vuole mana incolore | 1 | Thought-Knot Seer, Reality Smasher |
 | 4-5 mana, uno o due scarti ciechi su un corpo piccolo | 1 | Fell Specter, Blizzard Specter, Okiba-Gang Shinobi |
 | creatura costosa che fa scartare: "costa troppo, l'altro può costare meno" | 1 | Dream Seizer |

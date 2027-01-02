@@ -94,7 +94,7 @@ valgono per tutte le carte sono nel [README](README.md).
 |---|---|---|
 | 3 mana, potere vero | 4 / 5 | Murderous Rider // Swift End 4, Barrowgoyf 4, Preacher of the Schism 4, Qarsi Revenant 5 |
 | 3 mana, crea un planeswalker all'ingresso: "non è situazionale" | 4 | Sanctum Lurker |
-| 3 mana, 7/6, anche se scarti una carta a ogni mantenimento | 3 | Rotting Regisaur |
+| 3 mana, 7/6, anche se scarti una carta a ogni mantenimento: gli avversari devono trovare subito una risposta | 4 | Rotting Regisaur |
 | 4 mana, potere vero | 4 / 5 | Grief 4, Rankle, Master of Pranks 4, Juzám Djinn 4, Gonti, Night Minister 4, Sheoldred, the Apocalypse 5 |
 | 4 mana, 6/6 che costa 2 vite a turno | 3 | Grinning Demon |
 | 4 mana, scarto scelto: "il costo non è lineare", molto più debole dello scarto a caso un turno prima | 1 | Abyssal Specter |
@@ -146,7 +146,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, un 1/1 con tocco letale che torna a ogni turno | 3 | Ophiomancer |
 | 3 mana, altri 3 a turno per un 2/2 da una creatura di un cimitero qualsiasi | 3 | Cemetery Reaper |
 | 3 mana, una pedina 0/1 da sacrificare per un mana quando muore una tua creatura | 1 | Pawn of Ulamog |
-| 4 mana, 3/3 volante che a ogni turno fa un 2/2 volante senza pagare | 3 | Bloodline Keeper // Lord of Lineage |
+| 4 mana, 3/3 volante che a ogni turno fa un 2/2 volante senza pagare | 4 | Bloodline Keeper // Lord of Lineage |
 | 4 mana, 3/4 con legame vitale, e ogni creatura avversaria che muore diventa un tuo 2/2 | 3 | Kalitas, Traitor of Ghet |
 | 4 mana, 4/5 con minacciare; gli otto 2/2 a 10 mana arrivano di rado | 3 | Josu Vess, Lich Knight |
 | 4 mana, 4/3 che lascia una pedina 1/1 quando muore un'altra tua creatura | 1 | Sifter of Skulls |
@@ -180,8 +180,8 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, a ogni tuo turno ognuno sacrifica una creatura non Vampiro, e lui è un Vampiro | 3 | Anowon, the Ruin Sage |
 | 5 mana, 5/6 volante che uccide, ma poi sacrifichi una creatura a ogni turno | 1 | Shadowborn Demon |
 | 5 mana, -1/-1 o -2/-2, oppure una condizione per uccidere | 1 | Pith Driller, Farbog Boneflinger, Morkrut Banshee, Throat Slitter |
-| 6 mana, finisher senza effetto all'ingresso | 2 | Silent Specter, Blight Titan, Visara the Dreadful, Reaper from the Abyss, Nefarox, Overlord of Grixis |
-| 6 mana, edict a ogni avversario su un volante | 3 | Voracious Fell Beast |
+| 6 mana, finisher senza effetto all'ingresso; se rende solo attaccando da solo 1 | 2 / 1 | Silent Specter 2, Blight Titan 2, Visara the Dreadful 2, Reaper from the Abyss 2, Nefarox, Overlord of Grixis 1 |
+| 6 mana, edict a ogni avversario su un volante | 4 | Voracious Fell Beast |
 | 7 mana, senza effetto all'ingresso | 1 | Shard of the Void Dragon, Demon of Loathing |
 | 7 mana, motore che parte prima che tu stappi: "fortissimo" | 4 | Thieving Amalgam |
 | 8 mana, Armaggon sopra Reiver Demon: lampo e "più facile da giocare" (Reiver chiede {B}{B}{B}{B} e di essere lanciato dalla mano) | 3 / 1 | Armaggon, Future Shark 3, Reiver Demon 1 |
@@ -200,7 +200,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, 6/5 che a ogni turno dà due carte a tutti, per 2 vite | 1 | Seizan, Perverter of Truth |
 | 6 mana, 5/5 volante che quando muore toglie 5 vite a ogni avversario | 4 | Kokusho, the Evening Star |
 | 6 mana, 4/4 volante che punisce solo chi cerca nel mazzo | 1 | Ob Nixilis, Unshackled |
-| 8 mana, 6/6 volante che raddoppia le vite perse dagli avversari a ogni turno | 2 | Archfiend of Despair |
+| 8 mana, 6/6 volante che raddoppia le vite perse dagli avversari a ogni turno: appena entra serve qualcun altro che attacchi | 1 | Archfiend of Despair |
 | 6 mana, poche vite quando entra o muore, o danni anche alla tua squadra | 1 | Bloodborn Scoundrels, Netherborn Phalanx, Caustic Hound, Deathcurse Ogre |
 | 6 o 7 mana, toglie vite solo con artefatti, vita guadagnata o mani vuote | 1 | Marionette Master, Defiant Bloodlord, Hollowborn Barghest |
 | 5 o 6 mana, un corpo normale che entrando riprende una creatura | 1 | Warren Pilferers, Midnight Scavengers, Exhumer Thrull |
@@ -213,7 +213,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, 6/6 volante con travolgere, che pagando vita sceglie le pescate | 4 | Doom Whisperer |
 | 5 mana, un corpo normale, e per il resto vuole creature da sacrificare | 1 | Ghoulcaller Gisa, Blood Host, Painwracker Oni |
 | 7 mana, volante grande, ma a ogni turno sacrifichi una creatura | 1 | Abhorrent Overlord, Archdemon of Unx |
-| 6 mana, 5/5 che potenzia le creature non Umane e le fa tornare una volta | 3 | Mikaeus, the Unhallowed |
+| 6 mana, 5/5 che potenzia le creature non Umane e le fa tornare una volta | 4 | Mikaeus, the Unhallowed |
 | 8 mana, 8/8 volante che torna sempre, insieme alle altre creature | 3 | Avacyn, Angel of Horror |
 | 5 mana, potenzia solo un Vampiro a turno | 1 | Anointed Deacon |
 | 6 mana, 3/4 volante che potenzia la squadra solo giocando terre | 1 | Guul Draz Overseer |
@@ -239,7 +239,7 @@ valgono per tutte le carte sono nel [README](README.md).
 |---|---|---|
 | 1 mana, "il 5 esiste a un mana": "a costo 1 c'è poco di meglio nello scatolone" | 5 | Lightstall Inquisitor, Descendant of Storms |
 | 1 mana, flessibilità: pezzo a 3, 5 o 7 mana | 4 | Progenitor Exarch |
-| 1 mana, tapper con rimozione in avventura | 3 | Giant Killer // Chop Down |
+| 1 mana, tapper con rimozione in avventura | 4 | Giant Killer // Chop Down |
 | 1 o 2 mana, tappa una creatura a turno e basta | 1 | Benalish Trapper, Gideon's Lawkeeper, Avacynian Priest |
 | 1 mana, vita dalle creature di tutti i giocatori | 3 | Soul Warden |
 | 1 mana, vita solo dalle tue creature | 1 | Hinterland Sanctifier |
@@ -360,7 +360,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, 2/2 con doppio attacco senza altro di utile | 1 | Kwende, Pride of Femeref |
 | 4 mana, 3/3 che a ogni attacco tappa una creatura avversaria, e a 7 mana dà +3/+3 come aura (bestow) | 1 | Heliod's Emissary |
 | 3 mana, 3/4 con vigilanza che fa una pedina attaccando e bloccando | 4 | Brimaz, King of Oreskos |
-| 3 mana, 3/3 volante che più avanti fa Angeli 4/4, alla pari di Lyra, Tolarian Archangel nel blu | 3 | Resplendent Angel |
+| 3 mana, 3/3 volante che più avanti fa Angeli 4/4 pagando, sopra Lyra, Tolarian Archangel nel blu | 4 | Resplendent Angel |
 | 3 mana, una pedina per ogni magia che non è creatura | 3 | Monastery Mentor |
 | 3 mana, una pedina 1/1 a turno tappandosi, senza pagare | 3 | Thraben Doomsayer |
 | 3 mana, morendo lascia un volante 1/1 per ogni creatura nel tuo cimitero | 3 | Hallowed Spiritkeeper |
@@ -389,7 +389,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, un corpo normale con poche vite o che le dà solo a certe condizioni | 1 | Sunscourge Champion, Solitary Camel, Emissary of Hope, Pious Kitsune |
 | 4 mana, 4/3 volante con attacco improvviso e legame vitale | 4 | Gisela, the Broken Blade |
 | 4 mana, 1/6 volante che non attacca, e a ogni turno dà vite pari alla forza di una tua creatura | 3 | Wall of Reverence |
-| 4 mana, 3/3 con legame vitale che cresce la prima volta che colpisce | 3 | War Oracle |
+| 4 mana bivincolato {W}{W}, 3/3 a terra con legame vitale che cresce la prima volta che colpisce: sotto i volanti con legame vitale dello stesso costo | 1 | War Oracle |
 | 4 mana, legame vitale e una carta quando entra, e cresce a ogni attacco | 1 | Operations Officer |
 | 4 mana bivincolato {W}{W}, 3/4 volante con legame vitale, e un Pegaso 2/2 volante per ogni incantesimo che entra | 2 | Archon of Sun's Grace |
 | 4 mana, legame vitale su un corpo normale, anche volante | 1 | Seraph of Dawn, Dawnbringer Charioteers, Elgaud Inquisitor, Nearheath Chaplain, Rhox Faithmender |
@@ -407,11 +407,11 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, 4/4 volante senza altro | 1 | Serra Angel |
 | 5 mana, 3/4 più 4 vite | 2 | Spiritual Guardian, Staunch Defenders |
 | 5 mana, O-Ring su un corpo: "il cubo ha un corpo migliore con un costo minore" | 1 | Driftgloom Coyote |
-| 6 mana, finisher senza ingresso | 2 | Guardian Archon, Valkyrie Harbinger, Eagle of Deliverance |
+| 6 mana, finisher senza ingresso; 2 se a ogni turno può portare un Angelo | 2 / 1 | Valkyrie Harbinger 2, Guardian Archon 1, Eagle of Deliverance 1 |
 | 6 mana, rimozione con un vincolo su un corpo grande | 3 | Atraxi Warden |
 | 6 mana, 4/6 che tappa una creatura nel turno di ogni avversario | 3 | Sentinel of the Eternal Watch |
 | 6 mana, 5/5 volante che, se muore, toglie lo stappo a un avversario | 3 | Yosei, the Morning Star |
-| 7 mana, un bel corpo che ritorna | 3 | Eternal Dragon |
+| 7 mana, volante che non resta in mano: all'inizio si cambia con una Pianura per 2 mana, più avanti ritorna dal cimitero o toglie due artefatti o incantesimi | 3 | Eternal Dragon, Angel of the Ruins |
 | 7 mana, 6/6 volante che esilia una creatura quando entra e a ogni attacco | 4 | Captain Marvel, Shooting Star |
 | 7 mana, esilia una creatura di ogni avversario | 4 | Luminate Primordial |
 | 7 mana, 4/4 volante che riprende permanenti giocando terre | 1 | Emeria Shepherd |
@@ -440,7 +440,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 5 mana, 4/4 che a ogni turno può far sacrificare a tutti un permanente di un tipo: "permette di fare controllo sui permanenti che hanno gli avversari e tu no" | 2 | World Queller |
 | 5 mana, 3/4 lampo con doppio attacco, che costa meno tappando le creature e le protegge: "counter se convocato" | 3 | The Wandering Rescuer |
 | 5 mana trivincolo {W}{W}{W}, 3/3 volante con doppio attacco, che una volta ti salva dalla sconfitta | 3 | Enduring Angel // Angelic Enforcer |
-| 5 mana, 4/5 volante con legame vitale, e un potere che "quasi non esiste": da rivedere con i volanti a 5 mana | 2 | Exalted Sunborn |
+| 5 mana, 4/5 volante con legame vitale, anche se l'altro potere "quasi non esiste" | 3 | Exalted Sunborn |
 | 6 mana, quattro corpi con vigilanza, 9 di forza in tutto | 4 | Captain of the Watch |
 | 6 mana, volante 5/5 che non fa niente quando entra | 1 | Requiem Angel |
 | 5 mana, volante che ha legame vitale, sempre o attaccando da solo, e un altro potere | 4 | Boon-Bringer Valkyrie, Battlegrace Angel |
@@ -448,9 +448,10 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, 2/5 che ti dà il monarca e prende lui i danni al posto tuo | 3 | Protector of the Crown |
 | 5 mana, 5/5 volante con attacco improvviso e legame vitale | 4 | Baneslayer Angel, Lyra Dawnbringer |
 | 6 mana, 5/5 volante, che se sei indietro porta un 3/3 volante e 5 vite | 4 | Linvala, the Preserver |
-| 5 mana, volante che cresce a ogni magia avversaria, o che ne porta un altro se hai attaccato | 3 | Sunscorch Regent, Wingmate Roc |
+| 5 mana, volante che cresce a ogni magia avversaria | 4 | Sunscorch Regent |
+| 5 mana, volante che ne porta un altro se hai attaccato | 3 | Wingmate Roc |
 | 5 mana, tre corpi, due con legame vitale | 3 | Regal Caracal |
-| 6 mana, {W}{W}{W}, 6/6 volante senza effetto quando entra | 2 | Purity |
+| 6 mana, {W}{W}{W}, 6/6 volante senza effetto quando entra | 1 | Purity |
 | 5 mana o più, legame vitale su un corpo normale | 1 | Faithbearer Paladin, Dawnstrike Paladin, Caravan Hurda, Shieldhide Dragon, Felidar Sovereign, Evra, Halcyon Witness |
 | 5 mana o più, volante con qualche vita | 1 | Shattered Angel, Skystreamer, Goldnight Redeemer, Ancestor Dragon, Windbrisk Raptor, Kjeldoran Gargoyle |
 | 5 mana o più, a terra, con qualche vita | 1 | Conclave Phalanx, Jedit's Dragoons, Loxodon Restorer, Imperial Ceratops, Celestial Force |
@@ -496,7 +497,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | 3 mana, volante con un motore | 4 | Cemetery Illuminator, Dreamshackle Geist |
-| 3 mana, 3/3 volante bivincolato {U}{U}, che fa Angeli 3/3 solo se peschi tre carte in un turno: alla pari di Resplendent Angel | 3 | Lyra, Tolarian Archangel |
+| 3 mana, 3/3 volante bivincolato {U}{U}, che fa Angeli 3/3 solo se peschi tre carte in un turno: un gradino sotto Resplendent Angel | 3 | Lyra, Tolarian Archangel |
 | 3 mana, 3/5 lampo che congela se stesso: "un 3/5 lampo tiene il 4" | 4 | Dragon Turtle |
 | 3 mana, tassa di {1}: "spesso quel mana non c'è" | 3 | Rishadan Cutpurse |
 | 3 mana, pescata solo alla morte | 1 | Ithilien Kingfisher, Exultant Cultist, Trove Tracker |
@@ -531,7 +532,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 4 mana, volante che copia ogni creatura giocata dagli avversari, tenendo solo l'ultima copia | 4 | Faerie Artisans |
 | 4 mana, un volante per ogni istantaneo o stregoneria: 2/2 vale 3, 1/1 vale 1 | 3 / 1 | Talrand, Sky Summoner 3, Murmuring Mystic 1 |
 | 4 mana, 1/3 che pesca se colpisce un avversario: 2 se quasi nessuno lo può bloccare ("gazza imbloccabile"), 1 se vola soltanto | 2 / 1 | Lu Xun, Scholar General 2, Thieving Magpie 1 |
-| 4 mana, 2/4 che dà lampo alla prima creatura di ogni turno, e pesca se una tua creatura entra durante il combattimento | 2 | The Blue Spirit |
+| 4 mana, 2/4 che dà lampo alla prima creatura di ogni turno, e pesca se una tua creatura entra durante il combattimento | 3 | The Blue Spirit |
 | 4 mana, 3/3 con una pedina 3/3 che sparisce insieme a lui: "due 3/3" | 2 | Mysterio, Master of Illusion |
 | 4 mana, 0/1 che morendo lascia un 3/3, che lascia un 6/6, che lascia un 9/9 | 2 | Reef Worm |
 | 4 mana, pedine solo con un mazzo pieno di blu | 1 | Master of Waves |
@@ -714,13 +715,13 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, un Goblin 1/1 a ogni turno, già da subito | 4 | Goblin Rabblemaster, Legion Warboss |
 | 3 mana, due pedine 1/1 a ogni attacco, ma deve sopravvivere attaccando | 3 | Hanweir Garrison |
 | 3 mana, una pedina attaccante per ogni Guerriero che attacca, e le pedine sono Guerrieri: "un pezzo carino a 3" | 3 | Najeela, the Blade-Blossom |
-| 4 mana, raddoppia i Goblin a ogni turno, ma il primo arriva un turno dopo | 3 | Krenko, Mob Boss |
+| 4 mana, raddoppia i Goblin a ogni turno, anche se il primo arriva un turno dopo | 4 | Krenko, Mob Boss |
 | 4 mana, rapidità, per un mana a turno un 3/1 che attacca subito | 3 | Rakka Mar |
 | 4 mana, 3/3 volante con rapidità senza altro di utile | 1 | Skyfire Phoenix, Akoum Firebird |
 | 4 mana, 4/2 volante che per altri 4 torna dal cimitero in mano, ogni volta | 3 | Firewing Phoenix |
 | 4 mana, 3/3 che per altri 2 diventa un 6/6: "poi non fa nient'altro" | 2 | Lord of Shatterskull Pass |
 | 4 mana bivincolato {R}{R}, 3/3 che rimanda i danni che riceve: "da trasformato ogni creatura è un problema" | 2 | Ill-Tempered Loner // Howlpack Avenger |
-| 4 mana, 3/2 con rapidità che cresce la prima volta che colpisce | 2 | Firefiend Elemental |
+| 4 mana, 3/2 con rapidità che cresce la prima volta che colpisce | 1 | Firefiend Elemental |
 | 4 mana bivincolato {R}{R}, 4/3 con travolgere, o 5/4 che non può bloccare | 2 | Bloodfray Giant |
 | 4 mana, 4/3: quando una tua creatura colpisce un giocatore, per 1 mana prendi una pedina che dà una carta: "quasi pesca" | 2 | Duchess, Wayward Tavernkeep |
 | 3 mana, 3/2 travolgente che a ogni colpo dà una carta da giocare nel turno | 3 | Stromkirk Occultist |
@@ -732,7 +733,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | 5 mana, seconda fase d'attacco subito | 5 | Karlach, Fury of Avernus |
-| 6 mana, volante con una seconda fase d'attacco: con rapidità 3, senza 2 | 3 / 2 | Hellkite Charger 3, Scourge of the Throne 2, Bloodthirster 2 |
+| 6 mana, volante con una seconda fase d'attacco: con rapidità 3, senza 2 o 1 | 3 / 2 / 1 | Hellkite Charger 3, Scourge of the Throne 2, Bloodthirster 1 |
 | 5 mana, rapidità anche al socio | 4 | Frenzied Saddlebrute |
 | 5 mana, danno subito e statistiche migliori a parità di rapidità | 4 / 3 | Nova Hellkite 4, Skarrgan Hellkite 3 |
 | 5 mana, rimozione ripetibile su un 4/4: "troppo piccolo per il costo" | 1 | Tahngarth, Talruum Hero, Karplusan Yeti |
@@ -867,7 +868,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, entrando cambia una carta in mano con una creatura a scelta | 3 | Formidable Speaker |
 | 3 mana, e altri 3 a ogni turno per mettere in campo creature, partendo da quelle da 1 | 1 | Yisan, the Wanderer Bard |
 | 4 mana, cerca terre quando subisce danno | 3 | Hexhaven Invigorator |
-| 3 mana, 4/4 con tocco letale, e più tardi una creatura in campo | 3 | Vastlands Scavenger // Bind to Life |
+| 3 mana, 4/4 con tocco letale, e più tardi una creatura in campo | 4 | Vastlands Scavenger // Bind to Life |
 | {X}{G}{G}, cresce con il mana e a volte mette in campo un permanente | 1 | Genesis Hydra |
 | 4 mana, 4/3 che esplora quando colpisce un giocatore | 1 | Emperor's Vanguard |
 | 3 mana, 3/3 che esplora a ogni attacco, anche se non colpisce | 3 | Lieutenant Hikaru Sulu |
@@ -979,7 +980,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 6 mana, corpo grande che più avanti ne porta altri, con le terre o pagando | 3 | Rampaging Baloths, Hydra Broodmaster |
 | 7 mana, travolgente che attacca tutti e due gli avversari | 3 | Caller of the Pack |
 | 11 mana, 15/15 travolgente che morendo lascia tre 5/5 | 3 | Worldspine Wurm |
-| 7 o 8 mana, corpo grande che rende solo se colpisce | 2 | Giant Adephage, Liege of the Tangle |
+| 7 o 8 mana, corpo grande che rende solo se colpisce: a 7 mana 2, a 8 mana 1 | 2 / 1 | Giant Adephage 2, Liege of the Tangle 1 |
 | 6 mana, 6/6 che fa un 3/3 solo pagando altri 5 mana | 1 | Soul of Zendikar |
 | 7 mana, 6/5 che porta con sé un'altra carta gratis | 2 | Annoyed Altisaur |
 | 5 mana, 4/4 che ti dà il monarca e blocca due creature | 3 | Entourage of Trest |
@@ -1092,7 +1093,8 @@ bicolore, da valutare però caso per caso".
 | 4 mana, due corpi e 2 vite, che poi si gira | 4 | Huntmaster of the Fells // Ravager of the Fells |
 | 4 mana, 2 danni a turno a ogni avversario | 4 | Mogis, God of Slaughter |
 | 4 mana, tricolore: 4/4 volante, ogni avversario scarta | 4 | Nicol Bolas, the Ravager // Nicol Bolas, the Arisen |
-| 4 mana, un potere che si ripete pagando | 3 | Aryel, Knight of Windgrace, Olivia Voldaren |
+| 4 mana, volante che ogni due mana uccide una creatura piccola e cresce | 4 | Olivia Voldaren |
+| 4 mana, un potere che si ripete pagando | 3 | Aryel, Knight of Windgrace |
 | 4 mana, copia una creatura e può distruggere l'originale | 3 | Evil Twin |
 | 4 mana, 3/4 con due pedine che per 2 mana diventano copie di una tua creatura fino a fine turno | 3 | Niko, Light of Hope |
 | 4 mana, 2 danni all'ingresso, e torna una volta | 1 | Murderous Redcap |
@@ -1174,7 +1176,7 @@ bicolore, da valutare però caso per caso".
 | 4 mana, 3/5 con una pedina 1/1 per ogni creatura che lanci, e più avanti dà +2/+2 alla squadra | 3 | Silk, Web Weaver |
 | 4 mana, cresce a ogni creatura che muore, e morendo lascia altrettante pedine | 3 | Elenda, the Dusk Rose |
 | 4 mana, {G}{G}{W}{W}, copia pedine che devi già avere | 1 | Trostani, Selesnya's Voice |
-| 5 mana, 4/5 volante che fa pedine 1/1 esiliando il cimitero | 2 | Sigarda, Heron's Grace |
+| 5 mana in due colori, 4/5 volante che fa pedine 1/1 esiliando il cimitero | 1 | Sigarda, Heron's Grace |
 | 4 mana, tre colori: 3/3 con rapidità e tocco letale, entrando ti fa monarca | 3 | Queen Marchesa |
 | 4 mana, due colori: la prima magia di ogni turno dà una carta, a volte già lanciata | 3 | Rashmi, Eternities Crafter |
 | 4 mana, due colori, 1/4 con tocco letale: una carta a ogni turno, e un Tesoro quando la giochi | 3 | Prosper, Tome-Bound |
@@ -1243,7 +1245,7 @@ bicolore, da valutare però caso per caso".
 | 6 mana, più piccolo, con ombra (quindi non blocca), e rianima solo una creatura appena macinata: meno controllo di Wrexial | 1 | The Weaver King |
 | 6 mana o più, pesca o lancia gratis solo con altre creature in campo, un mazzo apposta, o dal turno dopo | 1 | Prime Speaker Zegana, Tishana, Voice of Thunder, Narset, Enlightened Master, Damia, Sage of Stone, Gishath, Sun's Avatar |
 | 6 mana, 5/7 volante con legame vitale, e nel tuo turno gli avversari non lanciano magie | 4 | Dragonlord Dromoka |
-| 8 mana in tre colori, 6/6 volante con tutto, ma senza effetto quando entra | 2 | Sphinx of the Steel Wind |
+| 8 mana in tre colori, 6/6 volante con tutto, ma senza effetto quando entra | 1 | Sphinx of the Steel Wind |
 | 6 mana o più, tre colori, legame vitale o vite, senza un vantaggio quando entra | 1 | Abzan Guide, Licia, Sanguine Tribune |
 
 ## Incolore

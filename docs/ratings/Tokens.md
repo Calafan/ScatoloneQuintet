@@ -143,7 +143,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | a 3 mana, +2/+0 e un 2/2 che attacca a ogni attacco, equip {3} | 3 | Sigiled Sword of Valeron |
 | a 4 mana, uno 0/0 che cresce con le creature in tutti i cimiteri, equip {2} | 3 | Bonehoard |
 | crea una pedina forte o una copia, ma costa 4 mana ed equip {4} o più | 1 | Moonsilver Spear, Helm of the Host |
-| a 5 mana, un 4/4 con vigilanza e legame vitale, equip {5} | 3 | Batterskull |
+| a 5 mana, un 4/4 con vigilanza e legame vitale, equip {5}: se lo uccidono resta l'equipaggiamento | 4 | Batterskull |
 | a 5 mana, un 4/4 volante con vigilanza, equip {3} | 1 | Midnight Angel Armor |
 | a 5 mana, un 2/4, equip {4} | 1 | Strandwalker |
 
