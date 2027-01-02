@@ -389,7 +389,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | 3 mana, un corpo normale con poche vite o che le dà solo a certe condizioni | 1 | Sunscourge Champion, Solitary Camel, Emissary of Hope, Pious Kitsune |
 | 4 mana, 4/3 volante con attacco improvviso e legame vitale | 4 | Gisela, the Broken Blade |
 | 4 mana, 1/6 volante che non attacca, e a ogni turno dà vite pari alla forza di una tua creatura | 3 | Wall of Reverence |
-| 4 mana bivincolato {W}{W}, 3/3 a terra con legame vitale che cresce la prima volta che colpisce: sotto i volanti con legame vitale dello stesso costo | 1 | War Oracle |
+| 4 mana bivincolato {W}{W}, 3/3 a terra con legame vitale che cresce la prima volta che colpisce: un corpo normale con legame vitale | 1 | War Oracle |
 | 4 mana, legame vitale e una carta quando entra, e cresce a ogni attacco | 1 | Operations Officer |
 | 4 mana bivincolato {W}{W}, 3/4 volante con legame vitale, e un Pegaso 2/2 volante per ogni incantesimo che entra | 2 | Archon of Sun's Grace |
 | 4 mana, legame vitale su un corpo normale, anche volante | 1 | Seraph of Dawn, Dawnbringer Charioteers, Elgaud Inquisitor, Nearheath Chaplain, Rhox Faithmender |
