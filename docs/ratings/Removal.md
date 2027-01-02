@@ -93,6 +93,7 @@ entra e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob
 | 6 mana, una creatura e una terra: istantaneo 3, stregoneria 1 | 3 / 1 | Grip of Desolation 3; Spiteful Blow, Into the Maw of Hell 1 |
 | 5 mana, rubi una creatura, attacchi e la sacrifichi | 3 | Slave of Bolas |
 | 5 mana, ogni avversario sacrifica una creatura: 3 se ne perde anche una artefatto | 3 / 1 | Perilous Predicament 3; Szat's Will 1 |
+| 5 mana, ogni avversario sacrifica una creatura e il resto arriva nei turni dopo: "lentissima, e gli effetti a parte il primo non sono un granché" | 1 | In the Pale Moonlight |
 | 5 mana e più, il resto | 1 | Annihilate |
 
 ## Esiliare

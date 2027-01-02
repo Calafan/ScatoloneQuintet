@@ -303,6 +303,7 @@ valgono per tutte le carte sono nel [README](README.md).
 | carte | voto | esempi |
 |---|---|---|
 | 3 mana, volante con un effetto che vale una carta o un motore, in ogni colore | 4 | Welcoming Vampire, Elite Spellbinder, Inspiring Overseer, Cloudkin Seer |
+| la stessa con un Indizio al posto della carta, su un 1/2: "pescare dopo è peggio che pescare subito" | 1 | Messenger Hawk |
 | 3 mana, volante con un corpo vero (3/3, 2/4) | 3 | Lyra, Archangel of Dawn, Righteous Valkyrie |
 | 3 mana, esilio con lampo su attaccante o bloccante; due volanti e una rimozione istantanea | 4 | Sigrid, God-Favored, Hanged Executioner |
 | 3 mana, due corpi, anche nel bianco | 1 | Prideful Parent, Inside Source, Toby, Beastie Befriender, Attended Knight |
@@ -1038,6 +1039,7 @@ bicolore, da valutare però caso per caso".
 | 3 mana, 3/4 che fa un danno a chi usa un'abilità, anche alla tua squadra | 4 | Burning-Tree Shaman |
 | 3 mana, un attacco e un altro dal cimitero, senza rapidità al primo | 1 | Shambling Remains, Kathari Bomber |
 | 3 mana, 3/3 con attacco improvviso e tocco letale | 3 | Glissa, the Traitor |
+| 3 mana, 3/3 con tocco letale, e per 1 mana fa un Tesoro da ogni creatura avversaria che muore: "tocco letale non è la panacea di tutti i mali" | 1 | Vraska, the Silencer |
 | 3 mana, riprende solo certe carte, o vuole un mazzo apposta | 1 | Silas Renn, Seeker Adept, Rona, Disciple of Gix, Bloodwater Entity, Massimo, the Magician |
 | 3 mana, cerca una terra a ogni turno sacrificandone una: "non ti accelera" | 1 | Knight of the Reliquary |
 | 3 mana, si sacrifica per fare danni pari alla sua forza | 1 | Hellhole Flailer |
@@ -1105,6 +1107,7 @@ bicolore, da valutare però caso per caso".
 | 5 mana, a ogni turno una carta in più o 3 danni, e non si distrugge | 4 | Keranos, God of Storms |
 | 5 mana, due carte a ogni turno, su un 2/3 | 3 | Mercurial Chemister |
 | 5 mana, corpo grande con una rimozione che si ripete | 3 | The Scorpion God, Wasitora, Nekoru Queen, Ulrich of the Krallenhorde // Ulrich, Uncontested Alpha |
+| 5 mana, 5/3 con cautela che morendo esilia fino a due creature | 3 | Chancellor Gorkon |
 | 5 mana, ibrida, potenzia la squadra di due colori | 3 | Deathbringer Liege |
 | 5 mana, 4/4 che ferma per un turno i permanenti piccoli di tutti gli avversari | 3 | Lavinia of the Tenth |
 | 5 mana, vuole creature da sacrificare o segnalini | 1 | Brood Butcher, Grimgrin, Corpse-Born, Korozda Gorgon |
@@ -1136,6 +1139,7 @@ bicolore, da valutare però caso per caso".
 | 4 mana, 4/5 che pagando si protegge e prende tocco letale | 3 | Reaper of the Wilds |
 | 5 mana, migliora le pescate ma da sola non dà carte | 1 | Underrealm Lich |
 | 4 mana, 4/1 volante con rapidità, indistruttibile sacrificando una creatura | 3 | Falkenrath Aristocrat |
+| 4 mana, 3/2 volante che entrando ferma una creatura per un turno: "lo stesso effetto costa 3 mana con un 2/2 monocolore" | 1 | Spire Patrol |
 | 4 mana, 3/3 volante che cresce a ogni attacco, e indistruttibile sacrificando una creatura | 3 | Immersturm Predator |
 | 4 mana, tricolore, 5/4 volante; o {W}{W}{B}{B}, 4/4 che toglie una vita sola | 1 | Butcher of the Horde, Ghost Council of Orzhova |
 | 4 mana, sconta le tue magie dei due colori e rincara quelle avversarie | 3 | Grand Arbiter Augustin IV |
@@ -1152,6 +1156,7 @@ bicolore, da valutare però caso per caso".
 | 4 mana, 3/4 volante con vigilanza che attaccando distrugge un artefatto, e se è tuo pesca | 3 | Kellan, Inquisitive Prodigy // Tail the Suspect |
 | 4 mana, 3/4 volante che a ogni magia non creatura fa una pedina 1/1 volante, o un blink | 3 | Kykar, Zephyr Awakener |
 | 4 mana, 4/4 con travolgere che a ogni attacco dà +4/+4 e travolgere a un compagno | 3 | Ashroot Animist |
+| 4 mana, 3/3 con tocco letale, che a ogni attacco fa crescere una creatura di uno per attaccante | 1 | Marshal of the Lost |
 | 4 mana, due colori, tanta forza quante le tue terre e 4 di costituzione | 2 | Zendikar Incarnate |
 | 4 mana, due colori, 3/4 che a ogni turno fa una pedina da un danno per ogni tua magia non creatura: "genera ciappi che fanno danni" | 2 | Kuja, Genome Sorcerer // Trance Kuja, Fate Defied |
 | 4 mana, tre colori, 3/4 che dà rapidità a tutte: "vincolata ma spingi con tutte le altre e anche lui" | 2 | Madrush Cyclops |

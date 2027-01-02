@@ -36,6 +36,7 @@ e cosa no: [ontologia](https://github.com/Calafan/ScatoloneDownloader/blob/main/
 |---|---|---|
 | il metro: "molto più forte", "non è solo una rimozione" | 4 | Control Magic |
 | Control Magic con un prezzo o 5 mana: un punto sotto; Binding Grasp "costa poco, monovincolata, il problema ora ce l'ha lui" | 3 | Kitnap, Persuasion, Binding Grasp |
+| Control Magic, ma la creatura torna al proprietario quando muore: "ogni bury diventa un disenchant e i Wipe pure, non ne vale la pena" | 1 | Abduction |
 | Control Magic con un bonus vero | 4 | Become the Pilot |
 | con un odio di colore | 1 | Mind Harness |
 | Persuasion a 6 mana | 1 | Enslave |

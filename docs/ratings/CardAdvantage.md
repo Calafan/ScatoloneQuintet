@@ -16,7 +16,7 @@ valgono per tutte le carte sono nel [README](README.md).
 
 | carte | voto | esempi |
 |---|---|---|
-| pesca X, a {X}{U}{U} o {X}{2}{U} | 3 | Braingeyser, Stroke of Genius, Silver Scrutiny |
+| pesca X, a {X}{U}{U} o {X}{2}{U}, anche con una scelta o una copia in più: "più bello di Stroke of Genius" | 3 | Braingeyser, Stroke of Genius, Silver Scrutiny, Drown in Dreams, Here Comes a New Hero!, Ingenious Mastery |
 | sacrifica una creatura (o un artefatto) e pesca due carte: a {B} basta, a {1}{B} c'è un Tesoro | 3 | Village Rites, Deadly Dispute |
 | pesca quattro a 6 mana, anche col ciclo {1} | 3 | Opportunity, Boon of the Wish-Giver |
 | pesca tre a 6 mana con il landcycling: "troppo fuori" | 1 | Mental Journey |

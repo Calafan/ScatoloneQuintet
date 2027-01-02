@@ -49,6 +49,7 @@ per tutte le carte sono nel [README](README.md).
 | 1 mana: toglie 5 di forza, e la creatura muore se si tappa o riceve danno | 3 | Cryoshatter |
 | diventa piccola e senza abilità, 2 mana | 1 | Frogify, Reprobation, Lignify, Stasis Field |
 | la stessa, istantanea | 3 | Eaten by Piranhas, Noggle the Mind, Utter Insignificance |
+| diventa piccola e senza abilità, 1 mana: 3; se però lascia un mana all'avversario, "sulle carte piccole dà vantaggio", 1 | 3 / 1 | Witness Protection 3, Unable to Scream 3, Honest Work 1 |
 | toglie solo il danno | 1 | Temporal Isolation, Muzzle, Pin to the Earth |
 | le aure "Arrest" a 3 mana | 1 | Arrest, Intercessor's Arrest, Nahiri's Binding, Prison Sentence |
 | la stessa, ma si sposta su ogni nuova creatura avversaria | 1 | Prison Term |
