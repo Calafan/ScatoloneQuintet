@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scatolone Cube Stats — 2027-01-02</title>
+<style>
+  :root { --bg:#12141a; --panel:#1c1f27; --rail:#171a21; --accent:#4da3ff; --on:#2e7d32; --txt:#e6e6e6; --muted:#8b93a3; --line:#2c313c; --accent-rgb:77,163,255; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:15px/1.4 system-ui,Segoe UI,sans-serif; padding:18px 24px 40px; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+
+  header { display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; }
+  h1 { font-size:22px; margin:0; font-weight:600; }
+  h2 { font-size:16px; margin:28px 0 8px; font-weight:600; }
+  button { background:#0d0f14; color:var(--txt); border:1px solid var(--line); border-radius:6px; padding:6px 12px; font:13px system-ui,Segoe UI,sans-serif; cursor:pointer; }
+  button:hover { border-color:var(--accent); }
+  button.on { background:var(--accent); border-color:var(--accent); color:#06121f; font-weight:600; }
+  a.btn { display:inline-block; background:#0d0f14; color:var(--txt); border:1px solid var(--line); border-radius:6px; padding:6px 12px; font:13px system-ui,Segoe UI,sans-serif; }
+  a.btn:hover { border-color:var(--accent); text-decoration:none; }
+  [hidden] { display:none !important; }
+  #updated { font-size:12px; color:var(--muted); }
+  #note { font-size:12px; color:var(--muted); margin:8px 0 12px; }
+  #viewbar { display:flex; align-items:center; gap:6px; font-size:13px; color:var(--muted); }
+
+  .wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--panel); }
+  table { border-collapse:collapse; width:100%; font-size:13px; font-variant-numeric:tabular-nums; }
+  th, td { padding:5px 10px; border-bottom:1px solid #22262f; text-align:right; white-space:nowrap; }
+  th { color:var(--muted); font-weight:600; font-size:12px; background:var(--rail); }
+  th:first-child, td:first-child { text-align:left; position:sticky; left:0; background:var(--panel); z-index:1; }
+  th:first-child { background:var(--rail); }
+  tr.meta td { color:var(--muted); }
+  tr.group td { color:var(--muted); font-weight:600; font-size:12px; text-align:left; background:var(--rail); }
+  td.zero { color:var(--muted); }
+  td .pct { color:var(--muted); font-size:11px; margin-left:5px; }
+  td a { color:var(--txt); }
+  td.zero a { color:var(--muted); }
+  td.name { cursor:help; }
+  .sum { font-size:12px; color:var(--muted); margin:0 0 8px; }
+  td.tags { white-space:normal; font-size:11px; color:var(--muted); min-width:140px; text-align:left; }
+
+  #err { position:fixed; top:0; left:0; right:0; z-index:30; background:#8a1f1f; color:#fff; padding:10px 14px; font-weight:600; text-align:center; }
+  #err[hidden] { display:none; }
+
+  @media (max-width: 820px) {
+    body { padding:14px 16px 40px; font-size:16px; }
+    button { padding:10px 14px; font-size:15px; }
+    th:first-child, td:first-child { min-width:110px; }
+  }
+
+  /* A printed or PDF copy: light, ink-friendly, nothing clipped, nothing to click.
+     The shading of the effect cells stays (print-color-adjust), so the hot spots
+     still show on paper. */
+  @media print {
+    body { background:#fff; color:#000; padding:0; font-size:12px; }
+    a, td a, td.zero a { color:#000; }
+    #updated, #note, .sum, th, tr.meta td, tr.group td, td.zero, td .pct, td.tags, #viewbar { color:#555; }
+    .wrap { overflow:visible; background:#fff; border-color:#ccc; }
+    th, td { border-bottom-color:#ddd; }
+    th, tr.group td { background:#fff; }
+    th:first-child, td:first-child { position:static; background:#fff; }
+    #refresh, #back, #dlHtml, #dlMd, #viewbar button:not(.on) { display:none; }
+    #viewbar button.on { background:none; border:0; color:#555; padding:0; font-weight:400; }
+    td[style*="background"] { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+  }
+</style>
+</head>
+<body>
+<div id="err" hidden>&#9888; Could not load the stats from the tagger &mdash; is it still running?</div>
+<header>
+  <h1>Cube stats</h1>
+  <a href="/" id="back">&larr; Tagger</a>
+  <button type="button" id="refresh">Refresh</button>
+  <a class="btn" id="dlHtml" href="/api/report.html">Download .html</a>
+  <a class="btn" id="dlMd" href="/api/report.md">Download .md</a>
+  <span id="updated"></span>
+</header>
+<noscript><p>This report needs JavaScript: open it in a web browser.</p></noscript>
+<div id="note">Numbers are live from the tagger's memory, so they follow every change at once.</div>
+<div id="viewbar">Columns:
+  <button type="button" id="vMono" class="on">mono + Multi</button>
+  <button type="button" id="vIdentity">colour incl. multi</button>
+</div>
+<div id="out"></div>
+<script>window.STATS_SNAPSHOT = {"effects":["Tokens","Removal","Counter","RemovePermanent","Wipe","Bounce","Ramp","Disenchant","Discard","CardAdvantage","Filter","Reanimate","Buff","Protection","Burn","Sacrifice","Steal","Tutor","ManaFixing","Pacify","LandDestruction","Mill","Regrowth","Redirect","Cheat","Fog","GraveyardHate","Tax","LifeGain","LifeGainAffinity","DeathAffinity","ExtraTurn","Clone","Draft"],"glossary":["CREATURE bodies on your side besides the card (Lingering Souls): tokens, for a turn too, earthbend, manifest, cloak, an animated land, other noncreature or token, a copy of a creature or creature SPELL. A noncreature card or a spell face needs one; a CREATURE three at once or a repeat. No Treasure, Clue or Food, nor a tribe\u0027s trigger.","ONE creature/planeswalker gone FOR GOOD, by target or one each (edict, punisher): destroy, exile, damage, fight, INTO a library, made a Treasure, ANY toughness malus. Not YOUR OWN, anything TRIBAL, an exile that comes back, a GRAVEYARD card, \u0022-2/-0\u0022 (Pacify), \u0022each creature\u0022 (Wipe), a token\u0027s 1-point ping, or what only hits its blocker.","Somebody else\u0027s spell or ability taken off the stack \u2014 countered, exiled, back to hand or into the library \u2014 by an answer you time: a target, or a moment (flash, entering, face up, an instant that ends the turn). Counterspell. Not a trigger that counters whatever is cast, nor a counter for the card itself.","Somebody else\u0027s permanent of ANY type, chosen by you, gone for good: \u0022destroy/exile target (nonland) permanent\u0022, a colour, the O-ring family, shuffled away, made a Treasure. Vindicate. Not an edict (they choose), a list of types, your own, a blink, nor an exile its owner may play.","Several of somebody else\u0027s creatures gone at once, taken by a rule and not target by target: all or each, damage or -X/-X to each, returned, shuffled away, two or more or half sacrificed, an edict every turn. Wrath of God. Not one creature type, what fights it or didn\u0027t attack, your own, lands or artifacts alone.","A nonland permanent that can be somebody else\u0027s leaves the battlefield but stays its owner\u0027s, who plays it again: back in hand, on or near the top of the library, or exiled where they may play it. Unsummon. Not itself as a price, your own alone, lands, spells, cards in a graveyard, the bottom or a shuffle.","Mana of yours beyond the land of the turn: one more land in play, a source adding mana or discounting other spells every turn, or a burst that is the card\u0027s point. Rampant Growth. Not a land tapping for one, mana costing mana, a land for a land, mana for others, one Treasure per trigger, or attack mana that doesn\u0027t stay the turn.","An artifact or enchantment that can be somebody else\u0027s, named as artifact, enchantment or Aura (no other subtype), gone for good: destroyed, exiled, shuffled or sacrificed to an edict, one or all. Disenchant. An Aura on a creature or land counts. Not an artifact CREATURE (Removal) or a sweeper taking creatures too (Wipe).","An opponent loses cards from HAND by your card (Hymn to Tourach): discarded, exiled, put back on their library, or a whole hand shuffled away when you choose (Timetwister, Wheel). Not your own discard (a cost), a choice every player makes (\u0022each player MAY\u0022, \u0022any number\u0022), or a hand reset every turn by itself.","Net count over zero (Ancestral Recall: -1 \u002B3). The card itself and each card paid from HAND cost one; each card drawn, put in hand or played from a library, exile or graveyard gains one; a repeatable ability pays once. A permanent or graveyard card paid is free; only YOUR part counts. Net 0 is Filter if chosen; a sometimes gain is both.","YOU choose which cards you will have, not more: see more than you keep (one at most) or hand back as many as you take (Brainstorm). Only as the card\u0027s JOB: a spell or mode, an ability that comes AGAIN or costs the card, a land. Not a scry or loot made ONCE, a LAND kept, an OPPONENT\u0027s top. A gain only SOMETIMES is CardAdvantage too.","A nonland PERMANENT back from the dead onto the battlefield under YOUR control, its cost skipped (Reanimate): out of a graveyard, out of the exile this card put it in from there, or as a token copy; any mana value. Not a card bringing ITSELF back, nor one for a creature TYPE only. A land: Ramp only if this card filled the graveyard.","Raises POWER/TOUGHNESS for something else, when that is what the card is FOR: permanent, over an area, or bigger than \u002B1/\u002B1. A lone \u002B1/\u002B1 counts only on a pump spell or an engine; on a creature, only as counters or Roles. Not a bite (Removal), a self-pump, a pump only a tribe (colorless too) or tokens get, or a keyword but double strike.","Keeps another PERMANENT alive, chosen in response or over an unconditional AREA of yours: keyword shield, prevention, redirection, regeneration, return from death, saving blink or unsummon, shield counter, phasing. Not chosen at sorcery speed, a tribe\u0027s, a fog, its own, a spell\u0027s, nor damage a creature DEALS (Pacify).","An OPPONENT loses life to what the card does (Lightning Bolt): damage reaching a face, life lost or paid to stop the card, from two or one again and again; a hasty body gone at end step. Damage at a creature is Removal, \u0022any target\u0022 both. Not your own life, a kill\u0027s charge or excess, a token\u0027s ability, nor life buying cards or a target.","An outlet you can feed your OWN creatures or artifacts AGAIN AND AGAIN \u2014 a cost, a repeating trigger, every upkeep, or a card you recast. Destroying or exiling your own counts. Not once: entering, as you cast it, kicker, exploit. Not a price for damage or lost life, not an edict, not a land, not an artifact token.","Takes control of a PERMANENT somebody else controls, for a turn (Ray of Command) or for good (Control Magic), an EXCHANGE included, and the PLAYER for a turn (Mindslaver). A card of theirs played is CardAdvantage at most; their graveyard is Reanimate, Bribery Cheat, a life swap Burn. Not what you own, nor giving one AWAY.","A card the searcher CHOOSES from their whole library or the sideboard, by type, NAME or just \u0022a card\u0022, taken anywhere (Demonic Tutor). A land that may be NONBASIC counts (\u0022a land card\u0022); not a basic land, a land type or a land exiled (Ramp, ManaFixing, Filter), not learn\u0027s Lesson, not what turns up at random, not the top N.","The colour you lack, not more mana: a land of several colours or fetching a land, a land to HAND (also beside one put in play) or landcycling, mana PAID that comes back another colour, a Treasure of yours, a basic type added to lands. Evolving Wilds. Any colour for a tap, a life, a sacrifice or a trigger is Ramp (Birds), unless a land.","Somebody else\u0027s creature stops mattering without leaving for good. Pacifism. A LOCK that lasts (Aura, stun, no untap, small body, phasing, attack tax) or a STOP at instant speed (tap, -5/-0, -4/-0 to all theirs, base 0-2, flicker, out of combat). Not your own, a stop at sorcery speed or on its own attack, a tax paid once, a Fog.","A land that may be somebody else\u0027s leaves the battlefield for your card (Stone Rain): targeted as a land (type list, basic type, nonbasic), a land edict, any sweep that takes them (Balance, Apocalypse), or the Aura on it that destroys it. Not your own, not one in a GRAVEYARD, not \u0022target permanent\u0022, not mana denial.","ANOTHER player loses cards off the top or bottom of their library to your card (Glimpse the Unthinkable): into their graveyard, blind or chosen by you, or exiled (three or more to play; searched out, Denying Wind); three cards or more once, any number again and again. Not your own library, a reveal they keep part of, or a token\u0027s.","A card of YOUR graveyard comes back as a card to play: into the HAND (lands too), onto the TOP of the library, or CAST from there or from the exile it was moved to, a copy too. Not the card ITSELF (flashback, unearth), a creature TYPE only, the BOTTOM of a library, an opponent\u0027s graveyard alone. Straight to the battlefield is Reanimate.","A spell or ability ALREADY ON THE STACK, anybody\u0027s, made over without countering it: new targets, a new controller, or a copy \u2014 aimed, the next one, or each one you cast (Redirect, Fork). Not a card copying itself, a copied creature spell (Tokens), an ability copied on every use, demonstrate, or a copy only on itself or yours.","Skips the mana cost of a card YOU CHOSE: a NONLAND permanent from hand (Sneak Attack) or SEARCHED from any library (Natural Order, Bribery), or a standing free cast or fixed alternative cost (Omniscience). Nothing off the TOP of a library, under any cap, tribal, or sent back to hand. A graveyard is Reanimate, a land Ramp.","The attack on YOU made harmless (Fog): combat damage prevented for the turn, damage to you prevented, once or again and again (Circle of Protection), combat skipped or forbidden, turn ended, you with protection. Your creatures saved too: Protection as well. Not one creature stopped or an attack tax (Pacify).","A graveyard that can be another player\u0027s made useless (Tormod\u0027s Crypt): cards exiled from it or put back in the library, one at a time too; exiled before they get there, always (Leyline of the Void); cards there that can\u0027t be used. Not your own graveyard, a card cast or reanimated from theirs, or one creature\u0027s death.","A rule that stays and makes what the others do cost more or forbids it (Thalia, Rule of Law): spells, abilities switched off, untapping rationed, permanents entering tapped, searching or extra cards. Not for one turn (Silence), an attack tax or one permanent (Pacify), nor a cost to target yours (Protection).","You gain life again and again, even 1 (Soul Warden), or four or more at once, or an amount that grows. Lifelink printed or given for good. Not one to three life once, lifelink for a turn or a small token\u0027s, Food, or life an opponent gains (Swords to Plowshares).","Pays you for gaining life (Ajani\u0027s Pridemate, Archangel of Thune): each time you gain it, if you gained some this turn, as much as you gained, more life gained than written, or a life total of 25 or more. Gaining life alone is LifeGain. Not what the opponents gain, nor an amount equal to your life total.","Pays you when other permanents die or are sacrificed, whoever they belong to (Blood Artist, Mayhem Devil), or for what died this turn (morbid). Making somebody sacrifice is Sacrifice. Not what only leaves the battlefield, the sacrifice of one type (a Clue, a Treasure), a tribe\u0027s death, the card\u0027s own, or one it killed or enchants.","One more turn (Time Walk) or one more combat phase (Relentless Assault), also if you lose the game later. Not a turn given to an opponent, an extra upkeep or end step, or a creature that only untaps.","A copy of another permanent or card on the battlefield: it enters or becomes a copy, also for a turn (Clone, Mirrorweave), or a token copies another card (Rite of Replication; Tokens too). Not a token copy of the card itself or of a token (Esika\u0027s Chariot, populate): Tokens alone. Not a copy of a spell (Twincast).","Works during the draft or on what happened in it: an extra pick (Cogwork Librarian), something noted or chosen as you drafted it (Garbage Fire), a card you drafted and left out of the deck (Arcane Savant). Every Conspiracy too (Backup Plan). Its other tags stay."],"pool":{"label":"Pool","ratingParam":"pool","nonLand":5531,"mono":{"columns":[{"key":"W","name":"White","colorParam":"1 White"},{"key":"U","name":"Blue","colorParam":"1 Blue"},{"key":"B","name":"Black","colorParam":"1 Black"},{"key":"R","name":"Red","colorParam":"1 Red"},{"key":"G","name":"Green","colorParam":"1 Green"},{"key":"Multi","name":"Multi","colorParam":"*multi"},{"key":"Colorless","name":"Colorless","colorParam":"5 Colorless"}],"cards":{"W":800,"U":802,"B":825,"R":903,"G":800,"Multi":1120,"Colorless":281},"reviewed":{"W":655,"U":681,"B":717,"R":797,"G":600,"Multi":930,"Colorless":211},"untagged":{"W":87,"U":67,"B":71,"R":86,"G":164,"Multi":103,"Colorless":20},"totalCards":5531,"totalReviewed":4591,"totalUntagged":598,"rows":[{"effect":"Removal","byColumn":{"W":129,"U":15,"B":241,"R":310,"G":47,"Multi":215,"Colorless":15},"total":972},{"effect":"CardAdvantage","byColumn":{"W":46,"U":179,"B":104,"R":92,"G":73,"Multi":238,"Colorless":42},"total":774},{"effect":"Burn","byColumn":{"W":9,"U":3,"B":140,"R":353,"G":11,"Multi":195,"Colorless":27},"total":738},{"effect":"Tokens","byColumn":{"W":146,"U":66,"B":99,"R":75,"G":120,"Multi":181,"Colorless":29},"total":716},{"effect":"Ramp","byColumn":{"W":20,"U":18,"B":10,"R":38,"G":198,"Multi":141,"Colorless":87},"total":512},{"effect":"Buff","byColumn":{"W":98,"U":8,"B":18,"R":45,"G":110,"Multi":108,"Colorless":36},"total":423},{"effect":"LifeGain","byColumn":{"W":90,"U":0,"B":93,"R":0,"G":28,"Multi":136,"Colorless":16},"total":363},{"effect":"Disenchant","byColumn":{"W":53,"U":2,"B":9,"R":52,"G":91,"Multi":59,"Colorless":2},"total":268},{"effect":"Wipe","byColumn":{"W":64,"U":9,"B":74,"R":76,"G":4,"Multi":31,"Colorless":10},"total":268},{"effect":"Filter","byColumn":{"W":21,"U":64,"B":17,"R":43,"G":24,"Multi":59,"Colorless":20},"total":248},{"effect":"Protection","byColumn":{"W":90,"U":24,"B":17,"R":1,"G":27,"Multi":40,"Colorless":3},"total":202},{"effect":"Discard","byColumn":{"W":1,"U":10,"B":127,"R":6,"G":0,"Multi":48,"Colorless":2},"total":194},{"effect":"ManaFixing","byColumn":{"W":22,"U":4,"B":11,"R":45,"G":41,"Multi":38,"Colorless":29},"total":190},{"effect":"Counter","byColumn":{"W":7,"U":137,"B":1,"R":4,"G":3,"Multi":34,"Colorless":0},"total":186},{"effect":"Bounce","byColumn":{"W":9,"U":138,"B":0,"R":2,"G":1,"Multi":32,"Colorless":1},"total":183},{"effect":"Pacify","byColumn":{"W":37,"U":92,"B":1,"R":1,"G":2,"Multi":31,"Colorless":6},"total":170},{"effect":"Reanimate","byColumn":{"W":27,"U":0,"B":80,"R":0,"G":2,"Multi":51,"Colorless":3},"total":163},{"effect":"Regrowth","byColumn":{"W":7,"U":14,"B":33,"R":12,"G":41,"Multi":44,"Colorless":5},"total":156},{"effect":"GraveyardHate","byColumn":{"W":14,"U":3,"B":48,"R":5,"G":14,"Multi":34,"Colorless":8},"total":126},{"effect":"DeathAffinity","byColumn":{"W":15,"U":1,"B":49,"R":8,"G":12,"Multi":34,"Colorless":6},"total":125},{"effect":"RemovePermanent","byColumn":{"W":49,"U":3,"B":0,"R":6,"G":3,"Multi":40,"Colorless":12},"total":113},{"effect":"Steal","byColumn":{"W":2,"U":33,"B":3,"R":46,"G":0,"Multi":22,"Colorless":5},"total":111},{"effect":"Mill","byColumn":{"W":0,"U":49,"B":14,"R":3,"G":1,"Multi":30,"Colorless":12},"total":109},{"effect":"Clone","byColumn":{"W":1,"U":42,"B":8,"R":14,"G":3,"Multi":31,"Colorless":4},"total":103},{"effect":"LandDestruction","byColumn":{"W":8,"U":2,"B":9,"R":31,"G":12,"Multi":10,"Colorless":0},"total":72},{"effect":"Tutor","byColumn":{"W":12,"U":4,"B":10,"R":3,"G":23,"Multi":14,"Colorless":5},"total":71},{"effect":"Sacrifice","byColumn":{"W":1,"U":0,"B":19,"R":12,"G":3,"Multi":25,"Colorless":4},"total":64},{"effect":"Tax","byColumn":{"W":33,"U":9,"B":2,"R":2,"G":1,"Multi":15,"Colorless":2},"total":64},{"effect":"Redirect","byColumn":{"W":0,"U":17,"B":1,"R":23,"G":0,"Multi":10,"Colorless":3},"total":54},{"effect":"LifeGainAffinity","byColumn":{"W":13,"U":0,"B":7,"R":0,"G":1,"Multi":14,"Colorless":1},"total":36},{"effect":"ExtraTurn","byColumn":{"W":0,"U":14,"B":0,"R":8,"G":0,"Multi":9,"Colorless":2},"total":33},{"effect":"Cheat","byColumn":{"W":2,"U":4,"B":0,"R":3,"G":11,"Multi":6,"Colorless":1},"total":27},{"effect":"Draft","byColumn":{"W":0,"U":1,"B":2,"R":3,"G":3,"Multi":0,"Colorless":17},"total":26},{"effect":"Fog","byColumn":{"W":13,"U":2,"B":0,"R":0,"G":4,"Multi":4,"Colorless":1},"total":24}]},"identity":{"columns":[{"key":"W","name":"White","colorParam":"*has:W"},{"key":"U","name":"Blue","colorParam":"*has:U"},{"key":"B","name":"Black","colorParam":"*has:B"},{"key":"R","name":"Red","colorParam":"*has:R"},{"key":"G","name":"Green","colorParam":"*has:G"},{"key":"Colorless","name":"Colorless","colorParam":"5 Colorless"}],"cards":{"W":1260,"U":1232,"B":1346,"R":1415,"G":1268,"Colorless":281},"reviewed":{"W":1028,"U":1029,"B":1164,"R":1240,"G":968,"Colorless":211},"untagged":{"W":128,"U":100,"B":104,"R":137,"G":226,"Colorless":20},"totalCards":5531,"totalReviewed":4591,"totalUntagged":598,"rows":[{"effect":"Removal","byColumn":{"W":207,"U":83,"B":352,"R":450,"G":109,"Colorless":15},"total":972},{"effect":"CardAdvantage","byColumn":{"W":133,"U":328,"B":210,"R":200,"G":154,"Colorless":42},"total":774},{"effect":"Burn","byColumn":{"W":77,"U":58,"B":242,"R":507,"G":50,"Colorless":27},"total":738},{"effect":"Tokens","byColumn":{"W":231,"U":125,"B":179,"R":149,"G":203,"Colorless":29},"total":716},{"effect":"Ramp","byColumn":{"W":56,"U":75,"B":57,"R":104,"G":293,"Colorless":87},"total":512},{"effect":"Buff","byColumn":{"W":154,"U":34,"B":48,"R":102,"G":178,"Colorless":36},"total":423},{"effect":"LifeGain","byColumn":{"W":195,"U":33,"B":168,"R":45,"G":71,"Colorless":16},"total":363},{"effect":"Disenchant","byColumn":{"W":75,"U":11,"B":37,"R":83,"G":128,"Colorless":2},"total":268},{"effect":"Wipe","byColumn":{"W":80,"U":19,"B":96,"R":92,"G":9,"Colorless":10},"total":268},{"effect":"Filter","byColumn":{"W":38,"U":106,"B":40,"R":67,"G":39,"Colorless":20},"total":248},{"effect":"Protection","byColumn":{"W":121,"U":41,"B":26,"R":11,"G":47,"Colorless":3},"total":202},{"effect":"Discard","byColumn":{"W":8,"U":32,"B":175,"R":30,"G":3,"Colorless":2},"total":194},{"effect":"ManaFixing","byColumn":{"W":31,"U":16,"B":29,"R":68,"G":57,"Colorless":29},"total":190},{"effect":"Counter","byColumn":{"W":18,"U":171,"B":9,"R":13,"G":11,"Colorless":0},"total":186},{"effect":"Bounce","byColumn":{"W":21,"U":169,"B":9,"R":10,"G":7,"Colorless":1},"total":183},{"effect":"Pacify","byColumn":{"W":53,"U":115,"B":8,"R":12,"G":11,"Colorless":6},"total":170},{"effect":"Reanimate","byColumn":{"W":53,"U":10,"B":122,"R":23,"G":14,"Colorless":3},"total":163},{"effect":"Regrowth","byColumn":{"W":18,"U":28,"B":65,"R":28,"G":62,"Colorless":5},"total":156},{"effect":"GraveyardHate","byColumn":{"W":24,"U":19,"B":76,"R":14,"G":24,"Colorless":8},"total":126},{"effect":"DeathAffinity","byColumn":{"W":26,"U":3,"B":76,"R":22,"G":27,"Colorless":6},"total":125},{"effect":"RemovePermanent","byColumn":{"W":69,"U":10,"B":35,"R":12,"G":21,"Colorless":12},"total":113},{"effect":"Steal","byColumn":{"W":6,"U":44,"B":19,"R":62,"G":4,"Colorless":5},"total":111},{"effect":"Mill","byColumn":{"W":1,"U":76,"B":42,"R":7,"G":4,"Colorless":12},"total":109},{"effect":"Clone","byColumn":{"W":7,"U":66,"B":21,"R":22,"G":19,"Colorless":4},"total":103},{"effect":"LandDestruction","byColumn":{"W":11,"U":3,"B":14,"R":38,"G":17,"Colorless":0},"total":72},{"effect":"Tutor","byColumn":{"W":17,"U":9,"B":17,"R":9,"G":33,"Colorless":5},"total":71},{"effect":"Sacrifice","byColumn":{"W":8,"U":2,"B":39,"R":25,"G":12,"Colorless":4},"total":64},{"effect":"Tax","byColumn":{"W":46,"U":17,"B":5,"R":3,"G":8,"Colorless":2},"total":64},{"effect":"Redirect","byColumn":{"W":2,"U":25,"B":3,"R":32,"G":0,"Colorless":3},"total":54},{"effect":"LifeGainAffinity","byColumn":{"W":23,"U":1,"B":17,"R":0,"G":8,"Colorless":1},"total":36},{"effect":"ExtraTurn","byColumn":{"W":6,"U":18,"B":1,"R":15,"G":4,"Colorless":2},"total":33},{"effect":"Cheat","byColumn":{"W":4,"U":9,"B":5,"R":4,"G":13,"Colorless":1},"total":27},{"effect":"Draft","byColumn":{"W":0,"U":1,"B":2,"R":3,"G":3,"Colorless":17},"total":26},{"effect":"Fog","byColumn":{"W":17,"U":4,"B":1,"R":2,"G":4,"Colorless":1},"total":24}]},"answers":[{"label":"Creature removal","effects":["Removal","RemovePermanent","Wipe"],"byMono":{"W":239,"U":27,"B":305,"R":380,"G":53,"Multi":283,"Colorless":35},"byIdentity":{"W":352,"U":112,"B":470,"R":541,"G":137,"Colorless":35},"total":1322,"targets":2887},{"label":"Soft creature answers","effects":["Bounce","Steal","Pacify"],"byMono":{"W":48,"U":260,"B":4,"R":48,"G":3,"Multi":85,"Colorless":12},"byIdentity":{"W":80,"U":325,"B":36,"R":83,"G":22,"Colorless":12},"total":460,"targets":2887},{"label":"Artifact/enchantment removal","effects":["RemovePermanent","Disenchant"],"byMono":{"W":102,"U":5,"B":9,"R":58,"G":94,"Multi":98,"Colorless":14},"byIdentity":{"W":144,"U":21,"B":71,"R":95,"G":148,"Colorless":14},"total":380,"targets":655},{"label":"Counterspells","effects":["Counter"],"byMono":{"W":7,"U":137,"B":1,"R":4,"G":3,"Multi":34,"Colorless":0},"byIdentity":{"W":18,"U":171,"B":9,"R":13,"G":11,"Colorless":0},"total":186,"targets":null},{"label":"Land destruction","effects":["LandDestruction"],"byMono":{"W":8,"U":2,"B":9,"R":31,"G":12,"Multi":10,"Colorless":0},"byIdentity":{"W":11,"U":3,"B":14,"R":38,"G":17,"Colorless":0},"total":72,"targets":387}],"creatures":{"rows":[{"cost":"0","label":"0","creatures":5,"powerAvg":0,"toughnessAvg":0,"evasive":1,"haste":0,"defender":0},{"cost":"1","label":"1","creatures":177,"powerAvg":1.1781609195402298,"toughnessAvg":1.3275862068965518,"evasive":40,"haste":12,"defender":2},{"cost":"2","label":"2","creatures":605,"powerAvg":1.839464882943144,"toughnessAvg":1.8033333333333332,"evasive":152,"haste":29,"defender":11},{"cost":"3","label":"3","creatures":758,"powerAvg":2.4564926372155287,"toughnessAvg":2.485333333333333,"evasive":217,"haste":46,"defender":7},{"cost":"4","label":"4","creatures":577,"powerAvg":3.308641975308642,"toughnessAvg":3.383128295254833,"evasive":214,"haste":47,"defender":2},{"cost":"5","label":"5","creatures":394,"powerAvg":4.133676092544987,"toughnessAvg":4.151670951156812,"evasive":192,"haste":46,"defender":0},{"cost":"6_Plus","label":"6\u002B","creatures":371,"powerAvg":5.915300546448087,"toughnessAvg":5.871584699453552,"evasive":218,"haste":41,"defender":0}],"total":{"cost":"","label":"Total","creatures":2887,"powerAvg":3.0881939564300773,"toughnessAvg":3.1076060287416754,"evasive":1034,"haste":221,"defender":22},"summary":{"nonLand":5531,"creatures":2887,"creaturesMv2":787,"aggressiveTwoDrops":451,"mvThreePowerThree":444,"evasive":1034,"haste":221,"defender":22},"curveMono":{"columns":[{"key":"W","name":"White","colorParam":"1 White"},{"key":"U","name":"Blue","colorParam":"1 Blue"},{"key":"B","name":"Black","colorParam":"1 Black"},{"key":"R","name":"Red","colorParam":"1 Red"},{"key":"G","name":"Green","colorParam":"1 Green"},{"key":"Multi","name":"Multi","colorParam":"*multi"},{"key":"Colorless","name":"Colorless","colorParam":"5 Colorless"}],"rows":[{"cost":"0","label":"0","byColumn":{"W":0,"U":0,"B":0,"R":0,"G":0,"Multi":0,"Colorless":5},"total":5},{"cost":"1","label":"1","byColumn":{"W":37,"U":19,"B":31,"R":29,"G":47,"Multi":12,"Colorless":2},"total":177},{"cost":"2","label":"2","byColumn":{"W":102,"U":80,"B":93,"R":88,"G":103,"Multi":128,"Colorless":11},"total":605},{"cost":"3","label":"3","byColumn":{"W":124,"U":106,"B":101,"R":121,"G":120,"Multi":168,"Colorless":18},"total":758},{"cost":"4","label":"4","byColumn":{"W":72,"U":58,"B":77,"R":96,"G":97,"Multi":167,"Colorless":10},"total":577},{"cost":"5","label":"5","byColumn":{"W":51,"U":40,"B":53,"R":60,"G":66,"Multi":120,"Colorless":4},"total":394},{"cost":"6_Plus","label":"6\u002B","byColumn":{"W":37,"U":41,"B":50,"R":40,"G":90,"Multi":89,"Colorless":24},"total":371}],"totals":{"W":423,"U":344,"B":405,"R":434,"G":523,"Multi":684,"Colorless":74}},"curveIdentity":{"columns":[{"key":"W","name":"White","colorParam":"*has:W"},{"key":"U","name":"Blue","colorParam":"*has:U"},{"key":"B","name":"Black","colorParam":"*has:B"},{"key":"R","name":"Red","colorParam":"*has:R"},{"key":"G","name":"Green","colorParam":"*has:G"},{"key":"Colorless","name":"Colorless","colorParam":"5 Colorless"}],"rows":[{"cost":"0","label":"0","byColumn":{"W":0,"U":0,"B":0,"R":0,"G":0,"Colorless":5},"total":5},{"cost":"1","label":"1","byColumn":{"W":43,"U":22,"B":37,"R":32,"G":57,"Colorless":2},"total":177},{"cost":"2","label":"2","byColumn":{"W":153,"U":131,"B":140,"R":143,"G":162,"Colorless":11},"total":605},{"cost":"3","label":"3","byColumn":{"W":208,"U":162,"B":172,"R":195,"G":188,"Colorless":18},"total":758},{"cost":"4","label":"4","byColumn":{"W":139,"U":118,"B":156,"R":170,"G":174,"Colorless":10},"total":577},{"cost":"5","label":"5","byColumn":{"W":103,"U":80,"B":114,"R":124,"G":119,"Colorless":4},"total":394},{"cost":"6_Plus","label":"6\u002B","byColumn":{"W":67,"U":78,"B":95,"R":85,"G":133,"Colorless":24},"total":371}],"totals":{"W":713,"U":591,"B":714,"R":749,"G":833,"Colorless":74}}}},"bench":{"label":"Bench (\u26052)","ratingParam":"r2","nonLand":511,"mono":{"columns":[{"key":"W","name":"White","colorParam":"1 White"},{"key":"U","name":"Blue","colorParam":"1 Blue"},{"key":"B","name":"Black","colorParam":"1 Black"},{"key":"R","name":"Red","colorParam":"1 Red"},{"key":"G","name":"Green","colorParam":"1 Green"},{"key":"Multi","name":"Multi","colorParam":"*multi"},{"key":"Colorless","name":"Colorless","colorParam":"5 Colorless"}],"cards":{"W":77,"U":82,"B":89,"R":60,"G":87,"Multi":78,"Colorless":38},"reviewed":{"W":49,"U":58,"B":77,"R":47,"G":51,"Multi":51,"Colorless":26},"untagged":{"W":21,"U":15,"B":10,"R":12,"G":29,"Multi":12,"Colorless":6},"totalCards":511,"totalReviewed":359,"totalUntagged":105,"rows":[{"effect":"Removal","byColumn":{"W":0,"U":0,"B":19,"R":12,"G":2,"Multi":6,"Colorless":0},"total":39},{"effect":"CardAdvantage","byColumn":{"W":3,"U":26,"B":10,"R":9,"G":14,"Multi":23,"Colorless":9},"total":94},{"effect":"Burn","byColumn":{"W":0,"U":0,"B":8,"R":13,"G":1,"Multi":8,"Colorless":0},"total":30},{"effect":"Tokens","byColumn":{"W":10,"U":9,"B":11,"R":9,"G":6,"Multi":10,"Colorless":2},"total":57},{"effect":"Ramp","byColumn":{"W":3,"U":2,"B":1,"R":2,"G":12,"Multi":6,"Colorless":9},"total":35},{"effect":"Buff","byColumn":{"W":7,"U":0,"B":1,"R":2,"G":9,"Multi":6,"Colorless":6},"total":31},{"effect":"LifeGain","byColumn":{"W":12,"U":0,"B":7,"R":0,"G":4,"Multi":6,"Colorless":3},"total":32},{"effect":"Disenchant","byColumn":{"W":7,"U":0,"B":0,"R":7,"G":5,"Multi":4,"Colorless":0},"total":23},{"effect":"Wipe","byColumn":{"W":4,"U":1,"B":6,"R":6,"G":1,"Multi":1,"Colorless":0},"total":19},{"effect":"Filter","byColumn":{"W":2,"U":5,"B":0,"R":3,"G":1,"Multi":3,"Colorless":3},"total":17},{"effect":"Protection","byColumn":{"W":5,"U":1,"B":3,"R":0,"G":3,"Multi":0,"Colorless":1},"total":13},{"effect":"Discard","byColumn":{"W":0,"U":1,"B":8,"R":0,"G":0,"Multi":2,"Colorless":0},"total":11},{"effect":"ManaFixing","byColumn":{"W":2,"U":0,"B":1,"R":3,"G":4,"Multi":1,"Colorless":5},"total":16},{"effect":"Counter","byColumn":{"W":0,"U":4,"B":0,"R":0,"G":0,"Multi":0,"Colorless":0},"total":4},{"effect":"Bounce","byColumn":{"W":0,"U":12,"B":0,"R":0,"G":0,"Multi":0,"Colorless":0},"total":12},{"effect":"Pacify","byColumn":{"W":3,"U":8,"B":0,"R":0,"G":0,"Multi":2,"Colorless":1},"total":14},{"effect":"Reanimate","byColumn":{"W":3,"U":1,"B":11,"R":0,"G":0,"Multi":6,"Colorless":0},"total":21},{"effect":"Regrowth","byColumn":{"W":1,"U":1,"B":5,"R":1,"G":5,"Multi":3,"Colorless":0},"total":16},{"effect":"GraveyardHate","byColumn":{"W":2,"U":0,"B":5,"R":0,"G":0,"Multi":1,"Colorless":1},"total":9},{"effect":"DeathAffinity","byColumn":{"W":1,"U":0,"B":5,"R":1,"G":1,"Multi":4,"Colorless":0},"total":12},{"effect":"RemovePermanent","byColumn":{"W":1,"U":0,"B":0,"R":0,"G":2,"Multi":3,"Colorless":6},"total":12},{"effect":"Steal","byColumn":{"W":0,"U":4,"B":1,"R":2,"G":0,"Multi":1,"Colorless":1},"total":9},{"effect":"Mill","byColumn":{"W":0,"U":2,"B":2,"R":0,"G":0,"Multi":0,"Colorless":0},"total":4},{"effect":"Clone","byColumn":{"W":0,"U":2,"B":3,"R":0,"G":0,"Multi":1,"Colorless":0},"total":6},{"effect":"LandDestruction","byColumn":{"W":0,"U":0,"B":2,"R":4,"G":1,"Multi":1,"Colorless":0},"total":8},{"effect":"Tutor","byColumn":{"W":0,"U":2,"B":2,"R":0,"G":3,"Multi":0,"Colorless":0},"total":7},{"effect":"Sacrifice","byColumn":{"W":0,"U":0,"B":0,"R":0,"G":0,"Multi":2,"Colorless":1},"total":3},{"effect":"Tax","byColumn":{"W":0,"U":0,"B":0,"R":0,"G":0,"Multi":0,"Colorless":1},"total":1},{"effect":"Redirect","byColumn":{"W":0,"U":0,"B":0,"R":0,"G":0,"Multi":1,"Colorless":0},"total":1},{"effect":"LifeGainAffinity","byColumn":{"W":3,"U":0,"B":2,"R":0,"G":0,"Multi":0,"Colorless":0},"total":5},{"effect":"ExtraTurn","byColumn":{"W":0,"U":0,"B":0,"R":2,"G":0,"Multi":1,"Colorless":0},"total":3},{"effect":"Cheat","byColumn":{"W":0,"U":0,"B":0,"R":0,"G":1,"Multi":1,"Colorless":0},"total":2},{"effect":"Draft","byColumn":{"W":0,"U":0,"B":0,"R":0,"G":0,"Multi":0,"Colorless":0},"total":0},{"effect":"Fog","byColumn":{"W":0,"U":1,"B":0,"R":0,"G":0,"Multi":0,"Colorless":1},"total":2}]},"identity":{"columns":[{"key":"W","name":"White","colorParam":"*has:W"},{"key":"U","name":"Blue","colorParam":"*has:U"},{"key":"B","name":"Black","colorParam":"*has:B"},{"key":"R","name":"Red","colorParam":"*has:R"},{"key":"G","name":"Green","colorParam":"*has:G"},{"key":"Colorless","name":"Colorless","colorParam":"5 Colorless"}],"cards":{"W":112,"U":115,"B":124,"R":101,"G":121,"Colorless":38},"reviewed":{"W":73,"U":78,"B":102,"R":76,"G":67,"Colorless":26},"untagged":{"W":25,"U":19,"B":17,"R":18,"G":35,"Colorless":6},"totalCards":511,"totalReviewed":359,"totalUntagged":105,"rows":[{"effect":"Removal","byColumn":{"W":1,"U":1,"B":25,"R":16,"G":4,"Colorless":0},"total":39},{"effect":"CardAdvantage","byColumn":{"W":13,"U":41,"B":20,"R":19,"G":24,"Colorless":9},"total":94},{"effect":"Burn","byColumn":{"W":5,"U":1,"B":12,"R":18,"G":2,"Colorless":0},"total":30},{"effect":"Tokens","byColumn":{"W":14,"U":12,"B":15,"R":16,"G":10,"Colorless":2},"total":57},{"effect":"Ramp","byColumn":{"W":3,"U":5,"B":3,"R":5,"G":17,"Colorless":9},"total":35},{"effect":"Buff","byColumn":{"W":12,"U":1,"B":1,"R":5,"G":12,"Colorless":6},"total":31},{"effect":"LifeGain","byColumn":{"W":16,"U":2,"B":9,"R":1,"G":7,"Colorless":3},"total":32},{"effect":"Disenchant","byColumn":{"W":8,"U":0,"B":1,"R":11,"G":7,"Colorless":0},"total":23},{"effect":"Wipe","byColumn":{"W":4,"U":1,"B":7,"R":7,"G":1,"Colorless":0},"total":19},{"effect":"Filter","byColumn":{"W":3,"U":7,"B":0,"R":6,"G":1,"Colorless":3},"total":17},{"effect":"Protection","byColumn":{"W":5,"U":1,"B":3,"R":0,"G":3,"Colorless":1},"total":13},{"effect":"Discard","byColumn":{"W":1,"U":2,"B":10,"R":0,"G":0,"Colorless":0},"total":11},{"effect":"ManaFixing","byColumn":{"W":2,"U":1,"B":1,"R":3,"G":5,"Colorless":5},"total":16},{"effect":"Counter","byColumn":{"W":0,"U":4,"B":0,"R":0,"G":0,"Colorless":0},"total":4},{"effect":"Bounce","byColumn":{"W":0,"U":12,"B":0,"R":0,"G":0,"Colorless":0},"total":12},{"effect":"Pacify","byColumn":{"W":5,"U":9,"B":0,"R":0,"G":1,"Colorless":1},"total":14},{"effect":"Reanimate","byColumn":{"W":7,"U":2,"B":15,"R":5,"G":1,"Colorless":0},"total":21},{"effect":"Regrowth","byColumn":{"W":2,"U":3,"B":7,"R":2,"G":7,"Colorless":0},"total":16},{"effect":"GraveyardHate","byColumn":{"W":3,"U":0,"B":6,"R":0,"G":0,"Colorless":1},"total":9},{"effect":"DeathAffinity","byColumn":{"W":1,"U":2,"B":8,"R":4,"G":3,"Colorless":0},"total":12},{"effect":"RemovePermanent","byColumn":{"W":4,"U":2,"B":1,"R":0,"G":3,"Colorless":6},"total":12},{"effect":"Steal","byColumn":{"W":0,"U":5,"B":1,"R":3,"G":0,"Colorless":1},"total":9},{"effect":"Mill","byColumn":{"W":0,"U":2,"B":2,"R":0,"G":0,"Colorless":0},"total":4},{"effect":"Clone","byColumn":{"W":0,"U":2,"B":4,"R":1,"G":0,"Colorless":0},"total":6},{"effect":"LandDestruction","byColumn":{"W":0,"U":0,"B":2,"R":5,"G":2,"Colorless":0},"total":8},{"effect":"Tutor","byColumn":{"W":0,"U":2,"B":2,"R":0,"G":3,"Colorless":0},"total":7},{"effect":"Sacrifice","byColumn":{"W":0,"U":0,"B":2,"R":1,"G":1,"Colorless":1},"total":3},{"effect":"Tax","byColumn":{"W":0,"U":0,"B":0,"R":0,"G":0,"Colorless":1},"total":1},{"effect":"Redirect","byColumn":{"W":0,"U":1,"B":0,"R":1,"G":0,"Colorless":0},"total":1},{"effect":"LifeGainAffinity","byColumn":{"W":3,"U":0,"B":2,"R":0,"G":0,"Colorless":0},"total":5},{"effect":"ExtraTurn","byColumn":{"W":1,"U":1,"B":0,"R":2,"G":1,"Colorless":0},"total":3},{"effect":"Cheat","byColumn":{"W":0,"U":0,"B":1,"R":1,"G":1,"Colorless":0},"total":2},{"effect":"Draft","byColumn":{"W":0,"U":0,"B":0,"R":0,"G":0,"Colorless":0},"total":0},{"effect":"Fog","byColumn":{"W":0,"U":1,"B":0,"R":0,"G":0,"Colorless":1},"total":2}]},"answers":[{"label":"Creature removal","effects":["Removal","RemovePermanent","Wipe"],"byMono":{"W":5,"U":1,"B":25,"R":16,"G":4,"Multi":10,"Colorless":6},"byIdentity":{"W":9,"U":4,"B":33,"R":21,"G":7,"Colorless":6},"total":67,"targets":297},{"label":"Soft creature answers","effects":["Bounce","Steal","Pacify"],"byMono":{"W":3,"U":24,"B":1,"R":2,"G":0,"Multi":3,"Colorless":2},"byIdentity":{"W":5,"U":26,"B":1,"R":3,"G":1,"Colorless":2},"total":35,"targets":297},{"label":"Artifact/enchantment removal","effects":["RemovePermanent","Disenchant"],"byMono":{"W":8,"U":0,"B":0,"R":7,"G":7,"Multi":7,"Colorless":6},"byIdentity":{"W":12,"U":2,"B":2,"R":11,"G":10,"Colorless":6},"total":35,"targets":73},{"label":"Counterspells","effects":["Counter"],"byMono":{"W":0,"U":4,"B":0,"R":0,"G":0,"Multi":0,"Colorless":0},"byIdentity":{"W":0,"U":4,"B":0,"R":0,"G":0,"Colorless":0},"total":4,"targets":null},{"label":"Land destruction","effects":["LandDestruction"],"byMono":{"W":0,"U":0,"B":2,"R":4,"G":1,"Multi":1,"Colorless":0},"byIdentity":{"W":0,"U":0,"B":2,"R":5,"G":2,"Colorless":0},"total":8,"targets":24}],"creatures":{"rows":[{"cost":"0","label":"0","creatures":0,"powerAvg":null,"toughnessAvg":null,"evasive":0,"haste":0,"defender":0},{"cost":"1","label":"1","creatures":6,"powerAvg":1,"toughnessAvg":1,"evasive":0,"haste":0,"defender":0},{"cost":"2","label":"2","creatures":43,"powerAvg":1.9767441860465116,"toughnessAvg":1.6046511627906976,"evasive":26,"haste":1,"defender":0},{"cost":"3","label":"3","creatures":18,"powerAvg":2.411764705882353,"toughnessAvg":2.411764705882353,"evasive":2,"haste":0,"defender":0},{"cost":"4","label":"4","creatures":36,"powerAvg":2.6285714285714286,"toughnessAvg":2.9444444444444446,"evasive":8,"haste":0,"defender":0},{"cost":"5","label":"5","creatures":73,"powerAvg":4.228571428571429,"toughnessAvg":4.214285714285714,"evasive":37,"haste":8,"defender":0},{"cost":"6_Plus","label":"6\u002B","creatures":121,"powerAvg":5.554621848739496,"toughnessAvg":5.5210084033613445,"evasive":72,"haste":5,"defender":0}],"total":{"cost":"","label":"Total","creatures":297,"powerAvg":4.072413793103448,"toughnessAvg":4.034364261168385,"evasive":145,"haste":14,"defender":0},"summary":{"nonLand":511,"creatures":297,"creaturesMv2":49,"aggressiveTwoDrops":38,"mvThreePowerThree":12,"evasive":145,"haste":14,"defender":0},"curveMono":{"columns":[{"key":"W","name":"White","colorParam":"1 White"},{"key":"U","name":"Blue","colorParam":"1 Blue"},{"key":"B","name":"Black","colorParam":"1 Black"},{"key":"R","name":"Red","colorParam":"1 Red"},{"key":"G","name":"Green","colorParam":"1 Green"},{"key":"Multi","name":"Multi","colorParam":"*multi"},{"key":"Colorless","name":"Colorless","colorParam":"5 Colorless"}],"rows":[{"cost":"0","label":"0","byColumn":{"W":0,"U":0,"B":0,"R":0,"G":0,"Multi":0,"Colorless":0},"total":0},{"cost":"1","label":"1","byColumn":{"W":2,"U":0,"B":2,"R":1,"G":1,"Multi":0,"Colorless":0},"total":6},{"cost":"2","label":"2","byColumn":{"W":13,"U":9,"B":8,"R":0,"G":6,"Multi":7,"Colorless":0},"total":43},{"cost":"3","label":"3","byColumn":{"W":1,"U":5,"B":3,"R":1,"G":6,"Multi":2,"Colorless":0},"total":18},{"cost":"4","label":"4","byColumn":{"W":9,"U":4,"B":4,"R":6,"G":8,"Multi":5,"Colorless":0},"total":36},{"cost":"5","label":"5","byColumn":{"W":12,"U":9,"B":7,"R":15,"G":14,"Multi":16,"Colorless":0},"total":73},{"cost":"6_Plus","label":"6\u002B","byColumn":{"W":15,"U":15,"B":20,"R":19,"G":21,"Multi":22,"Colorless":9},"total":121}],"totals":{"W":52,"U":42,"B":44,"R":42,"G":56,"Multi":52,"Colorless":9}},"curveIdentity":{"columns":[{"key":"W","name":"White","colorParam":"*has:W"},{"key":"U","name":"Blue","colorParam":"*has:U"},{"key":"B","name":"Black","colorParam":"*has:B"},{"key":"R","name":"Red","colorParam":"*has:R"},{"key":"G","name":"Green","colorParam":"*has:G"},{"key":"Colorless","name":"Colorless","colorParam":"5 Colorless"}],"rows":[{"cost":"0","label":"0","byColumn":{"W":0,"U":0,"B":0,"R":0,"G":0,"Colorless":0},"total":0},{"cost":"1","label":"1","byColumn":{"W":2,"U":0,"B":2,"R":1,"G":1,"Colorless":0},"total":6},{"cost":"2","label":"2","byColumn":{"W":16,"U":14,"B":10,"R":4,"G":6,"Colorless":0},"total":43},{"cost":"3","label":"3","byColumn":{"W":3,"U":5,"B":4,"R":2,"G":6,"Colorless":0},"total":18},{"cost":"4","label":"4","byColumn":{"W":10,"U":5,"B":7,"R":9,"G":12,"Colorless":0},"total":36},{"cost":"5","label":"5","byColumn":{"W":18,"U":18,"B":14,"R":24,"G":25,"Colorless":0},"total":73},{"cost":"6_Plus","label":"6\u002B","byColumn":{"W":25,"U":24,"B":33,"R":31,"G":28,"Colorless":9},"total":121}],"totals":{"W":74,"U":66,"B":70,"R":71,"G":78,"Colorless":9}}}},"overview":{"nonLand":5531,"lands":387,"permanents":3695,"spells":1836,"averageMv":3.3688302296148978,"pipDensity":1.5237750858795878,"types":[{"macro":"Creature","label":"Creatures","cards":2887,"byCost":{"0":5,"1":177,"2":605,"3":758,"4":577,"5":394,"6_Plus":371}},{"macro":"OtherPermanent","label":"Other permanents","cards":808,"byCost":{"0":14,"1":85,"2":176,"3":243,"4":152,"5":81,"6_Plus":57}},{"macro":"Spell","label":"Spells","cards":1836,"byCost":{"0":15,"1":260,"2":541,"3":445,"4":229,"5":171,"6_Plus":175}}],"curveTotal":{"0":34,"1":522,"2":1322,"3":1446,"4":958,"5":646,"6_Plus":603},"groups":[{"label":"Monocolor","rows":[{"key":"W","name":"White","colorParam":"1 White","cards":800,"creatures":423,"otherPermanents":128,"spells":249,"averageMv":3.16625,"creatureAverageMv":3.3120567375886525,"pipDensity":1.37875,"rated3":565,"rated4":205,"rated5":30,"lands":12,"byCost":{"0":1,"1":83,"2":223,"3":213,"4":130,"5":88,"6_Plus":62},"creatureByCost":{"0":0,"1":37,"2":102,"3":124,"4":72,"5":51,"6_Plus":37}},{"key":"U","name":"Blue","colorParam":"1 Blue","cards":802,"creatures":344,"otherPermanents":95,"spells":363,"averageMv":3.300498753117207,"creatureAverageMv":3.494186046511628,"pipDensity":1.3927680798004987,"rated3":582,"rated4":192,"rated5":28,"lands":11,"byCost":{"0":3,"1":91,"2":190,"3":204,"4":139,"5":92,"6_Plus":83},"creatureByCost":{"0":0,"1":19,"2":80,"3":106,"4":58,"5":40,"6_Plus":41}},{"key":"B","name":"Black","colorParam":"1 Black","cards":825,"creatures":405,"otherPermanents":83,"spells":337,"averageMv":3.3066666666666666,"creatureAverageMv":3.506172839506173,"pipDensity":1.4206060606060606,"rated3":527,"rated4":250,"rated5":48,"lands":13,"byCost":{"0":2,"1":89,"2":214,"3":199,"4":134,"5":96,"6_Plus":91},"creatureByCost":{"0":0,"1":31,"2":93,"3":101,"4":77,"5":53,"6_Plus":50}},{"key":"R","name":"Red","colorParam":"1 Red","cards":903,"creatures":434,"otherPermanents":72,"spells":397,"averageMv":3.1627906976744184,"creatureAverageMv":3.486175115207373,"pipDensity":1.336655592469546,"rated3":618,"rated4":257,"rated5":28,"lands":8,"byCost":{"0":1,"1":116,"2":210,"3":266,"4":146,"5":91,"6_Plus":73},"creatureByCost":{"0":0,"1":29,"2":88,"3":121,"4":96,"5":60,"6_Plus":40}},{"key":"G","name":"Green","colorParam":"1 Green","cards":800,"creatures":523,"otherPermanents":87,"spells":190,"averageMv":3.45625,"creatureAverageMv":3.7151051625239004,"pipDensity":1.4425,"rated3":551,"rated4":224,"rated5":25,"lands":11,"byCost":{"0":1,"1":87,"2":176,"3":207,"4":131,"5":91,"6_Plus":107},"creatureByCost":{"0":0,"1":47,"2":103,"3":120,"4":97,"5":66,"6_Plus":90}}]},{"label":"Guilds (2-Color)","rows":[{"key":"WU","name":"Azorius","colorParam":"2 Azorius","cards":83,"creatures":47,"otherPermanents":16,"spells":20,"averageMv":3.4457831325301207,"creatureAverageMv":3.5106382978723403,"pipDensity":2.1325301204819276,"rated3":69,"rated4":11,"rated5":3,"lands":25,"byCost":{"0":0,"1":1,"2":22,"3":25,"4":19,"5":9,"6_Plus":7},"creatureByCost":{"0":0,"1":0,"2":11,"3":15,"4":12,"5":5,"6_Plus":4}},{"key":"UB","name":"Dimir","colorParam":"2 Dimir","cards":106,"creatures":62,"otherPermanents":15,"spells":29,"averageMv":3.8773584905660377,"creatureAverageMv":4.129032258064516,"pipDensity":2.4245283018867925,"rated3":80,"rated4":24,"rated5":2,"lands":24,"byCost":{"0":0,"1":1,"2":21,"3":26,"4":24,"5":16,"6_Plus":18},"creatureByCost":{"0":0,"1":0,"2":8,"3":14,"4":17,"5":11,"6_Plus":12}},{"key":"BR","name":"Rakdos","colorParam":"2 Rakdos","cards":122,"creatures":80,"otherPermanents":9,"spells":33,"averageMv":3.9508196721311477,"creatureAverageMv":3.9625,"pipDensity":2.2459016393442623,"rated3":81,"rated4":33,"rated5":8,"lands":25,"byCost":{"0":0,"1":0,"2":24,"3":30,"4":28,"5":23,"6_Plus":17},"creatureByCost":{"0":0,"1":0,"2":14,"3":19,"4":22,"5":13,"6_Plus":12}},{"key":"RG","name":"Gruul","colorParam":"2 Gruul","cards":123,"creatures":79,"otherPermanents":23,"spells":21,"averageMv":3.682926829268293,"creatureAverageMv":3.8734177215189876,"pipDensity":2.4065040650406506,"rated3":94,"rated4":23,"rated5":6,"lands":27,"byCost":{"0":0,"1":1,"2":29,"3":28,"4":33,"5":20,"6_Plus":12},"creatureByCost":{"0":0,"1":0,"2":15,"3":17,"4":23,"5":15,"6_Plus":9}},{"key":"GW","name":"Selesnya","colorParam":"2 Selesnya","cards":90,"creatures":70,"otherPermanents":7,"spells":13,"averageMv":3.411111111111111,"creatureAverageMv":3.5,"pipDensity":2.3444444444444446,"rated3":71,"rated4":16,"rated5":3,"lands":25,"byCost":{"0":0,"1":2,"2":28,"3":23,"4":18,"5":11,"6_Plus":8},"creatureByCost":{"0":0,"1":2,"2":17,"3":19,"4":17,"5":9,"6_Plus":6}},{"key":"WB","name":"Orzhov","colorParam":"2 Orzhov","cards":109,"creatures":59,"otherPermanents":12,"spells":38,"averageMv":3.6605504587155964,"creatureAverageMv":3.6271186440677967,"pipDensity":2.3211009174311927,"rated3":82,"rated4":22,"rated5":5,"lands":23,"byCost":{"0":0,"1":1,"2":26,"3":29,"4":23,"5":18,"6_Plus":12},"creatureByCost":{"0":0,"1":1,"2":12,"3":17,"4":12,"5":13,"6_Plus":4}},{"key":"UR","name":"Izzet","colorParam":"2 Izzet","cards":72,"creatures":32,"otherPermanents":12,"spells":28,"averageMv":3.3333333333333335,"creatureAverageMv":3.34375,"pipDensity":2.1527777777777777,"rated3":59,"rated4":10,"rated5":3,"lands":23,"byCost":{"0":0,"1":0,"2":25,"3":21,"4":11,"5":10,"6_Plus":5},"creatureByCost":{"0":0,"1":0,"2":14,"3":6,"4":3,"5":6,"6_Plus":3}},{"key":"BG","name":"Golgari","colorParam":"2 Golgari","cards":98,"creatures":53,"otherPermanents":17,"spells":28,"averageMv":3.6530612244897958,"creatureAverageMv":3.660377358490566,"pipDensity":2.2142857142857144,"rated3":74,"rated4":22,"rated5":2,"lands":24,"byCost":{"0":0,"1":3,"2":24,"3":22,"4":22,"5":16,"6_Plus":11},"creatureByCost":{"0":0,"1":3,"2":10,"3":12,"4":13,"5":10,"6_Plus":5}},{"key":"RW","name":"Boros","colorParam":"2 Boros","cards":103,"creatures":64,"otherPermanents":13,"spells":26,"averageMv":3.592233009708738,"creatureAverageMv":3.796875,"pipDensity":2.2815533980582523,"rated3":79,"rated4":16,"rated5":8,"lands":24,"byCost":{"0":0,"1":1,"2":23,"3":33,"4":16,"5":22,"6_Plus":8},"creatureByCost":{"0":0,"1":1,"2":8,"3":23,"4":11,"5":14,"6_Plus":7}},{"key":"GU","name":"Simic","colorParam":"2 Simic","cards":89,"creatures":57,"otherPermanents":14,"spells":18,"averageMv":3.5730337078651684,"creatureAverageMv":3.6491228070175437,"pipDensity":2.269662921348315,"rated3":64,"rated4":19,"rated5":6,"lands":24,"byCost":{"0":0,"1":1,"2":23,"3":23,"4":25,"5":7,"6_Plus":10},"creatureByCost":{"0":0,"1":1,"2":14,"3":13,"4":17,"5":4,"6_Plus":8}}]},{"label":"Shards \u0026 Wedges (3-Color)","rows":[{"key":"WUB","name":"Esper","colorParam":"3 Esper","cards":9,"creatures":5,"otherPermanents":2,"spells":2,"averageMv":4.777777777777778,"creatureAverageMv":5,"pipDensity":3.4444444444444446,"rated3":9,"rated4":0,"rated5":0,"lands":3,"byCost":{"0":0,"1":0,"2":0,"3":3,"4":1,"5":2,"6_Plus":3},"creatureByCost":{"0":0,"1":0,"2":0,"3":1,"4":1,"5":1,"6_Plus":2}},{"key":"UBR","name":"Grixis","colorParam":"3 Grixis","cards":20,"creatures":9,"otherPermanents":6,"spells":5,"averageMv":5.2,"creatureAverageMv":4.333333333333333,"pipDensity":3.3,"rated3":15,"rated4":4,"rated5":1,"lands":3,"byCost":{"0":0,"1":0,"2":1,"3":0,"4":7,"5":6,"6_Plus":6},"creatureByCost":{"0":0,"1":0,"2":1,"3":0,"4":4,"5":3,"6_Plus":1}},{"key":"BRG","name":"Jund","colorParam":"3 Jund","cards":11,"creatures":8,"otherPermanents":0,"spells":3,"averageMv":5.818181818181818,"creatureAverageMv":5.75,"pipDensity":3.1818181818181817,"rated3":9,"rated4":2,"rated5":0,"lands":3,"byCost":{"0":0,"1":1,"2":0,"3":1,"4":0,"5":2,"6_Plus":7},"creatureByCost":{"0":0,"1":1,"2":0,"3":0,"4":0,"5":2,"6_Plus":5}},{"key":"RGW","name":"Naya","colorParam":"3 Naya","cards":10,"creatures":9,"otherPermanents":0,"spells":1,"averageMv":5.1,"creatureAverageMv":5,"pipDensity":2.8,"rated3":9,"rated4":1,"rated5":0,"lands":3,"byCost":{"0":0,"1":0,"2":1,"3":1,"4":1,"5":3,"6_Plus":4},"creatureByCost":{"0":0,"1":0,"2":1,"3":1,"4":1,"5":3,"6_Plus":3}},{"key":"GWU","name":"Bant","colorParam":"3 Bant","cards":5,"creatures":3,"otherPermanents":2,"spells":0,"averageMv":3.6,"creatureAverageMv":3.6666666666666665,"pipDensity":2.6,"rated3":4,"rated4":1,"rated5":0,"lands":4,"byCost":{"0":0,"1":1,"2":0,"3":2,"4":1,"5":0,"6_Plus":1},"creatureByCost":{"0":0,"1":1,"2":0,"3":1,"4":0,"5":0,"6_Plus":1}},{"key":"WBG","name":"Abzan","colorParam":"3 Abzan","cards":9,"creatures":5,"otherPermanents":0,"spells":4,"averageMv":4.666666666666667,"creatureAverageMv":3.6,"pipDensity":3.3333333333333335,"rated3":7,"rated4":2,"rated5":0,"lands":4,"byCost":{"0":0,"1":1,"2":0,"3":1,"4":3,"5":1,"6_Plus":3},"creatureByCost":{"0":0,"1":1,"2":0,"3":0,"4":3,"5":1,"6_Plus":0}},{"key":"URW","name":"Jeskai","colorParam":"3 Jeskai","cards":13,"creatures":6,"otherPermanents":1,"spells":6,"averageMv":5.076923076923077,"creatureAverageMv":3.6666666666666665,"pipDensity":3.230769230769231,"rated3":12,"rated4":1,"rated5":0,"lands":3,"byCost":{"0":0,"1":0,"2":1,"3":1,"4":4,"5":3,"6_Plus":4},"creatureByCost":{"0":0,"1":0,"2":1,"3":1,"4":3,"5":1,"6_Plus":0}},{"key":"BUG","name":"Sultai","colorParam":"3 Sultai","cards":8,"creatures":6,"otherPermanents":0,"spells":2,"averageMv":5,"creatureAverageMv":4.166666666666667,"pipDensity":3.625,"rated3":8,"rated4":0,"rated5":0,"lands":3,"byCost":{"0":0,"1":0,"2":1,"3":2,"4":0,"5":2,"6_Plus":3},"creatureByCost":{"0":0,"1":0,"2":1,"3":2,"4":0,"5":2,"6_Plus":1}},{"key":"RWB","name":"Mardu","colorParam":"3 Mardu","cards":15,"creatures":10,"otherPermanents":0,"spells":5,"averageMv":4.266666666666667,"creatureAverageMv":3.8,"pipDensity":3.3333333333333335,"rated3":12,"rated4":3,"rated5":0,"lands":3,"byCost":{"0":0,"1":0,"2":0,"3":5,"4":7,"5":0,"6_Plus":3},"creatureByCost":{"0":0,"1":0,"2":0,"3":4,"4":5,"5":0,"6_Plus":1}},{"key":"GUR","name":"Temur","colorParam":"3 Temur","cards":11,"creatures":8,"otherPermanents":1,"spells":2,"averageMv":5.090909090909091,"creatureAverageMv":5,"pipDensity":3.090909090909091,"rated3":8,"rated4":3,"rated5":0,"lands":3,"byCost":{"0":0,"1":1,"2":0,"3":1,"4":2,"5":3,"6_Plus":4},"creatureByCost":{"0":0,"1":1,"2":0,"3":1,"4":1,"5":2,"6_Plus":3}}]},{"label":"4-5 Colors \u0026 Colorless","rows":[{"key":"4_5_Colors","name":"4-5 Colors","colorParam":"4 4-5 Colors","cards":14,"creatures":12,"otherPermanents":1,"spells":1,"averageMv":4.571428571428571,"creatureAverageMv":4.5,"pipDensity":2.857142857142857,"rated3":11,"rated4":3,"rated5":0,"lands":0,"byCost":{"0":0,"1":0,"2":1,"3":3,"4":2,"5":5,"6_Plus":3},"creatureByCost":{"0":0,"1":0,"2":1,"3":2,"4":2,"5":5,"6_Plus":2}},{"key":"Colorless","name":"Colorless","colorParam":"5 Colorless","cards":281,"creatures":74,"otherPermanents":192,"spells":15,"averageMv":3.088967971530249,"creatureAverageMv":4.743243243243243,"pipDensity":0,"rated3":177,"rated4":79,"rated5":25,"lands":56,"byCost":{"0":26,"1":41,"2":59,"3":77,"4":31,"5":9,"6_Plus":38},"creatureByCost":{"0":5,"1":2,"2":11,"3":18,"4":10,"5":4,"6_Plus":24}}]}],"total":{"key":"","name":"Total","colorParam":"","cards":5531,"creatures":2887,"otherPermanents":808,"spells":1836,"averageMv":3.3688302296148978,"creatureAverageMv":3.618981641842743,"pipDensity":1.5237750858795878,"rated3":3877,"rated4":1423,"rated5":231,"lands":387,"byCost":{"0":34,"1":522,"2":1322,"3":1446,"4":958,"5":646,"6_Plus":603},"creatureByCost":{"0":5,"1":177,"2":605,"3":758,"4":577,"5":394,"6_Plus":371}}},"benchOverview":{"nonLand":511,"lands":24,"permanents":383,"spells":128,"averageMv":4.47945205479452,"pipDensity":1.634050880626223,"types":[{"macro":"Creature","label":"Creatures","cards":297,"byCost":{"0":0,"1":6,"2":43,"3":18,"4":36,"5":73,"6_Plus":121}},{"macro":"OtherPermanent","label":"Other permanents","cards":86,"byCost":{"0":0,"1":2,"2":17,"3":18,"4":23,"5":12,"6_Plus":14}},{"macro":"Spell","label":"Spells","cards":128,"byCost":{"0":0,"1":4,"2":23,"3":33,"4":33,"5":16,"6_Plus":19}}],"curveTotal":{"0":0,"1":12,"2":83,"3":69,"4":92,"5":101,"6_Plus":154},"groups":[{"label":"Monocolor","rows":[{"key":"W","name":"White","colorParam":"1 White","cards":77,"creatures":52,"otherPermanents":8,"spells":17,"averageMv":3.844155844155844,"creatureAverageMv":4.3076923076923075,"pipDensity":1.4415584415584415,"rated3":0,"rated4":0,"rated5":0,"lands":0,"byCost":{"0":0,"1":4,"2":20,"3":11,"4":13,"5":14,"6_Plus":15},"creatureByCost":{"0":0,"1":2,"2":13,"3":1,"4":9,"5":12,"6_Plus":15}},{"key":"U","name":"Blue","colorParam":"1 Blue","cards":82,"creatures":42,"otherPermanents":9,"spells":31,"averageMv":4.341463414634147,"creatureAverageMv":4.619047619047619,"pipDensity":1.5853658536585367,"rated3":0,"rated4":0,"rated5":0,"lands":2,"byCost":{"0":0,"1":1,"2":13,"3":15,"4":15,"5":17,"6_Plus":21},"creatureByCost":{"0":0,"1":0,"2":9,"3":5,"4":4,"5":9,"6_Plus":15}},{"key":"B","name":"Black","colorParam":"1 Black","cards":89,"creatures":44,"otherPermanents":12,"spells":33,"averageMv":4.280898876404494,"creatureAverageMv":4.795454545454546,"pipDensity":1.6067415730337078,"rated3":0,"rated4":0,"rated5":0,"lands":0,"byCost":{"0":0,"1":3,"2":17,"3":13,"4":17,"5":13,"6_Plus":26},"creatureByCost":{"0":0,"1":2,"2":8,"3":3,"4":4,"5":7,"6_Plus":20}},{"key":"R","name":"Red","colorParam":"1 Red","cards":60,"creatures":42,"otherPermanents":10,"spells":8,"averageMv":5.033333333333333,"creatureAverageMv":5.333333333333333,"pipDensity":1.7666666666666666,"rated3":0,"rated4":0,"rated5":0,"lands":2,"byCost":{"0":0,"1":1,"2":4,"3":2,"4":13,"5":18,"6_Plus":22},"creatureByCost":{"0":0,"1":1,"2":0,"3":1,"4":6,"5":15,"6_Plus":19}},{"key":"G","name":"Green","colorParam":"1 Green","cards":87,"creatures":56,"otherPermanents":5,"spells":26,"averageMv":4.563218390804598,"creatureAverageMv":4.892857142857143,"pipDensity":1.5632183908045978,"rated3":0,"rated4":0,"rated5":0,"lands":2,"byCost":{"0":0,"1":1,"2":12,"3":15,"4":15,"5":17,"6_Plus":27},"creatureByCost":{"0":0,"1":1,"2":6,"3":6,"4":8,"5":14,"6_Plus":21}}]},{"label":"Guilds (2-Color)","rows":[{"key":"WU","name":"Azorius","colorParam":"2 Azorius","cards":4,"creatures":2,"otherPermanents":1,"spells":1,"averageMv":4.75,"creatureAverageMv":4,"pipDensity":2.5,"rated3":0,"rated4":0,"rated5":0,"lands":1,"byCost":{"0":0,"1":0,"2":1,"3":0,"4":0,"5":1,"6_Plus":2},"creatureByCost":{"0":0,"1":0,"2":1,"3":0,"4":0,"5":0,"6_Plus":1}},{"key":"UB","name":"Dimir","colorParam":"2 Dimir","cards":4,"creatures":3,"otherPermanents":1,"spells":0,"averageMv":3.25,"creatureAverageMv":3.3333333333333335,"pipDensity":2,"rated3":0,"rated4":0,"rated5":0,"lands":1,"byCost":{"0":0,"1":0,"2":2,"3":1,"4":0,"5":0,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":2,"3":0,"4":0,"5":0,"6_Plus":1}},{"key":"BR","name":"Rakdos","colorParam":"2 Rakdos","cards":8,"creatures":5,"otherPermanents":1,"spells":2,"averageMv":5.5,"creatureAverageMv":5.4,"pipDensity":2.25,"rated3":0,"rated4":0,"rated5":0,"lands":1,"byCost":{"0":0,"1":0,"2":0,"3":1,"4":1,"5":1,"6_Plus":5},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":1,"5":1,"6_Plus":3}},{"key":"RG","name":"Gruul","colorParam":"2 Gruul","cards":6,"creatures":3,"otherPermanents":0,"spells":3,"averageMv":4,"creatureAverageMv":5,"pipDensity":2.3333333333333335,"rated3":0,"rated4":0,"rated5":0,"lands":1,"byCost":{"0":0,"1":0,"2":1,"3":1,"4":2,"5":1,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":1,"5":1,"6_Plus":1}},{"key":"GW","name":"Selesnya","colorParam":"2 Selesnya","cards":3,"creatures":0,"otherPermanents":3,"spells":0,"averageMv":5,"creatureAverageMv":null,"pipDensity":2.3333333333333335,"rated3":0,"rated4":0,"rated5":0,"lands":1,"byCost":{"0":0,"1":0,"2":0,"3":0,"4":1,"5":1,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6_Plus":0}},{"key":"WB","name":"Orzhov","colorParam":"2 Orzhov","cards":6,"creatures":4,"otherPermanents":1,"spells":1,"averageMv":6.166666666666667,"creatureAverageMv":6.25,"pipDensity":3.6666666666666665,"rated3":0,"rated4":0,"rated5":0,"lands":1,"byCost":{"0":0,"1":0,"2":0,"3":1,"4":0,"5":0,"6_Plus":5},"creatureByCost":{"0":0,"1":0,"2":0,"3":1,"4":0,"5":0,"6_Plus":3}},{"key":"UR","name":"Izzet","colorParam":"2 Izzet","cards":8,"creatures":6,"otherPermanents":1,"spells":1,"averageMv":4.375,"creatureAverageMv":4.5,"pipDensity":2.875,"rated3":0,"rated4":0,"rated5":0,"lands":1,"byCost":{"0":0,"1":0,"2":2,"3":0,"4":2,"5":2,"6_Plus":2},"creatureByCost":{"0":0,"1":0,"2":2,"3":0,"4":0,"5":2,"6_Plus":2}},{"key":"BG","name":"Golgari","colorParam":"2 Golgari","cards":7,"creatures":5,"otherPermanents":2,"spells":0,"averageMv":4.571428571428571,"creatureAverageMv":5,"pipDensity":3.5714285714285716,"rated3":0,"rated4":0,"rated5":0,"lands":1,"byCost":{"0":0,"1":0,"2":0,"3":1,"4":2,"5":3,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":1,"5":3,"6_Plus":1}},{"key":"RW","name":"Boros","colorParam":"2 Boros","cards":9,"creatures":6,"otherPermanents":2,"spells":1,"averageMv":3.888888888888889,"creatureAverageMv":4.166666666666667,"pipDensity":2.111111111111111,"rated3":0,"rated4":0,"rated5":0,"lands":1,"byCost":{"0":0,"1":0,"2":3,"3":1,"4":2,"5":1,"6_Plus":2},"creatureByCost":{"0":0,"1":0,"2":2,"3":1,"4":0,"5":1,"6_Plus":2}},{"key":"GU","name":"Simic","colorParam":"2 Simic","cards":5,"creatures":3,"otherPermanents":1,"spells":1,"averageMv":5,"creatureAverageMv":5.333333333333333,"pipDensity":2,"rated3":0,"rated4":0,"rated5":0,"lands":1,"byCost":{"0":0,"1":0,"2":0,"3":0,"4":1,"5":3,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":2,"6_Plus":1}}]},{"label":"Shards \u0026 Wedges (3-Color)","rows":[{"key":"WUB","name":"Esper","colorParam":"3 Esper","cards":1,"creatures":1,"otherPermanents":0,"spells":0,"averageMv":7,"creatureAverageMv":7,"pipDensity":3,"rated3":0,"rated4":0,"rated5":0,"lands":0,"byCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6_Plus":1}},{"key":"UBR","name":"Grixis","colorParam":"3 Grixis","cards":1,"creatures":1,"otherPermanents":0,"spells":0,"averageMv":7,"creatureAverageMv":7,"pipDensity":3,"rated3":0,"rated4":0,"rated5":0,"lands":0,"byCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6_Plus":1}},{"key":"BRG","name":"Jund","colorParam":"3 Jund","cards":2,"creatures":2,"otherPermanents":0,"spells":0,"averageMv":5,"creatureAverageMv":5,"pipDensity":3,"rated3":0,"rated4":0,"rated5":0,"lands":0,"byCost":{"0":0,"1":0,"2":0,"3":0,"4":1,"5":0,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":1,"5":0,"6_Plus":1}},{"key":"RGW","name":"Naya","colorParam":"3 Naya","cards":2,"creatures":2,"otherPermanents":0,"spells":0,"averageMv":6.5,"creatureAverageMv":6.5,"pipDensity":3.5,"rated3":0,"rated4":0,"rated5":0,"lands":0,"byCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":1,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":1,"6_Plus":1}},{"key":"GWU","name":"Bant","colorParam":"3 Bant","cards":4,"creatures":3,"otherPermanents":1,"spells":0,"averageMv":5.25,"creatureAverageMv":5.333333333333333,"pipDensity":2.75,"rated3":0,"rated4":0,"rated5":0,"lands":0,"byCost":{"0":0,"1":0,"2":0,"3":0,"4":1,"5":2,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":1,"5":1,"6_Plus":1}},{"key":"WBG","name":"Abzan","colorParam":"3 Abzan","cards":1,"creatures":0,"otherPermanents":0,"spells":1,"averageMv":6,"creatureAverageMv":null,"pipDensity":3,"rated3":0,"rated4":0,"rated5":0,"lands":0,"byCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6_Plus":0}},{"key":"URW","name":"Jeskai","colorParam":"3 Jeskai","cards":2,"creatures":1,"otherPermanents":1,"spells":0,"averageMv":4.5,"creatureAverageMv":5,"pipDensity":3,"rated3":0,"rated4":0,"rated5":0,"lands":0,"byCost":{"0":0,"1":0,"2":0,"3":0,"4":1,"5":1,"6_Plus":0},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":1,"6_Plus":0}},{"key":"BUG","name":"Sultai","colorParam":"3 Sultai","cards":2,"creatures":2,"otherPermanents":0,"spells":0,"averageMv":5.5,"creatureAverageMv":5.5,"pipDensity":3,"rated3":0,"rated4":0,"rated5":0,"lands":0,"byCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":1,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":1,"6_Plus":1}},{"key":"RWB","name":"Mardu","colorParam":"3 Mardu","cards":1,"creatures":1,"otherPermanents":0,"spells":0,"averageMv":7,"creatureAverageMv":7,"pipDensity":3,"rated3":0,"rated4":0,"rated5":0,"lands":0,"byCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6_Plus":1},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6_Plus":1}}]},{"label":"4-5 Colors \u0026 Colorless","rows":[{"key":"4_5_Colors","name":"4-5 Colors","colorParam":"4 4-5 Colors","cards":2,"creatures":2,"otherPermanents":0,"spells":0,"averageMv":5,"creatureAverageMv":5,"pipDensity":2.5,"rated3":0,"rated4":0,"rated5":0,"lands":0,"byCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":2,"6_Plus":0},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":2,"6_Plus":0}},{"key":"Colorless","name":"Colorless","colorParam":"5 Colorless","cards":38,"creatures":9,"otherPermanents":27,"spells":2,"averageMv":4.657894736842105,"creatureAverageMv":8.11111111111111,"pipDensity":0,"rated3":0,"rated4":0,"rated5":0,"lands":8,"byCost":{"0":0,"1":2,"2":8,"3":7,"4":5,"5":2,"6_Plus":14},"creatureByCost":{"0":0,"1":0,"2":0,"3":0,"4":0,"5":0,"6_Plus":9}}]}],"total":{"key":"","name":"Total","colorParam":"","cards":511,"creatures":297,"otherPermanents":86,"spells":128,"averageMv":4.47945205479452,"creatureAverageMv":4.929292929292929,"pipDensity":1.634050880626223,"rated3":0,"rated4":0,"rated5":0,"lands":24,"byCost":{"0":0,"1":12,"2":83,"3":69,"4":92,"5":101,"6_Plus":154},"creatureByCost":{"0":0,"1":6,"2":43,"3":18,"4":36,"5":73,"6_Plus":121}}},"scope":"The pool is the cards rated 3\u20135 with no status; the bench is exactly \u26052.","viewNames":{"mono":"mono \u002B Multi","identity":"colour incl. multi"},"buckets":[{"key":"0","label":"0"},{"key":"1","label":"1"},{"key":"2","label":"2"},{"key":"3","label":"3"},{"key":"4","label":"4"},{"key":"5","label":"5"},{"key":"6_Plus","label":"6\u002B"}],"sections":[{"kind":"types","tier":"pool","title":"Pool \u2014 global distribution","note":"5918 cards: 5531 non-land \u002B 387 lands \u00B7 permanents 3695 (67%) \u00B7 spells 1836 (33%) of non-land \u00B7 average mana value 3.37 (lands excluded) \u00B7 pip density 1.52 (coloured pips per non-land card) \u00B7 cards per colour: the Non-land row of \u201Ceffects by colour\u201D, with \u201Ccolour incl. multi\u201D"},{"kind":"categories","tier":"pool","title":"Pool \u2014 by colour category","note":"Exact colour identity; a land counts only under Lands."},{"kind":"manaValue","tier":"pool","title":"Pool \u2014 mana value by colour category","note":null},{"kind":"creatureManaValue","tier":"pool","title":"Pool \u2014 creature mana value by colour category","note":null},{"kind":"effects","tier":"pool","title":"Pool \u2014 effects by colour","note":null},{"kind":"answers","tier":"pool","title":"Pool \u2014 answers vs targets","note":null},{"kind":"categories","tier":"bench","title":"Bench (\u26052) \u2014 by colour category","note":"Exact colour identity; a land counts only under Lands."},{"kind":"manaValue","tier":"bench","title":"Bench (\u26052) \u2014 mana value by colour category","note":null},{"kind":"effects","tier":"bench","title":"Bench (\u26052) \u2014 available by effect and colour","note":null},{"kind":"creatures","tier":"pool","title":"Pool \u2014 creatures by cost","note":"Creatures 2887 (52.2%) \u00B7 MV \u2264 2 787 (14.2%) \u00B7 aggressive 2-drops (MV \u2264 2, power \u2265 2) 451 (8.2%) \u00B7 MV \u2264 3 with power \u2265 3 444 (8.0%) \u00B7 evasive 1034 (18.7%) \u00B7 haste 221 (4.0%) \u00B7 defender 22 (0.4%) (percent of non-land)"},{"kind":"curve","tier":"pool","title":"Pool \u2014 creature curve by colour","note":null},{"kind":"curve","tier":"bench","title":"Bench (\u26052) \u2014 creature curve by colour","note":null}]}; window.STATS_SNAPSHOT_INFO = {"title":"Scatolone Cube Stats","subtitle":"Generated 2027-01-02 15:10","note":"A snapshot of the cube\u0027s statistics. The pool is the cards rated 3\u20135 with no status; the bench is exactly \u26052."};</script>
+<script>
+// Frozen copy: the `report` and `analyze` commands and the download links put the data in
+// window.STATS_SNAPSHOT before this script. The page then renders from it, fetches
+// nothing and links nowhere (there is no tagger to open); the live page has none.
+const SNAPSHOT = window.STATS_SNAPSHOT || null;
+let payload = null;
+// The static note; the live load adds the payload's scope to it (a frozen copy sets its own).
+const LIVE_NOTE = document.getElementById("note").textContent;
+let view = new URLSearchParams(location.search).get("view") === "identity" ? "identity" : "mono";
+
+// Plain links into the tagger, same tab, so the back button returns here with
+// the scope still in the tagger's query string. The tier's rating param plus
+// status=None and type=*nonland reproduce the analyzer's own population; the
+// creature tables pass type=Creature and a cost bucket instead. A trailing rating
+// ("r3".."r5", the star cells) replaces the tier's rating param.
+// A frozen copy has no tagger to link to: null, so every count is a plain number.
+function link(tier, colorParam, effectsParam, match, type, cost, rating) {
+  if (SNAPSHOT) return null;
+  const q = ["review=all", "rating=" + encodeURIComponent(rating || tier.ratingParam), "status=None", "type=" + (type || "*nonland")];
+  if (cost) q.push("cost=" + encodeURIComponent(cost));
+  if (colorParam) q.push("color=" + encodeURIComponent(colorParam));
+  if (effectsParam) q.push("effects=" + effectsParam.split(",").map(encodeURIComponent).join(","));
+  if (match) q.push("match=" + match);
+  return "/?" + q.join("&");
+}
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+// A count cell: the number (a link unless href is null) and a muted share of its
+// column. Zero is a muted dash — a hole worth seeing, not a number to read.
+function countCell(n, denom, href, shade) {
+  const td = el("td");
+  if (n === 0) {
+    td.className = "zero";
+    td.textContent = "–";
+    return td;
+  }
+  let host = td;
+  if (href) { host = el("a"); host.href = href; td.appendChild(host); }
+  host.appendChild(document.createTextNode(n.toLocaleString()));
+  if (denom > 0) host.appendChild(el("span", "pct", Math.round(n * 100 / denom) + "%"));
+  if (shade != null && shade > 0) td.style.background = `rgba(var(--accent-rgb), ${(0.08 + 0.5 * shade).toFixed(3)})`;
+  return td;
+}
+
+function headRow(first, columns) {
+  const tr = el("tr");
+  tr.appendChild(el("th", null, first));
+  columns.forEach(c => tr.appendChild(el("th", null, c.name)));
+  tr.appendChild(el("th", null, "Total"));
+  return tr;
+}
+
+function matrixTable(tier, m) {
+  const table = el("table");
+  const thead = el("thead");
+  thead.appendChild(headRow("", m.columns));
+  table.appendChild(thead);
+  const body = el("tbody");
+
+  const metaRow = (label, counts, total, effectsParam, linked) => {
+    const tr = el("tr", "meta");
+    tr.appendChild(el("td", null, label));
+    m.columns.forEach(c => tr.appendChild(countCell(
+      counts[c.key] || 0, m.cards[c.key] || 0,
+      linked ? link(tier, c.colorParam, effectsParam) : null, null)));
+    tr.appendChild(countCell(total, m.totalCards, linked ? link(tier, "", effectsParam) : null, null));
+    body.appendChild(tr);
+  };
+  metaRow("Non-land", m.cards, m.totalCards, "", true);
+  metaRow("Reviewed", m.reviewed, m.totalReviewed, "", false);
+  metaRow("Untagged", m.untagged, m.totalUntagged, "*none", true);
+
+  m.rows.forEach(row => {
+    const tr = el("tr");
+    const name = el("td", "name", row.effect);
+    const i = payload.effects.indexOf(row.effect);
+    if (i >= 0 && payload.glossary[i]) name.title = payload.glossary[i];
+    tr.appendChild(name);
+
+    // Shade by share of the column, relative to the row's own maximum, so the
+    // rare effects still show where they live instead of vanishing next to Removal.
+    const shares = m.columns.map(c => (m.cards[c.key] ? (row.byColumn[c.key] || 0) / m.cards[c.key] : 0));
+    const max = Math.max(...shares, 0);
+    m.columns.forEach((c, k) => tr.appendChild(countCell(
+      row.byColumn[c.key] || 0, m.cards[c.key] || 0,
+      link(tier, c.colorParam, row.effect), max > 0 ? shares[k] / max : 0)));
+    tr.appendChild(countCell(row.total, m.totalCards, link(tier, "", row.effect), null));
+    body.appendChild(tr);
+  });
+  table.appendChild(body);
+  return table;
+}
+
+function answersTable(tier, m) {
+  const table = el("table");
+  const thead = el("thead");
+  const hr = el("tr");
+  hr.appendChild(el("th", null, "Answer"));
+  hr.appendChild(el("th", null, "Tags"));
+  m.columns.forEach(c => hr.appendChild(el("th", null, c.name)));
+  ["Total", "Targets", "Targets / answer"].forEach(t => hr.appendChild(el("th", null, t)));
+  thead.appendChild(hr);
+  table.appendChild(thead);
+  const body = el("tbody");
+  tier.answers.forEach(g => {
+    const tr = el("tr");
+    tr.appendChild(el("td", null, g.label));
+    tr.appendChild(el("td", "tags", g.effects.join(", ")));
+    const counts = view === "identity" ? g.byIdentity : g.byMono;
+    const eff = g.effects.join(",");
+    m.columns.forEach(c => tr.appendChild(countCell(
+      counts[c.key] || 0, m.cards[c.key] || 0, link(tier, c.colorParam, eff, "any"), null)));
+    tr.appendChild(countCell(g.total, m.totalCards, link(tier, "", eff, "any"), null));
+    tr.appendChild(el("td", null, g.targets == null ? "–" : g.targets.toLocaleString()));
+    tr.appendChild(el("td", null, g.targets == null || g.total === 0 ? "–" : (g.targets / g.total).toFixed(1)));
+    body.appendChild(tr);
+  });
+  table.appendChild(body);
+  return table;
+}
+
+// The cost table of the creature profile. Only the Creatures cell opens the
+// tagger (type=Creature, one cost bucket); evasive/haste/defender have no
+// tagger filter, so they stay plain numbers.
+function creaturesTable(tier) {
+  const c = tier.creatures;
+  const table = el("table");
+  const thead = el("thead");
+  const hr = el("tr");
+  ["Cost", "Creatures", "Avg power", "Avg toughness", "Evasive", "Haste", "Defender"].forEach(t => hr.appendChild(el("th", null, t)));
+  thead.appendChild(hr);
+  table.appendChild(thead);
+  const body = el("tbody");
+  const avg = v => v == null ? "–" : v.toFixed(1);
+  const plain = n => el("td", n === 0 ? "zero" : null, n === 0 ? "–" : n.toLocaleString());
+  [...c.rows, c.total].forEach((row, i) => {
+    const isTotal = i === c.rows.length;
+    const tr = el("tr", isTotal ? "meta" : null);
+    tr.appendChild(el("td", null, row.label));
+    tr.appendChild(countCell(row.creatures, c.total.creatures,
+      link(tier, "", "", "", "Creature", row.cost), null));
+    tr.appendChild(el("td", null, avg(row.powerAvg)));
+    tr.appendChild(el("td", null, avg(row.toughnessAvg)));
+    tr.appendChild(plain(row.evasive));
+    tr.appendChild(plain(row.haste));
+    tr.appendChild(plain(row.defender));
+    body.appendChild(tr);
+  });
+  table.appendChild(body);
+  return table;
+}
+
+// Creatures by cost (rows) and colour (columns), following the mono/identity
+// toggle. A cell's share is of its column's creatures; the Total row and the
+// Total column drop their cost / colour filter.
+function curveTable(tier, curve) {
+  const total = tier.creatures.total.creatures;
+  const table = el("table");
+  const thead = el("thead");
+  thead.appendChild(headRow("Cost", curve.columns));
+  table.appendChild(thead);
+  const body = el("tbody");
+  curve.rows.forEach(row => {
+    const tr = el("tr");
+    tr.appendChild(el("td", null, row.label));
+    curve.columns.forEach(c => tr.appendChild(countCell(
+      row.byColumn[c.key] || 0, curve.totals[c.key] || 0,
+      link(tier, c.colorParam, "", "", "Creature", row.cost), null)));
+    tr.appendChild(countCell(row.total, total, link(tier, "", "", "", "Creature", row.cost), null));
+    body.appendChild(tr);
+  });
+  const tr = el("tr", "meta");
+  tr.appendChild(el("td", null, "Total"));
+  curve.columns.forEach(c => tr.appendChild(countCell(
+    curve.totals[c.key] || 0, curve.totals[c.key] || 0,
+    link(tier, c.colorParam, "", "", "Creature"), null)));
+  tr.appendChild(countCell(total, total, link(tier, "", "", "", "Creature"), null));
+  body.appendChild(tr);
+  table.appendChild(body);
+  return table;
+}
+
+function plainHead(labels) {
+  const tr = el("tr");
+  labels.forEach(t => tr.appendChild(el("th", null, t)));
+  const thead = el("thead");
+  thead.appendChild(tr);
+  return thead;
+}
+
+// A group row of the category tables: the group's label across every column.
+function groupRow(label, span) {
+  const tr = el("tr", "group");
+  const td = el("td", null, label);
+  td.colSpan = span;
+  tr.appendChild(td);
+  return tr;
+}
+
+// A tier's global distribution by type and cost. Not part of the mono/identity
+// toggle: the rows are macro types. The shares of the cost cells are of the row.
+function typesTable(tier, o) {
+  const all = o.nonLand + o.lands;
+  const table = el("table");
+  table.appendChild(plainHead(["Type", "Cards", ...payload.buckets.map(b => b.label)]));
+  const body = el("tbody");
+
+  o.types.forEach(t => {
+    const tr = el("tr");
+    tr.appendChild(el("td", null, t.label));
+    tr.appendChild(countCell(t.cards, all, link(tier, "", "", "", t.macro), null));
+    payload.buckets.forEach(({ key }) => tr.appendChild(countCell(
+      t.byCost[key] || 0, t.cards, link(tier, "", "", "", t.macro, key), null)));
+    body.appendChild(tr);
+  });
+
+  const nl = el("tr", "meta");
+  nl.appendChild(el("td", null, "Non-land"));
+  nl.appendChild(countCell(o.nonLand, all, link(tier, "", "", "", "*nonland"), null));
+  payload.buckets.forEach(({ key }) => nl.appendChild(countCell(
+    o.curveTotal[key] || 0, o.nonLand, link(tier, "", "", "", "*nonland", key), null)));
+  body.appendChild(nl);
+
+  // Lands carry no mana value in the analysis, so their cost cells stay empty.
+  const ln = el("tr", "meta");
+  ln.appendChild(el("td", null, "Lands"));
+  ln.appendChild(countCell(o.lands, all, link(tier, "", "", "", "Land"), null));
+  payload.buckets.forEach(() => ln.appendChild(el("td", "zero", "–")));
+  body.appendChild(ln);
+
+  table.appendChild(body);
+  return table;
+}
+
+// The pool by exact colour category, in the analyzer's groups. A category's colour
+// filter is its category name ("2 Azorius"); the Total row has none. Shares: the type and star
+// cells of the row's own cards, Cards of the tier's non-land, Lands of the tier's lands.
+// The bench is ★2 by definition, so its table drops the ★3/★4/★5 columns.
+function categoriesTable(tier, o, withStars) {
+  const heads = ["Category", "Cards", "Creatures", "Other perm.", "Spells", "Avg MV", "Creature avg MV", "Pips"]
+    .concat(withStars ? ["★3", "★4", "★5"] : [], ["Lands"]);
+  const table = el("table");
+  table.appendChild(plainHead(heads));
+  const body = el("tbody");
+  const avg = v => el("td", null, v == null ? "–" : v.toFixed(2));
+
+  const addRow = (r, cls) => {
+    const c = r.colorParam;
+    const tr = el("tr", cls);
+    tr.appendChild(el("td", null, r.name));
+    tr.appendChild(countCell(r.cards, o.nonLand, link(tier, c), null));
+    tr.appendChild(countCell(r.creatures, r.cards, link(tier, c, "", "", "Creature"), null));
+    tr.appendChild(countCell(r.otherPermanents, r.cards, link(tier, c, "", "", "OtherPermanent"), null));
+    tr.appendChild(countCell(r.spells, r.cards, link(tier, c, "", "", "Spell"), null));
+    tr.appendChild(avg(r.averageMv));
+    tr.appendChild(avg(r.creatureAverageMv));
+    tr.appendChild(avg(r.pipDensity));
+    if (withStars) {
+      tr.appendChild(countCell(r.rated3, r.cards, link(tier, c, "", "", null, null, "r3"), null));
+      tr.appendChild(countCell(r.rated4, r.cards, link(tier, c, "", "", null, null, "r4"), null));
+      tr.appendChild(countCell(r.rated5, r.cards, link(tier, c, "", "", null, null, "r5"), null));
+    }
+    tr.appendChild(countCell(r.lands, o.lands, link(tier, c, "", "", "Land"), null));
+    body.appendChild(tr);
+  };
+
+  o.groups.forEach(g => {
+    body.appendChild(groupRow(g.label, heads.length));
+    g.rows.forEach(r => addRow(r, null));
+  });
+  addRow(o.total, "meta");
+  table.appendChild(body);
+  return table;
+}
+
+// Mana value (0 to 6+) by colour category. Rows without the counted cards (lands
+// only, or no creatures) are left out; each cell's share is of its row's Total,
+// which is the row's cards (or creatures) and links with the colour alone.
+function costByCategoryTable(tier, o, byCost, count, type) {
+  const table = el("table");
+  table.appendChild(plainHead(["Category", ...payload.buckets.map(b => b.label), "Total"]));
+  const body = el("tbody");
+
+  const addRow = (r, cls) => {
+    const c = r.colorParam;
+    const n = count(r);
+    const tr = el("tr", cls);
+    tr.appendChild(el("td", null, r.name));
+    payload.buckets.forEach(({ key }) => tr.appendChild(countCell(byCost(r)[key] || 0, n, link(tier, c, "", "", type, key), null)));
+    tr.appendChild(countCell(n, n, link(tier, c, "", "", type), null));
+    body.appendChild(tr);
+  };
+
+  o.groups.forEach(g => {
+    const rows = g.rows.filter(r => count(r) > 0);
+    if (rows.length === 0) return;
+    body.appendChild(groupRow(g.label, payload.buckets.length + 2));
+    rows.forEach(r => addRow(r, null));
+  });
+  addRow(o.total, "meta");
+  table.appendChild(body);
+  return table;
+}
+
+// A muted explanatory line above the table, optional.
+function section(title, table, note) {
+  const out = document.getElementById("out");
+  out.appendChild(el("h2", null, title));
+  if (note) out.appendChild(el("div", "sum", note));
+  const wrap = el("div", "wrap");
+  wrap.appendChild(table);
+  out.appendChild(wrap);
+}
+
+// One section's table, by the payload's kind and tier. An unknown kind has no table.
+function sectionTable(s) {
+  const bench = s.tier === "bench";
+  const tier = bench ? payload.bench : payload.pool;
+  const o = bench ? payload.benchOverview : payload.overview;
+  switch (s.kind) {
+    case "types": return typesTable(tier, o);
+    case "categories": return categoriesTable(tier, o, !bench);
+    case "manaValue": return costByCategoryTable(tier, o, r => r.byCost, r => r.cards, "*nonland");
+    case "creatureManaValue": return costByCategoryTable(tier, o, r => r.creatureByCost, r => r.creatures, "Creature");
+    case "effects": return matrixTable(tier, tier[view]);
+    case "answers": return answersTable(tier, tier[view]);
+    case "creatures": return creaturesTable(tier);
+    case "curve": return curveTable(tier, tier.creatures[view === "identity" ? "curveIdentity" : "curveMono"]);
+    default: return null;
+  }
+}
+
+function render() {
+  document.getElementById("vMono").className = view === "mono" ? "on" : "";
+  document.getElementById("vIdentity").className = view === "identity" ? "on" : "";
+  const out = document.getElementById("out");
+  out.innerHTML = "";
+  if (!payload) return;
+  document.getElementById("vMono").textContent = payload.viewNames.mono;
+  document.getElementById("vIdentity").textContent = payload.viewNames.identity;
+  payload.sections.forEach(s => {
+    const table = sectionTable(s);
+    if (table) section(s.title, table, s.note);
+  });
+}
+
+async function load() {
+  if (SNAPSHOT) {
+    payload = SNAPSHOT;
+    render();
+    return;
+  }
+  try {
+    const r = await fetch("/api/stats", { cache: "no-store" });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    payload = await r.json();
+    document.getElementById("err").hidden = true;
+    document.getElementById("note").textContent = LIVE_NOTE + " " + payload.scope;
+    document.getElementById("updated").textContent = "updated " + new Date().toLocaleTimeString([], { hour12: false });
+    render();
+  } catch (e) {
+    document.getElementById("err").hidden = false;
+  }
+}
+
+function setView(v) {
+  view = v;
+  const q = new URLSearchParams(location.search);
+  if (v === "identity") q.set("view", "identity"); else q.delete("view");
+  const qs = q.toString();
+  try { history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "")); } catch { /* ignore */ }
+  render();
+}
+
+document.getElementById("vMono").onclick = () => setView("mono");
+document.getElementById("vIdentity").onclick = () => setView("identity");
+document.getElementById("refresh").onclick = () => load();
+if (SNAPSHOT) {
+  ["back", "refresh", "dlHtml", "dlMd"].forEach(id => { document.getElementById(id).hidden = true; });
+  // { title, subtitle, note }, written by the C# side (StatsDocument).
+  const info = window.STATS_SNAPSHOT_INFO || {};
+  if (info.title) document.querySelector("h1").textContent = info.title;
+  document.getElementById("updated").textContent = info.subtitle || "";
+  document.getElementById("note").textContent = info.note || "";
+}
+// No polling: the numbers refresh when you come back to the tab (typically from
+// the tagger, after tagging) or on demand.
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") load(); });
+// The back button from the tagger restores this page from the bfcache, which
+// fires no visibilitychange: without this it would show the numbers from before
+// the tagging session it is meant to reflect.
+window.addEventListener("pageshow", e => { if (e.persisted) load(); });
+load();
+</script>
+</body>
+</html>

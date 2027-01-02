@@ -21,8 +21,10 @@ ScatoloneQuintet/
 │   ├── bench.json            rating 2, cut but only just: the bench
 │   ├── fringe.json           rating 1, evaluated and rejected
 │   └── unrated.json          rating 0, the rest of the library
-├── Source/                   not tracked: card images, <year>/<set>/<card>.png
-└── Views/                    not tracked: Cubo_Analysis.md, written by report
+├── snapshot/                 tracked: the cube as it was at the last tag
+│   ├── cube-list.txt         every card in it, written by make-list
+│   └── Cubo_Analysis.*       its statistics (.md and .html), written by report
+└── Source/                   not tracked: card images, <year>/<set>/<card>.png
 ```
 
 A card lives in exactly one tier file, chosen by its rating, so the file edited
@@ -33,6 +35,11 @@ the automatic classifier proposed and what the reviewer kept.
 **The metadata plus Scryfall is enough to rebuild everything.** If the images
 are lost, `restore` downloads them again from the entries here, printing by
 printing. No rating, status or tag exists only inside an image file.
+
+Each version of the cube is a git tag, such as `2027-beta`. The files in
+`snapshot/` are always the same and are written again just before a tag, so the
+difference between two tags is the list of cards that came in and went out.
+Between two tags they are behind `metadata/`.
 
 ## Ratings
 
@@ -155,11 +162,11 @@ All commands belong to
 
 | Command | What it does |
 |---|---|
-| `register` | Adds the new images in `Source/` as unrated entries. It never touches an entry already here. |
+| `sync` | Downloads the cards missing from `Source/` and adds them as unrated entries with proposed effects. It never changes the rating, status or effects of an entry already here. |
 | `tag` | Opens the web tagger: rating, status and effects, one card at a time, saved on every keystroke. It opens on the review queue. |
 | `classify` | Proposes effect tags from each card's rules text. It never touches a reviewed entry. |
 | `audit` | Lists reviewed cards that say the same thing but were tagged differently. |
-| `report` | Writes the `Cubo_Analysis.md` report from the metadata. |
+| `report` | Writes the cube statistics, `Cubo_Analysis.md` and `Cubo_Analysis.html`. |
 | `make-list` | Writes the pool as a download list, statuses in their own sections. |
 | `restore` | Downloads again every image missing from `Source/`. |
 
